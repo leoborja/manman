@@ -54,6 +54,7 @@ function cardsComErro(min) {
   let base = deckAtual();
   if (settings.decks.length) base = base.filter(c => settings.decks.indexOf(c.deck) >= 0);
   if (settings.origens.length) base = base.filter(c => settings.origens.includes(origemDe(c)));
+  if (settings.hsk.length) base = base.filter(c => noNivelHSK(c, settings.hsk));
   return base.filter(c => !aprendida(c.id) && erroCount(c.id) >= min);
 }
 // só as faixas que têm palavra — chip vazio é convite a cair numa sessão de zero cartas.
@@ -72,10 +73,38 @@ function filteredCards() {
   let base = deckAtual();
   if (settings.decks.length) base = base.filter(c => settings.decks.indexOf(c.deck) >= 0);
   if (settings.origens.length) base = base.filter(c => settings.origens.includes(origemDe(c)));
+  if (settings.hsk.length) base = base.filter(c => noNivelHSK(c, settings.hsk));
   if (settings.erro) base = base.filter(c => !aprendida(c.id) && erroCount(c.id) >= settings.erro);
   return base;
 }
-function algumFiltro() { return !!(settings.decks.length || settings.origens.length || settings.erro); }
+function algumFiltro() { return !!(settings.decks.length || settings.origens.length || settings.hsk.length || settings.erro); }
+
+// ── 🎓 o eixo HSK ───────────────────────────────────────────
+// A 📖 origem diz de ONDE a carta veio, e só pode ser uma: 好 é do Cap. 1 e também do
+// HSK 1. Filtrar "HSK 1 + HSK 2" pela origem trazia só as que entraram por causa do HSK,
+// e não as 500 do nível. Este eixo usa a lista oficial (seed/hsk.json, do HSK 3.0, que
+// o tools/traz_do_ios.sh traz do app iOS): a palavra é do nível em que aparece primeiro,
+// venha do capítulo que vier. A frase não está na lista — a lista é de palavras —, então
+// entra pela origem: as frases do HSK 1 têm fonte "hsk1". O mesmo do iPhone.
+let HSK_NIVEL = {};   // 汉字 → nível (1, 2, 3)
+async function loadHSK() {
+  try {
+    const l = await (await fetch('./seed/hsk.json')).json();
+    HSK_NIVEL = {};
+    l.forEach(p => { if (!HSK_NIVEL[p.w] || p.n < HSK_NIVEL[p.w]) HSK_NIVEL[p.w] = p.n; });
+  } catch (e) { HSK_NIVEL = {}; }
+}
+function noNivelHSK(c, niveis) {
+  if (!niveis.length) return true;
+  const f = /^hsk(\d+)$/.exec(c.fonte || '');
+  if (f && niveis.includes(f[1])) return true;
+  if (ehFrase(c)) return false;
+  const n = HSK_NIVEL[c.hanzi];
+  return !!n && niveis.includes(String(n));
+}
+// os níveis que têm alguma carta na base — chip vazio é convite a uma sessão de zero cartas
+function opcoesHSK(base) { return ['1', '2', '3'].filter(n => (base || deckAtual()).some(c => noNivelHSK(c, [n]))); }
+function hskLabel(n) { return 'HSK ' + n; }
 // Os capítulos primeiro, pelo número (o cap10 depois do cap9, não do cap1); depois as de
 // fora do livro na ordem de ORIGEM_FIM; o que ninguém previu; e 'fora' por último.
 function ordemOrigem(o) {

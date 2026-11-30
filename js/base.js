@@ -56,12 +56,12 @@ const DECK_LABELS = { saudacoes: 'Saudações', numeros: 'Números', pronomes: '
 // ninguém do time tem DDL pra criar coluna nova (ver o schema.sql). Capítulo novo não
 // precisa de código: "fonte": "cap3" no JSON já vira o chip "Cap. 3", na ordem certa.
 const ORIGEM_LABELS = { caractere: 'Caractere', 'extra-aula': 'Extras da aula',
-  duolingo: 'Duolingo', treino: 'Treino', fora: 'Sem origem' };
+  duolingo: 'Duolingo', treino: 'Treino', fora: 'Sem origem', hsk1: 'HSK 1', hsk2: 'HSK 2', hsk3: 'HSK 3' };
 // 'caractere' é a sala de espera: o ideograma que entrou no deck por ter sido quebrado de
 // uma palavra maior (啡 de 咖啡) e que a turma ainda não estudou. Quando o livro o ensinar,
 // ele sai daqui e vai pro capítulo. Por isso fica logo depois dos capítulos, e não junto
 // das outras três — elas dizem DE ONDE a carta veio, esta diz que ela ainda não tem lugar.
-const ORIGEM_FIM = ['caractere', 'extra-aula', 'duolingo', 'treino']; // depois dos capítulos, nesta ordem
+const ORIGEM_FIM = ['caractere', 'extra-aula', 'hsk1', 'hsk2', 'hsk3', 'duolingo', 'treino']; // depois dos capítulos, nesta ordem
 // Uma frase É uma carta: mesmos campos, mesmo SRS, mesma sincronização, mesma meta de
 // 30. O que separa as duas é a FILA — o app nunca mistura, porque frase chega em bloco
 // (uma aula inteira de uma vez) e afogaria a sessão de vocabulário em cartas novas.
@@ -321,6 +321,8 @@ if (!Array.isArray(settings.decks)) {
 // atualizou o app, uma sessão cortada por um filtro que nenhum chip na tela mostra.
 delete settings.aulas;
 if (!Array.isArray(settings.origens)) settings.origens = [];
+// 🎓 os níveis do HSK marcados ('1', '2', '3'); vazio = eixo desligado. Ver noNivelHSK.
+if (!Array.isArray(settings.hsk)) settings.hsk = [];
 // erro: número = piso de erros; null = eixo desligado
 if (settings.erro !== null && !ERRO_FAIXAS.includes(settings.erro)) settings.erro = null;
 settings.escopoOpen = !!settings.escopoOpen;
@@ -416,6 +418,7 @@ let cartasEm = 0;                // quando as cartas vieram do banco pela últim
 let dataSource = '';             // 'supabase' | 'cache' | 'cache-noconfig' | 'seed' | 'vazio'
 let cartasTemas = [];            // filtro Tema da aba Palavras/Frases (vazio = todos)
 let cartasOrigens = [];          // filtro Origem (vazio = todas); os dois somam
+let cartasHSK = [];              // filtro HSK ('1', '2'…; vazio = todos)
 let cartasTipo = 'palavra';      // 'palavra' | 'frase' — a aba lista UM tipo por vez
 
 // ── helpers ─────────────────────────────────────────────────

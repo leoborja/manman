@@ -1456,6 +1456,7 @@ p.gtexto{margin:0;}
     <button class="tab" data-v="hoje"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg><span>Hoje</span></button>
     <button class="tab" data-v="teoria" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><span>Teoria</span></button>
     <button class="tab active" data-v="estudar"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg><span>Estudar</span></button>
+    <button class="tab" data-v="simulados"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg><span>Simulados</span></button>
     <div class="navsec">Cards</div>
     <button class="tab" data-v="palavras"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>Palavras</span></button>
     <button class="tab" data-v="frases" id="tab-frases"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z"/></svg><span>Frases</span></button>
@@ -1605,6 +1606,12 @@ p.gtexto{margin:0;}
 <section class="view" id="view-curso">
   <div class="curso-faixa" id="curso-faixa"></div>
   <div id="curso-corpo"></div>
+</section>
+
+<!-- ══════ SIMULADOS ══════ os 🎓 simulados do HSK (js/simulado.js); a prova abre aqui
+     mesmo, por cima da lista -->
+<section class="view" id="view-simulados">
+  <div id="sim-corpo"></div>
 </section>
 
 <!-- ══════ HOJE ══════ as lições do dia (js/hoje.js) -->
@@ -2002,6 +2009,7 @@ p.gtexto{margin:0;}
 <script src="./js/ex-escolha.js"></script>
 <script src="./js/ex-escrita.js"></script>
 <script src="./js/prova.js"></script>
+<script src="./js/simulado.js"></script>
 <script src="./js/hoje.js"></script>
 <script src="./js/estado.js"></script>
 <script src="./js/main.js"></script>

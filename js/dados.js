@@ -201,7 +201,8 @@ async function pushFav() {
 function favoritasDaSessao() {
   return deckAtual().filter(c => isFav(c.id) && !foraDaRotacao(c) &&
     (!settings.decks.length || settings.decks.includes(c.deck)) &&
-    (!settings.origens.length || settings.origens.includes(origemDe(c))));
+    (!settings.origens.length || settings.origens.includes(origemDe(c))) &&
+    noNivelHSK(c, settings.hsk));
 }
 
 // ── usuário / login ─────────────────────────────────────────
