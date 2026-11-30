@@ -213,7 +213,7 @@ function abreNotaDoCurso(cap, i) {
 // encontrar no Estudar, e é o mesmo gesto de escolher o chip "Cap. N" lá.
 function estudarCapitulo(cap, tipo) {
   settings.tipo = tipo;
-  settings.decks = []; settings.origens = [cap]; settings.erro = null;
+  settings.decks = []; settings.origens = [cap]; settings.hsk = []; settings.erro = null;
   settings.mode = 'mix';
   save(K.settings, settings);
   renderModeSheet(); renderModeUI(); startSession();

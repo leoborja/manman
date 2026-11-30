@@ -2,7 +2,7 @@
 'use strict';
 
 // ── navegação e eventos ─────────────────────────────────────
-const TITULOS = { curso: 'Curso', hoje: 'Hoje', estudar: 'Estudar', palavras: 'Palavras', frases: 'Frases',
+const TITULOS = { curso: 'Curso', hoje: 'Hoje', estudar: 'Estudar', simulados: 'Simulados', palavras: 'Palavras', frases: 'Frases',
   grade: 'Grade', competicao: 'Competição', progresso: 'Progresso' };
 // Zerar o progresso: botão do cabeçalho do Progresso (DESIGN_SYSTEM.md 6)
 function zeraProgresso() {
@@ -26,7 +26,7 @@ function switchView(v) {
       cartasTipo = tp;
       // os temas de palavra e de frase não são os mesmos, e a busca por "水" não devolve
       // nada em frase: trocar de tipo recomeça a consulta em vez de herdar o filtro
-      cartasTemas = []; cartasOrigens = [];
+      cartasTemas = []; cartasOrigens = []; cartasHSK = [];
       $('search').value = '';
     }
     renderCartasChips();
@@ -46,6 +46,8 @@ function switchView(v) {
   if (v === 'teoria') abreTeoria(); else saiTeoria();
   if (v === 'curso') renderCurso();
   if (v === 'hoje') renderHoje();
+  // sair da tela no meio do simulado não o fecha (volta onde estava), mas cala o áudio
+  if (v === 'simulados') renderSimulados(); else if (typeof simPara === 'function') simPara();
   if (v === 'cartas') renderList();
   if (v === 'competicao') {
     renderCompeticao(); renderTurma();
@@ -66,9 +68,10 @@ function escopoResumo() {
   const partes = [];
   if (settings.decks.length) partes.push(settings.decks.map(deckLabel).join(' + '));
   if (settings.origens.length) partes.push(settings.origens.map(origemLabel).join(' + '));
+  if (settings.hsk.length) partes.push(settings.hsk.map(hskLabel).join(' + '));
   if (settings.erro) partes.push('≥' + settings.erro + ' erro' + (settings.erro > 1 ? 's' : ''));
   // o ícone é o do primeiro eixo ligado; sem nenhum, o do eixo que está na tela
-  const ico = settings.decks.length ? '🏷️' : settings.origens.length ? '📖' : settings.erro ? '❌'
+  const ico = settings.decks.length ? '🏷️' : settings.origens.length ? '📖' : settings.hsk.length ? '🎓' : settings.erro ? '❌'
     : settings.filtro === 'origem' ? '📖' : settings.filtro === 'erro' ? '❌' : '🏷️';
   if (!partes.length) {
     return { ico, txt: settings.tipo === 'frase' ? 'Todas as frases' : 'Todas as palavras' };
@@ -140,6 +143,8 @@ function renderEstudoBarra() {
   if (!dialogoOn()) {
     const origens = opcoesOrigem().filter(o => o !== 'todas').map(o => [o, esc(origemLabel(o))]);
     esq.append(filtroMulti('Origem', origens, settings.origens, s => mudaEscopo(() => { settings.origens = s; })));
+    const niveis = opcoesHSK().map(n => [n, hskLabel(n)]);
+    if (niveis.length) esq.append(filtroMulti('HSK', niveis, settings.hsk, s => mudaEscopo(() => { settings.hsk = s; })));
     const faixas = faixasErro();
     esq.append(filtroUnico('Erros', faixas.map(f => [String(f.n), '≥' + f.n + ' erro' + (f.n > 1 ? 's' : '') + ' <small>' + f.qtd + '</small>']),
       settings.erro ? String(settings.erro) : null, k => mudaEscopo(() => { settings.erro = k ? +k : null; })));
@@ -271,7 +276,7 @@ function bindEvents() {
     // os temas de palavra e de frase não são os mesmos, e a busca por "水" não devolve
     // nada em frase: trocar de tipo recomeça a consulta em vez de herdar um filtro que
     // provavelmente não existe do outro lado
-    cartasTemas = []; cartasOrigens = [];
+    cartasTemas = []; cartasOrigens = []; cartasHSK = [];
     $('search').value = '';
     renderCartasChips(); renderList();
   });
@@ -427,7 +432,7 @@ async function init() {
   renderModeUI();
   const peloEmail = await trataLinkDoEmail(); // abriu pelo link de "esqueci a senha"?
   await garanteToken(); // a sessão de ontem pode ter vencido: renova antes da primeira leitura
-  await Promise.all([loadCards(), loadStrokes(), loadDialogos(), loadConteudoIOS(), loadExercicios()]);
+  await Promise.all([loadCards(), loadStrokes(), loadDialogos(), loadConteudoIOS(), loadExercicios(), loadHSK(), loadSimulados()]);
   if (dataSource === 'seed' || dataSource === 'cache-noconfig') showBanner('info', 'Rodando com o deck local — Supabase ainda não configurado.');
   else if (dataSource === 'cache') showBanner('info', '📴 Sem conexão — usando as cartas salvas neste aparelho.');
   else if (dataSource === 'vazio') showBanner('error', 'Não consegui carregar nenhuma carta. Verifique a conexão e recarregue.');

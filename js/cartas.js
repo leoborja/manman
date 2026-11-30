@@ -17,11 +17,12 @@ function cartasBase() { return cards.filter(c => ehFrase(c) === (cartasTipo === 
 function cartasFiltradas() {
   return cartasBase().filter(c =>
     (!cartasTemas.length || cartasTemas.includes(c.deck)) &&
-    (!cartasOrigens.length || cartasOrigens.includes(origemDe(c))));
+    (!cartasOrigens.length || cartasOrigens.includes(origemDe(c))) &&
+    noNivelHSK(c, cartasHSK));
 }
-function filtroLigado() { return cartasTemas.length > 0 || cartasOrigens.length > 0; }
+function filtroLigado() { return cartasTemas.length > 0 || cartasOrigens.length > 0 || cartasHSK.length > 0; }
 function filtroRotulo() {
-  return cartasTemas.map(deckLabel).concat(cartasOrigens.map(origemLabel)).join(' + ');
+  return cartasTemas.map(deckLabel).concat(cartasOrigens.map(origemLabel), cartasHSK.map(hskLabel)).join(' + ');
 }
 // botão de ligar/desligar em bloco — só aparece com Tema ou Origem escolhido,
 // porque "desligar todas" sem filtro é um tiro no pé sem querer
@@ -186,12 +187,15 @@ function renderCartasBarra(list) {
   const origens = opcoesOrigem(base).filter(o => o !== 'todas').map(o => [o, esc(origemLabel(o))]);
   cartasTemas = cartasTemas.filter(k => temas.some(([x]) => x === k));
   cartasOrigens = cartasOrigens.filter(k => origens.some(([x]) => x === k));
+  const niveis = opcoesHSK(base).map(n => [n, hskLabel(n)]);
+  cartasHSK = cartasHSK.filter(k => niveis.some(([x]) => x === k));
   const muda = f => { const x = vistaCfg(); f(x); salvaVista(x); renderList(); };
   const esq = $('cartas-filtros');
   esq.innerHTML = '';
   esq.append(
     filtroMulti('Tema', temas, cartasTemas, s => { cartasTemas = s; renderList(); }),
     filtroMulti('Origem', origens, cartasOrigens, s => { cartasOrigens = s; renderList(); }),
+    filtroMulti('HSK', niveis, cartasHSK, s => { cartasHSK = s; renderList(); }),
     filtroMulti('Situação', VISTA_CLASSES.map(([k, t]) => [k, t]), v.situacao, s => muda(x => { x.situacao = s; })),
     filtroMulti('Tropeços', [...Array(ERRO_FAIXAS.length + 1).keys()].reverse()
       .map(t => [String(t), '<i class="lgq e' + t + '"></i>' + (t ? faixaRot(t) + ' tropeços' : 'sem tropeço')]),
