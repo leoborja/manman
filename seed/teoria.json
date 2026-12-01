@@ -4483,5 +4483,105 @@
         "pt": "4 traços: 一 二 于 开"
       }
     ]
+  },
+  {
+    "id": "c08-you-lugar",
+    "capitulo": "cap8",
+    "ordem": 12,
+    "titulo": "Lugar + 有: “há”",
+    "resumo": "Com instituição ou lugar como sujeito, 有 é o nosso “tem / há”.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "Pessoa + 有 + coisa",
+        "pt": "ter: 我有姐姐 · 你有名片吗？"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "Lugar + 有 + coisa",
+        "pt": "haver: 语言学院有十二个系"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我们系没有外国老师。",
+        "pinyin": "Wǒmen xì méiyǒu wàiguó lǎoshī.",
+        "pt": "No nosso departamento não há professor estrangeiro."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "你们家有没有小狗？",
+        "pinyin": "Nǐmen jiā yǒu méiyǒu xiǎo gǒu?",
+        "pt": "Vocês têm cachorro em casa?"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Não existe “在” aqui: 语言学院有十二个系, e não 在语言学院有…"
+      }
+    ]
+  },
+  {
+    "id": "c08-contas",
+    "capitulo": "cap8",
+    "ordem": 13,
+    "titulo": "Fazer conta em voz alta",
+    "resumo": "加 mais, 减 menos, 乘 vezes; e a pergunta 是多少？",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "一加二是多少？—— 一加二是三。",
+        "pt": "1 + 2 = ? — 1 + 2 = 3 (加 jiā)"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "十五减十二是多少？—— 是三。",
+        "pt": "15 − 12 = ? (减 jiǎn)"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "四乘三是多少？—— 四乘三是十二。",
+        "pt": "4 × 3 = ? (乘 chéng)"
+      },
+      {
+        "tipo": "texto",
+        "pt": "O número se monta como conta (cap. 1): 二十八 é 2 × 10 + 8. E o 100 é 一百."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "O 两 não entra em conta nem em número composto: 二加二是四, 十二, 二十二."
+      }
+    ]
+  },
+  {
+    "id": "c08-estrutura",
+    "capitulo": "cap8",
+    "ordem": 14,
+    "titulo": "Ideograma de uma peça ou de várias",
+    "resumo": "Os básicos são de uma peça; os outros juntam duas ou mais.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "人 手 刀 马 牛 羊 日 月 水 木 上 下",
+        "pt": "de uma peça só — todos os básicos que já se viu"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "爸 妈 你 们 哪 语",
+        "pt": "de duas ou mais peças"
+      },
+      {
+        "tipo": "texto",
+        "pt": "As peças se escrevem na mesma ordem dos traços: da esquerda para a direita, de cima para baixo, de fora para dentro."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "妈 = 女 | 马 · 爸 = 父 / 巴",
+        "pt": "lado a lado; um em cima do outro"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "爸妈",
+        "pt": ""
+      }
+    ]
   }
 ]

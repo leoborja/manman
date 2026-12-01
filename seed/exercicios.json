@@ -13607,5 +13607,1237 @@
         "em": "开学"
       }
     ]
+  },
+  {
+    "id": "c08-substituir",
+    "capitulo": "cap8",
+    "ordem": 10,
+    "tipo": "substituir",
+    "titulo": "Substitua",
+    "resumo": "Ter, quantos e o que fazem: 18 trocas, com 两 e 二",
+    "origem": "Livro · pp. 118–119 句型替换 (1)–(5)",
+    "glossario": [
+      {
+        "hanzi": "车",
+        "pinyin": "chē",
+        "pt": "carro"
+      },
+      {
+        "hanzi": "电脑",
+        "pinyin": "diànnǎo",
+        "pt": "computador"
+      },
+      {
+        "hanzi": "词典",
+        "pinyin": "cídiǎn",
+        "pt": "dicionário"
+      },
+      {
+        "hanzi": "孩子",
+        "pinyin": "háizi",
+        "pt": "criança, filho"
+      },
+      {
+        "hanzi": "助教",
+        "pinyin": "zhùjiào",
+        "pt": "assistente"
+      },
+      {
+        "hanzi": "系主任",
+        "pinyin": "xìzhǔrèn",
+        "pt": "chefe de departamento"
+      },
+      {
+        "hanzi": "律师",
+        "pinyin": "lǜshī",
+        "pt": "advogado"
+      },
+      {
+        "hanzi": "工程师",
+        "pinyin": "gōngchéngshī",
+        "pt": "engenheiro"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你有{0}吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "我没有{0}。你呢？"
+          },
+          {
+            "quem": "A",
+            "texto": "我也没有{0}。"
+          }
+        ],
+        "modelo": [
+          "名片"
+        ],
+        "cartao": "小狗",
+        "respostas": [
+          "小狗"
+        ],
+        "distratores": [
+          "车",
+          "电脑"
+        ],
+        "pt": "— Tem cachorro? — Não tenho. E você? — Eu também não."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你有{0}吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "我没有{0}。你呢？"
+          },
+          {
+            "quem": "A",
+            "texto": "我也没有{0}。"
+          }
+        ],
+        "modelo": [
+          "名片"
+        ],
+        "cartao": "车",
+        "respostas": [
+          "车"
+        ],
+        "distratores": [
+          "小狗",
+          "汉语词典"
+        ],
+        "pt": "— Tem carro? — Não tenho. E você? — Eu também não."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你有{0}吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "我没有{0}。你呢？"
+          },
+          {
+            "quem": "A",
+            "texto": "我也没有{0}。"
+          }
+        ],
+        "modelo": [
+          "名片"
+        ],
+        "cartao": "电脑",
+        "respostas": [
+          "电脑"
+        ],
+        "distratores": [
+          "车",
+          "名片"
+        ],
+        "pt": "— Tem computador? — Não tenho. E você? — Eu também não."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你有{0}吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "我没有{0}。你呢？"
+          },
+          {
+            "quem": "A",
+            "texto": "我也没有{0}。"
+          }
+        ],
+        "modelo": [
+          "名片"
+        ],
+        "cartao": "汉语词典",
+        "respostas": [
+          "汉语词典"
+        ],
+        "distratores": [
+          "电脑",
+          "小狗"
+        ],
+        "pt": "— Tem dicionário de chinês? — Não tenho. E você? — Eu também não."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他有没有{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "他有{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "他有几个{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "他有两个{0}。"
+          }
+        ],
+        "modelo": [
+          "中国朋友"
+        ],
+        "cartao": "弟弟",
+        "respostas": [
+          "弟弟"
+        ],
+        "distratores": [
+          "姐姐",
+          "两个"
+        ],
+        "pt": "— Ele tem irmão mais novo? — Tem. — Quantos? — Dois. (两个, nunca 二个)"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他有没有{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "他有{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "他有几个{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "他有两个{0}。"
+          }
+        ],
+        "modelo": [
+          "中国朋友"
+        ],
+        "cartao": "姐姐",
+        "respostas": [
+          "姐姐"
+        ],
+        "distratores": [
+          "孩子",
+          "二个"
+        ],
+        "pt": "— Ele tem irmã mais velha? — Tem. — Quantos? — Dois. (两个, nunca 二个)"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他有没有{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "他有{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "他有几个{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "他有两个{0}。"
+          }
+        ],
+        "modelo": [
+          "中国朋友"
+        ],
+        "cartao": "孩子",
+        "respostas": [
+          "孩子"
+        ],
+        "distratores": [
+          "弟弟",
+          "几个"
+        ],
+        "pt": "— Ele tem filho? — Tem. — Quantos? — Dois. (两个, nunca 二个)"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们系的{0}多不多？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们系的{0}不太多。"
+          },
+          {
+            "quem": "A",
+            "texto": "你们系有多少{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们系有{1}个{0}。"
+          }
+        ],
+        "modelo": [
+          "外国学生",
+          "二十"
+        ],
+        "cartao": "教授 · 3",
+        "respostas": [
+          "教授",
+          "三"
+        ],
+        "distratores": [
+          "外国老师",
+          "四"
+        ],
+        "pt": "3 — 三个教授."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们系的{0}多不多？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们系的{0}不太多。"
+          },
+          {
+            "quem": "A",
+            "texto": "你们系有多少{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们系有{1}个{0}。"
+          }
+        ],
+        "modelo": [
+          "外国学生",
+          "二十"
+        ],
+        "cartao": "外国老师 · 2",
+        "respostas": [
+          "外国老师",
+          "两"
+        ],
+        "distratores": [
+          "二",
+          "助教"
+        ],
+        "pt": "2 — 两个外国老师: com classificador é 两, não 二."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们系的{0}多不多？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们系的{0}不太多。"
+          },
+          {
+            "quem": "A",
+            "texto": "你们系有多少{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们系有{1}个{0}。"
+          }
+        ],
+        "modelo": [
+          "外国学生",
+          "二十"
+        ],
+        "cartao": "助教 · 7",
+        "respostas": [
+          "助教",
+          "七"
+        ],
+        "distratores": [
+          "教授",
+          "十七"
+        ],
+        "pt": "7 — 七个助教."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们系的{0}多不多？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们系的{0}不太多。"
+          },
+          {
+            "quem": "A",
+            "texto": "你们系有多少{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们系有{1}个{0}。"
+          }
+        ],
+        "modelo": [
+          "外国学生",
+          "二十"
+        ],
+        "cartao": "中国学生 · 15",
+        "respostas": [
+          "中国学生",
+          "十五"
+        ],
+        "distratores": [
+          "五十",
+          "外国老师"
+        ],
+        "pt": "15 — 十五个中国学生."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们家有几口人？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们家有{0}口人。"
+          },
+          {
+            "quem": "A",
+            "texto": "你爸爸做什么工作？"
+          },
+          {
+            "quem": "B",
+            "texto": "他是{1}。"
+          }
+        ],
+        "modelo": [
+          "六",
+          "教授"
+        ],
+        "cartao": "3 · 记者",
+        "respostas": [
+          "三",
+          "记者"
+        ],
+        "distratores": [
+          "律师",
+          "两"
+        ],
+        "pt": "— Quantos em casa? — 3. — O que seu pai faz? — 记者."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们家有几口人？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们家有{0}口人。"
+          },
+          {
+            "quem": "A",
+            "texto": "你爸爸做什么工作？"
+          },
+          {
+            "quem": "B",
+            "texto": "他是{1}。"
+          }
+        ],
+        "modelo": [
+          "六",
+          "教授"
+        ],
+        "cartao": "6 · 外语系系主任",
+        "respostas": [
+          "六",
+          "外语系系主任"
+        ],
+        "distratores": [
+          "工程师",
+          "四"
+        ],
+        "pt": "— Quantos em casa? — 6. — O que seu pai faz? — 外语系系主任."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们家有几口人？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们家有{0}口人。"
+          },
+          {
+            "quem": "A",
+            "texto": "你爸爸做什么工作？"
+          },
+          {
+            "quem": "B",
+            "texto": "他是{1}。"
+          }
+        ],
+        "modelo": [
+          "六",
+          "教授"
+        ],
+        "cartao": "4 · 律师",
+        "respostas": [
+          "四",
+          "律师"
+        ],
+        "distratores": [
+          "记者",
+          "五"
+        ],
+        "pt": "— Quantos em casa? — 4. — O que seu pai faz? — 律师."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们家有几口人？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们家有{0}口人。"
+          },
+          {
+            "quem": "A",
+            "texto": "你爸爸做什么工作？"
+          },
+          {
+            "quem": "B",
+            "texto": "他是{1}。"
+          }
+        ],
+        "modelo": [
+          "六",
+          "教授"
+        ],
+        "cartao": "5 · 工程师",
+        "respostas": [
+          "五",
+          "工程师"
+        ],
+        "distratores": [
+          "外语系系主任",
+          "三"
+        ],
+        "pt": "— Quantos em casa? — 5. — O que seu pai faz? — 工程师."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他们有几个孩子？"
+          },
+          {
+            "quem": "B",
+            "texto": "他们有{0}个孩子，都很可爱。"
+          },
+          {
+            "quem": "A",
+            "texto": "都是男孩子吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "不是，他们有{1}个男孩子和{2}个女孩子。"
+          }
+        ],
+        "modelo": [
+          "两",
+          "一",
+          "一"
+        ],
+        "cartao": "3 · 1 · 2",
+        "respostas": [
+          "三",
+          "一",
+          "两"
+        ],
+        "distratores": [
+          "二"
+        ],
+        "pt": "3 filhos: 1 menino(s) e 2 menina(s). 2 + classificador = 两."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他们有几个孩子？"
+          },
+          {
+            "quem": "B",
+            "texto": "他们有{0}个孩子，都很可爱。"
+          },
+          {
+            "quem": "A",
+            "texto": "都是男孩子吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "不是，他们有{1}个男孩子和{2}个女孩子。"
+          }
+        ],
+        "modelo": [
+          "两",
+          "一",
+          "一"
+        ],
+        "cartao": "4 · 2 · 2",
+        "respostas": [
+          "四",
+          "两",
+          "两"
+        ],
+        "distratores": [
+          "二"
+        ],
+        "pt": "4 filhos: 2 menino(s) e 2 menina(s). 2 + classificador = 两."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他们有几个孩子？"
+          },
+          {
+            "quem": "B",
+            "texto": "他们有{0}个孩子，都很可爱。"
+          },
+          {
+            "quem": "A",
+            "texto": "都是男孩子吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "不是，他们有{1}个男孩子和{2}个女孩子。"
+          }
+        ],
+        "modelo": [
+          "两",
+          "一",
+          "一"
+        ],
+        "cartao": "5 · 2 · 3",
+        "respostas": [
+          "五",
+          "两",
+          "三"
+        ],
+        "distratores": [
+          "二"
+        ],
+        "pt": "5 filhos: 2 menino(s) e 3 menina(s). 2 + classificador = 两."
+      }
+    ]
+  },
+  {
+    "id": "c08-contas",
+    "capitulo": "cap8",
+    "ordem": 11,
+    "tipo": "responda",
+    "titulo": "Faça as contas",
+    "resumo": "Doze contas de cabeça: 加, 减 e 乘",
+    "origem": "Livro · p. 119 口头做算术题",
+    "itens": [
+      {
+        "texto": "三加七是多少？",
+        "opcoes": [
+          "九",
+          "十一",
+          "十"
+        ],
+        "resposta": "十",
+        "pinyin": "sān jiā qī shì shí",
+        "pt": "3 + 7 = 10"
+      },
+      {
+        "texto": "二十八加二十二是多少？",
+        "opcoes": [
+          "五十一",
+          "五十",
+          "四十九"
+        ],
+        "resposta": "五十",
+        "pinyin": "èrshíbā jiā èrshí'èr shì wǔshí",
+        "pt": "28 + 22 = 50"
+      },
+      {
+        "texto": "四十二加三十五是多少？",
+        "opcoes": [
+          "七十八",
+          "七十七",
+          "七十六"
+        ],
+        "resposta": "七十七",
+        "pinyin": "sìshí'èr jiā sānshíwǔ shì qīshíqī",
+        "pt": "42 + 35 = 77"
+      },
+      {
+        "texto": "五十六加十二是多少？",
+        "opcoes": [
+          "六十九",
+          "六十八",
+          "六十七"
+        ],
+        "resposta": "六十八",
+        "pinyin": "wǔshíliù jiā shí'èr shì liùshíbā",
+        "pt": "56 + 12 = 68"
+      },
+      {
+        "texto": "三十六减十六是多少？",
+        "opcoes": [
+          "十九",
+          "二十一",
+          "二十"
+        ],
+        "resposta": "二十",
+        "pinyin": "sānshíliù jiǎn shíliù shì èrshí",
+        "pt": "36 - 16 = 20"
+      },
+      {
+        "texto": "四十七减二十九是多少？",
+        "opcoes": [
+          "十七",
+          "十九",
+          "十八"
+        ],
+        "resposta": "十八",
+        "pinyin": "sìshíqī jiǎn èrshíjiǔ shì shíbā",
+        "pt": "47 - 29 = 18"
+      },
+      {
+        "texto": "五十三减三十八是多少？",
+        "opcoes": [
+          "十四",
+          "十六",
+          "十五"
+        ],
+        "resposta": "十五",
+        "pinyin": "wǔshísān jiǎn sānshíbā shì shíwǔ",
+        "pt": "53 - 38 = 15"
+      },
+      {
+        "texto": "九十减六十九是多少？",
+        "opcoes": [
+          "二十一",
+          "二十",
+          "二十二"
+        ],
+        "resposta": "二十一",
+        "pinyin": "jiǔshí jiǎn liùshíjiǔ shì èrshíyī",
+        "pt": "90 - 69 = 21"
+      },
+      {
+        "texto": "四乘五是多少？",
+        "opcoes": [
+          "二十",
+          "十九",
+          "二十一"
+        ],
+        "resposta": "二十",
+        "pinyin": "sì chéng wǔ shì èrshí",
+        "pt": "4 × 5 = 20"
+      },
+      {
+        "texto": "三乘九是多少？",
+        "opcoes": [
+          "二十七",
+          "二十六",
+          "二十八"
+        ],
+        "resposta": "二十七",
+        "pinyin": "sān chéng jiǔ shì èrshíqī",
+        "pt": "3 × 9 = 27"
+      },
+      {
+        "texto": "六乘七是多少？",
+        "opcoes": [
+          "四十一",
+          "四十三",
+          "四十二"
+        ],
+        "resposta": "四十二",
+        "pinyin": "liù chéng qī shì sìshí'èr",
+        "pt": "6 × 7 = 42"
+      },
+      {
+        "texto": "八乘四是多少？",
+        "opcoes": [
+          "三十二",
+          "三十一",
+          "三十三"
+        ],
+        "resposta": "三十二",
+        "pinyin": "bā chéng sì shì sānshí'èr",
+        "pt": "8 × 4 = 32"
+      }
+    ]
+  },
+  {
+    "id": "c08-livro-conversa",
+    "capitulo": "cap8",
+    "ordem": 12,
+    "tipo": "lacuna",
+    "titulo": "Complete a conversa",
+    "resumo": "A família, o curso e o departamento",
+    "origem": "Livro · pp. 119–121 会话练习",
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们家有几口人？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们家有___。"
+          }
+        ],
+        "opcoes": [
+          "四口人",
+          "四口",
+          "四个口人"
+        ],
+        "resposta": "四口人",
+        "pt": "Família conta-se em 口人."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你有没有哥哥和姐姐？"
+          },
+          {
+            "quem": "B",
+            "texto": "我有哥哥，___姐姐。你呢？"
+          }
+        ],
+        "opcoes": [
+          "没有",
+          "不有",
+          "没"
+        ],
+        "resposta": "没有",
+        "pt": "有 se nega com 没有."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你有没有哥哥和姐姐？"
+          },
+          {
+            "quem": "B",
+            "texto": "我有哥哥，没有姐姐。你呢？"
+          },
+          {
+            "quem": "A",
+            "texto": "我有一个哥哥，___姐姐。"
+          }
+        ],
+        "opcoes": [
+          "两个",
+          "二个",
+          "两"
+        ],
+        "resposta": "两个",
+        "pt": "2 + classificador = 两个."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你哥哥做什么工作？"
+          },
+          {
+            "quem": "B",
+            "texto": "他是学生。"
+          },
+          {
+            "quem": "A",
+            "texto": "他学习什么专业？"
+          },
+          {
+            "quem": "B",
+            "texto": "他学习___。"
+          }
+        ],
+        "opcoes": [
+          "经济",
+          "学生",
+          "工作"
+        ],
+        "resposta": "经济",
+        "pt": "Ele estuda economia."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们学院大不大？"
+          },
+          {
+            "quem": "B",
+            "texto": "___。"
+          }
+        ],
+        "opcoes": [
+          "不太大",
+          "太不大",
+          "不大太"
+        ],
+        "resposta": "不太大",
+        "pt": "不太 + adjetivo: não muito."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们学院有多少个系？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们学院有___。"
+          }
+        ],
+        "opcoes": [
+          "十二个系",
+          "十二系",
+          "十二个系吗"
+        ],
+        "resposta": "十二个系",
+        "pt": "Número + 个 + 系."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们系的老师多不多？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们系的老师___。"
+          }
+        ],
+        "opcoes": [
+          "很多",
+          "多很",
+          "是多"
+        ],
+        "resposta": "很多",
+        "pt": "很 antes do adjetivo; sem 是."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们系有没有外国老师？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们系有外国老师。"
+          },
+          {
+            "quem": "A",
+            "texto": "你们系的外国老师___？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们系的外国老师很少。"
+          }
+        ],
+        "opcoes": [
+          "多不多",
+          "几个",
+          "多少吗"
+        ],
+        "resposta": "多不多",
+        "pt": "A resposta 很少 pede a pergunta 多不多."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们系的男学生多吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "我们系的男学生很少，女学生___。"
+          }
+        ],
+        "opcoes": [
+          "很多",
+          "很少",
+          "不多"
+        ],
+        "resposta": "很多",
+        "pt": "Poucos rapazes, muitas moças."
+      }
+    ]
+  },
+  {
+    "id": "c08-livro-leitura",
+    "capitulo": "cap8",
+    "ordem": 13,
+    "tipo": "leitura",
+    "titulo": "Leitura do livro: V ou F",
+    "resumo": "丁力波的家 em nove afirmações",
+    "origem": "Livro · p. 121 阅读与复述",
+    "opcoes": [
+      "V",
+      "F"
+    ],
+    "leitura": {
+      "texto": "丁力波是加拿大学生。他家有五口人：爸爸、妈妈、哥哥、弟弟和他。他妈妈姓丁，叫丁云，是中国人。他爸爸叫古波，是加拿大人。二十年前，古波在加拿大认识了丁云，那时候，丁云学习英语，古波学习汉语。\n现在，丁云和古波都是汉语教授。他们有三个男孩子，没有女孩子。现在，丁力波和他哥哥、弟弟都在北京。丁力波是语言学院的学生，他学习汉语。他很喜欢语言学院。语言学院不太大，有十二个系。汉语系有一百个中国老师，学生都是外国人。外语系的学生是中国人，外语系有很多外国老师。丁力波的中国朋友都是外语系的学生。丁力波的哥哥学习历史专业，他弟弟的专业是经济。\n他们的外婆也在北京。他们常常去外婆家，他们很爱外婆。"
+    },
+    "glossario": [
+      {
+        "hanzi": "古波",
+        "pinyin": "Gǔ Bō",
+        "pt": "(o pai do Libo)"
+      },
+      {
+        "hanzi": "年",
+        "pinyin": "nián",
+        "pt": "ano"
+      },
+      {
+        "hanzi": "前",
+        "pinyin": "qián",
+        "pt": "antes, atrás"
+      },
+      {
+        "hanzi": "英语",
+        "pinyin": "Yīngyǔ",
+        "pt": "inglês"
+      },
+      {
+        "hanzi": "教授",
+        "pinyin": "jiàoshòu",
+        "pt": "professor"
+      },
+      {
+        "hanzi": "北京",
+        "pinyin": "Běijīng",
+        "pt": "Pequim"
+      },
+      {
+        "hanzi": "历史",
+        "pinyin": "lìshǐ",
+        "pt": "história"
+      },
+      {
+        "hanzi": "经济",
+        "pinyin": "jīngjì",
+        "pt": "economia"
+      },
+      {
+        "hanzi": "常常",
+        "pinyin": "chángcháng",
+        "pt": "sempre, frequentemente"
+      },
+      {
+        "hanzi": "外婆",
+        "pinyin": "wàipó",
+        "pt": "avó materna"
+      }
+    ],
+    "itens": [
+      {
+        "afirmacao": "丁力波家有五口人。",
+        "resposta": "V",
+        "pinyin": "Dīng Lìbō jiā yǒu wǔ kǒu rén.",
+        "pt": "A família do Ding Libo tem cinco pessoas.",
+        "por": "他家有五口人：爸爸、妈妈、哥哥、弟弟和他。"
+      },
+      {
+        "afirmacao": "丁力波的妈妈是加拿大人。",
+        "resposta": "F",
+        "pinyin": "Dīng Lìbō de māma shì Jiānádà rén.",
+        "pt": "A mãe do Libo é canadense.",
+        "por": "他妈妈姓丁，叫丁云，是中国人。"
+      },
+      {
+        "afirmacao": "二十年前，古波学习英语。",
+        "resposta": "F",
+        "pinyin": "Èrshí nián qián, Gǔ Bō xuéxí Yīngyǔ.",
+        "pt": "Há vinte anos, Gu Bo estudava inglês.",
+        "por": "那时候，丁云学习英语，古波学习汉语。"
+      },
+      {
+        "afirmacao": "丁云和古波都是汉语教授。",
+        "resposta": "V",
+        "pinyin": "Dīng Yún hé Gǔ Bō dōu shì Hànyǔ jiàoshòu.",
+        "pt": "Os dois são professores de chinês.",
+        "por": "现在，丁云和古波都是汉语教授。"
+      },
+      {
+        "afirmacao": "他们有两个男孩子和一个女孩子。",
+        "resposta": "F",
+        "pinyin": "Tāmen yǒu liǎng ge nán háizi hé yí ge nǚ háizi.",
+        "pt": "Têm dois meninos e uma menina.",
+        "por": "他们有三个男孩子，没有女孩子。"
+      },
+      {
+        "afirmacao": "语言学院很大。",
+        "resposta": "F",
+        "pinyin": "Yǔyán Xuéyuàn hěn dà.",
+        "pt": "O Instituto é grande.",
+        "por": "语言学院不太大，有十二个系。"
+      },
+      {
+        "afirmacao": "汉语系的学生都是外国人。",
+        "resposta": "V",
+        "pinyin": "Hànyǔ xì de xuésheng dōu shì wàiguó rén.",
+        "pt": "Os alunos do departamento de chinês são todos estrangeiros.",
+        "por": "汉语系有一百个中国老师，学生都是外国人。"
+      },
+      {
+        "afirmacao": "丁力波的弟弟学习历史专业。",
+        "resposta": "F",
+        "pinyin": "Dīng Lìbō de dìdi xuéxí lìshǐ zhuānyè.",
+        "pt": "O irmão mais novo estuda história.",
+        "por": "丁力波的哥哥学习历史专业，他弟弟的专业是经济。"
+      },
+      {
+        "afirmacao": "他们的外婆也在北京。",
+        "resposta": "V",
+        "pinyin": "Tāmen de wàipó yě zài Běijīng.",
+        "pt": "A avó materna também está em Pequim.",
+        "por": "他们的外婆也在北京。"
+      }
+    ]
+  },
+  {
+    "id": "c08-ler",
+    "capitulo": "cap8",
+    "ordem": 14,
+    "tipo": "ler",
+    "titulo": "Leia até saber de cor",
+    "resumo": "Número + classificador + coisa, 几 e 多少",
+    "origem": "Livro · pp. 117–118 熟读下列词组",
+    "itens": [
+      {
+        "texto": "两口人",
+        "pinyin": "liǎng kǒu rén",
+        "pt": "duas pessoas (da família)"
+      },
+      {
+        "texto": "五口人",
+        "pinyin": "wǔ kǒu rén",
+        "pt": "cinco pessoas"
+      },
+      {
+        "texto": "十二张照片",
+        "pinyin": "shí'èr zhāng zhàopiàn",
+        "pt": "doze fotos"
+      },
+      {
+        "texto": "二十三张照片",
+        "pinyin": "èrshísān zhāng zhàopiàn",
+        "pt": "23 fotos"
+      },
+      {
+        "texto": "七十张名片",
+        "pinyin": "qīshí zhāng míngpiàn",
+        "pt": "70 cartões"
+      },
+      {
+        "texto": "一百张名片",
+        "pinyin": "yìbǎi zhāng míngpiàn",
+        "pt": "100 cartões"
+      },
+      {
+        "texto": "八个学院",
+        "pinyin": "bā ge xuéyuàn",
+        "pt": "oito institutos"
+      },
+      {
+        "texto": "十个系",
+        "pinyin": "shí ge xì",
+        "pt": "dez departamentos"
+      },
+      {
+        "texto": "二十六位老师",
+        "pinyin": "èrshíliù wèi lǎoshī",
+        "pt": "26 professores"
+      },
+      {
+        "texto": "九百个学生",
+        "pinyin": "jiǔbǎi ge xuésheng",
+        "pt": "900 alunos"
+      },
+      {
+        "texto": "两位教授",
+        "pinyin": "liǎng wèi jiàoshòu",
+        "pt": "dois professores"
+      },
+      {
+        "texto": "四位记者",
+        "pinyin": "sì wèi jìzhě",
+        "pt": "quatro repórteres"
+      },
+      {
+        "texto": "八十九个学生",
+        "pinyin": "bāshíjiǔ ge xuésheng",
+        "pt": "89 alunos"
+      },
+      {
+        "texto": "三十七个人",
+        "pinyin": "sānshíqī ge rén",
+        "pt": "37 pessoas"
+      },
+      {
+        "texto": "几口人",
+        "pinyin": "jǐ kǒu rén",
+        "pt": "quantas pessoas (da família)"
+      },
+      {
+        "texto": "几张照片",
+        "pinyin": "jǐ zhāng zhàopiàn",
+        "pt": "quantas fotos"
+      },
+      {
+        "texto": "多少人",
+        "pinyin": "duōshao rén",
+        "pt": "quantas pessoas"
+      },
+      {
+        "texto": "多少（个）朋友",
+        "pinyin": "duōshao (ge) péngyou",
+        "pt": "quantos amigos"
+      },
+      {
+        "texto": "我们家的小狗",
+        "pinyin": "wǒmen jiā de xiǎo gǒu",
+        "pt": "o cachorrinho da nossa casa"
+      },
+      {
+        "texto": "我们系的外国老师",
+        "pinyin": "wǒmen xì de wàiguó lǎoshī",
+        "pt": "os professores estrangeiros do nosso departamento"
+      },
+      {
+        "texto": "我们系和你们系",
+        "pinyin": "wǒmen xì hé nǐmen xì",
+        "pt": "o nosso departamento e o de vocês"
+      }
+    ]
   }
 ]
