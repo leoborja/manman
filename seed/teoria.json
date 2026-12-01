@@ -2625,5 +2625,1298 @@
       "niao",
       "yu-peixe"
     ]
+  },
+  {
+    "id": "c09-datas",
+    "capitulo": "cap9",
+    "ordem": 1,
+    "titulo": "Ano, mês e dia",
+    "resumo": "Do maior para o menor: 年 + 月 + 日 + 星期.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "O ano se lê algarismo por algarismo, como um telefone, e o 年 fecha. O zero é 〇 (líng)."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "一九九八年 · 二〇〇〇年 · 二〇一〇年",
+        "pt": "yī jiǔ jiǔ bā nián · èr líng líng líng nián · èr líng yī líng nián"
+      },
+      {
+        "tipo": "texto",
+        "pt": "O mês é o número + 月: 一月 é janeiro, 十二月 é dezembro. Sem nome próprio, é só contar."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "一月 · 五月 · 十月 · 十一月 · 十二月",
+        "pt": "janeiro · maio · outubro · novembro · dezembro"
+      },
+      {
+        "tipo": "texto",
+        "pt": "O dia é o número + 号 na fala, ou + 日 na escrita. Se o mês é o de agora, ele pode cair: 十二号."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "星期日是十月二十七号。",
+        "pinyin": "Xīngqīrì shì shíyuè èrshíqī hào.",
+        "pt": "Domingo é dia 27 de outubro."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "年 + 月 + 日 + 星期",
+        "pt": "二〇一〇年十二月二十五日 星期六"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "A ordem é a contrária do português: o ano vem primeiro, o dia por último. “27 de outubro de 1982” é 一九八二年十月二十七日."
+      }
+    ]
+  },
+  {
+    "id": "c09-xingqi",
+    "capitulo": "cap9",
+    "ordem": 2,
+    "titulo": "Os dias da semana",
+    "resumo": "星期 + 1 a 6; o domingo é 天 ou 日.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Segunda é o “dia um” da semana: 星期一. Até o sábado, 星期六. O domingo não tem número."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "星期一 · 星期二 · 星期三 · 星期四 · 星期五 · 星期六",
+        "pt": "segunda · terça · quarta · quinta · sexta · sábado"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "星期天 / 星期日",
+        "pt": "domingo — 天 na fala, 日 na escrita"
+      },
+      {
+        "tipo": "texto",
+        "pt": "Para perguntar, o número vira 几:"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "明天是星期几？",
+        "pinyin": "Míngtiān shì xīngqī jǐ?",
+        "pt": "Amanhã é que dia da semana?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "明天是星期四。",
+        "pinyin": "Míngtiān shì xīngqīsì.",
+        "pt": "Amanhã é quinta."
+      },
+      {
+        "tipo": "texto",
+        "pt": "E o dia do mês, com 几号:"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "星期日是几号？",
+        "pinyin": "Xīngqīrì shì jǐ hào?",
+        "pt": "Domingo é dia quanto?"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Na fala, o 是 costuma cair: 明天星期几？ — 明天星期四。"
+      }
+    ]
+  },
+  {
+    "id": "c09-tempo",
+    "capitulo": "cap9",
+    "ordem": 3,
+    "titulo": "Quando: antes do verbo, sempre",
+    "resumo": "A palavra de tempo vai depois do sujeito ou antes dele — nunca no fim.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "现在, 今天, 下午, 二月二十号: a palavra de tempo diz quando acontece, e fica antes do verbo."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "Sujeito + Tempo + Verbo",
+        "pt": "o jeito normal"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "你星期日有时间吗？",
+        "pinyin": "Nǐ xīngqīrì yǒu shíjiān ma?",
+        "pt": "Você tem tempo no domingo?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "宋华一九八二年十月二十七日出生。",
+        "pinyin": "Sòng Huá yī jiǔ bā èr nián shíyuè èrshíqī rì chūshēng.",
+        "pt": "Song Hua nasceu em 27 de outubro de 1982."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "Tempo + Sujeito + Verbo",
+        "pt": "para dar destaque ao quando"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "明天上午你有没有课？",
+        "pinyin": "Míngtiān shàngwǔ nǐ yǒu méiyǒu kè?",
+        "pt": "Amanhã de manhã você tem aula?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "十一月十二号我们再来吃寿面。",
+        "pinyin": "Shíyīyuè shí'èr hào wǒmen zài lái chī shòumiàn.",
+        "pt": "No dia 12 de novembro a gente volta para comer o macarrão."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Com mais de uma palavra de tempo, a unidade maior vem primeiro: 明天上午, 星期日下午, 下星期三上午."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "我们吃烤鸭今天 está errado: o tempo nunca vai depois do verbo, como no português “hoje” no fim da frase."
+      }
+    ]
+  },
+  {
+    "id": "c09-predicado-nominal",
+    "capitulo": "cap9",
+    "ordem": 4,
+    "titulo": "他今年二十岁: sem 是",
+    "resumo": "Idade, data e origem dispensam o verbo.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Número + classificador pode ser o predicado sozinho, sem 是. É o jeito de dizer a idade."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "Sujeito + Número + 岁",
+        "pt": "fulano tem N anos"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他今年二十岁。",
+        "pinyin": "Tā jīnnián èrshí suì.",
+        "pt": "Ele faz vinte anos este ano."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "林娜十九岁。",
+        "pinyin": "Lín Nà shíjiǔ suì.",
+        "pt": "Lin Na tem dezenove anos."
+      },
+      {
+        "tipo": "texto",
+        "pt": "O mesmo vale para a data, como já se viu: 明天星期四, 今天十一月八号."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Na negativa o 是 volta: 他不是二十岁, nunca 他不二十岁."
+      }
+    ]
+  },
+  {
+    "id": "c09-duoda",
+    "capitulo": "cap9",
+    "ordem": 5,
+    "titulo": "多大 ou 几岁?",
+    "resumo": "Perguntar a idade depende de para quem.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "多 + adjetivo",
+        "pt": "quão …? — aqui 多 é advérbio, e 大 é a idade"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他今年多大？",
+        "pinyin": "Tā jīnnián duō dà?",
+        "pt": "Quantos anos ele tem?"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "你今年多大？",
+        "pt": "adulto, ou alguém da sua geração"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "你今年几岁？",
+        "pt": "criança — o 几 espera número pequeno"
+      },
+      {
+        "tipo": "texto",
+        "pt": "Para quem é mais velho que você, há uma forma mais educada, que vem no cap. 11."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Perguntar 几岁 para um adulto soa como falar com criança."
+      }
+    ]
+  },
+  {
+    "id": "c09-zenmeyang",
+    "capitulo": "cap9",
+    "ordem": 6,
+    "titulo": "你怎么样?",
+    "resumo": "Mais um “tudo bem?” entre conhecidos.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Igual a 你好吗？: um cumprimento entre amigos e conhecidos. O 怎么样 pergunta como alguma coisa está."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "林娜，你怎么样？忙不忙？",
+        "pinyin": "Lín Nà, nǐ zěnmeyàng? Máng bu máng?",
+        "pt": "Lin Na, como vai? Ocupada?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "北京怎么样？",
+        "pinyin": "Běijīng zěnmeyàng?",
+        "pt": "Como é Pequim?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "北京很漂亮。",
+        "pinyin": "Běijīng hěn piàoliang.",
+        "pt": "Pequim é linda."
+      }
+    ]
+  },
+  {
+    "id": "c09-shima",
+    "capitulo": "cap9",
+    "ordem": 7,
+    "titulo": "是吗? não é pergunta",
+    "resumo": "É o “é mesmo?” de quem se surpreende.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Depois de uma notícia, 是吗？ não pede resposta: mostra surpresa com o que não se sabia."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "星期日是宋华的生日。——是吗？",
+        "pinyin": "Xīngqīrì shì Sòng Huá de shēngri. — Shì ma?",
+        "pt": "Domingo é aniversário do Song Hua. — É mesmo?"
+      },
+      {
+        "tipo": "texto",
+        "pt": "Às vezes é dúvida; e, depois de um elogio, é modéstia — como o nosso “imagina!”."
+      }
+    ]
+  },
+  {
+    "id": "c09-shu",
+    "capitulo": "cap9",
+    "ordem": 8,
+    "titulo": "属狗: o ano do bicho",
+    "resumo": "Cada ano tem um dos 12 animais, num ciclo de 12.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Na China se diz o ano em que se nasceu pelo animal dele. 属 é “ser do ano de”."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "鼠 牛 虎 兔 龙 蛇",
+        "pt": "rato · boi · tigre · coelho · dragão · serpente"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "马 羊 猴 鸡 狗 猪",
+        "pt": "cavalo · carneiro · macaco · galo · cachorro · porco"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "宋华一九八二年出生，属狗。",
+        "pinyin": "Sòng Huá yī jiǔ bā èr nián chūshēng, shǔ gǒu.",
+        "pt": "Song Hua nasceu em 1982: é do ano do cachorro."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "1982 · 1994 · 2006 · 2018",
+        "pt": "anos do cachorro: 属狗"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "1988 · 2000 · 2012 · 2024",
+        "pt": "anos do dragão: 属龙"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "你属什么？",
+        "pinyin": "Nǐ shǔ shénme?",
+        "pt": "Você é de que bicho?"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Somar 12 acha o próximo: quem é de 1990 é do cavalo, como 2002, 2014 e 2026."
+      }
+    ]
+  },
+  {
+    "id": "c09-naer-ren",
+    "capitulo": "cap9",
+    "ordem": 9,
+    "titulo": "哪儿人 ou 哪国人?",
+    "resumo": "A cidade, ou o país.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "你是哪儿人？",
+        "pt": "de onde você é? — responde-se com cidade ou província"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他是北京人。",
+        "pinyin": "Tā shì Běijīng rén.",
+        "pt": "Ele é de Pequim."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "你是哪国人？",
+        "pt": "de que país você é? (cap. 3)"
+      },
+      {
+        "tipo": "texto",
+        "pt": "O 是 também pode cair: 他哪儿人？"
+      }
+    ]
+  },
+  {
+    "id": "c09-haoma",
+    "capitulo": "cap9",
+    "ordem": 10,
+    "titulo": "……，好吗? Sugerir",
+    "resumo": "Primeiro a proposta, depois o 好吗 — ou 可以吗.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "Frase + ，好吗？",
+        "pt": "que tal …? / pode ser?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我买一个大蛋糕，好吗？",
+        "pinyin": "Wǒ mǎi yí ge dà dàngāo, hǎo ma?",
+        "pt": "Eu compro um bolo grande, pode ser?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我们去游泳，好吗？",
+        "pinyin": "Wǒmen qù yóuyǒng, hǎo ma?",
+        "pt": "Vamos nadar?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "现在去，可以吗？",
+        "pinyin": "Xiànzài qù, kěyǐ ma?",
+        "pt": "Vamos agora, pode?"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "好啊 · 好 · 太好了",
+        "pt": "para aceitar"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "不用了 · 对不起，我没有时间 · 很抱歉，我有事儿",
+        "pt": "para recusar com educação"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Não se recusa com 不好: soa grosseiro. Peça desculpa e dê o motivo."
+      }
+    ]
+  },
+  {
+    "id": "c09-zhu",
+    "capitulo": "cap9",
+    "ordem": 11,
+    "titulo": "祝 ou 祝贺?",
+    "resumo": "Desejar o que vem, ou parabenizar o que já foi.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "祝你……",
+        "pt": "desejo a você … — para o que ainda vai ser, ou o dia de hoje"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "祝你生日快乐！",
+        "pinyin": "Zhù nǐ shēngri kuàilè!",
+        "pt": "Feliz aniversário!"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "祝贺你！",
+        "pt": "parabéns! — por algo que já aconteceu ou já se sabe"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我下星期天结婚。——祝贺你！",
+        "pinyin": "Wǒ xià xīngqītiān jiéhūn. — Zhùhè nǐ!",
+        "pt": "Vou casar no próximo domingo. — Parabéns!"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我们有一个聚会，祝贺他的生日。",
+        "pinyin": "Wǒmen yǒu yí ge jùhuì, zhùhè tā de shēngri.",
+        "pt": "Vamos fazer uma festa para comemorar o aniversário dele."
+      }
+    ]
+  },
+  {
+    "id": "c09-xihuan-chi",
+    "capitulo": "cap9",
+    "ordem": 12,
+    "titulo": "喜欢吃: verbo depois de verbo",
+    "resumo": "O que se gosta pode ser uma ação.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "O objeto de um verbo pode ser outro verbo, ou um verbo com o objeto dele."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "喜欢 + verbo (+ objeto)",
+        "pt": "gostar de fazer algo"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我很喜欢吃烤鸭。",
+        "pinyin": "Wǒ hěn xǐhuan chī kǎoyā.",
+        "pt": "Eu adoro comer pato laqueado."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他喜欢说汉语。",
+        "pinyin": "Tā xǐhuan shuō Hànyǔ.",
+        "pt": "Ele gosta de falar chinês."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我喜欢学习。",
+        "pinyin": "Wǒ xǐhuan xuéxí.",
+        "pt": "Eu gosto de estudar."
+      }
+    ]
+  },
+  {
+    "id": "c09-shoumian",
+    "capitulo": "cap9",
+    "ordem": 13,
+    "titulo": "寿面: o macarrão da vida longa",
+    "resumo": "No aniversário chinês, além do bolo.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Comer 寿面 no aniversário é costume tradicional: o macarrão comprido quer dizer vida longa. Hoje se come bolo também."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "当然喝红葡萄酒，我们还吃寿面。",
+        "pinyin": "Dāngrán hē hóng pútaojiǔ, wǒmen hái chī shòumiàn.",
+        "pt": "Vinho tinto, claro, e também macarrão da longevidade."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "中国人过生日的时候吃蛋糕吗？",
+        "pinyin": "Zhōngguó rén guò shēngri de shíhou chī dàngāo ma?",
+        "pt": "Os chineses comem bolo no aniversário?"
+      }
+    ]
+  },
+  {
+    "id": "c09-hanzi",
+    "capitulo": "cap9",
+    "ordem": 14,
+    "titulo": "Esquerda, meio e direita",
+    "resumo": "Três partes lado a lado, do mesmo tamanho.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Mais um jeito de montar o ideograma: três peças em fila, cada uma com um terço da largura."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "谢 = 讠 + 身 + 寸",
+        "pt": "a fala + o corpo + a polegada"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "娜 = 女 + 刀 + 阝",
+        "pt": "o nome de Lin Na"
+      },
+      {
+        "tipo": "texto",
+        "pt": "E o 今 de 今天 e 今年, em quatro traços: o teto 人, um ponto e o ㇇ embaixo."
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "今",
+        "pt": "jīn — hoje, agora · 4 traços"
+      }
+    ]
+  },
+  {
+    "id": "c01-cumprimentos",
+    "capitulo": "cap1",
+    "ordem": 17,
+    "titulo": "你好 ou 你好吗?",
+    "resumo": "Um é “olá”, o outro é “tudo bem?” de quem não se vê há tempo.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "你好。",
+        "pt": "olá — a qualquer hora, para quem você conhece ou acabou de conhecer"
+      },
+      {
+        "tipo": "texto",
+        "pt": "A resposta é a mesma: 你好。"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "力波，你好。——你好，陆雨平。",
+        "pinyin": "Lìbō, nǐ hǎo. — Nǐ hǎo, Lù Yǔpíng.",
+        "pt": "Oi, Libo. — Oi, Lu Yuping."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "你好吗？",
+        "pt": "tudo bem? — para quem você não vê há algum tempo"
+      },
+      {
+        "tipo": "texto",
+        "pt": "Responde-se com 我很好 ou outra fórmula educada, e devolve-se com 你呢？"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "林娜，你好吗？——我很好，你呢？——也很好。",
+        "pinyin": "Lín Nà, nǐ hǎo ma? — Wǒ hěn hǎo, nǐ ne? — Yě hěn hǎo.",
+        "pt": "Tudo bem, Lin Na? — Tudo, e você? — Também."
+      },
+      {
+        "tipo": "texto",
+        "pt": "也很好 não tem sujeito: na fala, quando o contexto já diz quem é, o 我 cai. 很好 sozinho também responde 你好吗？"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "你好吗 não é “olá”: no primeiro encontro do dia, com quem se viu ontem, é só 你好."
+      }
+    ]
+  },
+  {
+    "id": "c01-ordem",
+    "capitulo": "cap1",
+    "ordem": 18,
+    "titulo": "Sem conjugar: quem manda é a ordem",
+    "resumo": "O chinês não muda a palavra; muda o lugar dela.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Não há conjugação de pessoa ou tempo, nem gênero, número ou caso. 好 é o mesmo para eu, você, ele, ontem ou amanhã. O sentido vem da ordem das palavras."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "Sujeito + Predicado",
+        "pt": "quem · o que se diz dele"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "你 | 好。",
+        "pt": "você | bem"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "我 | 很好。",
+        "pt": "eu | muito bem"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "力波 | 也很好。",
+        "pt": "Libo | também muito bem"
+      },
+      {
+        "tipo": "texto",
+        "pt": "O sujeito vem antes do predicado. É a regra que todas as outras dos próximos capítulos vão respeitar."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Não há “sou/estou/é” aqui: 我很好 não leva 是. O adjetivo já é o predicado."
+      }
+    ]
+  },
+  {
+    "id": "c01-y-w",
+    "capitulo": "cap1",
+    "ordem": 19,
+    "titulo": "i vira y, u vira w, ü vira yu",
+    "resumo": "As regras de escrita quando a sílaba começa com vogal.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "O chinês tem 21 iniciais e 38 finais. Toda sílaba tem final; nem toda tem inicial. Quando falta a inicial e a final começa com i, u ou ü, o pinyin muda a escrita, mas não o som:"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "iě → yě · ī → yī",
+        "pt": "i no começo vira y; sozinho, yi"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "uǒ → wǒ · ǔ → wǔ",
+        "pt": "u no começo vira w; sozinho, wu"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "ǚ → yǔ",
+        "pt": "ü no começo (ou sozinho) ganha y e perde os dois pontos"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "也 · 我 · 五 · 雨",
+        "pinyin": "yě · wǒ · wǔ · yǔ",
+        "pt": "também · eu · cinco · chuva"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "O yu de 雨 é ü, não u: bico de u e fala i. Os pontos só somem porque o y já avisa."
+      }
+    ]
+  },
+  {
+    "id": "c01-hanzi-livro",
+    "capitulo": "cap1",
+    "ordem": 20,
+    "titulo": "Os 11 汉字 do livro",
+    "resumo": "Nasceram de desenhos: 马 era um cavalo.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "O 汉字 começou como desenho e foi ficando quadrado: dos ossos de oráculo ao selo, à escrita oficial, ao tradicional 馬 e ao simplificado 马."
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "一八力门",
+        "pt": "一 yī um · 八 bā oito · 力 lì força · 门 mén porta (門)"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "也马女",
+        "pt": "也 yě também · 马 mǎ cavalo (馬) · 女 nǚ mulher"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "五木火",
+        "pt": "五 wǔ cinco · 木 mù árvore · 火 huǒ fogo"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "女 → 女 · 木 → 木 · 火 → 灬",
+        "pt": "na esquerda, 女 e 木 afinam; embaixo, 火 vira quatro pontos"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "林 = 木 + 木",
+        "pt": "lín, bosque — o 林 de 林娜, 8 traços"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "林",
+        "pt": "o primeiro 木 afina para dar lugar ao segundo"
+      }
+    ]
+  },
+  {
+    "id": "c02-qingsheng",
+    "capitulo": "cap2",
+    "ordem": 8,
+    "titulo": "O tom neutro: 吗 呢 们",
+    "resumo": "Sílaba fraca, curta e sem marca no pinyin.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Algumas sílabas perdem a força: saem leves, curtas, e o pinyin não põe marca nenhuma nelas."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "吗 ma · 呢 ne · 们 men",
+        "pt": "as partículas e o sufixo do plural são sempre neutros"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "爸爸 bàba · 妈妈 māma · 哥哥 gēge · 弟弟 dìdi",
+        "pt": "na palavra repetida, a segunda sílaba cai"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "你们 nǐmen · 我们 wǒmen · 他们 tāmen",
+        "pt": "o 们 nunca leva tom"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "你男朋友呢？",
+        "pinyin": "Nǐ nán péngyou ne?",
+        "pt": "E o seu namorado?"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "朋友 é péngyou: o 友 sozinho é yǒu, mas dentro da palavra fica neutro."
+      }
+    ]
+  },
+  {
+    "id": "c02-adjetivo",
+    "capitulo": "cap2",
+    "ordem": 9,
+    "titulo": "我不忙: o adjetivo é o predicado",
+    "resumo": "很, 也 e 都 antes do adjetivo; 不 nega; 吗 pergunta.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "O adjetivo funciona sozinho como predicado, sem 是. É o 形容词谓语句."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "你 | 好。",
+        "pt": "você | bem"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "他 | 很忙。",
+        "pt": "ele | muito ocupado"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "我 | 不忙。",
+        "pt": "eu | não ocupado"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "他们 | 都很好。",
+        "pt": "eles | todos muito bem"
+      },
+      {
+        "tipo": "texto",
+        "pt": "Os advérbios vêm antes do adjetivo, nesta ordem: 也 / 都 antes de 很 ou 不."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他们都很好。",
+        "pinyin": "Tāmen dōu hěn hǎo.",
+        "pt": "Eles estão todos bem."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Para perguntar sim ou não, a frase fica igual e ganha 吗 no fim:"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "他忙。→ 他忙吗？",
+        "pt": "ele está ocupado → ele está ocupado?"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "他爸爸、妈妈都好。→ 都好吗？",
+        "pt": "os pais dele estão bem → estão bem?"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "我不很忙 e 我很不忙 mudam o sentido; o livro só usa 我不忙 (não estou ocupado). E nunca 我是忙."
+      }
+    ]
+  },
+  {
+    "id": "c02-yao",
+    "capitulo": "cap2",
+    "ordem": 10,
+    "titulo": "你要……吗? Oferecer",
+    "resumo": "要 é querer; 也要 e 都要 somam quem também quer.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "你要……吗？",
+        "pt": "você quer …? — para oferecer"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "我要……。",
+        "pt": "eu quero …"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "哥哥，你要咖啡吗？——我要咖啡。",
+        "pinyin": "Gēge, nǐ yào kāfēi ma? — Wǒ yào kāfēi.",
+        "pt": "Quer café, irmão? — Quero."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我也要咖啡。",
+        "pinyin": "Wǒ yě yào kāfēi.",
+        "pt": "Eu também quero café."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "好，我们都喝咖啡。",
+        "pinyin": "Hǎo, wǒmen dōu hē kāfēi.",
+        "pt": "Então todos tomamos café."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "也 e 都 ficam antes do verbo: 我也要, nunca 我要也."
+      }
+    ]
+  },
+  {
+    "id": "c02-hanzi-livro",
+    "capitulo": "cap2",
+    "ordem": 11,
+    "titulo": "Os 10 汉字 do livro e as primeiras somas",
+    "resumo": "口 + 马 = 吗: um pedaço dá o sentido, o outro, o som.",
+    "blocos": [
+      {
+        "tipo": "tracos",
+        "hanzi": "丁刀又大口",
+        "pt": "丁 dīng prego · 刀 dāo faca · 又 yòu de novo (era a mão direita) · 大 dà grande · 口 kǒu boca"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "土六不尼可",
+        "pt": "土 tǔ terra · 六 liù seis · 不 bù não · 尼 ní freira · 可 kě poder"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "刀 → 刂 · 土 → 土",
+        "pt": "na direita, 刀 vira 刂; na esquerda, 土 afina"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "吗 = 口 + 马",
+        "pt": "a boca (fala) + mǎ pelo som"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "呢 = 口 + 尼",
+        "pt": "a boca + ní pelo som"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "妈 = 女 + 马",
+        "pt": "mulher + mǎ pelo som"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "哥 = 可 + 可",
+        "pt": "dois 可 empilhados — o de cima menor"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "吗呢妈哥",
+        "pt": ""
+      }
+    ]
+  },
+  {
+    "id": "c03-meio-3",
+    "capitulo": "cap3",
+    "ordem": 8,
+    "titulo": "Meio 3º tom: 你哥哥, 老师",
+    "resumo": "Antes de 1º, 2º, 4º ou neutro, o 3º só desce e não sobe.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "O 3º tom inteiro (desce e sobe) só aparece sozinho ou no fim da frase. Antes de qualquer tom que não seja outro 3º, ele só desce: é o 半三声. A marca no pinyin continua ˇ."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "ˇ + ˉ ˊ ˋ ˙",
+        "pt": "o 3º vira meio 3º: só a descida"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "老师 · 你哥哥 · 我要 · 你忙吗？",
+        "pt": "lǎoshī · nǐ gēge · wǒ yào · nǐ máng ma"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "我们 · 你们 · 奶奶",
+        "pt": "antes do neutro também"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Antes de outro 3º não é meio 3º: vira 2º (cap. 1). 你好 = ní hǎo."
+      }
+    ]
+  },
+  {
+    "id": "c03-bu",
+    "capitulo": "cap3",
+    "ordem": 9,
+    "titulo": "不 vira bú antes do 4º tom",
+    "resumo": "bù sozinho; bú antes de 是, 要, 认识…",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "不 + ˉ ˊ ˇ → bù",
+        "pt": "bù hē · bù máng · bù hǎo"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "不 + ˋ → bú",
+        "pt": "bú shì · bú yào"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我不是老师，我是医生。",
+        "pinyin": "Wǒ bú shì lǎoshī, wǒ shì yīshēng.",
+        "pt": "Não sou professor, sou médico."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "不是，她是我外婆。",
+        "pinyin": "Bú shì, tā shì wǒ wàipó.",
+        "pt": "Não, ela é a minha avó."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "O pinyin escreve a mudança: bú shì, e não bù shì. É regra fixa, como a do 一."
+      }
+    ]
+  },
+  {
+    "id": "c03-tratamento",
+    "capitulo": "cap3",
+    "ordem": 10,
+    "titulo": "陈老师, 您 e 这是…",
+    "resumo": "Sobrenome + cargo; 您 para respeito; 这是 para apresentar.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "Sobrenome + 老师",
+        "pt": "陈老师 — o jeito certo de chamar o professor"
+      },
+      {
+        "tipo": "texto",
+        "pt": "Na China o cargo vira tratamento (diretor, engenheiro, professor), sempre depois do sobrenome. Chamar o professor pelo nome é falta de educação."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "您",
+        "pt": "nín — o 你 educado: para mais velhos, ou em ocasião formal"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "陈老师，您好！",
+        "pinyin": "Chén lǎoshī, nín hǎo!",
+        "pt": "Bom dia, professor Chen!"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "这是……",
+        "pt": "este é … — para apresentar; o 是 sai fraco"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "这是我哥哥，他是外语老师。",
+        "pinyin": "Zhè shì wǒ gēge, tā shì wàiyǔ lǎoshī.",
+        "pt": "Este é meu irmão, ele é professor de línguas."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "爷爷 奶奶",
+        "pt": "yéye, nǎinai — os pais do pai"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "外公 外婆 (姥爷 姥姥)",
+        "pt": "wàigōng, wàipó — os pais da mãe; 外 = de fora"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "他 é ele, 她 é ela; os dois soam tā. Nacionalidade é país + 人: 中国人, 英国人."
+      }
+    ]
+  },
+  {
+    "id": "c03-hanzi-livro",
+    "capitulo": "cap3",
+    "ordem": 11,
+    "titulo": "Os 汉字 do livro e as peças novas",
+    "resumo": "人→亻, 玉→王, e os componentes 阝 耂 巾 刂 囗 匚.",
+    "blocos": [
+      {
+        "tipo": "tracos",
+        "hanzi": "人十匕中日",
+        "pt": "人 rén pessoa · 十 shí dez · 匕 bǐ punhal · 中 zhōng meio · 日 rì sol"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "贝玉矢生者",
+        "pt": "贝 bèi concha · 玉 yù jade · 矢 shǐ flecha · 生 shēng nascer · 者 zhě quem"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "人 → 亻 · 玉 → 王",
+        "pt": "na esquerda, 人 fica em pé e 玉 perde o ponto"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "阝 orelha direita · 耂 teto de 老 · 巾 toalha · 刂 lado de 师 · 囗 moldura do país · 匚 caixa",
+        "pt": "as peças que montam os ideogramas do texto"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "她 = 女 + 也 · 他 = 亻 + 也",
+        "pt": "mulher, pessoa"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "们 = 亻 + 门 · 你 = 亻 + 尔",
+        "pt": "pessoa + o som"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "那 = 刀 + 阝 · 哪 = 口 + 那 · 娜 = 女 + 那",
+        "pt": "o 口 pergunta; o 女 faz nome de mulher"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "都 = 者 + 阝 · 老 = 耂 + 匕 · 师 = 刂 + 一 + 巾",
+        "pt": ""
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "国 = 囗 + 玉 · 医 = 匚 + 矢 · 是 = 日 + 𤴓",
+        "pt": ""
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "她他们你那哪",
+        "pt": ""
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "都老师国医是",
+        "pt": ""
+      }
+    ]
+  },
+  {
+    "id": "c04-grafia",
+    "capitulo": "cap4",
+    "ordem": 2,
+    "titulo": "O pinyin encurta: -ui, -un, e o ü sem pontos",
+    "resumo": "uei vira -ui, uen vira -un; depois de j q x o ü perde os pontos.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "g + uei → guì",
+        "pt": "a final uei, depois de inicial, se escreve -ui; a marca vai no i"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "l + uen → lùn",
+        "pt": "uen depois de inicial se escreve -un"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "x + üé → xué",
+        "pt": "depois de j, q, x o ü perde os dois pontos: lá não existe u"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "üán → yuán · ǚyán → yǔyán",
+        "pt": "no começo da sílaba, o ü ganha y e perde os pontos"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "学院 · 语言",
+        "pinyin": "xuéyuàn · yǔyán",
+        "pt": "instituto · língua"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "j, q e x nunca vão com u nem com a: o u que aparece depois deles (ju, qu, xu) é sempre ü."
+      }
+    ]
+  },
+  {
+    "id": "c04-shi",
+    "capitulo": "cap4",
+    "ordem": 3,
+    "titulo": "A 是 B: o 是 liga, o 不 nega",
+    "resumo": "O 不 vem antes do 是; e o 是 sai fraco.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "A + 是 + B",
+        "pt": "A é B"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "他 | 是 | 老师。",
+        "pt": "ele | é | professor"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "马大为 | 不是 | 老师。",
+        "pt": "Ma Dawei | não é | professor"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "她 | 是 | 学生 | 吗？",
+        "pt": "ela | é | aluna | ?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我不是加拿大人，我是美国人。",
+        "pinyin": "Wǒ bú shì Jiānádà rén, wǒ shì Měiguó rén.",
+        "pt": "Não sou canadense, sou americano."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Quando a frase não tem ênfase, o 是 sai leve, quase neutro."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "O 不 vai sempre ANTES do 是: 不是, nunca 是不 老师."
+      }
+    ]
+  },
+  {
+    "id": "c04-nome",
+    "capitulo": "cap4",
+    "ordem": 4,
+    "titulo": "您贵姓? 我姓陆, 叫陆雨平",
+    "resumo": "Pergunta-se o sobrenome; responde-se com 姓, 叫 ou os dois.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "您贵姓？",
+        "pt": "qual o seu sobrenome? — o jeito educado, no primeiro encontro"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "你姓什么？",
+        "pt": "e você, sobrenome? — entre jovens, ou de adulto para criança"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "我姓…… · 我叫…… · 我姓……，叫……",
+        "pt": "o sobrenome; o nome inteiro; os dois"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我姓陆，叫陆雨平。",
+        "pinyin": "Wǒ xìng Lù, jiào Lù Yǔpíng.",
+        "pt": "Meu sobrenome é Lu, eu me chamo Lu Yuping."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "你姓什么？——我姓马，叫马大为。",
+        "pinyin": "Nǐ xìng shénme? — Wǒ xìng Mǎ, jiào Mǎ Dàwéi.",
+        "pt": "Qual o seu sobrenome? — Ma; me chamo Ma Dawei."
+      },
+      {
+        "tipo": "texto",
+        "pt": "O sobrenome vem sempre antes do nome: 陆 Lu + 雨平 Yuping. E o tratamento vem depois: 陆先生, 杨老师."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "贵 só vai com 你 e 您: 您贵姓. Nunca 我贵姓 nem 他贵姓 — para outra pessoa, 他姓什么？"
+      }
+    ]
+  },
+  {
+    "id": "c04-qing",
+    "capitulo": "cap4",
+    "ordem": 5,
+    "titulo": "可以进来吗? 请进!",
+    "resumo": "请 + verbo é o pedido educado.",
+    "blocos": [
+      {
+        "tipo": "exemplo",
+        "hanzi": "可以进来吗？——请进！",
+        "pinyin": "Kěyǐ jìnlai ma? — Qǐng jìn!",
+        "pt": "Posso entrar? — Entre, por favor!"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "请 + verbo",
+        "pt": "por favor, …: 请进, 请坐, 请喝咖啡"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "请问……",
+        "pt": "com licença, posso perguntar …? — antes de uma pergunta"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "认识你很高兴。",
+        "pinyin": "Rènshi nǐ hěn gāoxìng.",
+        "pt": "Prazer em conhecer você."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "认识您我也很高兴。",
+        "pinyin": "Rènshi nín wǒ yě hěn gāoxìng.",
+        "pt": "O prazer é meu também."
+      }
+    ]
+  },
+  {
+    "id": "c04-bishun",
+    "capitulo": "cap4",
+    "ordem": 6,
+    "titulo": "As 7 regras da ordem dos traços",
+    "resumo": "O resumo do livro, um ideograma para cada regra.",
+    "blocos": [
+      {
+        "tipo": "tracos",
+        "hanzi": "十",
+        "pt": "horizontal antes do vertical"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "人",
+        "pt": "撇 antes do 捺"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "妈",
+        "pt": "da esquerda para a direita"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "只",
+        "pt": "de cima para baixo"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "月",
+        "pt": "de fora para dentro"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "国",
+        "pt": "de fora para dentro, e a porta fecha por último"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "小",
+        "pt": "o meio antes dos dois lados"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "七",
+        "pt": "qī, sete — era 'cortar': um traço cruzando o outro"
+      }
+    ]
   }
 ]

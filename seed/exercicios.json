@@ -5051,5 +5051,5262 @@
         "nota": "还 sozinho não liga substantivos: 还有, ou 和."
       }
     ]
+  },
+  {
+    "id": "c09-ordenar",
+    "capitulo": "cap9",
+    "ordem": 1,
+    "tipo": "ordenar",
+    "titulo": "Organize as frases",
+    "resumo": "As oito frases-chave da lição, e mais duas do texto",
+    "origem": "Livro · p. 137 核心句 Key Sentences",
+    "itens": [
+      {
+        "pecas": [
+          "课",
+          "你",
+          "明天",
+          "有没有",
+          "上午"
+        ],
+        "respostas": [
+          "明天上午你有没有课？",
+          "你明天上午有没有课？"
+        ],
+        "pinyin": "Míngtiān shàngwǔ nǐ yǒu méiyǒu kè?",
+        "pt": "Amanhã de manhã você tem aula?"
+      },
+      {
+        "pecas": [
+          "号",
+          "星期日",
+          "几",
+          "是"
+        ],
+        "respostas": [
+          "星期日是几号？"
+        ],
+        "pinyin": "Xīngqīrì shì jǐ hào?",
+        "pt": "Domingo é dia quanto?"
+      },
+      {
+        "pecas": [
+          "多",
+          "今年",
+          "他",
+          "大"
+        ],
+        "respostas": [
+          "他今年多大？",
+          "今年他多大？"
+        ],
+        "pinyin": "Tā jīnnián duō dà?",
+        "pt": "Quantos anos ele tem?"
+      },
+      {
+        "pecas": [
+          "出生",
+          "十月",
+          "他",
+          "二十七日",
+          "一九八二年"
+        ],
+        "respostas": [
+          "他一九八二年十月二十七日出生。",
+          "一九八二年十月二十七日他出生。"
+        ],
+        "pinyin": "Tā yī jiǔ bā èr nián shíyuè èrshíqī rì chūshēng.",
+        "pt": "Ele nasceu em 27 de outubro de 1982."
+      },
+      {
+        "pecas": [
+          "岁",
+          "他",
+          "二十",
+          "今年"
+        ],
+        "respostas": [
+          "他今年二十岁。",
+          "今年他二十岁。"
+        ],
+        "pinyin": "Tā jīnnián èrshí suì.",
+        "pt": "Ele faz vinte anos este ano."
+      },
+      {
+        "pecas": [
+          "好吗",
+          "蛋糕",
+          "我",
+          "一个",
+          "买",
+          "大"
+        ],
+        "respostas": [
+          "我买一个大蛋糕，好吗？"
+        ],
+        "pinyin": "Wǒ mǎi yí ge dà dàngāo, hǎo ma?",
+        "pt": "Eu compro um bolo grande, pode ser?"
+      },
+      {
+        "pecas": [
+          "快乐",
+          "你",
+          "生日",
+          "祝"
+        ],
+        "respostas": [
+          "祝你生日快乐！"
+        ],
+        "pinyin": "Zhù nǐ shēngri kuàilè!",
+        "pt": "Feliz aniversário!"
+      },
+      {
+        "pecas": [
+          "烤鸭",
+          "喜欢",
+          "我",
+          "吃",
+          "很"
+        ],
+        "respostas": [
+          "我很喜欢吃烤鸭。"
+        ],
+        "pinyin": "Wǒ hěn xǐhuan chī kǎoyā.",
+        "pt": "Eu adoro comer pato laqueado."
+      },
+      {
+        "pecas": [
+          "时间",
+          "星期日",
+          "吗",
+          "你",
+          "有"
+        ],
+        "respostas": [
+          "你星期日有时间吗？",
+          "星期日你有时间吗？"
+        ],
+        "pinyin": "Nǐ xīngqīrì yǒu shíjiān ma?",
+        "pt": "Você tem tempo no domingo?"
+      },
+      {
+        "pecas": [
+          "聚会",
+          "下午",
+          "我们",
+          "一个",
+          "星期日",
+          "有"
+        ],
+        "respostas": [
+          "星期日下午我们有一个聚会。",
+          "我们星期日下午有一个聚会。"
+        ],
+        "pinyin": "Xīngqīrì xiàwǔ wǒmen yǒu yí ge jùhuì.",
+        "pt": "Domingo à tarde vamos ter uma festa."
+      }
+    ]
+  },
+  {
+    "id": "c09-conversa",
+    "capitulo": "cap9",
+    "ordem": 5,
+    "tipo": "lacuna",
+    "titulo": "Complete a conversa",
+    "resumo": "Nove diálogos: marcar, idade, origem e aniversário",
+    "origem": "Livro · pp. 139–140 会话练习 Conversation practice",
+    "glossario": [
+      {
+        "hanzi": "恐怕",
+        "pinyin": "kǒngpà",
+        "pt": "receio que"
+      },
+      {
+        "hanzi": "上海",
+        "pinyin": "Shànghǎi",
+        "pt": "Xangai"
+      },
+      {
+        "hanzi": "女儿",
+        "pinyin": "nǚ'ér",
+        "pt": "filha"
+      },
+      {
+        "hanzi": "儿子",
+        "pinyin": "érzi",
+        "pt": "filho"
+      },
+      {
+        "hanzi": "孩子",
+        "pinyin": "háizi",
+        "pt": "criança, filho"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你怎么样？忙不忙？",
+            "pinyin": "Nǐ zěnmeyàng? Máng bu máng?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Wǒ jīntiān hěn máng."
+          }
+        ],
+        "opcoes": [
+          "我今年二十岁",
+          "我今天很忙",
+          "明天是星期四"
+        ],
+        "resposta": "我今天很忙",
+        "pt": "— Como vai? Ocupado? — Hoje estou muito ocupado."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "星期五下午你有时间吗？我们去___，好吗？",
+            "pinyin": "Xīngqīwǔ xiàwǔ nǐ yǒu shíjiān ma? Wǒmen qù chī kǎoyā, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "太好了，我当然去。",
+            "pinyin": "Tài hǎo le, wǒ dāngrán qù."
+          }
+        ],
+        "opcoes": [
+          "吃烤鸭",
+          "生日快乐",
+          "二十七号"
+        ],
+        "resposta": "吃烤鸭",
+        "pt": "— Tem tempo sexta à tarde? Vamos comer pato laqueado? — Ótimo, claro que vou."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "十二号你有时间吗？",
+            "pinyin": "Shí'èr hào nǐ yǒu shíjiān ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "十二号是星期三吗？",
+            "pinyin": "Shí'èr hào shì xīngqīsān ma?"
+          },
+          {
+            "quem": "A",
+            "texto": "不是，十二号是星期四。我们下午有个聚会，你参加不参加？",
+            "pinyin": "Bú shì, shí'èr hào shì xīngqīsì. Wǒmen xiàwǔ yǒu ge jùhuì, nǐ cānjiā bu cānjiā?"
+          },
+          {
+            "quem": "B",
+            "texto": "对不起，___，恐怕不行。",
+            "pinyin": "Duìbuqǐ, wǒ xiàwǔ yǒu kè, kǒngpà bù xíng."
+          }
+        ],
+        "opcoes": [
+          "我很喜欢聚会",
+          "好啊",
+          "我下午有课"
+        ],
+        "resposta": "我下午有课",
+        "pt": "— Desculpe, tenho aula à tarde; acho que não vai dar."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你今年多大？",
+            "pinyin": "Nǐ jīnnián duō dà?"
+          },
+          {
+            "quem": "B",
+            "texto": "我今年___。",
+            "pinyin": "Wǒ jīnnián èrshí suì."
+          }
+        ],
+        "opcoes": [
+          "二十号",
+          "二十个",
+          "二十岁"
+        ],
+        "resposta": "二十岁",
+        "pt": "— Quantos anos você tem? — Tenho vinte."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你的生日是哪天？",
+            "pinyin": "Nǐ de shēngri shì nǎ tiān?"
+          },
+          {
+            "quem": "B",
+            "texto": "星期五是我的生日。",
+            "pinyin": "Xīngqīwǔ shì wǒ de shēngri."
+          },
+          {
+            "quem": "A",
+            "texto": "是吗？___！",
+            "pinyin": "Shì ma? Zhù nǐ shēngri kuàilè!"
+          },
+          {
+            "quem": "B",
+            "texto": "谢谢。",
+            "pinyin": "Xièxie."
+          }
+        ],
+        "opcoes": [
+          "祝你生日快乐",
+          "你多大",
+          "对不起"
+        ],
+        "resposta": "祝你生日快乐",
+        "pt": "— Sexta é o meu aniversário. — É mesmo? Feliz aniversário!"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "您是哪儿人？",
+            "pinyin": "Nín shì nǎr rén?"
+          },
+          {
+            "quem": "B",
+            "texto": "我是上海人。",
+            "pinyin": "Wǒ shì Shànghǎi rén."
+          },
+          {
+            "quem": "A",
+            "texto": "你爸爸、妈妈都在上海吗？",
+            "pinyin": "Nǐ bàba、māma dōu zài Shànghǎi ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "不，他们现在___。",
+            "pinyin": "Bù, tāmen xiànzài zài Běijīng."
+          }
+        ],
+        "opcoes": [
+          "二十岁",
+          "在北京",
+          "北京人"
+        ],
+        "resposta": "在北京",
+        "pt": "— Seus pais estão em Xangai? — Não, agora eles estão em Pequim."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你哥哥有孩子吗？",
+            "pinyin": "Nǐ gēge yǒu háizi ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "他有一个女儿和一个儿子。",
+            "pinyin": "Tā yǒu yí ge nǚ'ér hé yí ge érzi."
+          },
+          {
+            "quem": "A",
+            "texto": "他们今年几岁？",
+            "pinyin": "Tāmen jīnnián jǐ suì?"
+          },
+          {
+            "quem": "B",
+            "texto": "女儿___，儿子三岁。",
+            "pinyin": "Nǚ'ér wǔ suì, érzi sān suì."
+          }
+        ],
+        "opcoes": [
+          "五岁",
+          "五个",
+          "五号"
+        ],
+        "resposta": "五岁",
+        "pt": "— Quantos anos eles têm? — A filha cinco, o filho três. (Criança: 几岁.)"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "下星期五是林娜的生日，我们有个聚会。你来不来？",
+            "pinyin": "Xià xīngqīwǔ shì Lín Nà de shēngri, wǒmen yǒu ge jùhuì. Nǐ lái bu lái?"
+          },
+          {
+            "quem": "B",
+            "texto": "我当然来。___，好吗？",
+            "pinyin": "Wǒ dāngrán lái. Wǒ mǎi yí ge dà dàngāo, hǎo ma?"
+          },
+          {
+            "quem": "A",
+            "texto": "好啊！我买两瓶红葡萄酒。",
+            "pinyin": "Hǎo a! Wǒ mǎi liǎng píng hóng pútaojiǔ."
+          }
+        ],
+        "opcoes": [
+          "祝贺你",
+          "我没有时间",
+          "我买一个大蛋糕"
+        ],
+        "resposta": "我买一个大蛋糕",
+        "pt": "— Claro que vou. Eu compro um bolo grande, pode ser? — Pode! Eu compro duas garrafas de vinho tinto."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "今天是你的生日，祝你生日快乐！",
+            "pinyin": "Jīntiān shì nǐ de shēngri, zhù nǐ shēngri kuàilè!"
+          },
+          {
+            "quem": "B",
+            "texto": "谢谢。___，我很高兴。",
+            "pinyin": "Xièxie. Nǐmen lái, wǒ hěn gāoxìng."
+          }
+        ],
+        "opcoes": [
+          "我很忙",
+          "你们来",
+          "不用了"
+        ],
+        "resposta": "你们来",
+        "pt": "— Feliz aniversário! — Obrigado. Fico muito feliz que vocês vieram."
+      }
+    ]
+  },
+  {
+    "id": "c09-leitura",
+    "capitulo": "cap9",
+    "ordem": 7,
+    "tipo": "leitura",
+    "titulo": "Leitura: V ou F",
+    "resumo": "O aniversário de vinte anos do Song Hua, em oito afirmações",
+    "origem": "Livro · p. 141 阅读与复述 Reading Comprehension",
+    "opcoes": [
+      "V",
+      "F"
+    ],
+    "leitura": {
+      "texto": "宋华是经济系的学生，北京人，1982年出生。今年十月二十七日是他二十岁的生日。星期天下午，他的好朋友们有一个聚会，王小云、林娜、丁力波和马大为都来祝贺他的生日。他们在北京烤鸭店吃烤鸭和寿面，喝红葡萄酒。朋友们祝宋华生日快乐，宋华很高兴。\n林娜的生日是十一月十二号。宋华说那天他们再来吃寿面和烤鸭。"
+    },
+    "glossario": [
+      {
+        "hanzi": "经济",
+        "pinyin": "jīngjì",
+        "pt": "economia"
+      },
+      {
+        "hanzi": "店",
+        "pinyin": "diàn",
+        "pt": "loja, restaurante"
+      },
+      {
+        "hanzi": "那天",
+        "pinyin": "nà tiān",
+        "pt": "aquele dia"
+      }
+    ],
+    "itens": [
+      {
+        "afirmacao": "宋华是北京人。",
+        "resposta": "V",
+        "pinyin": "Sòng Huá shì Běijīng rén.",
+        "pt": "Song Hua é de Pequim.",
+        "por": "宋华是经济系的学生，北京人。"
+      },
+      {
+        "afirmacao": "宋华是外语系的学生。",
+        "resposta": "F",
+        "pinyin": "Sòng Huá shì wàiyǔ xì de xuésheng.",
+        "pt": "Song Hua é aluno do departamento de línguas.",
+        "por": "宋华是经济系的学生。"
+      },
+      {
+        "afirmacao": "宋华今年十九岁。",
+        "resposta": "F",
+        "pinyin": "Sòng Huá jīnnián shíjiǔ suì.",
+        "pt": "Song Hua tem dezenove anos.",
+        "por": "今年十月二十七日是他二十岁的生日。"
+      },
+      {
+        "afirmacao": "宋华属龙。",
+        "resposta": "F",
+        "pinyin": "Sòng Huá shǔ lóng.",
+        "pt": "Song Hua é do ano do dragão.",
+        "por": "1982年出生 — 1982 é ano do cachorro: 属狗。"
+      },
+      {
+        "afirmacao": "聚会是星期六下午。",
+        "resposta": "F",
+        "pinyin": "Jùhuì shì xīngqīliù xiàwǔ.",
+        "pt": "A festa é sábado à tarde.",
+        "por": "星期天下午，他的好朋友们有一个聚会。"
+      },
+      {
+        "afirmacao": "他们在烤鸭店喝红葡萄酒。",
+        "resposta": "V",
+        "pinyin": "Tāmen zài kǎoyā diàn hē hóng pútaojiǔ.",
+        "pt": "Eles bebem vinho tinto no restaurante de pato.",
+        "por": "他们在北京烤鸭店吃烤鸭和寿面，喝红葡萄酒。"
+      },
+      {
+        "afirmacao": "林娜的生日是十月十二号。",
+        "resposta": "F",
+        "pinyin": "Lín Nà de shēngri shì shíyuè shí'èr hào.",
+        "pt": "O aniversário da Lin Na é 12 de outubro.",
+        "por": "林娜的生日是十一月十二号。"
+      },
+      {
+        "afirmacao": "林娜生日那天，他们再来吃寿面。",
+        "resposta": "V",
+        "pinyin": "Lín Nà shēngri nà tiān, tāmen zài lái chī shòumiàn.",
+        "pt": "No aniversário da Lin Na eles voltam para comer o macarrão.",
+        "por": "宋华说那天他们再来吃寿面和烤鸭。"
+      }
+    ]
+  },
+  {
+    "id": "c09-corrigir",
+    "capitulo": "cap9",
+    "ordem": 8,
+    "tipo": "corrigir",
+    "titulo": "Corrija as frases",
+    "resumo": "Oito frases: o tempo fora do lugar, a data ao contrário, 岁",
+    "origem": "Livro · pp. 142–143 语法 Grammar",
+    "itens": [
+      {
+        "errada": "我们吃烤鸭今天。",
+        "respostas": [
+          "我们今天吃烤鸭。",
+          "今天我们吃烤鸭。"
+        ],
+        "pinyin": "Wǒmen jīntiān chī kǎoyā.",
+        "nota": "O tempo nunca vem depois do verbo: antes do verbo, ou no começo da frase."
+      },
+      {
+        "errada": "我有时间星期五下午。",
+        "respostas": [
+          "我星期五下午有时间。",
+          "星期五下午我有时间。"
+        ],
+        "pinyin": "Wǒ xīngqīwǔ xiàwǔ yǒu shíjiān.",
+        "nota": "O quando vai antes do 有, não no fim."
+      },
+      {
+        "errada": "你上午明天有没有课？",
+        "respostas": [
+          "你明天上午有没有课？",
+          "明天上午你有没有课？"
+        ],
+        "pinyin": "Nǐ míngtiān shàngwǔ yǒu méiyǒu kè?",
+        "nota": "Unidade maior primeiro: o dia (明天) antes da parte do dia (上午)."
+      },
+      {
+        "errada": "今天是八号十一月。",
+        "respostas": [
+          "今天是十一月八号。",
+          "今天十一月八号。"
+        ],
+        "pinyin": "Jīntiān shì shíyīyuè bā hào.",
+        "nota": "Ano, mês, dia: do maior para o menor."
+      },
+      {
+        "errada": "宋华出生一九八二年。",
+        "respostas": [
+          "宋华一九八二年出生。"
+        ],
+        "pinyin": "Sòng Huá yī jiǔ bā èr nián chūshēng.",
+        "nota": "A data é quando: vai antes do 出生."
+      },
+      {
+        "errada": "他今年二十个岁。",
+        "respostas": [
+          "他今年二十岁。"
+        ],
+        "pinyin": "Tā jīnnián èrshí suì.",
+        "nota": "岁 já é o classificador da idade: sem 个."
+      },
+      {
+        "errada": "他今年不二十岁。",
+        "respostas": [
+          "他今年不是二十岁。"
+        ],
+        "pinyin": "Tā jīnnián bú shì èrshí suì.",
+        "nota": "Sem 是 só na afirmativa. Na negativa ele volta: 不是二十岁."
+      },
+      {
+        "errada": "我喜欢烤鸭吃。",
+        "respostas": [
+          "我喜欢吃烤鸭。"
+        ],
+        "pinyin": "Wǒ xǐhuan chī kǎoyā.",
+        "nota": "O que se gosta de fazer vem inteiro depois do 喜欢: verbo + objeto."
+      }
+    ]
+  },
+  {
+    "id": "c09-substituir-1",
+    "capitulo": "cap9",
+    "ordem": 2,
+    "tipo": "substituir",
+    "titulo": "Substitua 1",
+    "resumo": "Datas, dias da semana e quando você tem tempo: 12 trocas",
+    "origem": "Livro · pp. 137–138 句型替换 Pattern drills (1)–(4)",
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "今天是几月几号？",
+            "pinyin": "Jīntiān shì jǐ yuè jǐ hào?"
+          },
+          {
+            "quem": "B",
+            "texto": "今天是{0}{1}。",
+            "pinyin": "Jīntiān shì jiǔyuè èrshíliù hào."
+          },
+          {
+            "quem": "A",
+            "texto": "明天是星期几？",
+            "pinyin": "Míngtiān shì xīngqī jǐ?"
+          },
+          {
+            "quem": "B",
+            "texto": "明天是{2}。",
+            "pinyin": "Míngtiān shì xīngqīyī."
+          }
+        ],
+        "modelo": [
+          "十一月",
+          "八号",
+          "星期二"
+        ],
+        "cartao": "2010 · 九月 26 · 星期日",
+        "respostas": [
+          "九月",
+          "二十六号",
+          "星期一"
+        ],
+        "distratores": [
+          "星期日",
+          "九号"
+        ],
+        "pt": "— Hoje é 26 de setembro. — Amanhã é segunda (hoje é domingo)."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "今天是几月几号？",
+            "pinyin": "Jīntiān shì jǐ yuè jǐ hào?"
+          },
+          {
+            "quem": "B",
+            "texto": "今天是{0}{1}。",
+            "pinyin": "Jīntiān shì shíyuè shíwǔ hào."
+          },
+          {
+            "quem": "A",
+            "texto": "明天是星期几？",
+            "pinyin": "Míngtiān shì xīngqī jǐ?"
+          },
+          {
+            "quem": "B",
+            "texto": "明天是{2}。",
+            "pinyin": "Míngtiān shì xīngqīliù."
+          }
+        ],
+        "modelo": [
+          "十一月",
+          "八号",
+          "星期二"
+        ],
+        "cartao": "2010 · 十月 15 · 星期五",
+        "respostas": [
+          "十月",
+          "十五号",
+          "星期六"
+        ],
+        "distratores": [
+          "星期五",
+          "五十号"
+        ],
+        "pt": "— Hoje é 15 de outubro. — Amanhã é sábado (hoje é sexta)."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "今天是几月几号？",
+            "pinyin": "Jīntiān shì jǐ yuè jǐ hào?"
+          },
+          {
+            "quem": "B",
+            "texto": "今天是{0}{1}。",
+            "pinyin": "Jīntiān shì shí'èryuè sānshí hào."
+          },
+          {
+            "quem": "A",
+            "texto": "明天是星期几？",
+            "pinyin": "Míngtiān shì xīngqī jǐ?"
+          },
+          {
+            "quem": "B",
+            "texto": "明天是{2}。",
+            "pinyin": "Míngtiān shì xīngqīwǔ."
+          }
+        ],
+        "modelo": [
+          "十一月",
+          "八号",
+          "星期二"
+        ],
+        "cartao": "2010 · 十二月 30 · 星期四",
+        "respostas": [
+          "十二月",
+          "三十号",
+          "星期五"
+        ],
+        "distratores": [
+          "星期四",
+          "十三号"
+        ],
+        "pt": "— Hoje é 30 de dezembro. — Amanhã é sexta (hoje é quinta)."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "{0}是不是{1}？",
+            "pinyin": "Liùyuè shí hào shì bu shì xīngqīsān?"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}不是{1}，是{2}。",
+            "pinyin": "Liùyuè shí hào bú shì xīngqīsān, shì xīngqīsì."
+          },
+          {
+            "quem": "A",
+            "texto": "{2}你有没有课？",
+            "pinyin": "xīngqīsì nǐ yǒu méiyǒu kè?"
+          },
+          {
+            "quem": "B",
+            "texto": "我上午有课，下午没有课。",
+            "pinyin": "Wǒ shàngwǔ yǒu kè, xiàwǔ méiyǒu kè."
+          }
+        ],
+        "modelo": [
+          "六月四号",
+          "星期六",
+          "星期五"
+        ],
+        "cartao": "六月十号 · 星期三？\n(junho de 2010: o dia 1º é terça)",
+        "respostas": [
+          "六月十号",
+          "星期三",
+          "星期四"
+        ],
+        "distratores": [
+          "星期二"
+        ],
+        "pt": "— 10 de junho é quarta? — Não, é quinta. Tem aula na quinta?"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "{0}是不是{1}？",
+            "pinyin": "Liùyuè shíjiǔ hào shì bu shì xīngqīwǔ?"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}不是{1}，是{2}。",
+            "pinyin": "Liùyuè shíjiǔ hào bú shì xīngqīwǔ, shì xīngqīliù."
+          },
+          {
+            "quem": "A",
+            "texto": "{2}你有没有课？",
+            "pinyin": "xīngqīliù nǐ yǒu méiyǒu kè?"
+          },
+          {
+            "quem": "B",
+            "texto": "我上午有课，下午没有课。",
+            "pinyin": "Wǒ shàngwǔ yǒu kè, xiàwǔ méiyǒu kè."
+          }
+        ],
+        "modelo": [
+          "六月四号",
+          "星期六",
+          "星期五"
+        ],
+        "cartao": "六月十九号 · 星期五？\n(junho de 2010: o dia 1º é terça)",
+        "respostas": [
+          "六月十九号",
+          "星期五",
+          "星期六"
+        ],
+        "distratores": [
+          "星期日"
+        ],
+        "pt": "— 19 de junho é sexta? — Não, é sábado. Tem aula no sábado?"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "{0}是不是{1}？",
+            "pinyin": "Liùyuè èrshíbā hào shì bu shì xīngqīrì?"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}不是{1}，是{2}。",
+            "pinyin": "Liùyuè èrshíbā hào bú shì xīngqīrì, shì xīngqīyī."
+          },
+          {
+            "quem": "A",
+            "texto": "{2}你有没有课？",
+            "pinyin": "xīngqīyī nǐ yǒu méiyǒu kè?"
+          },
+          {
+            "quem": "B",
+            "texto": "我上午有课，下午没有课。",
+            "pinyin": "Wǒ shàngwǔ yǒu kè, xiàwǔ méiyǒu kè."
+          }
+        ],
+        "modelo": [
+          "六月四号",
+          "星期六",
+          "星期五"
+        ],
+        "cartao": "六月二十八号 · 星期日？\n(junho de 2010: o dia 1º é terça)",
+        "respostas": [
+          "六月二十八号",
+          "星期日",
+          "星期一"
+        ],
+        "distratores": [
+          "星期二"
+        ],
+        "pt": "— 28 de junho é domingo? — Não, é segunda. Tem aula na segunda?"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "{0}是几号？",
+            "pinyin": "Xīngqīwǔ shì jǐ hào?"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}是{1}。",
+            "pinyin": "Xīngqīwǔ shì shí'èryuè èrshísì hào."
+          },
+          {
+            "quem": "A",
+            "texto": "{0}他做什么？",
+            "pinyin": "Xīngqīwǔ tā zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "他{2}。",
+            "pinyin": "Tā kàn jīngjù."
+          }
+        ],
+        "modelo": [
+          "星期一",
+          "十二月二十号",
+          "去朋友家"
+        ],
+        "cartao": "星期五 · 看京剧\n(segunda é dia 20)",
+        "respostas": [
+          "星期五",
+          "十二月二十四号",
+          "看京剧"
+        ],
+        "distratores": [
+          "十二月二十五号",
+          "参加聚会"
+        ],
+        "pt": "— Que dia é sexta? — Dia 24 de dezembro. — O que ele faz na sexta? — Vai à ópera."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "{0}是几号？",
+            "pinyin": "Xīngqīliù shì jǐ hào?"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}是{1}。",
+            "pinyin": "Xīngqīliù shì shí'èryuè èrshíwǔ hào."
+          },
+          {
+            "quem": "A",
+            "texto": "{0}他做什么？",
+            "pinyin": "Xīngqīliù tā zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "他{2}。",
+            "pinyin": "Tā cānjiā jùhuì."
+          }
+        ],
+        "modelo": [
+          "星期一",
+          "十二月二十号",
+          "去朋友家"
+        ],
+        "cartao": "星期六 · 参加聚会\n(segunda é dia 20)",
+        "respostas": [
+          "星期六",
+          "十二月二十五号",
+          "参加聚会"
+        ],
+        "distratores": [
+          "十二月二十六号",
+          "吃烤鸭"
+        ],
+        "pt": "— Que dia é sábado? — Dia 25. — O que ele faz no sábado? — Vai a uma festa."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "{0}是几号？",
+            "pinyin": "Xīngqīrì shì jǐ hào?"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}是{1}。",
+            "pinyin": "Xīngqīrì shì shí'èryuè èrshíliù hào."
+          },
+          {
+            "quem": "A",
+            "texto": "{0}他做什么？",
+            "pinyin": "Xīngqīrì tā zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "他{2}。",
+            "pinyin": "Tā chī kǎoyā."
+          }
+        ],
+        "modelo": [
+          "星期一",
+          "十二月二十号",
+          "去朋友家"
+        ],
+        "cartao": "星期日 · 吃烤鸭\n(segunda é dia 20)",
+        "respostas": [
+          "星期日",
+          "十二月二十六号",
+          "吃烤鸭"
+        ],
+        "distratores": [
+          "十二月二十七号",
+          "看京剧"
+        ],
+        "pt": "— Que dia é domingo? — Dia 26. — O que ele faz no domingo? — Come pato laqueado."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你现在忙不忙？",
+            "pinyin": "Nǐ xiànzài máng bu máng?"
+          },
+          {
+            "quem": "B",
+            "texto": "我现在很忙。",
+            "pinyin": "Wǒ xiànzài hěn máng."
+          },
+          {
+            "quem": "A",
+            "texto": "你星期几有时间？",
+            "pinyin": "Nǐ xīngqī jǐ yǒu shíjiān?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{0}有时间。",
+            "pinyin": "Wǒ xīngqīrì yǒu shíjiān."
+          }
+        ],
+        "modelo": [
+          "星期五下午"
+        ],
+        "cartao": "星期日",
+        "respostas": [
+          "星期日"
+        ],
+        "distratores": [
+          "星期四上午",
+          "日星期"
+        ],
+        "pt": "— Quando você tem tempo? — No domingo."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你现在忙不忙？",
+            "pinyin": "Nǐ xiànzài máng bu máng?"
+          },
+          {
+            "quem": "B",
+            "texto": "我现在很忙。",
+            "pinyin": "Wǒ xiànzài hěn máng."
+          },
+          {
+            "quem": "A",
+            "texto": "你星期几有时间？",
+            "pinyin": "Nǐ xīngqī jǐ yǒu shíjiān?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{0}有时间。",
+            "pinyin": "Wǒ xīngqīsì shàngwǔ yǒu shíjiān."
+          }
+        ],
+        "modelo": [
+          "星期五下午"
+        ],
+        "cartao": "星期四上午",
+        "respostas": [
+          "星期四上午"
+        ],
+        "distratores": [
+          "上午星期四",
+          "星期二下午"
+        ],
+        "pt": "— Quando você tem tempo? — Quinta de manhã. (O dia antes da parte do dia.)"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你现在忙不忙？",
+            "pinyin": "Nǐ xiànzài máng bu máng?"
+          },
+          {
+            "quem": "B",
+            "texto": "我现在很忙。",
+            "pinyin": "Wǒ xiànzài hěn máng."
+          },
+          {
+            "quem": "A",
+            "texto": "你星期几有时间？",
+            "pinyin": "Nǐ xīngqī jǐ yǒu shíjiān?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{0}有时间。",
+            "pinyin": "Wǒ xīngqī'èr xiàwǔ yǒu shíjiān."
+          }
+        ],
+        "modelo": [
+          "星期五下午"
+        ],
+        "cartao": "星期二下午",
+        "respostas": [
+          "星期二下午"
+        ],
+        "distratores": [
+          "下午星期二",
+          "星期日"
+        ],
+        "pt": "— Quando você tem tempo? — Terça à tarde."
+      }
+    ]
+  },
+  {
+    "id": "c09-substituir-2",
+    "capitulo": "cap9",
+    "ordem": 3,
+    "tipo": "substituir",
+    "titulo": "Substitua 2",
+    "resumo": "Viagem, idade, cidade e o que comprar para a festa: 13 trocas",
+    "origem": "Livro · pp. 138–139 句型替换 Pattern drills (5)–(8)",
+    "glossario": [
+      {
+        "hanzi": "加拿大",
+        "pinyin": "Jiānádà",
+        "pt": "Canadá"
+      },
+      {
+        "hanzi": "可乐",
+        "pinyin": "kělè",
+        "pt": "coca"
+      },
+      {
+        "hanzi": "雪碧",
+        "pinyin": "Xuěbì",
+        "pt": "Sprite"
+      },
+      {
+        "hanzi": "啤酒",
+        "pinyin": "píjiǔ",
+        "pt": "cerveja"
+      },
+      {
+        "hanzi": "牛奶",
+        "pinyin": "niúnǎi",
+        "pt": "leite"
+      },
+      {
+        "hanzi": "汉堡",
+        "pinyin": "hànbǎo",
+        "pt": "hambúrguer"
+      },
+      {
+        "hanzi": "热狗",
+        "pinyin": "règǒu",
+        "pt": "cachorro-quente"
+      },
+      {
+        "hanzi": "面包",
+        "pinyin": "miànbāo",
+        "pt": "pão"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你几号{0}{1}？",
+            "pinyin": "Nǐ jǐ hào qù Jiānádà?"
+          },
+          {
+            "quem": "B",
+            "texto": "我下月二号{0}{1}。",
+            "pinyin": "Wǒ xià yuè èr hào qù Jiānádà."
+          },
+          {
+            "quem": "A",
+            "texto": "下月二号是星期几？",
+            "pinyin": "Xià yuè èr hào shì xīngqī jǐ?"
+          },
+          {
+            "quem": "B",
+            "texto": "下月二号是星期四。",
+            "pinyin": "Xià yuè èr hào shì xīngqīsì."
+          }
+        ],
+        "modelo": [
+          "来",
+          "北京"
+        ],
+        "cartao": "去 · 加拿大",
+        "respostas": [
+          "去",
+          "加拿大"
+        ],
+        "distratores": [
+          "来",
+          "美国"
+        ],
+        "pt": "— Que dia você vai ao Canadá? — Dia 2 do mês que vem."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你几号{0}{1}？",
+            "pinyin": "Nǐ jǐ hào lái Zhōngguó?"
+          },
+          {
+            "quem": "B",
+            "texto": "我下月二号{0}{1}。",
+            "pinyin": "Wǒ xià yuè èr hào lái Zhōngguó."
+          },
+          {
+            "quem": "A",
+            "texto": "下月二号是星期几？",
+            "pinyin": "Xià yuè èr hào shì xīngqī jǐ?"
+          },
+          {
+            "quem": "B",
+            "texto": "下月二号是星期四。",
+            "pinyin": "Xià yuè èr hào shì xīngqīsì."
+          }
+        ],
+        "modelo": [
+          "来",
+          "北京"
+        ],
+        "cartao": "来 · 中国",
+        "respostas": [
+          "来",
+          "中国"
+        ],
+        "distratores": [
+          "去",
+          "加拿大"
+        ],
+        "pt": "— Que dia você vem à China? — Dia 2 do mês que vem."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你几号{0}{1}？",
+            "pinyin": "Nǐ jǐ hào qù Měiguó?"
+          },
+          {
+            "quem": "B",
+            "texto": "我下月二号{0}{1}。",
+            "pinyin": "Wǒ xià yuè èr hào qù Měiguó."
+          },
+          {
+            "quem": "A",
+            "texto": "下月二号是星期几？",
+            "pinyin": "Xià yuè èr hào shì xīngqī jǐ?"
+          },
+          {
+            "quem": "B",
+            "texto": "下月二号是星期四。",
+            "pinyin": "Xià yuè èr hào shì xīngqīsì."
+          }
+        ],
+        "modelo": [
+          "来",
+          "北京"
+        ],
+        "cartao": "去 · 美国",
+        "respostas": [
+          "去",
+          "美国"
+        ],
+        "distratores": [
+          "来",
+          "中国"
+        ],
+        "pt": "— Que dia você vai aos Estados Unidos? — Dia 2 do mês que vem."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你今年多大？",
+            "pinyin": "Nǐ jīnnián duō dà?"
+          },
+          {
+            "quem": "B",
+            "texto": "我今年{0}岁。",
+            "pinyin": "Wǒ jīnnián shíjiǔ suì."
+          },
+          {
+            "quem": "A",
+            "texto": "你的生日是哪天？",
+            "pinyin": "Nǐ de shēngri shì nǎ tiān?"
+          },
+          {
+            "quem": "B",
+            "texto": "我的生日是{1}。",
+            "pinyin": "Wǒ de shēngri shì yīyuè liù hào."
+          }
+        ],
+        "modelo": [
+          "二十一",
+          "八月二十一号"
+        ],
+        "cartao": "19 · 1月6日",
+        "respostas": [
+          "十九",
+          "一月六号"
+        ],
+        "distratores": [
+          "九十",
+          "六月一号"
+        ],
+        "pt": "— Tenho 19 anos. — Meu aniversário é 6 de janeiro."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你今年多大？",
+            "pinyin": "Nǐ jīnnián duō dà?"
+          },
+          {
+            "quem": "B",
+            "texto": "我今年{0}岁。",
+            "pinyin": "Wǒ jīnnián èrshí suì."
+          },
+          {
+            "quem": "A",
+            "texto": "你的生日是哪天？",
+            "pinyin": "Nǐ de shēngri shì nǎ tiān?"
+          },
+          {
+            "quem": "B",
+            "texto": "我的生日是{1}。",
+            "pinyin": "Wǒ de shēngri shì sānyuè shí'èr hào."
+          }
+        ],
+        "modelo": [
+          "二十一",
+          "八月二十一号"
+        ],
+        "cartao": "20 · 3月12日",
+        "respostas": [
+          "二十",
+          "三月十二号"
+        ],
+        "distratores": [
+          "十二",
+          "十二月三号"
+        ],
+        "pt": "— Tenho 20 anos. — Meu aniversário é 12 de março."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你今年多大？",
+            "pinyin": "Nǐ jīnnián duō dà?"
+          },
+          {
+            "quem": "B",
+            "texto": "我今年{0}岁。",
+            "pinyin": "Wǒ jīnnián èrshí'èr suì."
+          },
+          {
+            "quem": "A",
+            "texto": "你的生日是哪天？",
+            "pinyin": "Nǐ de shēngri shì nǎ tiān?"
+          },
+          {
+            "quem": "B",
+            "texto": "我的生日是{1}。",
+            "pinyin": "Wǒ de shēngri shì sìyuè èrshí'èr hào."
+          }
+        ],
+        "modelo": [
+          "二十一",
+          "八月二十一号"
+        ],
+        "cartao": "22 · 4月22号",
+        "respostas": [
+          "二十二",
+          "四月二十二号"
+        ],
+        "distratores": [
+          "二二",
+          "二十二月四号"
+        ],
+        "pt": "— Tenho 22 anos. — Meu aniversário é 22 de abril."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你是哪儿人？",
+            "pinyin": "Nǐ shì nǎr rén?"
+          },
+          {
+            "quem": "B",
+            "texto": "我是{0}人。",
+            "pinyin": "Wǒ shì Shànghǎi rén."
+          },
+          {
+            "quem": "A",
+            "texto": "{0}怎么样？",
+            "pinyin": "Shànghǎi zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}很漂亮。",
+            "pinyin": "Shànghǎi hěn piàoliang."
+          }
+        ],
+        "modelo": [
+          "北京"
+        ],
+        "cartao": "上海 (Shànghǎi · Xangai)",
+        "respostas": [
+          "上海"
+        ],
+        "distratores": [
+          "伦敦"
+        ],
+        "pt": "— Sou de Xangai. — Como é Xangai? — Xangai é linda."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你是哪儿人？",
+            "pinyin": "Nǐ shì nǎr rén?"
+          },
+          {
+            "quem": "B",
+            "texto": "我是{0}人。",
+            "pinyin": "Wǒ shì Mòsīkē rén."
+          },
+          {
+            "quem": "A",
+            "texto": "{0}怎么样？",
+            "pinyin": "Mòsīkē zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}很漂亮。",
+            "pinyin": "Mòsīkē hěn piàoliang."
+          }
+        ],
+        "modelo": [
+          "北京"
+        ],
+        "cartao": "莫斯科 (Mòsīkē · Moscou)",
+        "respostas": [
+          "莫斯科"
+        ],
+        "distratores": [
+          "纽约"
+        ],
+        "pt": "— Sou de Moscou. — Como é Moscou? — Moscou é linda."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你是哪儿人？",
+            "pinyin": "Nǐ shì nǎr rén?"
+          },
+          {
+            "quem": "B",
+            "texto": "我是{0}人。",
+            "pinyin": "Wǒ shì Lúndūn rén."
+          },
+          {
+            "quem": "A",
+            "texto": "{0}怎么样？",
+            "pinyin": "Lúndūn zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}很漂亮。",
+            "pinyin": "Lúndūn hěn piàoliang."
+          }
+        ],
+        "modelo": [
+          "北京"
+        ],
+        "cartao": "伦敦 (Lúndūn · Londres)",
+        "respostas": [
+          "伦敦"
+        ],
+        "distratores": [
+          "多伦多"
+        ],
+        "pt": "— Sou de Londres. — Como é Londres? — Londres é linda."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你参加明天的聚会吗？",
+            "pinyin": "Nǐ cānjiā míngtiān de jùhuì ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我当然参加。",
+            "pinyin": "Wǒ dāngrán cānjiā."
+          },
+          {
+            "quem": "A",
+            "texto": "我买{0}{1}，好吗？",
+            "pinyin": "Wǒ mǎi liǎng píng kělè, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "好啊，我买{2}{3}。",
+            "pinyin": "Hǎo a, wǒ mǎi wǔ ge hànbǎo."
+          }
+        ],
+        "modelo": [
+          "两瓶",
+          "红葡萄酒",
+          "一个",
+          "大蛋糕"
+        ],
+        "cartao": "两瓶可乐 · 五个汉堡",
+        "respostas": [
+          "两瓶",
+          "可乐",
+          "五个",
+          "汉堡"
+        ],
+        "distratores": [
+          "两个",
+          "五瓶"
+        ],
+        "pt": "— Eu compro duas garrafas de coca, pode ser? — Pode, eu compro cinco hambúrgueres."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你参加明天的聚会吗？",
+            "pinyin": "Nǐ cānjiā míngtiān de jùhuì ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我当然参加。",
+            "pinyin": "Wǒ dāngrán cānjiā."
+          },
+          {
+            "quem": "A",
+            "texto": "我买{0}{1}，好吗？",
+            "pinyin": "Wǒ mǎi sān píng Xuěbì, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "好啊，我买{2}{3}。",
+            "pinyin": "Hǎo a, wǒ mǎi bā ge règǒu."
+          }
+        ],
+        "modelo": [
+          "两瓶",
+          "红葡萄酒",
+          "一个",
+          "大蛋糕"
+        ],
+        "cartao": "三瓶雪碧 · 八个热狗",
+        "respostas": [
+          "三瓶",
+          "雪碧",
+          "八个",
+          "热狗"
+        ],
+        "distratores": [
+          "三个",
+          "八瓶"
+        ],
+        "pt": "— Eu compro três garrafas de Sprite, pode ser? — Pode, eu compro oito cachorros-quentes."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你参加明天的聚会吗？",
+            "pinyin": "Nǐ cānjiā míngtiān de jùhuì ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我当然参加。",
+            "pinyin": "Wǒ dāngrán cānjiā."
+          },
+          {
+            "quem": "A",
+            "texto": "我买{0}{1}，好吗？",
+            "pinyin": "Wǒ mǎi liù píng píjiǔ, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "好啊，我买{2}{3}。",
+            "pinyin": "Hǎo a, wǒ mǎi jiǔ ge miànbāo."
+          }
+        ],
+        "modelo": [
+          "两瓶",
+          "红葡萄酒",
+          "一个",
+          "大蛋糕"
+        ],
+        "cartao": "六瓶啤酒 · 九个面包",
+        "respostas": [
+          "六瓶",
+          "啤酒",
+          "九个",
+          "面包"
+        ],
+        "distratores": [
+          "六个",
+          "二瓶"
+        ],
+        "pt": "— Eu compro seis garrafas de cerveja, pode ser? — Pode, eu compro nove pães."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你参加明天的聚会吗？",
+            "pinyin": "Nǐ cānjiā míngtiān de jùhuì ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我当然参加。",
+            "pinyin": "Wǒ dāngrán cānjiā."
+          },
+          {
+            "quem": "A",
+            "texto": "我买{0}{1}，好吗？",
+            "pinyin": "Wǒ mǎi bā píng niúnǎi, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "好啊，我买{2}{3}。",
+            "pinyin": "Hǎo a, wǒ mǎi liǎng zhī kǎoyā."
+          }
+        ],
+        "modelo": [
+          "两瓶",
+          "红葡萄酒",
+          "一个",
+          "大蛋糕"
+        ],
+        "cartao": "八瓶牛奶 · 两只烤鸭",
+        "respostas": [
+          "八瓶",
+          "牛奶",
+          "两只",
+          "烤鸭"
+        ],
+        "distratores": [
+          "二只",
+          "八个"
+        ],
+        "pt": "— Eu compro oito garrafas de leite, pode ser? — Pode, eu compro dois patos laqueados."
+      }
+    ]
+  },
+  {
+    "id": "c09-responda",
+    "capitulo": "cap9",
+    "ordem": 4,
+    "tipo": "responda",
+    "titulo": "Responda",
+    "resumo": "Sete perguntas sobre o calendário; três delas, sobre hoje",
+    "origem": "Livro · p. 139 回答下列问题 Answer the following questions",
+    "itens": [
+      {
+        "texto": "一年有几个月？",
+        "opcoes": [
+          "十个月",
+          "十二个月",
+          "十二个星期"
+        ],
+        "resposta": "十二个月",
+        "pinyin": "Shí'èr ge yuè.",
+        "pt": "Um ano tem doze meses."
+      },
+      {
+        "texto": "一年有多少个星期？",
+        "opcoes": [
+          "十二个星期",
+          "三十个星期",
+          "五十二个星期"
+        ],
+        "resposta": "五十二个星期",
+        "pinyin": "Wǔshí'èr ge xīngqī.",
+        "pt": "Um ano tem 52 semanas."
+      },
+      {
+        "texto": "一个星期有几天？",
+        "opcoes": [
+          "七天",
+          "五天",
+          "六天"
+        ],
+        "resposta": "七天",
+        "pinyin": "Qī tiān.",
+        "pt": "Uma semana tem sete dias."
+      },
+      {
+        "texto": "十一月有多少天？",
+        "opcoes": [
+          "三十一天",
+          "二十八天",
+          "三十天"
+        ],
+        "resposta": "三十天",
+        "pinyin": "Sānshí tiān.",
+        "pt": "Novembro tem trinta dias."
+      },
+      {
+        "texto": "十一月有几个星期天？",
+        "calculo": "domingos-novembro"
+      },
+      {
+        "texto": "今天几月几号？星期几？",
+        "calculo": "hoje"
+      },
+      {
+        "texto": "星期天是几号？",
+        "calculo": "domingo"
+      }
+    ]
+  },
+  {
+    "id": "c09-agenda",
+    "capitulo": "cap9",
+    "ordem": 6,
+    "tipo": "agenda",
+    "titulo": "Agenda da semana",
+    "resumo": "Um amigo quer marcar: responda pela sua agenda",
+    "origem": "Livro · p. 140 交际练习 Communication exercises",
+    "agenda": {
+      "colunas": [
+        "上午",
+        "下午",
+        "晚上"
+      ],
+      "dias": [
+        {
+          "dia": "星期一",
+          "celulas": [
+            "汉语课",
+            "",
+            "朋友来"
+          ]
+        },
+        {
+          "dia": "星期二",
+          "celulas": [
+            "文化课",
+            "汉语课",
+            ""
+          ]
+        },
+        {
+          "dia": "星期三",
+          "celulas": [
+            "汉语课",
+            "",
+            "游泳"
+          ]
+        },
+        {
+          "dia": "星期四",
+          "celulas": [
+            "",
+            "汉语课",
+            ""
+          ]
+        },
+        {
+          "dia": "星期五",
+          "celulas": [
+            "汉语课",
+            "打球",
+            ""
+          ]
+        },
+        {
+          "dia": "星期六",
+          "celulas": [
+            "看朋友",
+            "",
+            ""
+          ]
+        },
+        {
+          "dia": "星期日",
+          "celulas": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    "glossario": [
+      {
+        "hanzi": "晚上",
+        "pinyin": "wǎnshang",
+        "pt": "noite"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "朋友",
+            "texto": "星期一晚上你有时间吗？我们去看京剧，好吗？",
+            "pinyin": "Xīngqīyī wǎnshang nǐ yǒu shíjiān ma? Wǒmen qù kàn jīngjù, hǎo ma?"
+          }
+        ],
+        "opcoes": [
+          "好啊，我有时间。",
+          "对不起，我朋友来。",
+          "对不起，我去游泳。"
+        ],
+        "resposta": "对不起，我朋友来。",
+        "celula": "星期一/晚上",
+        "pt": "Segunda à noite um amigo vem: desculpe, não dá."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "朋友",
+            "texto": "星期二上午你有没有课？",
+            "pinyin": "Xīngqī'èr shàngwǔ nǐ yǒu méiyǒu kè?"
+          }
+        ],
+        "opcoes": [
+          "有，我有汉语课。",
+          "有，我有文化课。",
+          "没有。"
+        ],
+        "resposta": "有，我有文化课。",
+        "celula": "星期二/上午",
+        "pt": "Terça de manhã tem aula de cultura."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "朋友",
+            "texto": "星期三晚上我们去吃烤鸭，好吗？",
+            "pinyin": "Xīngqīsān wǎnshang wǒmen qù chī kǎoyā, hǎo ma?"
+          }
+        ],
+        "opcoes": [
+          "对不起，我有汉语课。",
+          "好啊！",
+          "对不起，我去游泳。"
+        ],
+        "resposta": "对不起，我去游泳。",
+        "celula": "星期三/晚上",
+        "pt": "Quarta à noite você nada."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "朋友",
+            "texto": "星期四上午你有时间吗？我们去买蛋糕，好吗？",
+            "pinyin": "Xīngqīsì shàngwǔ nǐ yǒu shíjiān ma? Wǒmen qù mǎi dàngāo, hǎo ma?"
+          }
+        ],
+        "opcoes": [
+          "对不起，我有汉语课。",
+          "对不起，我没有时间。",
+          "好啊，我有时间。"
+        ],
+        "resposta": "好啊，我有时间。",
+        "celula": "星期四/上午",
+        "pt": "Quinta de manhã está livre: a aula é à tarde."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "朋友",
+            "texto": "你星期几下午有汉语课？",
+            "pinyin": "Nǐ xīngqī jǐ xiàwǔ yǒu Hànyǔ kè?"
+          }
+        ],
+        "opcoes": [
+          "星期二和星期四。",
+          "星期一和星期三。",
+          "星期五。"
+        ],
+        "resposta": "星期二和星期四。",
+        "celula": "星期二/下午",
+        "pt": "Terça e quinta à tarde. (Na sexta à tarde é o jogo de bola.)"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "朋友",
+            "texto": "星期五下午我们去游泳，好吗？",
+            "pinyin": "Xīngqīwǔ xiàwǔ wǒmen qù yóuyǒng, hǎo ma?"
+          }
+        ],
+        "opcoes": [
+          "好啊！",
+          "对不起，我去打球。",
+          "对不起，我有文化课。"
+        ],
+        "resposta": "对不起，我去打球。",
+        "celula": "星期五/下午",
+        "pt": "Sexta à tarde você joga bola."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "朋友",
+            "texto": "星期六上午你有时间吗？",
+            "pinyin": "Xīngqīliù shàngwǔ nǐ yǒu shíjiān ma?"
+          }
+        ],
+        "opcoes": [
+          "对不起，我去看朋友。",
+          "好啊，我有时间。",
+          "对不起，我有汉语课。"
+        ],
+        "resposta": "对不起，我去看朋友。",
+        "celula": "星期六/上午",
+        "pt": "Sábado de manhã você visita amigos."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "朋友",
+            "texto": "星期六晚上我们有一个聚会，你参加不参加？",
+            "pinyin": "Xīngqīliù wǎnshang wǒmen yǒu yí ge jùhuì, nǐ cānjiā bu cānjiā?"
+          }
+        ],
+        "opcoes": [
+          "对不起，我朋友来。",
+          "我当然参加。",
+          "对不起，我去游泳。"
+        ],
+        "resposta": "我当然参加。",
+        "celula": "星期六/晚上",
+        "pt": "Sábado à noite está livre: claro que vai."
+      }
+    ]
+  },
+  {
+    "id": "c09-ler-1",
+    "capitulo": "cap9",
+    "ordem": 9,
+    "tipo": "ler",
+    "titulo": "Leia: quando",
+    "resumo": "Dezoito locuções de dia, semana e ano",
+    "origem": "Livro · p. 137 熟读下列词组 (1)–(2)",
+    "itens": [
+      {
+        "texto": "今天上午",
+        "pinyin": "jīntiān shàngwǔ",
+        "pt": "hoje de manhã"
+      },
+      {
+        "texto": "明天下午",
+        "pinyin": "míngtiān xiàwǔ",
+        "pt": "amanhã à tarde"
+      },
+      {
+        "texto": "五月八号上午",
+        "pinyin": "wǔyuè bā hào shàngwǔ",
+        "pt": "8 de maio, de manhã"
+      },
+      {
+        "texto": "上星期",
+        "pinyin": "shàng xīngqī",
+        "pt": "a semana passada"
+      },
+      {
+        "texto": "上星期三",
+        "pinyin": "shàng xīngqīsān",
+        "pt": "a quarta passada"
+      },
+      {
+        "texto": "上星期三下午",
+        "pinyin": "shàng xīngqīsān xiàwǔ",
+        "pt": "a quarta passada, à tarde"
+      },
+      {
+        "texto": "星期二上午",
+        "pinyin": "xīngqī'èr shàngwǔ",
+        "pt": "terça de manhã"
+      },
+      {
+        "texto": "星期六下午",
+        "pinyin": "xīngqīliù xiàwǔ",
+        "pt": "sábado à tarde"
+      },
+      {
+        "texto": "九月二十号下午",
+        "pinyin": "jiǔyuè èrshí hào xiàwǔ",
+        "pt": "20 de setembro, à tarde"
+      },
+      {
+        "texto": "下星期",
+        "pinyin": "xià xīngqī",
+        "pt": "a semana que vem"
+      },
+      {
+        "texto": "下星期日",
+        "pinyin": "xià xīngqīrì",
+        "pt": "o domingo que vem"
+      },
+      {
+        "texto": "下星期三上午",
+        "pinyin": "xià xīngqīsān shàngwǔ",
+        "pt": "a quarta que vem, de manhã"
+      },
+      {
+        "texto": "一九七〇年出生",
+        "pinyin": "yī jiǔ qī líng nián chūshēng",
+        "pt": "nascer em 1970"
+      },
+      {
+        "texto": "一九八五年学习汉语",
+        "pinyin": "yī jiǔ bā wǔ nián xuéxí Hànyǔ",
+        "pt": "estudar chinês em 1985"
+      },
+      {
+        "texto": "一九九〇年工作",
+        "pinyin": "yī jiǔ jiǔ líng nián gōngzuò",
+        "pt": "trabalhar em 1990"
+      },
+      {
+        "texto": "一九九九年来中国",
+        "pinyin": "yī jiǔ jiǔ jiǔ nián lái Zhōngguó",
+        "pt": "vir para a China em 1999"
+      },
+      {
+        "texto": "二〇〇〇年认识张教授",
+        "pinyin": "èr líng líng líng nián rènshi Zhāng jiàoshòu",
+        "pt": "conhecer o professor Zhang em 2000"
+      },
+      {
+        "texto": "二〇〇二年到北京",
+        "pinyin": "èr líng líng èr nián dào Běijīng",
+        "pt": "chegar a Pequim em 2002"
+      }
+    ]
+  },
+  {
+    "id": "c09-ler-2",
+    "capitulo": "cap9",
+    "ordem": 10,
+    "tipo": "ler",
+    "titulo": "Leia: quantos e de quem",
+    "resumo": "Quinze locuções: classificadores, 的 e a festa",
+    "origem": "Livro · p. 137 熟读下列词组 (3)–(5)",
+    "itens": [
+      {
+        "texto": "一个蛋糕",
+        "pinyin": "yí ge dàngāo",
+        "pt": "um bolo"
+      },
+      {
+        "texto": "两瓶葡萄酒",
+        "pinyin": "liǎng píng pútaojiǔ",
+        "pt": "duas garrafas de vinho"
+      },
+      {
+        "texto": "五张照片",
+        "pinyin": "wǔ zhāng zhàopiàn",
+        "pt": "cinco fotos"
+      },
+      {
+        "texto": "三个朋友",
+        "pinyin": "sān ge péngyou",
+        "pt": "três amigos"
+      },
+      {
+        "texto": "一个妹妹",
+        "pinyin": "yí ge mèimei",
+        "pt": "uma irmã mais nova"
+      },
+      {
+        "texto": "一个聚会",
+        "pinyin": "yí ge jùhuì",
+        "pt": "uma festa"
+      },
+      {
+        "texto": "宋华的生日",
+        "pinyin": "Sòng Huá de shēngri",
+        "pt": "o aniversário do Song Hua"
+      },
+      {
+        "texto": "你的生日",
+        "pinyin": "nǐ de shēngri",
+        "pt": "o seu aniversário"
+      },
+      {
+        "texto": "他们的聚会",
+        "pinyin": "tāmen de jùhuì",
+        "pt": "a festa deles"
+      },
+      {
+        "texto": "林娜的蛋糕",
+        "pinyin": "Lín Nà de dàngāo",
+        "pt": "o bolo da Lin Na"
+      },
+      {
+        "texto": "王小云的酒",
+        "pinyin": "Wáng Xiǎoyún de jiǔ",
+        "pt": "o vinho da Wang Xiaoyun"
+      },
+      {
+        "texto": "生日蛋糕",
+        "pinyin": "shēngri dàngāo",
+        "pt": "bolo de aniversário"
+      },
+      {
+        "texto": "大蛋糕",
+        "pinyin": "dà dàngāo",
+        "pt": "bolo grande"
+      },
+      {
+        "texto": "红葡萄酒",
+        "pinyin": "hóng pútaojiǔ",
+        "pt": "vinho tinto"
+      },
+      {
+        "texto": "北京烤鸭",
+        "pinyin": "Běijīng kǎoyā",
+        "pt": "pato laqueado de Pequim"
+      }
+    ]
+  },
+  {
+    "id": "c01-ouvir-sons",
+    "capitulo": "cap1",
+    "ordem": 7,
+    "tipo": "ouvir",
+    "titulo": "Ouça: qual som?",
+    "resumo": "Doze sílabas: b ou p, ü ou u, w ou h, -ng ou -n",
+    "origem": "Livro · p. 7 辨音 Sound discrimination",
+    "itens": [
+      {
+        "opcoes": [
+          "bā",
+          "pā"
+        ],
+        "sentidos": [
+          "oito",
+          "deitar de bruços"
+        ],
+        "resposta": "bā",
+        "pt": "oito"
+      },
+      {
+        "opcoes": [
+          "nǔ",
+          "nǚ"
+        ],
+        "sentidos": [
+          "esforçar-se",
+          "mulher"
+        ],
+        "resposta": "nǚ",
+        "pt": "mulher"
+      },
+      {
+        "opcoes": [
+          "wǔ",
+          "hǔ"
+        ],
+        "sentidos": [
+          "cinco",
+          "tigre"
+        ],
+        "resposta": "wǔ",
+        "pt": "cinco"
+      },
+      {
+        "opcoes": [
+          "bīn",
+          "bīng"
+        ],
+        "sentidos": [
+          "hóspede",
+          "gelo"
+        ],
+        "resposta": "bīng",
+        "pt": "gelo"
+      },
+      {
+        "opcoes": [
+          "piě",
+          "biě"
+        ],
+        "sentidos": [
+          "traço 撇",
+          "murcho"
+        ],
+        "resposta": "piě",
+        "pt": "traço 撇"
+      },
+      {
+        "opcoes": [
+          "wǒ",
+          "huǒ"
+        ],
+        "sentidos": [
+          "eu",
+          "fogo"
+        ],
+        "resposta": "huǒ",
+        "pt": "fogo"
+      },
+      {
+        "opcoes": [
+          "pā",
+          "bā"
+        ],
+        "sentidos": [
+          "deitar de bruços",
+          "oito"
+        ],
+        "resposta": "pā",
+        "pt": "deitar de bruços"
+      },
+      {
+        "opcoes": [
+          "nǚ",
+          "nǔ"
+        ],
+        "sentidos": [
+          "mulher",
+          "esforçar-se"
+        ],
+        "resposta": "nǔ",
+        "pt": "esforçar-se"
+      },
+      {
+        "opcoes": [
+          "hǔ",
+          "wǔ"
+        ],
+        "sentidos": [
+          "tigre",
+          "cinco"
+        ],
+        "resposta": "hǔ",
+        "pt": "tigre"
+      },
+      {
+        "opcoes": [
+          "bīng",
+          "bīn"
+        ],
+        "sentidos": [
+          "gelo",
+          "hóspede"
+        ],
+        "resposta": "bīn",
+        "pt": "hóspede"
+      },
+      {
+        "opcoes": [
+          "biě",
+          "piě"
+        ],
+        "sentidos": [
+          "murcho",
+          "traço 撇"
+        ],
+        "resposta": "biě",
+        "pt": "murcho"
+      },
+      {
+        "opcoes": [
+          "huǒ",
+          "wǒ"
+        ],
+        "sentidos": [
+          "fogo",
+          "eu"
+        ],
+        "resposta": "wǒ",
+        "pt": "eu"
+      }
+    ]
+  },
+  {
+    "id": "c01-ouvir-tons",
+    "capitulo": "cap1",
+    "ordem": 8,
+    "tipo": "ouvir",
+    "titulo": "Ouça: qual tom?",
+    "resumo": "Doze sílabas: a mesma, com tons diferentes",
+    "origem": "Livro · p. 7 辨调 Tone discrimination",
+    "itens": [
+      {
+        "opcoes": [
+          "mǎ",
+          "mā"
+        ],
+        "sentidos": [
+          "cavalo",
+          "mãe"
+        ],
+        "resposta": "mǎ",
+        "pt": "cavalo"
+      },
+      {
+        "opcoes": [
+          "mǔ",
+          "mù"
+        ],
+        "sentidos": [
+          "mãe (formal)",
+          "árvore"
+        ],
+        "resposta": "mù",
+        "pt": "árvore"
+      },
+      {
+        "opcoes": [
+          "yī",
+          "yí"
+        ],
+        "sentidos": [
+          "um",
+          "tia"
+        ],
+        "resposta": "yī",
+        "pt": "um"
+      },
+      {
+        "opcoes": [
+          "yè",
+          "yě"
+        ],
+        "sentidos": [
+          "noite",
+          "também"
+        ],
+        "resposta": "yě",
+        "pt": "também"
+      },
+      {
+        "opcoes": [
+          "lì",
+          "lǐ"
+        ],
+        "sentidos": [
+          "força",
+          "dentro"
+        ],
+        "resposta": "lì",
+        "pt": "força"
+      },
+      {
+        "opcoes": [
+          "mèn",
+          "mén"
+        ],
+        "sentidos": [
+          "abafado",
+          "porta"
+        ],
+        "resposta": "mén",
+        "pt": "porta"
+      },
+      {
+        "opcoes": [
+          "mā",
+          "mǎ"
+        ],
+        "sentidos": [
+          "mãe",
+          "cavalo"
+        ],
+        "resposta": "mā",
+        "pt": "mãe"
+      },
+      {
+        "opcoes": [
+          "mù",
+          "mǔ"
+        ],
+        "sentidos": [
+          "árvore",
+          "mãe (formal)"
+        ],
+        "resposta": "mǔ",
+        "pt": "mãe (formal)"
+      },
+      {
+        "opcoes": [
+          "yí",
+          "yī"
+        ],
+        "sentidos": [
+          "tia",
+          "um"
+        ],
+        "resposta": "yí",
+        "pt": "tia"
+      },
+      {
+        "opcoes": [
+          "yě",
+          "yè"
+        ],
+        "sentidos": [
+          "também",
+          "noite"
+        ],
+        "resposta": "yè",
+        "pt": "noite"
+      },
+      {
+        "opcoes": [
+          "lǐ",
+          "lì"
+        ],
+        "sentidos": [
+          "dentro",
+          "força"
+        ],
+        "resposta": "lǐ",
+        "pt": "dentro"
+      },
+      {
+        "opcoes": [
+          "mén",
+          "mèn"
+        ],
+        "sentidos": [
+          "porta",
+          "abafado"
+        ],
+        "resposta": "mèn",
+        "pt": "abafado"
+      }
+    ]
+  },
+  {
+    "id": "c01-qual-tom",
+    "capitulo": "cap1",
+    "ordem": 9,
+    "tipo": "ouvir",
+    "titulo": "Os quatro tons",
+    "resumo": "As sílabas da lição: ouça e ache o tom entre os quatro",
+    "origem": "Livro · p. 7 四声 The four tones",
+    "itens": [
+      {
+        "opcoes": [
+          "nī",
+          "ní",
+          "nǐ",
+          "nì"
+        ],
+        "resposta": "nǐ",
+        "pt": "你 — você"
+      },
+      {
+        "opcoes": [
+          "hāo",
+          "háo",
+          "hǎo",
+          "hào"
+        ],
+        "resposta": "hǎo",
+        "pt": "好 — bom"
+      },
+      {
+        "opcoes": [
+          "lī",
+          "lí",
+          "lǐ",
+          "lì"
+        ],
+        "resposta": "lì",
+        "pt": "力 — força"
+      },
+      {
+        "opcoes": [
+          "bō",
+          "bó",
+          "bǒ",
+          "bò"
+        ],
+        "resposta": "bō",
+        "pt": "波 — onda (力波)"
+      },
+      {
+        "opcoes": [
+          "līn",
+          "lín",
+          "lǐn",
+          "lìn"
+        ],
+        "resposta": "lín",
+        "pt": "林 — bosque (林娜)"
+      },
+      {
+        "opcoes": [
+          "nā",
+          "ná",
+          "nǎ",
+          "nà"
+        ],
+        "resposta": "nà",
+        "pt": "娜 — (林娜)"
+      },
+      {
+        "opcoes": [
+          "lū",
+          "lú",
+          "lǔ",
+          "lù"
+        ],
+        "resposta": "lù",
+        "pt": "陆 — (陆雨平)"
+      },
+      {
+        "opcoes": [
+          "yū",
+          "yú",
+          "yǔ",
+          "yù"
+        ],
+        "resposta": "yǔ",
+        "pt": "雨 — chuva (陆雨平)"
+      },
+      {
+        "opcoes": [
+          "pīng",
+          "píng",
+          "pǐng",
+          "pìng"
+        ],
+        "resposta": "píng",
+        "pt": "平 — plano (陆雨平)"
+      },
+      {
+        "opcoes": [
+          "wō",
+          "wó",
+          "wǒ",
+          "wò"
+        ],
+        "resposta": "wǒ",
+        "pt": "我 — eu"
+      },
+      {
+        "opcoes": [
+          "hēn",
+          "hén",
+          "hěn",
+          "hèn"
+        ],
+        "resposta": "hěn",
+        "pt": "很 — muito"
+      },
+      {
+        "opcoes": [
+          "yē",
+          "yé",
+          "yě",
+          "yè"
+        ],
+        "resposta": "yě",
+        "pt": "也 — também"
+      }
+    ]
+  },
+  {
+    "id": "c01-ler",
+    "capitulo": "cap1",
+    "ordem": 10,
+    "tipo": "ler",
+    "titulo": "Leia em voz alta",
+    "resumo": "O 3º tom que vira 2º, as frases da sala e o 听述",
+    "origem": "Livro · pp. 7–9 三声变调 · 课堂用语 · 听述",
+    "itens": [
+      {
+        "texto": "你好",
+        "pinyin": "nǐ hǎo → ní hǎo",
+        "pt": "olá — o primeiro 3º tom sobe"
+      },
+      {
+        "texto": "很好",
+        "pinyin": "hěn hǎo → hén hǎo",
+        "pt": "muito bem"
+      },
+      {
+        "texto": "也好",
+        "pinyin": "yě hǎo → yé hǎo",
+        "pt": "também bem"
+      },
+      {
+        "texto": "也很好",
+        "pinyin": "yě hěn hǎo → yé hén hǎo",
+        "pt": "também muito bem — todos sobem menos o último"
+      },
+      {
+        "texto": "你好。",
+        "pinyin": "Nǐ hǎo.",
+        "pt": "Olá. (o professor a um aluno)"
+      },
+      {
+        "texto": "你们好。",
+        "pinyin": "Nǐmen hǎo.",
+        "pt": "Olá, pessoal. (o professor à turma)"
+      },
+      {
+        "texto": "你好吗？",
+        "pinyin": "Nǐ hǎo ma?",
+        "pt": "Tudo bem?"
+      },
+      {
+        "texto": "我很好，你呢？",
+        "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+        "pt": "Tudo bem, e você?"
+      },
+      {
+        "texto": "我也很好。",
+        "pinyin": "Wǒ yě hěn hǎo.",
+        "pt": "Eu também estou bem."
+      }
+    ]
+  },
+  {
+    "id": "c01-livro-conversa",
+    "capitulo": "cap1",
+    "ordem": 11,
+    "tipo": "lacuna",
+    "titulo": "Complete a conversa",
+    "resumo": "Quatro diálogos: cumprimentar e perguntar se está tudo bem",
+    "origem": "Livro · pp. 8–9 会话练习 Conversation practice",
+    "glossario": [
+      {
+        "hanzi": "玛丽",
+        "pinyin": "Mǎlì",
+        "pt": "Mary"
+      },
+      {
+        "hanzi": "陆一",
+        "pinyin": "Lù Yī",
+        "pt": "(nome)"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "林娜",
+            "texto": "力波，你好！",
+            "pinyin": "Lìbō, nǐ hǎo!"
+          },
+          {
+            "quem": "力波",
+            "texto": "___！",
+            "pinyin": "Lín Nà, nǐ hǎo!"
+          }
+        ],
+        "opcoes": [
+          "你好吗",
+          "林娜，你好",
+          "我很好"
+        ],
+        "resposta": "林娜，你好",
+        "pt": "— Oi, Libo! — Oi, Lin Na! (你好 se responde com 你好.)"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你好！",
+            "pinyin": "Nǐ hǎo!"
+          },
+          {
+            "quem": "B",
+            "texto": "___！",
+            "pinyin": "Nǐ hǎo!"
+          }
+        ],
+        "opcoes": [
+          "你呢",
+          "也很好",
+          "你好"
+        ],
+        "resposta": "你好",
+        "pt": "Dois conhecidos se cruzam na rua: — Olá! — Olá!"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "玛丽",
+            "texto": "你好吗？",
+            "pinyin": "Nǐ hǎo ma?"
+          },
+          {
+            "quem": "陆一",
+            "texto": "___？",
+            "pinyin": "Wǒ hěn hǎo, nǐ ne?"
+          },
+          {
+            "quem": "玛丽",
+            "texto": "我也很好。",
+            "pinyin": "Wǒ yě hěn hǎo."
+          }
+        ],
+        "opcoes": [
+          "我很好，你呢",
+          "你好，你呢",
+          "我很好，你好"
+        ],
+        "resposta": "我很好，你呢",
+        "pt": "— Tudo bem? — Tudo, e você? — Eu também."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "",
+            "texto": "Você encontra um amigo chinês que não vê há muito tempo. Você diz:"
+          },
+          {
+            "quem": "你",
+            "texto": "___"
+          }
+        ],
+        "opcoes": [
+          "你好吗？",
+          "你呢？",
+          "也很好。"
+        ],
+        "resposta": "你好吗？",
+        "pt": "你好吗 é o “tudo bem?” de quem não se vê há algum tempo. (情景会话)"
+      }
+    ]
+  },
+  {
+    "id": "c01-tracos-livro",
+    "capitulo": "cap1",
+    "ordem": 12,
+    "tipo": "tracos",
+    "titulo": "Escreva os 汉字 do livro",
+    "resumo": "Os dez básicos e o 林 de 林娜",
+    "origem": "Livro · pp. 12–13 认写基本汉字",
+    "itens": [
+      {
+        "hanzi": "一",
+        "pinyin": "yī",
+        "pt": "um"
+      },
+      {
+        "hanzi": "八",
+        "pinyin": "bā",
+        "pt": "oito"
+      },
+      {
+        "hanzi": "力",
+        "pinyin": "lì",
+        "pt": "força",
+        "em": "力波"
+      },
+      {
+        "hanzi": "门",
+        "pinyin": "mén",
+        "pt": "porta"
+      },
+      {
+        "hanzi": "也",
+        "pinyin": "yě",
+        "pt": "também"
+      },
+      {
+        "hanzi": "马",
+        "pinyin": "mǎ",
+        "pt": "cavalo",
+        "em": "吗 妈"
+      },
+      {
+        "hanzi": "女",
+        "pinyin": "nǚ",
+        "pt": "mulher",
+        "em": "好 妈 娜"
+      },
+      {
+        "hanzi": "五",
+        "pinyin": "wǔ",
+        "pt": "cinco"
+      },
+      {
+        "hanzi": "木",
+        "pinyin": "mù",
+        "pt": "árvore",
+        "em": "林"
+      },
+      {
+        "hanzi": "火",
+        "pinyin": "huǒ",
+        "pt": "fogo"
+      },
+      {
+        "hanzi": "林",
+        "pinyin": "lín",
+        "pt": "bosque",
+        "em": "林娜"
+      }
+    ]
+  },
+  {
+    "id": "c02-ouvir-sons",
+    "capitulo": "cap2",
+    "ordem": 5,
+    "tipo": "ouvir",
+    "titulo": "Ouça: qual som?",
+    "resumo": "Doze sílabas: d ou t, g ou k, ou ou uo, -n ou -ng",
+    "origem": "Livro · p. 19 辨音 Sound discrimination",
+    "itens": [
+      {
+        "opcoes": [
+          "dà",
+          "tà"
+        ],
+        "sentidos": [
+          "grande",
+          "pisar"
+        ],
+        "resposta": "dà",
+        "pt": "grande"
+      },
+      {
+        "opcoes": [
+          "gě",
+          "kě"
+        ],
+        "sentidos": [
+          "(sobrenome)",
+          "poder"
+        ],
+        "resposta": "kě",
+        "pt": "poder"
+      },
+      {
+        "opcoes": [
+          "kǒu",
+          "gǒu"
+        ],
+        "sentidos": [
+          "boca",
+          "cachorro"
+        ],
+        "resposta": "kǒu",
+        "pt": "boca"
+      },
+      {
+        "opcoes": [
+          "duō",
+          "dōu"
+        ],
+        "sentidos": [
+          "muitos",
+          "todos"
+        ],
+        "resposta": "dōu",
+        "pt": "todos"
+      },
+      {
+        "opcoes": [
+          "gēn",
+          "gēng"
+        ],
+        "sentidos": [
+          "seguir",
+          "arar"
+        ],
+        "resposta": "gēn",
+        "pt": "seguir"
+      },
+      {
+        "opcoes": [
+          "tīng",
+          "dīng"
+        ],
+        "sentidos": [
+          "ouvir",
+          "prego"
+        ],
+        "resposta": "dīng",
+        "pt": "prego"
+      },
+      {
+        "opcoes": [
+          "tà",
+          "dà"
+        ],
+        "sentidos": [
+          "pisar",
+          "grande"
+        ],
+        "resposta": "tà",
+        "pt": "pisar"
+      },
+      {
+        "opcoes": [
+          "kě",
+          "gě"
+        ],
+        "sentidos": [
+          "poder",
+          "(sobrenome)"
+        ],
+        "resposta": "gě",
+        "pt": "(sobrenome)"
+      },
+      {
+        "opcoes": [
+          "gǒu",
+          "kǒu"
+        ],
+        "sentidos": [
+          "cachorro",
+          "boca"
+        ],
+        "resposta": "gǒu",
+        "pt": "cachorro"
+      },
+      {
+        "opcoes": [
+          "dōu",
+          "duō"
+        ],
+        "sentidos": [
+          "todos",
+          "muitos"
+        ],
+        "resposta": "duō",
+        "pt": "muitos"
+      },
+      {
+        "opcoes": [
+          "gēng",
+          "gēn"
+        ],
+        "sentidos": [
+          "arar",
+          "seguir"
+        ],
+        "resposta": "gēng",
+        "pt": "arar"
+      },
+      {
+        "opcoes": [
+          "dīng",
+          "tīng"
+        ],
+        "sentidos": [
+          "prego",
+          "ouvir"
+        ],
+        "resposta": "tīng",
+        "pt": "ouvir"
+      }
+    ]
+  },
+  {
+    "id": "c02-ouvir-tons",
+    "capitulo": "cap2",
+    "ordem": 6,
+    "tipo": "ouvir",
+    "titulo": "Ouça: qual tom?",
+    "resumo": "Doze sílabas: a mesma, com tons diferentes",
+    "origem": "Livro · p. 20 辨调 Tone discrimination",
+    "itens": [
+      {
+        "opcoes": [
+          "dāo",
+          "dào"
+        ],
+        "sentidos": [
+          "faca",
+          "chegar"
+        ],
+        "resposta": "dāo",
+        "pt": "faca"
+      },
+      {
+        "opcoes": [
+          "tù",
+          "tǔ"
+        ],
+        "sentidos": [
+          "coelho",
+          "terra"
+        ],
+        "resposta": "tǔ",
+        "pt": "terra"
+      },
+      {
+        "opcoes": [
+          "yòu",
+          "yǒu"
+        ],
+        "sentidos": [
+          "de novo",
+          "ter"
+        ],
+        "resposta": "yòu",
+        "pt": "de novo"
+      },
+      {
+        "opcoes": [
+          "kǎn",
+          "kàn"
+        ],
+        "sentidos": [
+          "cortar",
+          "ver"
+        ],
+        "resposta": "kàn",
+        "pt": "ver"
+      },
+      {
+        "opcoes": [
+          "ní",
+          "nǐ"
+        ],
+        "sentidos": [
+          "freira",
+          "você"
+        ],
+        "resposta": "ní",
+        "pt": "freira"
+      },
+      {
+        "opcoes": [
+          "liǔ",
+          "liù"
+        ],
+        "sentidos": [
+          "salgueiro",
+          "seis"
+        ],
+        "resposta": "liù",
+        "pt": "seis"
+      },
+      {
+        "opcoes": [
+          "dào",
+          "dāo"
+        ],
+        "sentidos": [
+          "chegar",
+          "faca"
+        ],
+        "resposta": "dào",
+        "pt": "chegar"
+      },
+      {
+        "opcoes": [
+          "tǔ",
+          "tù"
+        ],
+        "sentidos": [
+          "terra",
+          "coelho"
+        ],
+        "resposta": "tù",
+        "pt": "coelho"
+      },
+      {
+        "opcoes": [
+          "yǒu",
+          "yòu"
+        ],
+        "sentidos": [
+          "ter",
+          "de novo"
+        ],
+        "resposta": "yǒu",
+        "pt": "ter"
+      },
+      {
+        "opcoes": [
+          "kàn",
+          "kǎn"
+        ],
+        "sentidos": [
+          "ver",
+          "cortar"
+        ],
+        "resposta": "kǎn",
+        "pt": "cortar"
+      },
+      {
+        "opcoes": [
+          "nǐ",
+          "ní"
+        ],
+        "sentidos": [
+          "você",
+          "freira"
+        ],
+        "resposta": "nǐ",
+        "pt": "você"
+      },
+      {
+        "opcoes": [
+          "liù",
+          "liǔ"
+        ],
+        "sentidos": [
+          "seis",
+          "salgueiro"
+        ],
+        "resposta": "liǔ",
+        "pt": "salgueiro"
+      }
+    ]
+  },
+  {
+    "id": "c02-qual-tom",
+    "capitulo": "cap2",
+    "ordem": 7,
+    "tipo": "ouvir",
+    "titulo": "Os quatro tons",
+    "resumo": "As sílabas da lição: ouça e ache o tom",
+    "origem": "Livro · p. 19 四声 The four tones",
+    "itens": [
+      {
+        "opcoes": [
+          "tā",
+          "tá",
+          "tǎ",
+          "tà"
+        ],
+        "resposta": "tā",
+        "pt": "他 — ele"
+      },
+      {
+        "opcoes": [
+          "wō",
+          "wó",
+          "wǒ",
+          "wò"
+        ],
+        "resposta": "wǒ",
+        "pt": "我 — eu (我们)"
+      },
+      {
+        "opcoes": [
+          "nī",
+          "ní",
+          "nǐ",
+          "nì"
+        ],
+        "resposta": "nǐ",
+        "pt": "你 — você (你们)"
+      },
+      {
+        "opcoes": [
+          "nān",
+          "nán",
+          "nǎn",
+          "nàn"
+        ],
+        "resposta": "nán",
+        "pt": "男 — homem (男朋友)"
+      },
+      {
+        "opcoes": [
+          "pēng",
+          "péng",
+          "pěng",
+          "pèng"
+        ],
+        "resposta": "péng",
+        "pt": "朋 — (朋友)"
+      },
+      {
+        "opcoes": [
+          "yōu",
+          "yóu",
+          "yǒu",
+          "yòu"
+        ],
+        "resposta": "yǒu",
+        "pt": "友 — (朋友)"
+      },
+      {
+        "opcoes": [
+          "bū",
+          "bú",
+          "bǔ",
+          "bù"
+        ],
+        "resposta": "bù",
+        "pt": "不 — não"
+      },
+      {
+        "opcoes": [
+          "māng",
+          "máng",
+          "mǎng",
+          "màng"
+        ],
+        "resposta": "máng",
+        "pt": "忙 — ocupado"
+      },
+      {
+        "opcoes": [
+          "gē",
+          "gé",
+          "gě",
+          "gè"
+        ],
+        "resposta": "gē",
+        "pt": "哥 — irmão mais velho"
+      },
+      {
+        "opcoes": [
+          "dī",
+          "dí",
+          "dǐ",
+          "dì"
+        ],
+        "resposta": "dì",
+        "pt": "弟 — irmão mais novo"
+      },
+      {
+        "opcoes": [
+          "hē",
+          "hé",
+          "hě",
+          "hè"
+        ],
+        "resposta": "hē",
+        "pt": "喝 — beber"
+      },
+      {
+        "opcoes": [
+          "fēi",
+          "féi",
+          "fěi",
+          "fèi"
+        ],
+        "resposta": "fēi",
+        "pt": "啡 — (咖啡)"
+      }
+    ]
+  },
+  {
+    "id": "c02-ler",
+    "capitulo": "cap2",
+    "ordem": 8,
+    "tipo": "ler",
+    "titulo": "Leia em voz alta",
+    "resumo": "O tom neutro, as palavras de duas sílabas e as frases da sala",
+    "origem": "Livro · pp. 20–22 轻声 · 双音节 · 课堂用语 · 听述",
+    "itens": [
+      {
+        "texto": "爸爸",
+        "pinyin": "bàba",
+        "pt": "pai — a segunda sílaba é neutra"
+      },
+      {
+        "texto": "妈妈",
+        "pinyin": "māma",
+        "pt": "mãe"
+      },
+      {
+        "texto": "哥哥",
+        "pinyin": "gēge",
+        "pt": "irmão mais velho"
+      },
+      {
+        "texto": "弟弟",
+        "pinyin": "dìdi",
+        "pt": "irmão mais novo"
+      },
+      {
+        "texto": "你们",
+        "pinyin": "nǐmen",
+        "pt": "vocês"
+      },
+      {
+        "texto": "我们",
+        "pinyin": "wǒmen",
+        "pt": "nós"
+      },
+      {
+        "texto": "他们",
+        "pinyin": "tāmen",
+        "pt": "eles"
+      },
+      {
+        "texto": "你好吗？",
+        "pinyin": "……hǎo ma?",
+        "pt": "Tudo bem?"
+      },
+      {
+        "texto": "你呢？",
+        "pinyin": "Nǐ ne?",
+        "pt": "E você?"
+      },
+      {
+        "texto": "你男朋友呢？",
+        "pinyin": "Nǐ nán péngyou ne?",
+        "pt": "E o seu namorado?"
+      },
+      {
+        "texto": "饮料",
+        "pinyin": "yǐnliào",
+        "pt": "bebida"
+      },
+      {
+        "texto": "可乐",
+        "pinyin": "kělè",
+        "pt": "coca"
+      },
+      {
+        "texto": "汉堡",
+        "pinyin": "hànbǎo",
+        "pt": "hambúrguer"
+      },
+      {
+        "texto": "苹果",
+        "pinyin": "píngguǒ",
+        "pt": "maçã"
+      },
+      {
+        "texto": "爷爷",
+        "pinyin": "yéye",
+        "pt": "avô"
+      },
+      {
+        "texto": "妹妹",
+        "pinyin": "mèimei",
+        "pt": "irmã mais nova"
+      },
+      {
+        "texto": "发音",
+        "pinyin": "fāyīn",
+        "pt": "pronúncia"
+      },
+      {
+        "texto": "黑板",
+        "pinyin": "hēibǎn",
+        "pt": "lousa"
+      },
+      {
+        "texto": "听我发音。",
+        "pinyin": "Tīng wǒ fāyīn.",
+        "pt": "Ouçam a minha pronúncia."
+      },
+      {
+        "texto": "看黑板。",
+        "pinyin": "Kàn hēibǎn.",
+        "pt": "Olhem a lousa."
+      },
+      {
+        "texto": "你爸爸、妈妈都好吗？",
+        "pinyin": "Nǐ bàba、māma dōu hǎo ma?",
+        "pt": "Seus pais estão bem?"
+      },
+      {
+        "texto": "他们都很好。",
+        "pinyin": "Tāmen dōu hěn hǎo.",
+        "pt": "Estão todos bem."
+      }
+    ]
+  },
+  {
+    "id": "c02-livro-conversa",
+    "capitulo": "cap2",
+    "ordem": 9,
+    "tipo": "lacuna",
+    "titulo": "Complete a conversa",
+    "resumo": "Seis diálogos: perguntar como vão e oferecer café",
+    "origem": "Livro · pp. 21–22 会话练习 Conversation practice",
+    "glossario": [
+      {
+        "hanzi": "大林",
+        "pinyin": "Dà Lín",
+        "pt": "(nome)"
+      },
+      {
+        "hanzi": "可乐",
+        "pinyin": "kělè",
+        "pt": "coca"
+      },
+      {
+        "hanzi": "您",
+        "pinyin": "nín",
+        "pt": "o senhor, a senhora"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "大林，你忙吗？",
+            "pinyin": "Dà Lín, nǐ máng ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。你呢？",
+            "pinyin": "Wǒ hěn máng. Nǐ ne?"
+          },
+          {
+            "quem": "A",
+            "texto": "我也很忙。",
+            "pinyin": "Wǒ yě hěn máng."
+          }
+        ],
+        "opcoes": [
+          "我很好",
+          "我很忙",
+          "我要咖啡"
+        ],
+        "resposta": "我很忙",
+        "pt": "— Está ocupado? — Muito. E você? — Eu também. (o 也 de A diz que B estava ocupado)"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你爸爸、妈妈好吗？",
+            "pinyin": "Nǐ bàba、māma hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。你哥哥呢？",
+            "pinyin": "Tāmen dōu hěn hǎo. Nǐ gēge ne?"
+          },
+          {
+            "quem": "A",
+            "texto": "他也很好。",
+            "pinyin": "Tā yě hěn hǎo."
+          }
+        ],
+        "opcoes": [
+          "他们都很好",
+          "我很好",
+          "他们都很忙"
+        ],
+        "resposta": "他们都很好",
+        "pt": "— Seus pais estão bem? — Estão todos bem. E seu irmão? — Também."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你弟弟好吗？",
+            "pinyin": "Nǐ dìdi hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "他很好。你___呢？",
+            "pinyin": "Tā hěn hǎo. Nǐ dìdi ne?"
+          },
+          {
+            "quem": "A",
+            "texto": "我弟弟也很好。",
+            "pinyin": "Wǒ dìdi yě hěn hǎo."
+          }
+        ],
+        "opcoes": [
+          "弟弟",
+          "咖啡",
+          "忙"
+        ],
+        "resposta": "弟弟",
+        "pt": "— Seu irmão está bem? — Está. E o seu? — O meu também."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "您要咖啡吗？",
+            "pinyin": "Nín yào kāfēi ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我要咖啡。",
+            "pinyin": "Wǒ yào kāfēi."
+          },
+          {
+            "quem": "A",
+            "texto": "你呢？",
+            "pinyin": "Nǐ ne?"
+          },
+          {
+            "quem": "C",
+            "texto": "___。",
+            "pinyin": "Wǒ yě yào kāfēi."
+          }
+        ],
+        "opcoes": [
+          "我也要咖啡",
+          "我要也咖啡",
+          "我也很好"
+        ],
+        "resposta": "我也要咖啡",
+        "pt": "— Eu também quero café. (也 antes do verbo)"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你要可乐吗？",
+            "pinyin": "Nǐ yào kělè ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Wǒ yào kělè."
+          },
+          {
+            "quem": "A",
+            "texto": "你呢？",
+            "pinyin": "Nǐ ne?"
+          },
+          {
+            "quem": "C",
+            "texto": "我也要可乐。",
+            "pinyin": "Wǒ yě yào kělè."
+          }
+        ],
+        "opcoes": [
+          "我要可乐",
+          "你要可乐",
+          "我很忙"
+        ],
+        "resposta": "我要可乐",
+        "pt": "— Quer coca? — Quero. — E você? — Eu também."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "丁力波",
+            "texto": "哥哥，你要咖啡吗？",
+            "pinyin": "Gēge, nǐ yào kāfēi ma?"
+          },
+          {
+            "quem": "哥哥",
+            "texto": "我要咖啡。",
+            "pinyin": "Wǒ yào kāfēi."
+          },
+          {
+            "quem": "弟弟",
+            "texto": "我也要咖啡。",
+            "pinyin": "Wǒ yě yào kāfēi."
+          },
+          {
+            "quem": "丁力波",
+            "texto": "好，___。",
+            "pinyin": "Hǎo, wǒmen dōu hē kāfēi."
+          }
+        ],
+        "opcoes": [
+          "我们都喝咖啡",
+          "我们喝都咖啡",
+          "我们都很好"
+        ],
+        "resposta": "我们都喝咖啡",
+        "pt": "— Então todos tomamos café. (都 antes do verbo)"
+      }
+    ]
+  },
+  {
+    "id": "c02-tracos-livro",
+    "capitulo": "cap2",
+    "ordem": 10,
+    "tipo": "tracos",
+    "titulo": "Escreva os 汉字 do livro",
+    "resumo": "Os dez básicos e 吗 呢 妈 哥",
+    "origem": "Livro · pp. 24–25 认写基本汉字",
+    "itens": [
+      {
+        "hanzi": "丁",
+        "pinyin": "dīng",
+        "pt": "prego",
+        "em": "丁力波"
+      },
+      {
+        "hanzi": "刀",
+        "pinyin": "dāo",
+        "pt": "faca"
+      },
+      {
+        "hanzi": "又",
+        "pinyin": "yòu",
+        "pt": "de novo"
+      },
+      {
+        "hanzi": "大",
+        "pinyin": "dà",
+        "pt": "grande"
+      },
+      {
+        "hanzi": "口",
+        "pinyin": "kǒu",
+        "pt": "boca",
+        "em": "吗 呢"
+      },
+      {
+        "hanzi": "土",
+        "pinyin": "tǔ",
+        "pt": "terra"
+      },
+      {
+        "hanzi": "六",
+        "pinyin": "liù",
+        "pt": "seis"
+      },
+      {
+        "hanzi": "不",
+        "pinyin": "bù",
+        "pt": "não"
+      },
+      {
+        "hanzi": "尼",
+        "pinyin": "ní",
+        "pt": "freira",
+        "em": "呢"
+      },
+      {
+        "hanzi": "可",
+        "pinyin": "kě",
+        "pt": "poder",
+        "em": "哥"
+      },
+      {
+        "hanzi": "吗",
+        "pinyin": "ma",
+        "pt": "(pergunta)"
+      },
+      {
+        "hanzi": "呢",
+        "pinyin": "ne",
+        "pt": "(e …?)"
+      },
+      {
+        "hanzi": "妈",
+        "pinyin": "mā",
+        "pt": "mãe"
+      },
+      {
+        "hanzi": "哥",
+        "pinyin": "gē",
+        "pt": "irmão mais velho"
+      }
+    ]
+  },
+  {
+    "id": "c03-ouvir-sons",
+    "capitulo": "cap3",
+    "ordem": 7,
+    "tipo": "ouvir",
+    "titulo": "Ouça: qual som?",
+    "resumo": "Doze sílabas: zh ou ch, sh, r, b ou p, d ou t",
+    "origem": "Livro · p. 33 辨音 Sound discrimination",
+    "itens": [
+      {
+        "opcoes": [
+          "zhōng",
+          "chōng"
+        ],
+        "sentidos": [
+          "meio",
+          "escaldar"
+        ],
+        "resposta": "zhōng",
+        "pt": "meio"
+      },
+      {
+        "opcoes": [
+          "shāng",
+          "shēng"
+        ],
+        "sentidos": [
+          "ferida",
+          "nascer"
+        ],
+        "resposta": "shēng",
+        "pt": "nascer"
+      },
+      {
+        "opcoes": [
+          "rì",
+          "rè"
+        ],
+        "sentidos": [
+          "sol",
+          "quente"
+        ],
+        "resposta": "rì",
+        "pt": "sol"
+      },
+      {
+        "opcoes": [
+          "pǐ",
+          "bǐ"
+        ],
+        "sentidos": [
+          "classif. de cavalo",
+          "punhal"
+        ],
+        "resposta": "bǐ",
+        "pt": "punhal"
+      },
+      {
+        "opcoes": [
+          "dǒng",
+          "tǒng"
+        ],
+        "sentidos": [
+          "entender",
+          "balde"
+        ],
+        "resposta": "dǒng",
+        "pt": "entender"
+      },
+      {
+        "opcoes": [
+          "ruò",
+          "ròu"
+        ],
+        "sentidos": [
+          "fraco",
+          "carne"
+        ],
+        "resposta": "ròu",
+        "pt": "carne"
+      },
+      {
+        "opcoes": [
+          "chōng",
+          "zhōng"
+        ],
+        "sentidos": [
+          "escaldar",
+          "meio"
+        ],
+        "resposta": "chōng",
+        "pt": "escaldar"
+      },
+      {
+        "opcoes": [
+          "shēng",
+          "shāng"
+        ],
+        "sentidos": [
+          "nascer",
+          "ferida"
+        ],
+        "resposta": "shāng",
+        "pt": "ferida"
+      },
+      {
+        "opcoes": [
+          "rè",
+          "rì"
+        ],
+        "sentidos": [
+          "quente",
+          "sol"
+        ],
+        "resposta": "rè",
+        "pt": "quente"
+      },
+      {
+        "opcoes": [
+          "bǐ",
+          "pǐ"
+        ],
+        "sentidos": [
+          "punhal",
+          "classif. de cavalo"
+        ],
+        "resposta": "pǐ",
+        "pt": "classif. de cavalo"
+      },
+      {
+        "opcoes": [
+          "tǒng",
+          "dǒng"
+        ],
+        "sentidos": [
+          "balde",
+          "entender"
+        ],
+        "resposta": "tǒng",
+        "pt": "balde"
+      },
+      {
+        "opcoes": [
+          "ròu",
+          "ruò"
+        ],
+        "sentidos": [
+          "carne",
+          "fraco"
+        ],
+        "resposta": "ruò",
+        "pt": "fraco"
+      }
+    ]
+  },
+  {
+    "id": "c03-ouvir-tons",
+    "capitulo": "cap3",
+    "ordem": 8,
+    "tipo": "ouvir",
+    "titulo": "Ouça: qual tom?",
+    "resumo": "Doze sílabas: a mesma, com tons diferentes",
+    "origem": "Livro · p. 33 辨调 Tone discrimination",
+    "itens": [
+      {
+        "opcoes": [
+          "shí",
+          "shǐ"
+        ],
+        "sentidos": [
+          "dez",
+          "flecha"
+        ],
+        "resposta": "shí",
+        "pt": "dez"
+      },
+      {
+        "opcoes": [
+          "zhè",
+          "zhě"
+        ],
+        "sentidos": [
+          "este",
+          "quem, aquilo que"
+        ],
+        "resposta": "zhě",
+        "pt": "quem, aquilo que"
+      },
+      {
+        "opcoes": [
+          "rén",
+          "rèn"
+        ],
+        "sentidos": [
+          "pessoa",
+          "reconhecer"
+        ],
+        "resposta": "rén",
+        "pt": "pessoa"
+      },
+      {
+        "opcoes": [
+          "pài",
+          "pái"
+        ],
+        "sentidos": [
+          "enviar",
+          "arrumar"
+        ],
+        "resposta": "pái",
+        "pt": "arrumar"
+      },
+      {
+        "opcoes": [
+          "chéng",
+          "chēng"
+        ],
+        "sentidos": [
+          "cidade",
+          "pesar"
+        ],
+        "resposta": "chéng",
+        "pt": "cidade"
+      },
+      {
+        "opcoes": [
+          "zhuài",
+          "zhuǎi"
+        ],
+        "sentidos": [
+          "puxar",
+          "bambolear"
+        ],
+        "resposta": "zhuǎi",
+        "pt": "bambolear"
+      },
+      {
+        "opcoes": [
+          "shǐ",
+          "shí"
+        ],
+        "sentidos": [
+          "flecha",
+          "dez"
+        ],
+        "resposta": "shǐ",
+        "pt": "flecha"
+      },
+      {
+        "opcoes": [
+          "zhě",
+          "zhè"
+        ],
+        "sentidos": [
+          "quem, aquilo que",
+          "este"
+        ],
+        "resposta": "zhè",
+        "pt": "este"
+      },
+      {
+        "opcoes": [
+          "rèn",
+          "rén"
+        ],
+        "sentidos": [
+          "reconhecer",
+          "pessoa"
+        ],
+        "resposta": "rèn",
+        "pt": "reconhecer"
+      },
+      {
+        "opcoes": [
+          "pái",
+          "pài"
+        ],
+        "sentidos": [
+          "arrumar",
+          "enviar"
+        ],
+        "resposta": "pài",
+        "pt": "enviar"
+      },
+      {
+        "opcoes": [
+          "chēng",
+          "chéng"
+        ],
+        "sentidos": [
+          "pesar",
+          "cidade"
+        ],
+        "resposta": "chēng",
+        "pt": "pesar"
+      },
+      {
+        "opcoes": [
+          "zhuǎi",
+          "zhuài"
+        ],
+        "sentidos": [
+          "bambolear",
+          "puxar"
+        ],
+        "resposta": "zhuài",
+        "pt": "puxar"
+      }
+    ]
+  },
+  {
+    "id": "c03-qual-tom",
+    "capitulo": "cap3",
+    "ordem": 9,
+    "tipo": "ouvir",
+    "titulo": "Os quatro tons",
+    "resumo": "As sílabas da lição: ouça e ache o tom",
+    "origem": "Livro · p. 32 四声 The four tones",
+    "itens": [
+      {
+        "opcoes": [
+          "zhē",
+          "zhé",
+          "zhě",
+          "zhè"
+        ],
+        "resposta": "zhè",
+        "pt": "这 — este"
+      },
+      {
+        "opcoes": [
+          "shī",
+          "shí",
+          "shǐ",
+          "shì"
+        ],
+        "resposta": "shì",
+        "pt": "是 — ser"
+      },
+      {
+        "opcoes": [
+          "lāo",
+          "láo",
+          "lǎo",
+          "lào"
+        ],
+        "resposta": "lǎo",
+        "pt": "老 — (老师)"
+      },
+      {
+        "opcoes": [
+          "chēn",
+          "chén",
+          "chěn",
+          "chèn"
+        ],
+        "resposta": "chén",
+        "pt": "陈 — (sobrenome)"
+      },
+      {
+        "opcoes": [
+          "wāi",
+          "wái",
+          "wǎi",
+          "wài"
+        ],
+        "resposta": "wài",
+        "pt": "外 — fora (外语, 外婆)"
+      },
+      {
+        "opcoes": [
+          "yū",
+          "yú",
+          "yǔ",
+          "yù"
+        ],
+        "resposta": "yǔ",
+        "pt": "语 — língua (外语)"
+      },
+      {
+        "opcoes": [
+          "yī",
+          "yí",
+          "yǐ",
+          "yì"
+        ],
+        "resposta": "yī",
+        "pt": "医 — (医生)"
+      },
+      {
+        "opcoes": [
+          "shēng",
+          "shéng",
+          "shěng",
+          "shèng"
+        ],
+        "resposta": "shēng",
+        "pt": "生 — (医生)"
+      },
+      {
+        "opcoes": [
+          "zhōng",
+          "zhóng",
+          "zhǒng",
+          "zhòng"
+        ],
+        "resposta": "zhōng",
+        "pt": "中 — meio (中国)"
+      },
+      {
+        "opcoes": [
+          "guō",
+          "guó",
+          "guǒ",
+          "guò"
+        ],
+        "resposta": "guó",
+        "pt": "国 — país"
+      },
+      {
+        "opcoes": [
+          "rēn",
+          "rén",
+          "rěn",
+          "rèn"
+        ],
+        "resposta": "rén",
+        "pt": "人 — pessoa"
+      },
+      {
+        "opcoes": [
+          "nā",
+          "ná",
+          "nǎ",
+          "nà"
+        ],
+        "resposta": "nǎ",
+        "pt": "哪 — qual"
+      }
+    ]
+  },
+  {
+    "id": "c03-ler",
+    "capitulo": "cap3",
+    "ordem": 10,
+    "tipo": "ler",
+    "titulo": "Leia em voz alta",
+    "resumo": "Meio 3º tom, profissões, países e as frases da sala",
+    "origem": "Livro · pp. 33–36 半三声 · 双音节 · 课堂用语 · 听述",
+    "itens": [
+      {
+        "texto": "老师",
+        "pinyin": "lǎoshī",
+        "pt": "professor — meio 3º antes do 1º"
+      },
+      {
+        "texto": "奶奶",
+        "pinyin": "nǎinai",
+        "pt": "avó paterna"
+      },
+      {
+        "texto": "我哥哥",
+        "pinyin": "wǒ gēge",
+        "pt": "meu irmão mais velho"
+      },
+      {
+        "texto": "你外婆",
+        "pinyin": "nǐ wàipó",
+        "pt": "sua avó materna"
+      },
+      {
+        "texto": "哪国人",
+        "pinyin": "nǎ guó rén",
+        "pt": "de que país"
+      },
+      {
+        "texto": "你忙吗？",
+        "pinyin": "Nǐ máng ma?",
+        "pt": "Está ocupado?"
+      },
+      {
+        "texto": "律师",
+        "pinyin": "lǜshī",
+        "pt": "advogado"
+      },
+      {
+        "texto": "干部",
+        "pinyin": "gànbu",
+        "pt": "funcionário, quadro"
+      },
+      {
+        "texto": "英国",
+        "pinyin": "Yīngguó",
+        "pt": "Inglaterra"
+      },
+      {
+        "texto": "德国",
+        "pinyin": "Déguó",
+        "pt": "Alemanha"
+      },
+      {
+        "texto": "美国",
+        "pinyin": "Měiguó",
+        "pt": "Estados Unidos"
+      },
+      {
+        "texto": "法国",
+        "pinyin": "Fǎguó",
+        "pt": "França"
+      },
+      {
+        "texto": "日本",
+        "pinyin": "Rìběn",
+        "pt": "Japão"
+      },
+      {
+        "texto": "打开书。",
+        "pinyin": "Dǎkāi shū.",
+        "pt": "Abram o livro."
+      },
+      {
+        "texto": "跟我念。",
+        "pinyin": "Gēn wǒ niàn.",
+        "pt": "Repitam comigo."
+      },
+      {
+        "texto": "你们念。",
+        "pinyin": "Nǐmen niàn.",
+        "pt": "Leiam vocês."
+      },
+      {
+        "texto": "懂不懂？",
+        "pinyin": "Dǒng bu dǒng?",
+        "pt": "Entenderam?"
+      },
+      {
+        "texto": "懂了。",
+        "pinyin": "Dǒng le.",
+        "pt": "Entendi."
+      },
+      {
+        "texto": "那是谁？那是陈老师。她是中国人。",
+        "pinyin": "Nà shì shéi? Nà shì Chén lǎoshī. Tā shì Zhōngguó rén.",
+        "pt": "Quem é aquela? É a professora Chen. Ela é chinesa."
+      },
+      {
+        "texto": "这是我朋友，他不是老师，他是医生。",
+        "pinyin": "Zhè shì wǒ péngyou, tā bú shì lǎoshī, tā shì yīshēng.",
+        "pt": "Este é meu amigo; ele não é professor, é médico."
+      }
+    ]
+  },
+  {
+    "id": "c03-livro-conversa",
+    "capitulo": "cap3",
+    "ordem": 11,
+    "tipo": "lacuna",
+    "titulo": "Complete a conversa",
+    "resumo": "Sete diálogos: quem é, de que país, e apresentar",
+    "origem": "Livro · pp. 34–36 会话练习 Conversation practice",
+    "glossario": [
+      {
+        "hanzi": "英国",
+        "pinyin": "Yīngguó",
+        "pt": "Inglaterra"
+      },
+      {
+        "hanzi": "美国",
+        "pinyin": "Měiguó",
+        "pt": "EUA"
+      },
+      {
+        "hanzi": "法国",
+        "pinyin": "Fǎguó",
+        "pt": "França"
+      },
+      {
+        "hanzi": "日本",
+        "pinyin": "Rìběn",
+        "pt": "Japão"
+      },
+      {
+        "hanzi": "林",
+        "pinyin": "Lín",
+        "pt": "(sobrenome)"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "那是谁？",
+            "pinyin": "Nà shì shéi?"
+          },
+          {
+            "quem": "B",
+            "texto": "那是___。",
+            "pinyin": "Nà shì wǒmen lǎoshī."
+          }
+        ],
+        "opcoes": [
+          "我们老师",
+          "中国",
+          "哪国人"
+        ],
+        "resposta": "我们老师",
+        "pt": "(o professor na lousa) — Quem é aquele? — É o nosso professor."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "她是谁？",
+            "pinyin": "Tā shì shéi?"
+          },
+          {
+            "quem": "B",
+            "texto": "她是___。",
+            "pinyin": "Tā shì yīshēng."
+          }
+        ],
+        "opcoes": [
+          "医生",
+          "谁",
+          "很好"
+        ],
+        "resposta": "医生",
+        "pt": "(a do consultório) — Quem é ela? — É médica."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "您是哪国人？",
+            "pinyin": "Nín shì nǎ guó rén?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Wǒ shì Zhōngguó rén."
+          },
+          {
+            "quem": "A",
+            "texto": "他呢？",
+            "pinyin": "Tā ne?"
+          },
+          {
+            "quem": "B",
+            "texto": "他是美国人。",
+            "pinyin": "Tā shì Měiguó rén."
+          }
+        ],
+        "opcoes": [
+          "我是中国人",
+          "我是中国",
+          "我很中国"
+        ],
+        "resposta": "我是中国人",
+        "pt": "Nacionalidade é país + 人, com 是."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "您是英国人吗？",
+            "pinyin": "Nín shì Yīngguó rén ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "___，我是法国人。您是哪国人？",
+            "pinyin": "Bú shì, wǒ shì Fǎguó rén. Nín shì nǎ guó rén?"
+          },
+          {
+            "quem": "A",
+            "texto": "我是日本人。",
+            "pinyin": "Wǒ shì Rìběn rén."
+          }
+        ],
+        "opcoes": [
+          "不是",
+          "不",
+          "没有"
+        ],
+        "resposta": "不是",
+        "pt": "— É inglês? — Não, sou francês. (o 不 nega o 是: bú shì)"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "她是哪国人？",
+            "pinyin": "Tā shì nǎ guó rén?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Tā shì Rìběn rén."
+          }
+        ],
+        "opcoes": [
+          "她是日本人",
+          "她是哪国人",
+          "她日本人"
+        ],
+        "resposta": "她是日本人",
+        "pt": "(看图会话: a moça de quimono) — Ela é japonesa."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "这是林医生。这是陈老师。",
+            "pinyin": "Zhè shì Lín yīshēng. Zhè shì Chén lǎoshī."
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Lín yīshēng, nín hǎo."
+          },
+          {
+            "quem": "C",
+            "texto": "您好，林医生。",
+            "pinyin": "Nín hǎo, Lín yīshēng."
+          }
+        ],
+        "opcoes": [
+          "林医生，您好",
+          "林，你好",
+          "医生林，您好"
+        ],
+        "resposta": "林医生，您好",
+        "pt": "Sobrenome + cargo, e 您 para o mais velho."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "这是我朋友。这是___。",
+            "pinyin": "Zhè shì wǒ péngyou. Zhè shì wǒ gēge."
+          },
+          {
+            "quem": "B",
+            "texto": "你好！",
+            "pinyin": "Nǐ hǎo!"
+          },
+          {
+            "quem": "C",
+            "texto": "你好！",
+            "pinyin": "Nǐ hǎo!"
+          }
+        ],
+        "opcoes": [
+          "我哥哥",
+          "我是哥哥",
+          "哥哥我"
+        ],
+        "resposta": "我哥哥",
+        "pt": "这是 + quem: este é o meu irmão."
+      }
+    ]
+  },
+  {
+    "id": "c03-tracos-livro",
+    "capitulo": "cap3",
+    "ordem": 12,
+    "tipo": "tracos",
+    "titulo": "Escreva os 汉字 do livro",
+    "resumo": "Os dez básicos e os do texto",
+    "origem": "Livro · pp. 37–39 认写基本汉字",
+    "itens": [
+      {
+        "hanzi": "人",
+        "pinyin": "rén",
+        "pt": "pessoa",
+        "em": "他 们 你"
+      },
+      {
+        "hanzi": "十",
+        "pinyin": "shí",
+        "pt": "dez"
+      },
+      {
+        "hanzi": "匕",
+        "pinyin": "bǐ",
+        "pt": "punhal",
+        "em": "老"
+      },
+      {
+        "hanzi": "中",
+        "pinyin": "zhōng",
+        "pt": "meio",
+        "em": "中国"
+      },
+      {
+        "hanzi": "日",
+        "pinyin": "rì",
+        "pt": "sol",
+        "em": "是"
+      },
+      {
+        "hanzi": "贝",
+        "pinyin": "bèi",
+        "pt": "concha"
+      },
+      {
+        "hanzi": "玉",
+        "pinyin": "yù",
+        "pt": "jade",
+        "em": "国"
+      },
+      {
+        "hanzi": "矢",
+        "pinyin": "shǐ",
+        "pt": "flecha",
+        "em": "医"
+      },
+      {
+        "hanzi": "生",
+        "pinyin": "shēng",
+        "pt": "nascer",
+        "em": "医生"
+      },
+      {
+        "hanzi": "者",
+        "pinyin": "zhě",
+        "pt": "quem",
+        "em": "都"
+      },
+      {
+        "hanzi": "她",
+        "pinyin": "tā",
+        "pt": "ela"
+      },
+      {
+        "hanzi": "那",
+        "pinyin": "nà",
+        "pt": "aquele",
+        "em": "哪 娜"
+      },
+      {
+        "hanzi": "哪",
+        "pinyin": "nǎ",
+        "pt": "qual"
+      },
+      {
+        "hanzi": "都",
+        "pinyin": "dōu",
+        "pt": "todos"
+      },
+      {
+        "hanzi": "老",
+        "pinyin": "lǎo",
+        "pt": "velho",
+        "em": "老师"
+      },
+      {
+        "hanzi": "师",
+        "pinyin": "shī",
+        "pt": "mestre",
+        "em": "老师"
+      },
+      {
+        "hanzi": "国",
+        "pinyin": "guó",
+        "pt": "país",
+        "em": "中国"
+      },
+      {
+        "hanzi": "医",
+        "pinyin": "yī",
+        "pt": "medicina",
+        "em": "医生"
+      },
+      {
+        "hanzi": "是",
+        "pinyin": "shì",
+        "pt": "ser"
+      }
+    ]
+  },
+  {
+    "id": "c04-ouvir-sons",
+    "capitulo": "cap4",
+    "ordem": 8,
+    "tipo": "ouvir",
+    "titulo": "Ouça: qual som?",
+    "resumo": "Doze sílabas: j ou q, üe ou ie, d ou t, -n ou -ng, zh ou ch",
+    "origem": "Livro · p. 47 辨音 Sound discrimination",
+    "itens": [
+      {
+        "opcoes": [
+          "jiāo",
+          "qiāo"
+        ],
+        "sentidos": [
+          "ensinar",
+          "bater"
+        ],
+        "resposta": "jiāo",
+        "pt": "ensinar"
+      },
+      {
+        "opcoes": [
+          "yè",
+          "yuè"
+        ],
+        "sentidos": [
+          "noite",
+          "mês"
+        ],
+        "resposta": "yuè",
+        "pt": "mês"
+      },
+      {
+        "opcoes": [
+          "duì",
+          "tuì"
+        ],
+        "sentidos": [
+          "certo",
+          "recuar"
+        ],
+        "resposta": "duì",
+        "pt": "certo"
+      },
+      {
+        "opcoes": [
+          "tíng",
+          "tián"
+        ],
+        "sentidos": [
+          "parar",
+          "campo"
+        ],
+        "resposta": "tián",
+        "pt": "campo"
+      },
+      {
+        "opcoes": [
+          "yán",
+          "yáng"
+        ],
+        "sentidos": [
+          "fala",
+          "ovelha"
+        ],
+        "resposta": "yán",
+        "pt": "fala"
+      },
+      {
+        "opcoes": [
+          "chǐ",
+          "zhǐ"
+        ],
+        "sentidos": [
+          "régua",
+          "só"
+        ],
+        "resposta": "zhǐ",
+        "pt": "só"
+      },
+      {
+        "opcoes": [
+          "qiāo",
+          "jiāo"
+        ],
+        "sentidos": [
+          "bater",
+          "ensinar"
+        ],
+        "resposta": "qiāo",
+        "pt": "bater"
+      },
+      {
+        "opcoes": [
+          "yuè",
+          "yè"
+        ],
+        "sentidos": [
+          "mês",
+          "noite"
+        ],
+        "resposta": "yè",
+        "pt": "noite"
+      },
+      {
+        "opcoes": [
+          "tuì",
+          "duì"
+        ],
+        "sentidos": [
+          "recuar",
+          "certo"
+        ],
+        "resposta": "tuì",
+        "pt": "recuar"
+      },
+      {
+        "opcoes": [
+          "tián",
+          "tíng"
+        ],
+        "sentidos": [
+          "campo",
+          "parar"
+        ],
+        "resposta": "tíng",
+        "pt": "parar"
+      },
+      {
+        "opcoes": [
+          "yáng",
+          "yán"
+        ],
+        "sentidos": [
+          "ovelha",
+          "fala"
+        ],
+        "resposta": "yáng",
+        "pt": "ovelha"
+      },
+      {
+        "opcoes": [
+          "zhǐ",
+          "chǐ"
+        ],
+        "sentidos": [
+          "só",
+          "régua"
+        ],
+        "resposta": "chǐ",
+        "pt": "régua"
+      }
+    ]
+  },
+  {
+    "id": "c04-ouvir-tons",
+    "capitulo": "cap4",
+    "ordem": 9,
+    "tipo": "ouvir",
+    "titulo": "Ouça: qual tom?",
+    "resumo": "Doze sílabas: a mesma, com tons diferentes",
+    "origem": "Livro · p. 47 辨调 Tone discrimination",
+    "itens": [
+      {
+        "opcoes": [
+          "shǒu",
+          "shòu"
+        ],
+        "sentidos": [
+          "mão",
+          "magro"
+        ],
+        "resposta": "shǒu",
+        "pt": "mão"
+      },
+      {
+        "opcoes": [
+          "xiā",
+          "xià"
+        ],
+        "sentidos": [
+          "camarão",
+          "embaixo"
+        ],
+        "resposta": "xià",
+        "pt": "embaixo"
+      },
+      {
+        "opcoes": [
+          "shuǐ",
+          "shuì"
+        ],
+        "sentidos": [
+          "água",
+          "dormir"
+        ],
+        "resposta": "shuǐ",
+        "pt": "água"
+      },
+      {
+        "opcoes": [
+          "xìn",
+          "xīn"
+        ],
+        "sentidos": [
+          "carta",
+          "coração"
+        ],
+        "resposta": "xīn",
+        "pt": "coração"
+      },
+      {
+        "opcoes": [
+          "bái",
+          "bǎi"
+        ],
+        "sentidos": [
+          "branco",
+          "cem"
+        ],
+        "resposta": "bái",
+        "pt": "branco"
+      },
+      {
+        "opcoes": [
+          "xiào",
+          "xiǎo"
+        ],
+        "sentidos": [
+          "rir",
+          "pequeno"
+        ],
+        "resposta": "xiǎo",
+        "pt": "pequeno"
+      },
+      {
+        "opcoes": [
+          "shòu",
+          "shǒu"
+        ],
+        "sentidos": [
+          "magro",
+          "mão"
+        ],
+        "resposta": "shòu",
+        "pt": "magro"
+      },
+      {
+        "opcoes": [
+          "xià",
+          "xiā"
+        ],
+        "sentidos": [
+          "embaixo",
+          "camarão"
+        ],
+        "resposta": "xiā",
+        "pt": "camarão"
+      },
+      {
+        "opcoes": [
+          "shuì",
+          "shuǐ"
+        ],
+        "sentidos": [
+          "dormir",
+          "água"
+        ],
+        "resposta": "shuì",
+        "pt": "dormir"
+      },
+      {
+        "opcoes": [
+          "xīn",
+          "xìn"
+        ],
+        "sentidos": [
+          "coração",
+          "carta"
+        ],
+        "resposta": "xìn",
+        "pt": "carta"
+      },
+      {
+        "opcoes": [
+          "bǎi",
+          "bái"
+        ],
+        "sentidos": [
+          "cem",
+          "branco"
+        ],
+        "resposta": "bǎi",
+        "pt": "cem"
+      },
+      {
+        "opcoes": [
+          "xiǎo",
+          "xiào"
+        ],
+        "sentidos": [
+          "pequeno",
+          "rir"
+        ],
+        "resposta": "xiào",
+        "pt": "rir"
+      }
+    ]
+  },
+  {
+    "id": "c04-qual-tom",
+    "capitulo": "cap4",
+    "ordem": 10,
+    "tipo": "ouvir",
+    "titulo": "Os quatro tons",
+    "resumo": "As sílabas da lição: ouça e ache o tom",
+    "origem": "Livro · pp. 46–47 四声 The four tones",
+    "itens": [
+      {
+        "opcoes": [
+          "jī",
+          "jí",
+          "jǐ",
+          "jì"
+        ],
+        "resposta": "jì",
+        "pt": "记 — (记者)"
+      },
+      {
+        "opcoes": [
+          "qīng",
+          "qíng",
+          "qǐng",
+          "qìng"
+        ],
+        "resposta": "qǐng",
+        "pt": "请 — por favor"
+      },
+      {
+        "opcoes": [
+          "jīn",
+          "jín",
+          "jǐn",
+          "jìn"
+        ],
+        "resposta": "jìn",
+        "pt": "进 — entrar"
+      },
+      {
+        "opcoes": [
+          "guī",
+          "guí",
+          "guǐ",
+          "guì"
+        ],
+        "resposta": "guì",
+        "pt": "贵 — (贵姓)"
+      },
+      {
+        "opcoes": [
+          "xīng",
+          "xíng",
+          "xǐng",
+          "xìng"
+        ],
+        "resposta": "xìng",
+        "pt": "姓 — sobrenome"
+      },
+      {
+        "opcoes": [
+          "xiān",
+          "xián",
+          "xiǎn",
+          "xiàn"
+        ],
+        "resposta": "xiān",
+        "pt": "先 — (先生)"
+      },
+      {
+        "opcoes": [
+          "yū",
+          "yú",
+          "yǔ",
+          "yù"
+        ],
+        "resposta": "yǔ",
+        "pt": "语 — (语言)"
+      },
+      {
+        "opcoes": [
+          "yān",
+          "yán",
+          "yǎn",
+          "yàn"
+        ],
+        "resposta": "yán",
+        "pt": "言 — (语言)"
+      },
+      {
+        "opcoes": [
+          "xuē",
+          "xué",
+          "xuě",
+          "xuè"
+        ],
+        "resposta": "xué",
+        "pt": "学 — estudar"
+      },
+      {
+        "opcoes": [
+          "yuān",
+          "yuán",
+          "yuǎn",
+          "yuàn"
+        ],
+        "resposta": "yuàn",
+        "pt": "院 — (学院)"
+      },
+      {
+        "opcoes": [
+          "xī",
+          "xí",
+          "xǐ",
+          "xì"
+        ],
+        "resposta": "xí",
+        "pt": "习 — (学习)"
+      },
+      {
+        "opcoes": [
+          "hān",
+          "hán",
+          "hǎn",
+          "hàn"
+        ],
+        "resposta": "hàn",
+        "pt": "汉 — (汉语)"
+      }
+    ]
+  },
+  {
+    "id": "c04-ler",
+    "capitulo": "cap4",
+    "ordem": 11,
+    "tipo": "ler",
+    "titulo": "Leia em voz alta",
+    "resumo": "Combinação de tons, tratamentos, línguas e as frases da sala",
+    "origem": "Livro · pp. 47–49 声调组合 · 双音节 · 课堂用语 · 听述",
+    "itens": [
+      {
+        "texto": "老师",
+        "pinyin": "lǎoshī",
+        "pt": "ˇ + ˉ"
+      },
+      {
+        "texto": "语言",
+        "pinyin": "yǔyán",
+        "pt": "ˇ + ˊ"
+      },
+      {
+        "texto": "可以",
+        "pinyin": "kěyǐ",
+        "pt": "ˇ + ˇ → ké yǐ"
+      },
+      {
+        "texto": "请进",
+        "pinyin": "qǐng jìn",
+        "pt": "ˇ + ˋ"
+      },
+      {
+        "texto": "我们",
+        "pinyin": "wǒmen",
+        "pt": "ˇ + neutro"
+      },
+      {
+        "texto": "力波",
+        "pinyin": "Lìbō",
+        "pt": "ˋ + ˉ"
+      },
+      {
+        "texto": "外婆",
+        "pinyin": "wàipó",
+        "pt": "ˋ + ˊ"
+      },
+      {
+        "texto": "汉语",
+        "pinyin": "Hànyǔ",
+        "pt": "ˋ + ˇ"
+      },
+      {
+        "texto": "贵姓",
+        "pinyin": "guìxìng",
+        "pt": "ˋ + ˋ"
+      },
+      {
+        "texto": "妹妹",
+        "pinyin": "mèimei",
+        "pt": "ˋ + neutro"
+      },
+      {
+        "texto": "太太",
+        "pinyin": "tàitai",
+        "pt": "senhora (casada)"
+      },
+      {
+        "texto": "小姐",
+        "pinyin": "xiǎojie",
+        "pt": "senhorita"
+      },
+      {
+        "texto": "女士",
+        "pinyin": "nǚshì",
+        "pt": "senhora"
+      },
+      {
+        "texto": "经理",
+        "pinyin": "jīnglǐ",
+        "pt": "gerente"
+      },
+      {
+        "texto": "同事",
+        "pinyin": "tóngshì",
+        "pt": "colega"
+      },
+      {
+        "texto": "英语",
+        "pinyin": "Yīngyǔ",
+        "pt": "inglês"
+      },
+      {
+        "texto": "法语",
+        "pinyin": "Fǎyǔ",
+        "pt": "francês"
+      },
+      {
+        "texto": "德语",
+        "pinyin": "Déyǔ",
+        "pt": "alemão"
+      },
+      {
+        "texto": "俄语",
+        "pinyin": "Éyǔ",
+        "pt": "russo"
+      },
+      {
+        "texto": "日语",
+        "pinyin": "Rìyǔ",
+        "pt": "japonês"
+      },
+      {
+        "texto": "注意发音。",
+        "pinyin": "Zhùyì fāyīn.",
+        "pt": "Atenção à pronúncia."
+      },
+      {
+        "texto": "注意声调。",
+        "pinyin": "Zhùyì shēngdiào.",
+        "pt": "Atenção aos tons."
+      },
+      {
+        "texto": "对不对？",
+        "pinyin": "Duì bu duì?",
+        "pt": "Está certo?"
+      },
+      {
+        "texto": "对了。",
+        "pinyin": "Duì le.",
+        "pt": "Certo."
+      },
+      {
+        "texto": "不对。",
+        "pinyin": "Bú duì.",
+        "pt": "Errado."
+      },
+      {
+        "texto": "我叫马大为，是语言学院的学生。我学习汉语，杨先生是我们的老师。",
+        "pinyin": "Wǒ jiào Mǎ Dàwéi, shì Yǔyán Xuéyuàn de xuésheng. Wǒ xuéxí Hànyǔ, Yáng xiānsheng shì wǒmen de lǎoshī.",
+        "pt": "Me chamo Ma Dawei, sou aluno do Instituto de Línguas. Estudo chinês; o senhor Yang é o nosso professor."
+      },
+      {
+        "texto": "陆雨平是我朋友，他是记者。认识他，我很高兴。",
+        "pinyin": "Lù Yǔpíng shì wǒ péngyou, tā shì jìzhě. Rènshi tā, wǒ hěn gāoxìng.",
+        "pt": "Lu Yuping é meu amigo, ele é repórter. Fico feliz em conhecê-lo."
+      }
+    ]
+  },
+  {
+    "id": "c04-livro-conversa",
+    "capitulo": "cap4",
+    "ordem": 12,
+    "tipo": "lacuna",
+    "titulo": "Complete a conversa",
+    "resumo": "Sete diálogos: pedir licença, perguntar o sobrenome e o nome",
+    "origem": "Livro · pp. 48–49 会话练习 Conversation practice",
+    "glossario": [
+      {
+        "hanzi": "杨",
+        "pinyin": "Yáng",
+        "pt": "(sobrenome)"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "___？",
+            "pinyin": "Kěyǐ jìnlai ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "请进！",
+            "pinyin": "Qǐng jìn!"
+          }
+        ],
+        "opcoes": [
+          "可以进来吗",
+          "您贵姓",
+          "请进"
+        ],
+        "resposta": "可以进来吗",
+        "pt": "(看图会话: o homem na porta) — Posso entrar? — Entre!"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "您贵姓？",
+            "pinyin": "Nín guìxìng?"
+          },
+          {
+            "quem": "B",
+            "texto": "___，叫陆雨平。",
+            "pinyin": "Wǒ xìng Lù, jiào Lù Yǔpíng."
+          }
+        ],
+        "opcoes": [
+          "我姓陆",
+          "我贵姓陆",
+          "我叫陆"
+        ],
+        "resposta": "我姓陆",
+        "pt": "— Seu sobrenome? — Lu; me chamo Lu Yuping. (贵 só para o outro)"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我叫杨。___我很高兴。",
+            "pinyin": "Wǒ jiào Yáng. Rènshi nǐ wǒ hěn gāoxìng."
+          },
+          {
+            "quem": "B",
+            "texto": "认识您我也很高兴。",
+            "pinyin": "Rènshi nín wǒ yě hěn gāoxìng."
+          }
+        ],
+        "opcoes": [
+          "认识你",
+          "请问",
+          "你好吗"
+        ],
+        "resposta": "认识你",
+        "pt": "— Prazer em conhecer você. — O prazer é meu."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你姓什么？",
+            "pinyin": "Nǐ xìng shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Wǒ xìng Mǎ."
+          }
+        ],
+        "opcoes": [
+          "我姓马",
+          "我是马",
+          "我马"
+        ],
+        "resposta": "我姓马",
+        "pt": "姓 já é o verbo: 我姓马, sem 是."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他姓什么？",
+            "pinyin": "Tā xìng shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Tā xìng Lín."
+          }
+        ],
+        "opcoes": [
+          "他姓林",
+          "他贵姓林",
+          "我姓林"
+        ],
+        "resposta": "他姓林",
+        "pt": "Para terceira pessoa, 他姓什么 — nunca 他贵姓."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他叫什么？",
+            "pinyin": "Tā jiào shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Tā jiào Mǎ Dàwéi."
+          }
+        ],
+        "opcoes": [
+          "他叫马大为",
+          "他姓马大为",
+          "他是叫马大为"
+        ],
+        "resposta": "他叫马大为",
+        "pt": "叫 dá o nome inteiro; 姓, só o sobrenome."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你是加拿大人吗？",
+            "pinyin": "Nǐ shì Jiānádà rén ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "___加拿大人，我是美国人。",
+            "pinyin": "Wǒ bú shì Jiānádà rén, wǒ shì Měiguó rén."
+          }
+        ],
+        "opcoes": [
+          "我不是",
+          "我是不",
+          "我没"
+        ],
+        "resposta": "我不是",
+        "pt": "O 不 vem antes do 是."
+      }
+    ]
   }
 ]
