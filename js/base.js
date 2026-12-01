@@ -323,6 +323,8 @@ delete settings.aulas;
 if (!Array.isArray(settings.origens)) settings.origens = [];
 // 🎓 os níveis do HSK marcados ('1', '2', '3'); vazio = eixo desligado. Ver noNivelHSK.
 if (!Array.isArray(settings.hsk)) settings.hsk = [];
+// 🔑 só as frases-chave (tags "chave"); vale só com o deck de frases. Ver filtraChave.
+settings.chave = !!settings.chave;
 // erro: número = piso de erros; null = eixo desligado
 if (settings.erro !== null && !ERRO_FAIXAS.includes(settings.erro)) settings.erro = null;
 settings.escopoOpen = !!settings.escopoOpen;
