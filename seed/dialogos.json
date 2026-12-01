@@ -469,5 +469,26 @@
       { "quem": "outro", "card": "fr-doze-de-novembro" },
       { "quem": "voce", "card": "fr-voltamos-dia-doze", "dica": "combine de voltar nesse dia pra comer o macarrão da longevidade" }
     ]
+  },
+  {
+    "id": "dl-cap1-oi-luyuping",
+    "titulo": "Olá!",
+    "deck": "saudacoes",
+    "cena": "Você é o Libo. O jornalista Lu Yuping passa por você na frente da escola e cumprimenta.",
+    "falas": [
+      { "quem": "outro", "card": "fr-oi-libo" },
+      { "quem": "voce", "card": "fr-oi-luyuping", "dica": "cumprimente de volta, chamando ele pelo nome" }
+    ]
+  },
+  {
+    "id": "dl-cap1-como-vai-linna",
+    "titulo": "Você está bem?",
+    "deck": "saudacoes",
+    "cena": "Você é a Lin Na. O Libo te encontra e pergunta como você está.",
+    "falas": [
+      { "quem": "outro", "card": "fr-linna-como-vai" },
+      { "quem": "voce", "card": "fr-bem-e-voce", "dica": "diga que está bem e devolva a pergunta" },
+      { "quem": "outro", "card": "fr-tambem-muito-bem" }
+    ]
   }
 ]

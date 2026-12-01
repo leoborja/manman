@@ -164,9 +164,9 @@
   {"id":"fr-amo-mae","tipo":"frase","hanzi":"我爱我妈妈","pinyin":"Wǒ ài wǒ māma","pt":"Eu amo minha mãe","deck":"gostos","fonte":"duolingo"},
   {"id":"fr-nao-gosto-mat","tipo":"frase","hanzi":"我不喜欢数学","pinyin":"Wǒ bù xǐhuan shùxué","pt":"Não gosto de matemática","deck":"gostos","fonte":"duolingo"},
   {"id":"fr-aula-musica","tipo":"frase","hanzi":"我喜欢音乐课","pinyin":"Wǒ xǐhuan yīnyuè kè","pt":"Eu gosto da aula de música","deck":"gostos","fonte":"duolingo","nota":"音乐课 = música + aula. O que qualifica vem na frente, sempre"},
-  {"id":"fr-como-vai","tipo":"frase","hanzi":"你好吗","pinyin":"Nǐ hǎo ma","pt":"Você está bem?","deck":"saudacoes","fonte":"cap1"},
+  {"id":"fr-como-vai","tipo":"frase","hanzi":"你好吗","pinyin":"Nǐ hǎo ma","pt":"Você está bem?","deck":"saudacoes","fonte":"cap1","tags":["chave"]},
   {"id":"fr-bem-obrigado","tipo":"frase","hanzi":"我很好，谢谢","pinyin":"Wǒ hěn hǎo, xièxie","pt":"Estou bem, obrigado","deck":"saudacoes","fonte":"duolingo"},
-  {"id":"fr-bem-e-voce","tipo":"frase","hanzi":"我很好，你呢","pinyin":"Wǒ hěn hǎo, nǐ ne","pt":"Estou bem, e você?","deck":"saudacoes","fonte":"cap1","nota":"O 呢 devolve a pergunta sem repetir nada: 'e você?'"},
+  {"id":"fr-bem-e-voce","tipo":"frase","hanzi":"我很好，你呢","pinyin":"Wǒ hěn hǎo, nǐ ne","pt":"Estou bem, e você?","deck":"saudacoes","fonte":"cap1","nota":"O 呢 devolve a pergunta sem repetir nada: 'e você?'","tags":["chave"]},
   {"id":"fr-somos-amigos","tipo":"frase","hanzi":"我们是朋友","pinyin":"Wǒmen shì péngyou","pt":"Nós somos amigos","deck":"identidade","fonte":"cap3"},
   {"id":"fr-ele-namorado","tipo":"frase","hanzi":"他是我男朋友","pinyin":"Tā shì wǒ nánpéngyou","pt":"Ele é meu namorado","deck":"familia","fonte":"cap3"},
   {"id":"fr-voce-brasil","tipo":"frase","hanzi":"你也是巴西人吗","pinyin":"Nǐ yě shì Bāxī rén ma","pt":"Você também é brasileiro?","deck":"identidade","fonte":"duolingo"},
@@ -1413,5 +1413,8 @@
   {"id":"fr-gosta-de-cha","tipo":"frase","hanzi":"你喜欢喝茶吗？","pinyin":"Nǐ xǐhuan hē chá ma?","pt":"Você gosta de chá?","deck":"comida","fonte":"cap9"},
   {"id":"fr-uma-filha-e-um-filho","tipo":"frase","hanzi":"他有一个女儿和一个儿子。","pinyin":"Tā yǒu yí ge nǚ'ér hé yí ge érzi.","pt":"Ele tem uma filha e um filho.","deck":"familia","fonte":"cap9"},
   {"id":"fr-vamos-nadar-pode-ser","tipo":"frase","hanzi":"我们去游泳，好吗？","pinyin":"Wǒmen qù yóuyǒng, hǎo ma?","pt":"Vamos nadar, que tal?","deck":"gostos","fonte":"cap9","nota":"Pra recusar com educação, nada de 不好: 对不起，我没有时间"},
-  {"id":"fr-desculpa-sem-tempo","tipo":"frase","hanzi":"对不起，我没有时间。","pinyin":"Duìbuqǐ, wǒ méiyǒu shíjiān.","pt":"Desculpa, não tenho tempo.","deck":"uteis","fonte":"cap9","nota":"O 'não' educado a um convite com 好吗"}
+  {"id":"fr-desculpa-sem-tempo","tipo":"frase","hanzi":"对不起，我没有时间。","pinyin":"Duìbuqǐ, wǒ méiyǒu shíjiān.","pt":"Desculpa, não tenho tempo.","deck":"uteis","fonte":"cap9","nota":"O 'não' educado a um convite com 好吗"},
+  {"id":"fr-ni-hao","tipo":"frase","hanzi":"你好。","pinyin":"Nǐ hǎo.","pt":"Olá.","deck":"saudacoes","fonte":"cap1","nota":"O cumprimento de sempre, a qualquer hora e com qualquer pessoa. A resposta é a mesma: 你好。 Os dois 3º tons seguidos: o primeiro sobe, ní hǎo","tags":["chave"]},
+  {"id":"fr-oi-luyuping","tipo":"frase","hanzi":"你好，陆雨平。","pinyin":"Nǐ hǎo, Lù Yǔpíng.","pt":"Oi, Lu Yuping.","deck":"saudacoes","fonte":"cap1","nota":"A resposta da primeira fala do livro: o mesmo 你好, agora com o nome no fim"},
+  {"id":"fr-tambem-muito-bem","tipo":"frase","hanzi":"也很好。","pinyin":"Yě hěn hǎo.","pt":"Também estou bem.","deck":"saudacoes","fonte":"cap1","nota":"Sem o 我: quando o contexto deixa claro, o sujeito cai. Três 3º tons seguidos se leem yé hén hǎo","tags":["chave"]}
 ]
