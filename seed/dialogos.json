@@ -585,5 +585,39 @@
       { "quem": "outro", "card": "fr-tambem-estudante-instituto" },
       { "quem": "outro", "card": "fr-estudo-mandarim" }
     ]
+  },
+  {
+    "id": "dl-cap5-quarto-da-wang",
+    "titulo": "O quarto da Wang Xiaoyun",
+    "deck": "lugares",
+    "cena": "Você bate na porta de um quarto do dormitório procurando a Wang Xiaoyun. Quem abre é a colega de quarto dela.",
+    "falas": [
+      { "quem": "voce", "card": "fr-quarto-da-wang", "dica": "pergunte com educação se aquele é o quarto da Wang Xiaoyun" },
+      { "quem": "outro", "card": "fr-e-sim" },
+      { "quem": "outro", "card": "fr-entre-sente" },
+      { "quem": "voce", "card": "fr-obrigado", "dica": "agradeça" },
+      { "quem": "voce", "card": "fr-wang-esta", "dica": "pergunte se a Wang Xiaoyun está" },
+      { "quem": "outro", "card": "fr-ela-nao-esta" },
+      { "quem": "voce", "card": "fr-ela-onde", "dica": "pergunte onde ela está" },
+      { "quem": "outro", "card": "fr-desculpa-nao-sei" },
+      { "quem": "voce", "card": "fr-tudo-bem", "dica": "diga que não tem problema" },
+      { "quem": "voce", "card": "fr-ok-tchau", "dica": "despeça-se" },
+      { "quem": "outro", "card": "fr-tchau" }
+    ]
+  },
+  {
+    "id": "dl-cap5-refeitorio",
+    "titulo": "Onde fica o refeitório?",
+    "deck": "lugares",
+    "cena": "Você é o Ma Dawei e está atrasado para almoçar com os amigos. Primeiro precisa achar o refeitório.",
+    "falas": [
+      { "quem": "voce", "card": "fr-moca-refeitorio", "dica": "chame a moça e pergunte onde fica o refeitório" },
+      { "quem": "outro", "card": "fr-sala-204" },
+      { "quem": "voce", "card": "fr-obrigado", "dica": "agradeça" },
+      { "quem": "outro", "card": "fr-de-nada" },
+      { "quem": "outro", "card": "fr-dawei-estamos-aqui" },
+      { "quem": "voce", "card": "fr-desculpa-atraso", "dica": "peça desculpas pelo atraso" },
+      { "quem": "outro", "card": "fr-tudo-bem" }
+    ]
   }
 ]
