@@ -550,5 +550,40 @@
       { "quem": "outro", "card": "fr-ola-vovo" },
       { "quem": "outro", "card": "fr-ola-chen-resposta" }
     ]
+  },
+  {
+    "id": "dl-cap4-posso-entrar",
+    "titulo": "Posso entrar?",
+    "deck": "saudacoes",
+    "cena": "Você é a Lin Na. O professor Yang bate na porta, e você está com o seu amigo jornalista, o Lu Yuping.",
+    "falas": [
+      { "quem": "outro", "card": "fr-posso-entrar" },
+      { "quem": "voce", "card": "fr-entre", "dica": "convide-o a entrar" },
+      { "quem": "voce", "card": "fr-ola-prof-yang", "dica": "cumprimente o professor Yang" },
+      { "quem": "voce", "card": "fr-este-amigo", "dica": "apresente o seu amigo" },
+      { "quem": "voce", "card": "fr-ele-reporter", "dica": "diga que ele é jornalista" },
+      { "quem": "outro", "card": "fr-qingwen-guixing" },
+      { "quem": "outro", "card": "fr-sobrenome-lu" },
+      { "quem": "outro", "card": "fr-ola-senhor-lu" },
+      { "quem": "outro", "card": "fr-prazer-conhecer" },
+      { "quem": "outro", "card": "fr-prazer-tambem-prof" }
+    ]
+  },
+  {
+    "id": "dl-cap4-me-apresento",
+    "titulo": "Eu me apresento",
+    "deck": "identidade",
+    "cena": "Você é a Lin Na, no primeiro dia de aula. Um colega senta do seu lado.",
+    "falas": [
+      { "quem": "voce", "card": "fr-estudante-instituto", "dica": "diga que é aluna do Instituto de Línguas" },
+      { "quem": "voce", "card": "fr-sobrenome-lin", "dica": "diga seu sobrenome e seu nome" },
+      { "quem": "voce", "card": "fr-sou-ingles", "dica": "diga que é inglesa" },
+      { "quem": "voce", "card": "fr-qual-sobrenome", "dica": "pergunte o sobrenome dele" },
+      { "quem": "outro", "card": "fr-sobrenome-ma" },
+      { "quem": "voce", "card": "fr-voce-canadense", "dica": "pergunte se ele é canadense" },
+      { "quem": "outro", "card": "fr-nao-canadense" },
+      { "quem": "outro", "card": "fr-tambem-estudante-instituto" },
+      { "quem": "outro", "card": "fr-estudo-mandarim" }
+    ]
   }
 ]
