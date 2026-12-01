@@ -2557,5 +2557,169 @@
         "certa": 1
       }
     ]
+  },
+  {
+    "id": "h-familia-do-libo",
+    "titulo": "丁力波的家",
+    "pinyin": "Dīng Lìbō de jiā",
+    "pt": "A família do Ding Libo",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8"
+    ],
+    "linhas": [
+      {
+        "hanzi": "丁力波是加拿大学生。",
+        "pinyin": "Dīng Lìbō shì Jiānádà xuésheng.",
+        "pt": "O Ding Libo é um estudante canadense."
+      },
+      {
+        "hanzi": "他家有五口人：爸爸、妈妈、哥哥、弟弟和他。",
+        "pinyin": "Tā jiā yǒu wǔ kǒu rén: bàba, māma, gēge, dìdi hé tā.",
+        "pt": "Na família dele são cinco: o pai, a mãe, o irmão mais velho, o mais novo e ele."
+      },
+      {
+        "hanzi": "他妈妈姓丁，叫丁云，是中国人。",
+        "pinyin": "Tā māma xìng Dīng, jiào Dīng Yún, shì Zhōngguó rén.",
+        "pt": "A mãe tem o sobrenome Ding, se chama Ding Yun e é chinesa."
+      },
+      {
+        "hanzi": "他爸爸叫古波，是加拿大人。",
+        "pinyin": "Tā bàba jiào Gǔ Bō, shì Jiānádà rén.",
+        "pt": "O pai se chama Gu Bo e é canadense."
+      },
+      {
+        "hanzi": "二十年前，古波在加拿大认识了丁云。",
+        "pinyin": "Èrshí nián qián, Gǔ Bō zài Jiānádà rènshi le Dīng Yún.",
+        "pt": "Vinte anos atrás, o Gu Bo conheceu a Ding Yun no Canadá."
+      },
+      {
+        "hanzi": "那时候，丁云学习英语，古波学习汉语。",
+        "pinyin": "Nà shíhou, Dīng Yún xuéxí Yīngyǔ, Gǔ Bō xuéxí Hànyǔ.",
+        "pt": "Naquela época, a Ding Yun estudava inglês e o Gu Bo, chinês."
+      },
+      {
+        "hanzi": "现在，丁云和古波都是汉语教授。",
+        "pinyin": "Xiànzài, Dīng Yún hé Gǔ Bō dōu shì Hànyǔ jiàoshòu.",
+        "pt": "Hoje os dois são professores universitários de chinês."
+      },
+      {
+        "hanzi": "他们有三个男孩子，没有女孩子。",
+        "pinyin": "Tāmen yǒu sān ge nán háizi, méiyǒu nǚ háizi.",
+        "pt": "Eles têm três meninos e nenhuma menina."
+      },
+      {
+        "hanzi": "现在，丁力波和他哥哥、弟弟都在北京。",
+        "pinyin": "Xiànzài, Dīng Lìbō hé tā gēge, dìdi dōu zài Běijīng.",
+        "pt": "Agora o Ding Libo e os irmãos estão todos em Pequim."
+      },
+      {
+        "hanzi": "丁力波是语言学院的学生，他学习汉语。",
+        "pinyin": "Dīng Lìbō shì Yǔyán Xuéyuàn de xuésheng, tā xuéxí Hànyǔ.",
+        "pt": "O Ding Libo é aluno do Instituto de Línguas e estuda chinês."
+      },
+      {
+        "hanzi": "他很喜欢语言学院。",
+        "pinyin": "Tā hěn xǐhuan Yǔyán Xuéyuàn.",
+        "pt": "Ele gosta muito do instituto."
+      },
+      {
+        "hanzi": "语言学院不太大，有十二个系。",
+        "pinyin": "Yǔyán Xuéyuàn bú tài dà, yǒu shí'èr ge xì.",
+        "pt": "O instituto não é muito grande: tem doze departamentos."
+      },
+      {
+        "hanzi": "汉语系有一百个中国老师，学生都是外国人。",
+        "pinyin": "Hànyǔ xì yǒu yìbǎi ge Zhōngguó lǎoshī, xuésheng dōu shì wàiguó rén.",
+        "pt": "O departamento de chinês tem cem professores chineses, e os alunos são todos estrangeiros."
+      },
+      {
+        "hanzi": "外语系的学生是中国人，外语系有很多外国老师。",
+        "pinyin": "Wàiyǔ xì de xuésheng shì Zhōngguó rén, wàiyǔ xì yǒu hěn duō wàiguó lǎoshī.",
+        "pt": "Os alunos de línguas estrangeiras são chineses, e lá tem muitos professores estrangeiros."
+      },
+      {
+        "hanzi": "丁力波的中国朋友都是外语系的学生。",
+        "pinyin": "Dīng Lìbō de Zhōngguó péngyou dōu shì wàiyǔ xì de xuésheng.",
+        "pt": "Os amigos chineses do Ding Libo são todos de línguas estrangeiras."
+      },
+      {
+        "hanzi": "丁力波的哥哥学习历史专业，他弟弟的专业是经济。",
+        "pinyin": "Dīng Lìbō de gēge xuéxí lìshǐ zhuānyè, tā dìdi de zhuānyè shì jīngjì.",
+        "pt": "O irmão mais velho estuda história; o mais novo, economia."
+      },
+      {
+        "hanzi": "他们的外婆也在北京。",
+        "pinyin": "Tāmen de wàipó yě zài Běijīng.",
+        "pt": "A avó materna deles também está em Pequim."
+      },
+      {
+        "hanzi": "他们常常去外婆家，他们很爱外婆。",
+        "pinyin": "Tāmen chángcháng qù wàipó jiā, tāmen hěn ài wàipó.",
+        "pt": "Eles vão muito à casa da avó: gostam muito dela."
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "丁力波家有几口人？",
+        "pinyin": "Dīng Lìbō jiā yǒu jǐ kǒu rén?",
+        "pt": "Quantas pessoas tem a família do Ding Libo?",
+        "opcoes": [
+          {
+            "hanzi": "有四口人。",
+            "pinyin": "Yǒu sì kǒu rén.",
+            "pt": "Quatro."
+          },
+          {
+            "hanzi": "有五口人。",
+            "pinyin": "Yǒu wǔ kǒu rén.",
+            "pt": "Cinco."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "古波是哪国人？",
+        "pinyin": "Gǔ Bō shì nǎ guó rén?",
+        "pt": "De que país é o Gu Bo?",
+        "opcoes": [
+          {
+            "hanzi": "他是加拿大人。",
+            "pinyin": "Tā shì Jiānádà rén.",
+            "pt": "Canadá."
+          },
+          {
+            "hanzi": "他是中国人。",
+            "pinyin": "Tā shì Zhōngguó rén.",
+            "pt": "China."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "丁力波的弟弟学习什么专业？",
+        "pinyin": "Dīng Lìbō de dìdi xuéxí shénme zhuānyè?",
+        "pt": "Que curso faz o irmão mais novo do Ding Libo?",
+        "opcoes": [
+          {
+            "hanzi": "他学习历史。",
+            "pinyin": "Tā xuéxí lìshǐ.",
+            "pt": "História."
+          },
+          {
+            "hanzi": "他学习经济。",
+            "pinyin": "Tā xuéxí jīngjì.",
+            "pt": "Economia."
+          }
+        ],
+        "certa": 1
+      }
+    ]
   }
 ]
