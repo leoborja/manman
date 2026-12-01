@@ -140,6 +140,11 @@ Regras que importam:
 - **`data_aula`** é o dia da aula em que a palavra entrou (`"2026-09-10"`). Fica como
   registro — não é mais filtro. Palavra que não veio de aula não leva.
 - **`nota`** é opcional e aparece no verso.
+- **Frase-chave** (as 核心句 / KEY SENTENCES da lição) leva `"tags": ["chave"]`. É
+  `tags`, e não um campo próprio, porque o banco só guarda as colunas que o `seed.py`
+  manda — um `"chave": true` sumiria no caminho e o app nunca o veria. Se a frase-chave
+  já existe no deck (de outro capítulo), só ganha a tag: não troca de `fonte` nem de id.
+  Se o livro a escreve diferente de uma frase do texto, entra como frase própria.
 - **Não apague cartas do JSON.** O seed é upsert: insere e atualiza, nunca remove. A carta
   fica viva no banco e no app, e some do JSON — que é o pior dos dois mundos. Pra tirar
   de verdade (com o ok do Leo), marque `"deleted": true` na carta: o seed manda, e ela
