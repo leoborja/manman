@@ -518,5 +518,37 @@
       { "quem": "outro", "card": "fr-tambem-cafe" },
       { "quem": "voce", "card": "fr-entao-todos-cafe", "dica": "feche o pedido: café para todos" }
     ]
+  },
+  {
+    "id": "dl-cap3-quem-e-aquela",
+    "titulo": "Quem é aquela?",
+    "deck": "paises",
+    "cena": "Você é o Ding Libo. Seu irmão vê uma mulher passando e quer saber quem é.",
+    "falas": [
+      { "quem": "outro", "card": "fr-quem-e" },
+      { "quem": "voce", "card": "fr-nosso-professor", "dica": "diga que é a sua professora" },
+      { "quem": "outro", "card": "fr-ela-pais" },
+      { "quem": "voce", "card": "fr-ela-chinesa", "dica": "diga que ela é chinesa" },
+      { "quem": "voce", "card": "fr-professores-chineses", "dica": "conte que todos os seus professores são chineses" }
+    ]
+  },
+  {
+    "id": "dl-cap3-apresentando",
+    "titulo": "Esta é a minha avó",
+    "deck": "familia",
+    "cena": "Você é o Ding Libo e encontra a professora Chen. Você está com seu irmão, um amigo e a sua avó.",
+    "falas": [
+      { "quem": "voce", "card": "fr-ola-prof-chen", "dica": "cumprimente a professora com respeito" },
+      { "quem": "voce", "card": "fr-este-irmao", "dica": "apresente o seu irmão" },
+      { "quem": "voce", "card": "fr-prof-lingua", "dica": "diga que ele é professor de língua estrangeira" },
+      { "quem": "outro", "card": "fr-ni-hao" },
+      { "quem": "voce", "card": "fr-este-amigo", "dica": "apresente o seu amigo" },
+      { "quem": "outro", "card": "fr-tambem-prof" },
+      { "quem": "outro", "card": "fr-medico-nao-prof" },
+      { "quem": "outro", "card": "fr-sua-avo" },
+      { "quem": "voce", "card": "fr-avo-materna", "dica": "diga que não: é a sua avó materna" },
+      { "quem": "outro", "card": "fr-ola-vovo" },
+      { "quem": "outro", "card": "fr-ola-chen-resposta" }
+    ]
   }
 ]

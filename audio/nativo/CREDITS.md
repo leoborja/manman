@@ -588,3 +588,4 @@ Os arquivos do Shtooka (Zh-…) são nomeados por pinyin, não por caractere —
 | 上海 | Shànghǎi | [Zh-上海.ogg](https://commons.wikimedia.org/wiki/File%3AZh-%E4%B8%8A%E6%B5%B7.ogg) | ? | Justinrleung | CC BY-SA 3.0 |
 | 尼 | ní | [Zh-ní.ogg](https://commons.wikimedia.org/wiki/File%3AZh-n%C3%AD.ogg) | 泥 | Yue Tan | CC BY-SA 3.0 us |
 | 黑板 | hēibǎn | [Zh-hēibǎn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-h%C4%93ib%C7%8En.ogg) | 黑板 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 农民 | nóngmín | [Zh-nóngmín.ogg](https://commons.wikimedia.org/wiki/File%3AZh-n%C3%B3ngm%C3%ADn.ogg) | 农民 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
