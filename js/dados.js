@@ -2,9 +2,15 @@
 'use strict';
 
 // ── SRS (SM-2 simplificado) ─────────────────────────────────
+// A carta que ainda não venceu (o Curso, a lição de um capítulo, o filtro ❌ e a ⭐ puxam
+// essas) é PRÁTICA: acertar de novo antes da data não prova memória nenhuma, e cada
+// "Acertei" multiplicava o intervalo pelo ease outra vez — dez rodadas no mesmo dia
+// levavam a carta pra 2550. Só o "Errei" mexe nela, porque esquecer é informação.
+function srsAdiantada(s) { return !!s && !!s.due && s.due > todayStr(); }
 function srsPreview(state, grade) { // rótulo do próximo intervalo
   const s = state || { reps: 0, ivl: 0, ease: EASE_START };
   if (grade === 'again') return '<10 min';
+  if (srsAdiantada(state)) return 'prática';
   if (grade === 'hard') return Math.max(1, Math.round((s.ivl || 1) * 1.2)) + 'd';
   if (s.reps === 0) return '1d';
   if (s.reps === 1) return '3d';
@@ -12,6 +18,7 @@ function srsPreview(state, grade) { // rótulo do próximo intervalo
 }
 function srsApply(id, grade) {
   const s = srs[id] || { reps: 0, ivl: 0, ease: EASE_START, due: todayStr() };
+  if (grade !== 'again' && srsAdiantada(srs[id])) return s;
   if (grade === 'again') {
     s.ease = Math.max(EASE_MIN, s.ease - 0.2);
     s.reps = 0; s.ivl = 0; s.due = todayStr();
