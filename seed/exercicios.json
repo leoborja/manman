@@ -12019,5 +12019,1593 @@
         "em": "吗 妈"
       }
     ]
+  },
+  {
+    "id": "c07-substituir-1",
+    "capitulo": "cap7",
+    "ordem": 5,
+    "tipo": "substituir",
+    "titulo": "Substitua 1",
+    "resumo": "Quem é, como se chama, de que país: 12 trocas",
+    "origem": "Livro · pp. 96–97 句型替换 (1)–(4)",
+    "glossario": [
+      {
+        "hanzi": "名片",
+        "pinyin": "míngpiàn",
+        "pt": "cartão de visita"
+      },
+      {
+        "hanzi": "教授",
+        "pinyin": "jiàoshòu",
+        "pt": "professor (universitário)"
+      },
+      {
+        "hanzi": "物理",
+        "pinyin": "wùlǐ",
+        "pt": "física"
+      },
+      {
+        "hanzi": "数学",
+        "pinyin": "shùxué",
+        "pt": "matemática"
+      },
+      {
+        "hanzi": "历史",
+        "pinyin": "lìshǐ",
+        "pt": "história"
+      },
+      {
+        "hanzi": "化学",
+        "pinyin": "huàxué",
+        "pt": "química"
+      },
+      {
+        "hanzi": "哲学",
+        "pinyin": "zhéxué",
+        "pt": "filosofia"
+      },
+      {
+        "hanzi": "音乐",
+        "pinyin": "yīnyuè",
+        "pt": "música"
+      },
+      {
+        "hanzi": "经济",
+        "pinyin": "jīngjì",
+        "pt": "economia"
+      },
+      {
+        "hanzi": "美术",
+        "pinyin": "měishù",
+        "pt": "artes"
+      },
+      {
+        "hanzi": "文学",
+        "pinyin": "wénxué",
+        "pt": "literatura"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "那是谁？"
+          },
+          {
+            "quem": "B",
+            "texto": "那是{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "他姓什么？"
+          },
+          {
+            "quem": "B",
+            "texto": "他姓{1}。"
+          }
+        ],
+        "modelo": [
+          "我朋友",
+          "马"
+        ],
+        "cartao": "她男朋友 · 张",
+        "respostas": [
+          "她男朋友",
+          "张"
+        ],
+        "distratores": [
+          "丁",
+          "英国记者"
+        ],
+        "pt": "— Quem é aquele? — O namorado dela. — Sobrenome? — Zhang."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "那是谁？"
+          },
+          {
+            "quem": "B",
+            "texto": "那是{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "他姓什么？"
+          },
+          {
+            "quem": "B",
+            "texto": "他姓{1}。"
+          }
+        ],
+        "modelo": [
+          "我朋友",
+          "马"
+        ],
+        "cartao": "加拿大学生 · 丁",
+        "respostas": [
+          "加拿大学生",
+          "丁"
+        ],
+        "distratores": [
+          "林",
+          "她男朋友"
+        ],
+        "pt": "— Quem é aquele? — Um aluno canadense. — Sobrenome? — Ding."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "那是谁？"
+          },
+          {
+            "quem": "B",
+            "texto": "那是{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "她姓什么？"
+          },
+          {
+            "quem": "B",
+            "texto": "她姓{1}。"
+          }
+        ],
+        "modelo": [
+          "我朋友",
+          "马"
+        ],
+        "cartao": "英国记者 · 林",
+        "respostas": [
+          "英国记者",
+          "林"
+        ],
+        "distratores": [
+          "张",
+          "加拿大学生"
+        ],
+        "pt": "— Quem é aquela? — Uma repórter inglesa. — Sobrenome? — Lin."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "谁是{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "他是{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "{0}叫什么名字？"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}叫{1}。"
+          }
+        ],
+        "modelo": [
+          "王小姐",
+          "王玉文"
+        ],
+        "cartao": "宋先生 · 宋华",
+        "respostas": [
+          "宋先生",
+          "宋华"
+        ],
+        "distratores": [
+          "张林生",
+          "林小姐"
+        ],
+        "pt": "— Quem é o sr. Song? — É ele. — Como se chama? — Song Hua."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "谁是{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "他是{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "{0}叫什么名字？"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}叫{1}。"
+          }
+        ],
+        "modelo": [
+          "王小姐",
+          "王玉文"
+        ],
+        "cartao": "张老师 · 张林生",
+        "respostas": [
+          "张老师",
+          "张林生"
+        ],
+        "distratores": [
+          "宋华",
+          "宋先生"
+        ],
+        "pt": "— Quem é o professor Zhang? — É ele. — Como se chama? — Zhang Linsheng."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "谁是{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "她是{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "{0}叫什么名字？"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}叫{1}。"
+          }
+        ],
+        "modelo": [
+          "王小姐",
+          "王玉文"
+        ],
+        "cartao": "林小姐 · 林娜",
+        "respostas": [
+          "林小姐",
+          "林娜"
+        ],
+        "distratores": [
+          "张林生",
+          "张老师"
+        ],
+        "pt": "— Quem é a srta. Lin? — É ela. — Como se chama? — Lin Na."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他是{0}吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "他不是{1}，他是{2}。"
+          }
+        ],
+        "modelo": [
+          "你们老师",
+          "我们老师",
+          "我朋友"
+        ],
+        "cartao": "你学生 · 我朋友",
+        "respostas": [
+          "你学生",
+          "我学生",
+          "我朋友"
+        ],
+        "distratores": [
+          "你朋友",
+          "你学生们"
+        ],
+        "pt": "— Ele é seu aluno? — Não é meu aluno, é meu amigo. (你 vira 我 na resposta)"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他是{0}吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "他不是{1}，他是{2}。"
+          }
+        ],
+        "modelo": [
+          "你们老师",
+          "我们老师",
+          "我朋友"
+        ],
+        "cartao": "中文老师 · 美术老师",
+        "respostas": [
+          "中文老师",
+          "中文老师",
+          "美术老师"
+        ],
+        "distratores": [
+          "张教授",
+          "我们老师"
+        ],
+        "pt": "— Ele é professor de chinês? — Não, é professor de artes."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他是{0}吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "他不是{1}，他是{2}。"
+          }
+        ],
+        "modelo": [
+          "你们老师",
+          "我们老师",
+          "我朋友"
+        ],
+        "cartao": "张教授 · 杨老师",
+        "respostas": [
+          "张教授",
+          "张教授",
+          "杨老师"
+        ],
+        "distratores": [
+          "美术老师",
+          "你学生"
+        ],
+        "pt": "— Ele é o professor Zhang? — Não, é o professor Yang."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你是不是{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "不是，我是{1}。"
+          },
+          {
+            "quem": "A",
+            "texto": "他也是{1}吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "是，他也是{1}。"
+          }
+        ],
+        "modelo": [
+          "中国人",
+          "加拿大人"
+        ],
+        "cartao": "老师 · 学生",
+        "respostas": [
+          "老师",
+          "学生"
+        ],
+        "distratores": [
+          "英国学生",
+          "美国学生"
+        ],
+        "pt": "— Você é professor? — Não, sou aluno. — Ele também? — Sim, também."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你是不是{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "不是，我是{1}。"
+          },
+          {
+            "quem": "A",
+            "texto": "他也是{1}吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "是，他也是{1}。"
+          }
+        ],
+        "modelo": [
+          "中国人",
+          "加拿大人"
+        ],
+        "cartao": "美国学生 · 英国学生",
+        "respostas": [
+          "美国学生",
+          "英国学生"
+        ],
+        "distratores": [
+          "老师",
+          "美术系的学生"
+        ],
+        "pt": "— Você é aluno americano? — Não, inglês. — Ele também? — Também."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你是不是{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "不是，我是{1}。"
+          },
+          {
+            "quem": "A",
+            "texto": "他也是{1}吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "是，他也是{1}。"
+          }
+        ],
+        "modelo": [
+          "中国人",
+          "加拿大人"
+        ],
+        "cartao": "中文系的学生 · 美术系的学生",
+        "respostas": [
+          "中文系的学生",
+          "美术系的学生"
+        ],
+        "distratores": [
+          "英国学生",
+          "学生"
+        ],
+        "pt": "— Você é do departamento de chinês? — Não, de artes. — Ele também? — Também."
+      }
+    ]
+  },
+  {
+    "id": "c07-substituir-2",
+    "capitulo": "cap7",
+    "ordem": 6,
+    "tipo": "substituir",
+    "titulo": "Substitua 2",
+    "resumo": "De quem é, conhece, também não, que curso: 12 trocas",
+    "origem": "Livro · pp. 97–98 句型替换 (5)–(8)",
+    "glossario": [
+      {
+        "hanzi": "名片",
+        "pinyin": "míngpiàn",
+        "pt": "cartão de visita"
+      },
+      {
+        "hanzi": "教授",
+        "pinyin": "jiàoshòu",
+        "pt": "professor (universitário)"
+      },
+      {
+        "hanzi": "物理",
+        "pinyin": "wùlǐ",
+        "pt": "física"
+      },
+      {
+        "hanzi": "数学",
+        "pinyin": "shùxué",
+        "pt": "matemática"
+      },
+      {
+        "hanzi": "历史",
+        "pinyin": "lìshǐ",
+        "pt": "história"
+      },
+      {
+        "hanzi": "化学",
+        "pinyin": "huàxué",
+        "pt": "química"
+      },
+      {
+        "hanzi": "哲学",
+        "pinyin": "zhéxué",
+        "pt": "filosofia"
+      },
+      {
+        "hanzi": "音乐",
+        "pinyin": "yīnyuè",
+        "pt": "música"
+      },
+      {
+        "hanzi": "经济",
+        "pinyin": "jīngjì",
+        "pt": "economia"
+      },
+      {
+        "hanzi": "美术",
+        "pinyin": "měishù",
+        "pt": "artes"
+      },
+      {
+        "hanzi": "文学",
+        "pinyin": "wénxué",
+        "pt": "literatura"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "这是不是{0}的名片？"
+          },
+          {
+            "quem": "B",
+            "texto": "这不是{0}的名片。"
+          },
+          {
+            "quem": "A",
+            "texto": "这是谁的名片？"
+          },
+          {
+            "quem": "B",
+            "texto": "这是{1}的名片。"
+          }
+        ],
+        "modelo": [
+          "你",
+          "她"
+        ],
+        "cartao": "丁力波 · 马大为",
+        "respostas": [
+          "丁力波",
+          "马大为"
+        ],
+        "distratores": [
+          "张教授",
+          "王医生"
+        ],
+        "pt": "— Este é o cartão do Ding Libo? — Não. — De quem é? — Do Ma Dawei."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "这是不是{0}的名片？"
+          },
+          {
+            "quem": "B",
+            "texto": "这不是{0}的名片。"
+          },
+          {
+            "quem": "A",
+            "texto": "这是谁的名片？"
+          },
+          {
+            "quem": "B",
+            "texto": "这是{1}的名片。"
+          }
+        ],
+        "modelo": [
+          "你",
+          "她"
+        ],
+        "cartao": "张教授 · 王医生",
+        "respostas": [
+          "张教授",
+          "王医生"
+        ],
+        "distratores": [
+          "丁力波",
+          "你们老师"
+        ],
+        "pt": "— É o cartão do professor Zhang? — Não. — De quem é? — Do doutor Wang."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "这是不是{0}的名片？"
+          },
+          {
+            "quem": "B",
+            "texto": "这不是{0}的名片。"
+          },
+          {
+            "quem": "A",
+            "texto": "这是谁的名片？"
+          },
+          {
+            "quem": "B",
+            "texto": "这是{1}的名片。"
+          }
+        ],
+        "modelo": [
+          "你",
+          "她"
+        ],
+        "cartao": "你们老师 · 他们老师",
+        "respostas": [
+          "你们老师",
+          "他们老师"
+        ],
+        "distratores": [
+          "马大为",
+          "王医生"
+        ],
+        "pt": "— É o cartão do professor de vocês? — Não. — De quem é? — Do professor deles."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你认识不认识{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "我认识{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "她是哪国人？"
+          },
+          {
+            "quem": "B",
+            "texto": "她是{1}人。"
+          }
+        ],
+        "modelo": [
+          "马大为",
+          "加拿大"
+        ],
+        "cartao": "林小姐 · 英国",
+        "respostas": [
+          "林小姐",
+          "英国"
+        ],
+        "distratores": [
+          "中国",
+          "王医生"
+        ],
+        "pt": "— Conhece a srta. Lin? — Conheço. — De que país ela é? — Inglaterra."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你认识不认识{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "我认识{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "他是哪国人？"
+          },
+          {
+            "quem": "B",
+            "texto": "他是{1}人。"
+          }
+        ],
+        "modelo": [
+          "马大为",
+          "加拿大"
+        ],
+        "cartao": "王医生 · 中国",
+        "respostas": [
+          "王医生",
+          "中国"
+        ],
+        "distratores": [
+          "美国",
+          "白教授"
+        ],
+        "pt": "— Conhece o doutor Wang? — Conheço. — De que país ele é? — China."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你认识不认识{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "我认识{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "他是哪国人？"
+          },
+          {
+            "quem": "B",
+            "texto": "他是{1}人。"
+          }
+        ],
+        "modelo": [
+          "马大为",
+          "加拿大"
+        ],
+        "cartao": "白教授 · 美国",
+        "respostas": [
+          "白教授",
+          "美国"
+        ],
+        "distratores": [
+          "英国",
+          "林小姐"
+        ],
+        "pt": "— Conhece o professor Bai? — Conheço. — De que país ele é? — EUA."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他不{0}，你呢？"
+          },
+          {
+            "quem": "B",
+            "texto": "我也不{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "谁{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}{0}。"
+          }
+        ],
+        "modelo": [
+          "是汉语系的学生",
+          "林娜"
+        ],
+        "cartao": "是语言学院的教授 · 张先生",
+        "respostas": [
+          "是语言学院的教授",
+          "张先生"
+        ],
+        "distratores": [
+          "忙",
+          "陆雨平"
+        ],
+        "pt": "— Ele não é professor do Instituto, e você? — Eu também não. — Quem é? — O sr. Zhang."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他不{0}，你呢？"
+          },
+          {
+            "quem": "B",
+            "texto": "我也不{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "谁{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}{0}。"
+          }
+        ],
+        "modelo": [
+          "是汉语系的学生",
+          "林娜"
+        ],
+        "cartao": "忙 · 陆雨平",
+        "respostas": [
+          "忙",
+          "陆雨平"
+        ],
+        "distratores": [
+          "学习物理",
+          "张先生"
+        ],
+        "pt": "— Ele não está ocupado, e você? — Também não. — Quem está? — Lu Yuping."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他不{0}，你呢？"
+          },
+          {
+            "quem": "B",
+            "texto": "我也不{0}。"
+          },
+          {
+            "quem": "A",
+            "texto": "谁{0}？"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}{0}。"
+          }
+        ],
+        "modelo": [
+          "是汉语系的学生",
+          "林娜"
+        ],
+        "cartao": "学习物理 · 王波",
+        "respostas": [
+          "学习物理",
+          "王波"
+        ],
+        "distratores": [
+          "是语言学院的教授",
+          "陆雨平"
+        ],
+        "pt": "— Ele não estuda física, e você? — Também não. — Quem estuda? — Wang Bo."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你的专业是不是汉语？"
+          },
+          {
+            "quem": "B",
+            "texto": "不是。"
+          },
+          {
+            "quem": "A",
+            "texto": "你学习什么专业？"
+          },
+          {
+            "quem": "B",
+            "texto": "我学习{0}专业，你呢？"
+          },
+          {
+            "quem": "A",
+            "texto": "我学习{1}专业。"
+          }
+        ],
+        "modelo": [
+          "美术",
+          "文学"
+        ],
+        "cartao": "数学 · 历史",
+        "respostas": [
+          "数学",
+          "历史"
+        ],
+        "distratores": [
+          "化学",
+          "音乐"
+        ],
+        "pt": "— Eu estudo matemática, e você? — História."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你的专业是不是汉语？"
+          },
+          {
+            "quem": "B",
+            "texto": "不是。"
+          },
+          {
+            "quem": "A",
+            "texto": "你学习什么专业？"
+          },
+          {
+            "quem": "B",
+            "texto": "我学习{0}专业，你呢？"
+          },
+          {
+            "quem": "A",
+            "texto": "我学习{1}专业。"
+          }
+        ],
+        "modelo": [
+          "美术",
+          "文学"
+        ],
+        "cartao": "化学 · 哲学",
+        "respostas": [
+          "化学",
+          "哲学"
+        ],
+        "distratores": [
+          "经济",
+          "数学"
+        ],
+        "pt": "— Eu estudo química, e você? — Filosofia."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你的专业是不是汉语？"
+          },
+          {
+            "quem": "B",
+            "texto": "不是。"
+          },
+          {
+            "quem": "A",
+            "texto": "你学习什么专业？"
+          },
+          {
+            "quem": "B",
+            "texto": "我学习{0}专业，你呢？"
+          },
+          {
+            "quem": "A",
+            "texto": "我学习{1}专业。"
+          }
+        ],
+        "modelo": [
+          "美术",
+          "文学"
+        ],
+        "cartao": "音乐 · 经济",
+        "respostas": [
+          "音乐",
+          "经济"
+        ],
+        "distratores": [
+          "历史",
+          "哲学"
+        ],
+        "pt": "— Eu estudo música, e você? — Economia."
+      }
+    ]
+  },
+  {
+    "id": "c07-ver-figura",
+    "capitulo": "cap7",
+    "ordem": 7,
+    "tipo": "lacuna",
+    "titulo": "也, 都 e 不",
+    "resumo": "Também, todos, nenhum, nem todos — e a pergunta 忙不忙",
+    "origem": "Livro · pp. 98–99 看图造句 · 语法",
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "",
+            "texto": "他是学生，她也是学生。他们都是学生。"
+          },
+          {
+            "quem": "",
+            "texto": "他是老师，她___老师。"
+          }
+        ],
+        "opcoes": [
+          "也是",
+          "都是",
+          "也不是",
+          "都不是"
+        ],
+        "resposta": "也是",
+        "pt": "Ele é professor, ela também."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "",
+            "texto": "他是老师，她也是老师。"
+          },
+          {
+            "quem": "",
+            "texto": "他们___老师。"
+          }
+        ],
+        "opcoes": [
+          "也是",
+          "都是",
+          "也不是",
+          "都不是"
+        ],
+        "resposta": "都是",
+        "pt": "Os dois são professores."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "",
+            "texto": "他不是英国人，她___英国人。"
+          }
+        ],
+        "opcoes": [
+          "也是",
+          "都是",
+          "也不是",
+          "都不是"
+        ],
+        "resposta": "也不是",
+        "pt": "Ele não é inglês, ela também não. (也 antes do 不)"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "",
+            "texto": "他不是英国人，她也不是英国人。"
+          },
+          {
+            "quem": "",
+            "texto": "他们___英国人。"
+          }
+        ],
+        "opcoes": [
+          "也是",
+          "都是",
+          "也不是",
+          "都不是"
+        ],
+        "resposta": "都不是",
+        "pt": "Nenhum dos dois é inglês."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "",
+            "texto": "她们是中国人，她___中国人。"
+          }
+        ],
+        "opcoes": [
+          "也是",
+          "都是",
+          "也不是",
+          "都不是"
+        ],
+        "resposta": "也是",
+        "pt": "Elas são chinesas, ela também."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "",
+            "texto": "我们___是老师。（nem todos nós）"
+          }
+        ],
+        "opcoes": [
+          "都不",
+          "不都",
+          "也不"
+        ],
+        "resposta": "不都",
+        "pt": "不都: nem todos. 都不 seria nenhum."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "",
+            "texto": "我们___是老师。（nenhum de nós）"
+          }
+        ],
+        "opcoes": [
+          "都不",
+          "不都",
+          "也不"
+        ],
+        "resposta": "都不",
+        "pt": "都不: nenhum."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "",
+            "texto": "我们___是加拿大人。（também todos）"
+          }
+        ],
+        "opcoes": [
+          "也都",
+          "都也",
+          "也"
+        ],
+        "resposta": "也都",
+        "pt": "Com os dois advérbios, 也 vem antes de 都."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "今天天气好不好？"
+          },
+          {
+            "quem": "B",
+            "texto": "今天天气很好。"
+          },
+          {
+            "quem": "A",
+            "texto": "他___？"
+          },
+          {
+            "quem": "B",
+            "texto": "他很忙。"
+          }
+        ],
+        "opcoes": [
+          "忙不忙",
+          "忙不忙吗",
+          "不忙忙"
+        ],
+        "resposta": "忙不忙",
+        "pt": "V-不-V já pergunta: sem 吗."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他___？"
+          },
+          {
+            "quem": "B",
+            "texto": "他不高兴。"
+          }
+        ],
+        "opcoes": [
+          "高兴不高兴",
+          "高兴吗不",
+          "不高兴吗高兴"
+        ],
+        "resposta": "高兴不高兴",
+        "pt": "Ele está contente? — Não está."
+      }
+    ]
+  },
+  {
+    "id": "c07-livro-conversa",
+    "capitulo": "cap7",
+    "ordem": 8,
+    "tipo": "lacuna",
+    "titulo": "Complete a conversa",
+    "resumo": "Primeiro encontro e o curso de cada um",
+    "origem": "Livro · pp. 99–100 会话练习",
+    "glossario": [
+      {
+        "hanzi": "开学",
+        "pinyin": "kāixué",
+        "pt": "começar as aulas"
+      },
+      {
+        "hanzi": "选修",
+        "pinyin": "xuǎnxiū",
+        "pt": "fazer como optativa"
+      },
+      {
+        "hanzi": "文化",
+        "pinyin": "wénhuà",
+        "pt": "cultura"
+      },
+      {
+        "hanzi": "教育",
+        "pinyin": "jiàoyù",
+        "pt": "educação"
+      },
+      {
+        "hanzi": "名片",
+        "pinyin": "míngpiàn",
+        "pt": "cartão de visita"
+      },
+      {
+        "hanzi": "专业",
+        "pinyin": "zhuānyè",
+        "pt": "curso, área"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "请问，您贵姓？"
+          },
+          {
+            "quem": "B",
+            "texto": "我姓丁，___丁力波。您呢？"
+          },
+          {
+            "quem": "A",
+            "texto": "我叫马大为。这是我的名片。"
+          }
+        ],
+        "opcoes": [
+          "叫",
+          "姓",
+          "是叫"
+        ],
+        "resposta": "叫",
+        "pt": "姓 dá o sobrenome; 叫, o nome inteiro."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我们认识一下。我叫林娜。你叫什么名字？"
+          },
+          {
+            "quem": "B",
+            "texto": "我叫David March。___。"
+          }
+        ],
+        "opcoes": [
+          "我的中文名字叫马大为",
+          "我中文名字的叫马大为",
+          "马大为是我的名字中文"
+        ],
+        "resposta": "我的中文名字叫马大为",
+        "pt": "Meu nome chinês é Ma Dawei."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "请问，您是不是中国人？"
+          },
+          {
+            "quem": "B",
+            "texto": "我不是中国人，我是___。"
+          }
+        ],
+        "opcoes": [
+          "加拿大人",
+          "加拿大",
+          "不是"
+        ],
+        "resposta": "加拿大人",
+        "pt": "Nacionalidade: país + 人."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "小丁，你是不是汉语系的学生？"
+          },
+          {
+            "quem": "B",
+            "texto": "___。你学习什么专业？"
+          }
+        ],
+        "opcoes": [
+          "我是汉语系的学生",
+          "我是不是汉语系的学生",
+          "汉语系的学生吗"
+        ],
+        "resposta": "我是汉语系的学生",
+        "pt": "Responde-se com a afirmação, sem o 不."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们明天开学吗？"
+          },
+          {
+            "quem": "B",
+            "texto": "___。"
+          }
+        ],
+        "opcoes": [
+          "我们明天开学",
+          "我们开学明天",
+          "明天开学我们吗"
+        ],
+        "resposta": "我们明天开学",
+        "pt": "O tempo vem antes do verbo."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你的专业是不是汉语？"
+          },
+          {
+            "quem": "B",
+            "texto": "___，我的专业是美术。"
+          }
+        ],
+        "opcoes": [
+          "不是",
+          "没有",
+          "不"
+        ],
+        "resposta": "不是",
+        "pt": "Pergunta com 是不是: responde-se 是 ou 不是."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你学习什么专业？"
+          },
+          {
+            "quem": "B",
+            "texto": "我学习美术专业，___？"
+          }
+        ],
+        "opcoes": [
+          "你呢",
+          "你吗",
+          "你什么"
+        ],
+        "resposta": "你呢",
+        "pt": "你呢 = 你学习什么专业？"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你选修什么？"
+          },
+          {
+            "quem": "B",
+            "texto": "我选修中国___。"
+          }
+        ],
+        "opcoes": [
+          "文化",
+          "人",
+          "国"
+        ],
+        "resposta": "文化",
+        "pt": "Faço optativa de cultura chinesa."
+      }
+    ]
+  },
+  {
+    "id": "c07-livro-leitura",
+    "capitulo": "cap7",
+    "ordem": 9,
+    "tipo": "leitura",
+    "titulo": "Leitura do livro: V ou F",
+    "resumo": "他们是不是学生？ em oito afirmações",
+    "origem": "Livro · p. 101 阅读与复述",
+    "opcoes": [
+      "V",
+      "F"
+    ],
+    "leitura": {
+      "texto": "他们是不是学生？\n是，他们都是语言学院的学生。他们都有中国姓，有中文名字。你不认识他们，我介绍一下。这是林娜，她是英国人。他是美国人，他姓马，他的中文名字很有意思，叫大为。他叫丁力波，爸爸是加拿大人，妈妈是中国人，他是加拿大人。马大为的专业是文学，丁力波的专业是美术。现在他们都学习汉语。\n那是语言学院的汉语老师：女老师姓陈，男老师姓杨。他们都是汉语系的老师，也都是中国人。张教授也是语言学院的老师，他很忙。你看，这是张教授的名片。\n王小姐不是老师，她是语言学院的医生。"
+    },
+    "glossario": [
+      {
+        "hanzi": "意思",
+        "pinyin": "yìsi",
+        "pt": "sentido (有意思 = interessante)"
+      },
+      {
+        "hanzi": "专业",
+        "pinyin": "zhuānyè",
+        "pt": "curso"
+      },
+      {
+        "hanzi": "文学",
+        "pinyin": "wénxué",
+        "pt": "literatura"
+      },
+      {
+        "hanzi": "美术",
+        "pinyin": "měishù",
+        "pt": "artes"
+      },
+      {
+        "hanzi": "教授",
+        "pinyin": "jiàoshòu",
+        "pt": "professor"
+      },
+      {
+        "hanzi": "名片",
+        "pinyin": "míngpiàn",
+        "pt": "cartão"
+      }
+    ],
+    "itens": [
+      {
+        "afirmacao": "他们都是语言学院的学生。",
+        "resposta": "V",
+        "pinyin": "Tāmen dōu shì Yǔyán Xuéyuàn de xuésheng.",
+        "pt": "São todos alunos do Instituto de Línguas.",
+        "por": "是，他们都是语言学院的学生。"
+      },
+      {
+        "afirmacao": "他们都有中文名字。",
+        "resposta": "V",
+        "pinyin": "Tāmen dōu yǒu Zhōngwén míngzi.",
+        "pt": "Todos têm nome chinês.",
+        "por": "他们都有中国姓，有中文名字。"
+      },
+      {
+        "afirmacao": "林娜是美国人。",
+        "resposta": "F",
+        "pinyin": "Lín Nà shì Měiguó rén.",
+        "pt": "Lin Na é americana.",
+        "por": "这是林娜，她是英国人。"
+      },
+      {
+        "afirmacao": "丁力波的妈妈是加拿大人。",
+        "resposta": "F",
+        "pinyin": "Dīng Lìbō de māma shì Jiānádà rén.",
+        "pt": "A mãe do Ding Libo é canadense.",
+        "por": "爸爸是加拿大人，妈妈是中国人。"
+      },
+      {
+        "afirmacao": "马大为的专业是美术。",
+        "resposta": "F",
+        "pinyin": "Mǎ Dàwéi de zhuānyè shì měishù.",
+        "pt": "Ma Dawei estuda artes.",
+        "por": "马大为的专业是文学，丁力波的专业是美术。"
+      },
+      {
+        "afirmacao": "陈老师和杨老师都是中国人。",
+        "resposta": "V",
+        "pinyin": "Chén lǎoshī hé Yáng lǎoshī dōu shì Zhōngguó rén.",
+        "pt": "Os professores Chen e Yang são chineses.",
+        "por": "他们都是汉语系的老师，也都是中国人。"
+      },
+      {
+        "afirmacao": "张教授不是语言学院的老师。",
+        "resposta": "F",
+        "pinyin": "Zhāng jiàoshòu bú shì Yǔyán Xuéyuàn de lǎoshī.",
+        "pt": "O professor Zhang não é do Instituto.",
+        "por": "张教授也是语言学院的老师，他很忙。"
+      },
+      {
+        "afirmacao": "王小姐是语言学院的医生。",
+        "resposta": "V",
+        "pinyin": "Wáng xiǎojie shì Yǔyán Xuéyuàn de yīshēng.",
+        "pt": "A srta. Wang é médica do Instituto.",
+        "por": "王小姐不是老师，她是语言学院的医生。"
+      }
+    ]
+  },
+  {
+    "id": "c07-ler",
+    "capitulo": "cap7",
+    "ordem": 10,
+    "tipo": "ler",
+    "titulo": "Leia até saber de cor",
+    "resumo": "一下, V-不-V, de quem é, e quem é",
+    "origem": "Livro · p. 96 熟读下列词组",
+    "itens": [
+      {
+        "texto": "看一下",
+        "pinyin": "kàn yíxià",
+        "pt": "dar uma olhada"
+      },
+      {
+        "texto": "介绍一下",
+        "pinyin": "jièshào yíxià",
+        "pt": "apresentar"
+      },
+      {
+        "texto": "认识一下",
+        "pinyin": "rènshi yíxià",
+        "pt": "conhecer-se"
+      },
+      {
+        "texto": "认识不认识",
+        "pinyin": "rènshi bu rènshi",
+        "pt": "conhece ou não?"
+      },
+      {
+        "texto": "知道不知道",
+        "pinyin": "zhīdào bu zhīdào",
+        "pt": "sabe ou não?"
+      },
+      {
+        "texto": "是不是",
+        "pinyin": "shì bu shì",
+        "pt": "é ou não?"
+      },
+      {
+        "texto": "要不要",
+        "pinyin": "yào bu yào",
+        "pt": "quer ou não?"
+      },
+      {
+        "texto": "在不在",
+        "pinyin": "zài bu zài",
+        "pt": "está ou não?"
+      },
+      {
+        "texto": "去不去",
+        "pinyin": "qù bu qù",
+        "pt": "vai ou não?"
+      },
+      {
+        "texto": "我爸爸",
+        "pinyin": "wǒ bàba",
+        "pt": "meu pai"
+      },
+      {
+        "texto": "她男朋友",
+        "pinyin": "tā nán péngyou",
+        "pt": "o namorado dela"
+      },
+      {
+        "texto": "你们学院",
+        "pinyin": "nǐmen xuéyuàn",
+        "pt": "o instituto de vocês"
+      },
+      {
+        "texto": "我的名片",
+        "pinyin": "wǒ de míngpiàn",
+        "pt": "meu cartão"
+      },
+      {
+        "texto": "他的名字",
+        "pinyin": "tā de míngzi",
+        "pt": "o nome dele"
+      },
+      {
+        "texto": "我们学院的老师",
+        "pinyin": "wǒmen xuéyuàn de lǎoshī",
+        "pt": "professor do nosso instituto"
+      },
+      {
+        "texto": "语言学院的学生",
+        "pinyin": "Yǔyán Xuéyuàn de xuésheng",
+        "pt": "aluno do Instituto de Línguas"
+      },
+      {
+        "texto": "中文系的教授",
+        "pinyin": "Zhōngwén xì de jiàoshòu",
+        "pt": "professor do departamento de chinês"
+      },
+      {
+        "texto": "加拿大朋友",
+        "pinyin": "Jiānádà péngyou",
+        "pt": "amigo canadense"
+      },
+      {
+        "texto": "美国学生",
+        "pinyin": "Měiguó xuésheng",
+        "pt": "aluno americano"
+      },
+      {
+        "texto": "男老师",
+        "pinyin": "nán lǎoshī",
+        "pt": "professor"
+      },
+      {
+        "texto": "女老师",
+        "pinyin": "nǚ lǎoshī",
+        "pt": "professora"
+      },
+      {
+        "texto": "男学生",
+        "pinyin": "nán xuésheng",
+        "pt": "aluno"
+      },
+      {
+        "texto": "女学生",
+        "pinyin": "nǚ xuésheng",
+        "pt": "aluna"
+      }
+    ]
+  },
+  {
+    "id": "c07-tracos-livro",
+    "capitulo": "cap7",
+    "ordem": 11,
+    "tipo": "tracos",
+    "titulo": "Escreva o 开",
+    "resumo": "O primeiro dos 汉字 básicos da lição",
+    "origem": "Livro · p. 104 认写基本汉字",
+    "itens": [
+      {
+        "hanzi": "开",
+        "pinyin": "kāi",
+        "pt": "abrir",
+        "em": "开学"
+      }
+    ]
   }
 ]

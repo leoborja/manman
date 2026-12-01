@@ -4328,5 +4328,160 @@
         "pt": "Com o cap. 1 (os 8 básicos) e o cap. 5 (os seis do horizontal), já são os traços de quase todo ideograma."
       }
     ]
+  },
+  {
+    "id": "c07-de-posse",
+    "capitulo": "cap7",
+    "ordem": 11,
+    "titulo": "我的名片: o 的 do dono",
+    "resumo": "Quem possui vem antes, com 的; com família e instituição o 的 cai.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "O que qualifica vem sempre ANTES do que é qualificado. Para dizer de quem é, põe-se 的 no meio."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "Dono + 的 + coisa",
+        "pt": "我的名片 · 哥哥的咖啡 · 语言学院的老师"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "这是张教授的名片。",
+        "pinyin": "Zhè shì Zhāng jiàoshòu de míngpiàn.",
+        "pt": "Este é o cartão do professor Zhang."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Quando o dono é um pronome e a coisa é parente ou o lugar onde se estuda ou trabalha, o 的 costuma cair:"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "我妈妈 · 你爸爸 · 他们家 · 我们学院",
+        "pt": "minha mãe · seu pai · a casa deles · o nosso instituto"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Com objeto, o 的 fica: 我的名片, e não 我名片."
+      }
+    ]
+  },
+  {
+    "id": "c07-ne-curto",
+    "capitulo": "cap7",
+    "ordem": 12,
+    "titulo": "你呢? A pergunta encurtada",
+    "resumo": "Nome + 呢 repete a pergunta que a frase de antes já fez.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "Pronome / nome + 呢？",
+        "pt": "e …? — o resto vem da frase anterior"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "我很好，你呢？",
+        "pt": "= 你好吗？"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "你不忙，你男朋友呢？",
+        "pt": "= 你男朋友忙吗？"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "你是加拿大人，他呢？",
+        "pt": "= 他是加拿大人吗？"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "林娜学习汉语，马大为呢？",
+        "pt": "= 马大为学习汉语吗？"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Sem a frase de antes, 他呢？ sozinho quer dizer “cadê ele?”."
+      }
+    ]
+  },
+  {
+    "id": "c07-ye-dou",
+    "capitulo": "cap7",
+    "ordem": 13,
+    "titulo": "也 e 都: lugar fixo, e 都不 × 不都",
+    "resumo": "Depois do sujeito, antes do verbo; com os dois, 也 primeiro.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "Sujeito + 也 / 都 + verbo ou adjetivo",
+        "pt": "她也是加拿大人 · 他们都认识他 · 他们都很忙"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "我们也都是加拿大人。",
+        "pt": "com os dois: 也 antes de 都"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Nunca antes do sujeito: 也她是…, 都他们是… estão errados."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Na negativa, o 也 vem antes do 不. O 都 pode ir antes ou depois, e o sentido muda:"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "你也不是老师。",
+        "pt": "você também não é professor"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "我们都不是老师。",
+        "pt": "nenhum de nós é professor"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "我们不都是老师。",
+        "pt": "nem todos nós somos professores"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "现在我们都学习汉语，也都是汉语系的学生。",
+        "pinyin": "Xiànzài wǒmen dōu xuéxí Hànyǔ, yě dōu shì Hànyǔ xì de xuésheng.",
+        "pt": "Agora todos estudamos chinês, e também somos todos do departamento de chinês."
+      }
+    ]
+  },
+  {
+    "id": "c07-bujian",
+    "capitulo": "cap7",
+    "ordem": 14,
+    "titulo": "Traço, peça e ideograma",
+    "resumo": "As peças (部件) são o miolo do ideograma: aprender por elas.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "O ideograma tem três níveis: os traços, as peças e o todo. 木 são quatro traços, e é também peça de 林."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "院 = 阝 + 宀 + 元",
+        "pt": "元 existe sozinho; 阝 e o teto, não — são peças que não são ideograma"
+      },
+      {
+        "tipo": "texto",
+        "pt": "A chave para aprender 汉字 é conhecer as peças: com elas o ideograma novo vira uma soma de coisas conhecidas."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "开 kāi — abrir (開)",
+        "pt": "era a tranca da porta: tira-se o 一 de cima e a porta abre"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "开",
+        "pt": "4 traços: 一 二 于 开"
+      }
+    ]
   }
 ]
