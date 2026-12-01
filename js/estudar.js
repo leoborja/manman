@@ -16,6 +16,12 @@ function ehFrase(c) {
   return c.tipo === 'frase' || (Array.isArray(c.tags) && c.tags.indexOf('frase') >= 0);
 }
 function temFrases() { return cards.some(ehFrase); }
+// 🔑 As 核心句 (KEY SENTENCES) de cada lição. A marca mora em `tags`, como a da frase:
+// o banco só guarda as colunas que o supabase/seed.py manda. O iPhone lê a mesma tag.
+function ehChave(c) { return ehFrase(c) && Array.isArray(c.tags) && c.tags.indexOf('chave') >= 0; }
+function temChave() { return cards.some(ehChave); }
+// o eixo só existe no deck de frases: com Palavras escolhido ele não corta nada
+function filtraChave() { return !!settings.chave && settings.tipo === 'frase'; }
 // ── a frase herda o desligado das palavras ──────────────────
 // Desligar 谢谢 e continuar caindo em 谢谢你 na prática é a mesma carta voltando pela
 // porta dos fundos. Então a frase sai da rotação junto: basta o 汉字 de uma palavra
@@ -55,6 +61,7 @@ function cardsComErro(min) {
   if (settings.decks.length) base = base.filter(c => settings.decks.indexOf(c.deck) >= 0);
   if (settings.origens.length) base = base.filter(c => settings.origens.includes(origemDe(c)));
   if (settings.hsk.length) base = base.filter(c => noNivelHSK(c, settings.hsk));
+  if (filtraChave()) base = base.filter(ehChave);
   return base.filter(c => !aprendida(c.id) && erroCount(c.id) >= min);
 }
 // só as faixas que têm palavra — chip vazio é convite a cair numa sessão de zero cartas.
@@ -74,10 +81,11 @@ function filteredCards() {
   if (settings.decks.length) base = base.filter(c => settings.decks.indexOf(c.deck) >= 0);
   if (settings.origens.length) base = base.filter(c => settings.origens.includes(origemDe(c)));
   if (settings.hsk.length) base = base.filter(c => noNivelHSK(c, settings.hsk));
+  if (filtraChave()) base = base.filter(ehChave);
   if (settings.erro) base = base.filter(c => !aprendida(c.id) && erroCount(c.id) >= settings.erro);
   return base;
 }
-function algumFiltro() { return !!(settings.decks.length || settings.origens.length || settings.hsk.length || settings.erro); }
+function algumFiltro() { return !!(settings.decks.length || settings.origens.length || settings.hsk.length || filtraChave() || settings.erro); }
 
 // ── 🎓 o eixo HSK ───────────────────────────────────────────
 // A 📖 origem diz de ONDE a carta veio, e só pode ser uma: 好 é do Cap. 1 e também do

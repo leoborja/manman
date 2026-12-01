@@ -69,9 +69,10 @@ function escopoResumo() {
   if (settings.decks.length) partes.push(settings.decks.map(deckLabel).join(' + '));
   if (settings.origens.length) partes.push(settings.origens.map(origemLabel).join(' + '));
   if (settings.hsk.length) partes.push(settings.hsk.map(hskLabel).join(' + '));
+  if (filtraChave()) partes.push('Frases-chave');
   if (settings.erro) partes.push('≥' + settings.erro + ' erro' + (settings.erro > 1 ? 's' : ''));
   // o ícone é o do primeiro eixo ligado; sem nenhum, o do eixo que está na tela
-  const ico = settings.decks.length ? '🏷️' : settings.origens.length ? '📖' : settings.hsk.length ? '🎓' : settings.erro ? '❌'
+  const ico = settings.decks.length ? '🏷️' : settings.origens.length ? '📖' : settings.hsk.length ? '🎓' : filtraChave() ? '🔑' : settings.erro ? '❌'
     : settings.filtro === 'origem' ? '📖' : settings.filtro === 'erro' ? '❌' : '🏷️';
   if (!partes.length) {
     return { ico, txt: settings.tipo === 'frase' ? 'Todas as frases' : 'Todas as palavras' };
@@ -145,6 +146,15 @@ function renderEstudoBarra() {
     esq.append(filtroMulti('Origem', origens, settings.origens, s => mudaEscopo(() => { settings.origens = s; })));
     const niveis = opcoesHSK().map(n => [n, hskLabel(n)]);
     if (niveis.length) esq.append(filtroMulti('HSK', niveis, settings.hsk, s => mudaEscopo(() => { settings.hsk = s; })));
+    // 🔑 só as 核心句 das lições: liga e desliga, como o ⚡ Relâmpago. Só no deck de frases.
+    if (settings.tipo === 'frase' && temChave()) {
+      const ch = document.createElement('button');
+      ch.type = 'button'; ch.className = 'ft-quad txt' + (settings.chave ? ' ligado' : '');
+      ch.textContent = '🔑 Frases-chave'; ch.setAttribute('aria-pressed', !!settings.chave);
+      ch.title = 'Só as frases-chave (核心句) das lições';
+      ch.onclick = () => mudaEscopo(() => { settings.chave = !settings.chave; });
+      esq.append(ch);
+    }
     const faixas = faixasErro();
     esq.append(filtroUnico('Erros', faixas.map(f => [String(f.n), '≥' + f.n + ' erro' + (f.n > 1 ? 's' : '') + ' <small>' + f.qtd + '</small>']),
       settings.erro ? String(settings.erro) : null, k => mudaEscopo(() => { settings.erro = k ? +k : null; })));
