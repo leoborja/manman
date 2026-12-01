@@ -2414,5 +2414,148 @@
         "certa": 1
       }
     ]
+  },
+  {
+    "id": "h-eles-sao-estudantes",
+    "titulo": "他们是不是学生？",
+    "pinyin": "Tāmen shì bu shì xuésheng?",
+    "pt": "Eles são estudantes?",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7"
+    ],
+    "linhas": [
+      {
+        "hanzi": "他们是不是学生？",
+        "pinyin": "Tāmen shì bu shì xuésheng?",
+        "pt": "Eles são estudantes?"
+      },
+      {
+        "hanzi": "是，他们都是语言学院的学生。",
+        "pinyin": "Shì, tāmen dōu shì Yǔyán Xuéyuàn de xuésheng.",
+        "pt": "São, todos são alunos do Instituto de Línguas."
+      },
+      {
+        "hanzi": "他们都有中国姓，有中文名字。",
+        "pinyin": "Tāmen dōu yǒu Zhōngguó xìng, yǒu Zhōngwén míngzi.",
+        "pt": "Todos têm sobrenome chinês e nome em chinês."
+      },
+      {
+        "hanzi": "你不认识他们，我介绍一下。",
+        "pinyin": "Nǐ bú rènshi tāmen, wǒ jièshào yíxià.",
+        "pt": "Você não conhece eles, eu apresento."
+      },
+      {
+        "hanzi": "这是林娜，她是英国人。",
+        "pinyin": "Zhè shì Lín Nà, tā shì Yīngguó rén.",
+        "pt": "Esta é a Lin Na, ela é inglesa."
+      },
+      {
+        "hanzi": "他是美国人，他姓马，他的中文名字很有意思，叫大为。",
+        "pinyin": "Tā shì Měiguó rén, tā xìng Mǎ, tā de Zhōngwén míngzi hěn yǒu yìsi, jiào Dàwéi.",
+        "pt": "Ele é americano, o sobrenome é Ma, e o nome chinês dele é bem interessante: Dawei."
+      },
+      {
+        "hanzi": "他叫丁力波，爸爸是加拿大人，妈妈是中国人，他是加拿大人。",
+        "pinyin": "Tā jiào Dīng Lìbō, bàba shì Jiānádà rén, māma shì Zhōngguó rén, tā shì Jiānádà rén.",
+        "pt": "Ele se chama Ding Libo; o pai é canadense, a mãe é chinesa, e ele é canadense."
+      },
+      {
+        "hanzi": "马大为的专业是文学，丁力波的专业是美术。",
+        "pinyin": "Mǎ Dàwéi de zhuānyè shì wénxué, Dīng Lìbō de zhuānyè shì měishù.",
+        "pt": "O curso do Ma Dawei é literatura; o do Ding Libo, belas-artes."
+      },
+      {
+        "hanzi": "现在他们都学习汉语。",
+        "pinyin": "Xiànzài tāmen dōu xuéxí Hànyǔ.",
+        "pt": "Agora todos estudam chinês."
+      },
+      {
+        "hanzi": "那是语言学院的汉语老师：女老师姓陈，男老师姓杨。",
+        "pinyin": "Nà shì Yǔyán Xuéyuàn de Hànyǔ lǎoshī: nǚ lǎoshī xìng Chén, nán lǎoshī xìng Yáng.",
+        "pt": "Aqueles são os professores de chinês do instituto: a professora se chama Chen, o professor, Yang."
+      },
+      {
+        "hanzi": "他们都是汉语系的老师，也都是中国人。",
+        "pinyin": "Tāmen dōu shì Hànyǔ xì de lǎoshī, yě dōu shì Zhōngguó rén.",
+        "pt": "Os dois são do departamento de chinês, e os dois são chineses."
+      },
+      {
+        "hanzi": "张教授也是语言学院的老师，他很忙。",
+        "pinyin": "Zhāng jiàoshòu yě shì Yǔyán Xuéyuàn de lǎoshī, tā hěn máng.",
+        "pt": "O professor Zhang também é do instituto; ele é muito ocupado."
+      },
+      {
+        "hanzi": "你看，这是张教授的名片。",
+        "pinyin": "Nǐ kàn, zhè shì Zhāng jiàoshòu de míngpiàn.",
+        "pt": "Olha, este é o cartão do professor Zhang."
+      },
+      {
+        "hanzi": "王小姐不是老师，她是语言学院的医生。",
+        "pinyin": "Wáng xiǎojiě bú shì lǎoshī, tā shì Yǔyán Xuéyuàn de yīshēng.",
+        "pt": "A senhorita Wang não é professora: é a médica do instituto."
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "马大为是哪国人？",
+        "pinyin": "Mǎ Dàwéi shì nǎ guó rén?",
+        "pt": "De que país é o Ma Dawei?",
+        "opcoes": [
+          {
+            "hanzi": "他是加拿大人。",
+            "pinyin": "Tā shì Jiānádà rén.",
+            "pt": "Canadá."
+          },
+          {
+            "hanzi": "他是美国人。",
+            "pinyin": "Tā shì Měiguó rén.",
+            "pt": "Estados Unidos."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "丁力波的专业是什么？",
+        "pinyin": "Dīng Lìbō de zhuānyè shì shénme?",
+        "pt": "Qual é o curso do Ding Libo?",
+        "opcoes": [
+          {
+            "hanzi": "他的专业是美术。",
+            "pinyin": "Tā de zhuānyè shì měishù.",
+            "pt": "Belas-artes."
+          },
+          {
+            "hanzi": "他的专业是文学。",
+            "pinyin": "Tā de zhuānyè shì wénxué.",
+            "pt": "Literatura."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "王小姐是不是老师？",
+        "pinyin": "Wáng xiǎojiě shì bu shì lǎoshī?",
+        "pt": "A senhorita Wang é professora?",
+        "opcoes": [
+          {
+            "hanzi": "是，她是汉语老师。",
+            "pinyin": "Shì, tā shì Hànyǔ lǎoshī.",
+            "pt": "É, de chinês."
+          },
+          {
+            "hanzi": "不是，她是医生。",
+            "pinyin": "Bú shì, tā shì yīshēng.",
+            "pt": "Não, é médica."
+          }
+        ],
+        "certa": 1
+      }
+    ]
   }
 ]
