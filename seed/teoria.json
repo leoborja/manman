@@ -3918,5 +3918,415 @@
         "pt": "qī, sete — era 'cortar': um traço cruzando o outro"
       }
     ]
+  },
+  {
+    "id": "c05-sons",
+    "capitulo": "cap5",
+    "ordem": 1,
+    "titulo": "z, c, s: a língua nos dentes",
+    "resumo": "z é “dz”, c é “ts” soprado, s é o nosso s.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Ao contrário de zh, ch, sh (cap. 3), aqui a ponta da língua fica atrás dos dentes de cima, sem enrolar."
+      },
+      {
+        "tipo": "som",
+        "hanzi": "z",
+        "pt": "“dz” de “adz”, sem soprar",
+        "pinyin": "zǐ zài"
+      },
+      {
+        "tipo": "som",
+        "hanzi": "c",
+        "pt": "“ts” de “tsunami”, com sopro",
+        "pinyin": "cǐ cān"
+      },
+      {
+        "tipo": "som",
+        "hanzi": "s",
+        "pt": "o s de “sapo”",
+        "pinyin": "sì sù"
+      },
+      {
+        "tipo": "texto",
+        "pt": "O i depois de z, c, s não é i: é um zumbido, a língua parada onde a consoante deixou. Como o i de zhi (cap. 3), só que mais à frente."
+      },
+      {
+        "tipo": "som",
+        "hanzi": "zi ci si",
+        "pt": "a mesma vogal zumbida",
+        "pinyin": "zǐ cí sì"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "c nunca é “k” nem “s”: 餐厅 é tsān-tīng."
+      }
+    ]
+  },
+  {
+    "id": "c05-er",
+    "capitulo": "cap5",
+    "ordem": 2,
+    "titulo": "er e o 儿 que gruda: 哪儿, 这儿",
+    "resumo": "O er pode ser sílaba sozinha, ou só um r no fim de outra.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "er é uma final que não leva inicial: a língua se curva para trás, como o r do inglês americano em “sister”."
+      },
+      {
+        "tipo": "som",
+        "hanzi": "er",
+        "pt": "a língua enrola para trás",
+        "pinyin": "ér ěr èr"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "二 èr · 儿子 érzi · 耳朵 ěrduo · 女儿 nǚ'ér",
+        "pt": "er como sílaba"
+      },
+      {
+        "tipo": "texto",
+        "pt": "Às vezes o 儿 não vira sílaba: só gruda um r na sílaba de antes. É o 儿化. No pinyin, só se acrescenta o r."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "哪 + 儿 → 哪儿 nǎr",
+        "pt": "onde"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "这儿 zhèr · 那儿 nàr · 玩儿 wánr",
+        "pt": "aqui · ali · brincar"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "她在哪儿？",
+        "pinyin": "Tā zài nǎr?",
+        "pt": "Onde ela está?"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "哪儿 tem dois ideogramas e uma sílaba só: nǎr, não nǎ ér."
+      }
+    ]
+  },
+  {
+    "id": "c05-pergunta",
+    "capitulo": "cap5",
+    "ordem": 3,
+    "titulo": "A pergunta fica no lugar da resposta",
+    "resumo": "谁, 什么, 哪儿, 哪 entram onde iria a informação; a ordem não muda.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Na pergunta com palavra interrogativa, a frase fica igual à afirmação. Só se troca a parte que se quer saber pela palavra de pergunta."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "那是我们老师。→ 那是谁？",
+        "pt": "aquele é o nosso professor → quem é aquele?"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "我姓马。→ 你姓什么？",
+        "pt": "meu sobrenome é Ma → qual o seu sobrenome?"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "餐厅在二层。→ 餐厅在哪儿？",
+        "pt": "o refeitório é no 2º andar → onde é o refeitório?"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "她是中国人。→ 她是哪国人？",
+        "pt": "ela é chinesa → de que país ela é?"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Nada de inverter como em inglês, e nada de 吗: a palavra de pergunta já pergunta."
+      }
+    ]
+  },
+  {
+    "id": "c05-zai",
+    "capitulo": "cap5",
+    "ordem": 4,
+    "titulo": "在: estar em algum lugar",
+    "resumo": "Sujeito + 在 + lugar; 不在 para negar.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "Sujeito + 在 + lugar",
+        "pt": "fulano está em …"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "餐厅在二层。",
+        "pinyin": "Cāntīng zài èr céng.",
+        "pt": "O refeitório fica no 2º andar."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我们在这儿。",
+        "pinyin": "Wǒmen zài zhèr.",
+        "pt": "Estamos aqui."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "王小云在吗？——她不在。",
+        "pt": "a Wang Xiaoyun está? — não está"
+      },
+      {
+        "tipo": "texto",
+        "pt": "Sem o lugar, 在 sozinho é “estar (em casa, no quarto)”: é como se pergunta por alguém na porta."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "她在哪儿？——对不起，我不知道。",
+        "pinyin": "Tā zài nǎr? — Duìbuqǐ, wǒ bù zhīdào.",
+        "pt": "Onde ela está? — Desculpe, não sei."
+      }
+    ]
+  },
+  {
+    "id": "c05-educacao",
+    "capitulo": "cap5",
+    "ordem": 5,
+    "titulo": "Desculpe e obrigado, com as respostas",
+    "resumo": "对不起 → 没关系; 谢谢 → 不用谢 ou 不谢.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "对不起。—— 没关系。",
+        "pt": "desculpe — não tem problema"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "对不起，我来晚了。——没关系。",
+        "pinyin": "Duìbuqǐ, wǒ láiwǎn le. — Méi guānxi.",
+        "pt": "Desculpe, cheguei atrasado. — Tudo bem."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "谢谢。—— 不用谢。/ 不谢。",
+        "pt": "obrigado — não precisa agradecer"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "请进，请坐。",
+        "pt": "entre, sente-se"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "再见。",
+        "pt": "tchau — 再 de novo + 见 ver: até a próxima"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "不用 é bú yòng, e 不谢 é bú xiè: o 不 vira 2º tom antes do 4º."
+      }
+    ]
+  },
+  {
+    "id": "c05-andar",
+    "capitulo": "cap5",
+    "ordem": 6,
+    "titulo": "二层二〇四号: andar e número",
+    "resumo": "O térreo já é o 1º andar; o número do quarto se lê algarismo por algarismo.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "一层",
+        "pt": "o térreo — na China o chão já é o 1º andar"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "二层",
+        "pt": "o 1º andar do Brasil"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "二〇四号",
+        "pt": "èr líng sì hào — o 204, dígito a dígito, com 〇 para o zero"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "在二层二〇四号。",
+        "pinyin": "Zài èr céng èr líng sì hào.",
+        "pt": "No segundo andar, número 204."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Aqui é 二, e não 两: em número de andar e de quarto é contagem, não quantidade (cap. 8)."
+      }
+    ]
+  },
+  {
+    "id": "c05-tracos",
+    "capitulo": "cap5",
+    "ordem": 7,
+    "titulo": "Os traços que dobram e os 汉字 do livro",
+    "resumo": "O horizontal que vira gancho, que desce, que volta.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Cada um é UM traço só, sem levantar o pincel:"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "横钩 hénggōu",
+        "pt": "horizontal com gancho: o 4º traço de 你"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "横折 héngzhé",
+        "pt": "horizontal que desce: o 1º de 马"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "横撇 héngpiě",
+        "pt": "horizontal que desce para a esquerda: o 1º de 又"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "横折钩 héngzhégōu",
+        "pt": "horizontal, desce e faz gancho: o 3º de 门"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "横折提 héngzhétí",
+        "pt": "horizontal, desce e sobe à direita: o 2º de 语"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "竖钩 shùgōu",
+        "pt": "vertical com gancho: o 2º de 丁"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "你马又门语丁",
+        "pt": ""
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "二儿子",
+        "pt": "二 èr dois (dois pauzinhos) · 儿 ér filho (兒) · 子 zǐ filho"
+      }
+    ]
+  },
+  {
+    "id": "c06-yi",
+    "capitulo": "cap6",
+    "ordem": 11,
+    "titulo": "O 一 muda de tom, como o 不",
+    "resumo": "yī sozinho; yì antes de 1º, 2º e 3º; yí antes do 4º.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "一 sozinho, no fim, ou como ordinal → yī",
+        "pt": "一, 十一, 第一"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "一 + ˉ ˊ ˇ → yì",
+        "pt": "yì bēi · yì píng · yì zhǒng"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "一 + ˋ → yí",
+        "pt": "yí biàn · yí ge"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "请再说一遍。",
+        "pinyin": "Qǐng zài shuō yí biàn.",
+        "pt": "Repita, por favor."
+      },
+      {
+        "tipo": "texto",
+        "pt": "O 个 é 4º tom (gè), por isso é yí ge, mesmo quando ele sai neutro."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "É a mesma regra do 不 antes do 4º (cap. 3), mas o 一 muda também antes dos outros tons."
+      }
+    ]
+  },
+  {
+    "id": "c06-verbal",
+    "capitulo": "cap6",
+    "ordem": 12,
+    "titulo": "A frase com verbo: S + quando + V + O",
+    "resumo": "O objeto vem depois do verbo; advérbio e tempo, antes; 不 nega.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "Sujeito + (advérbio / tempo) + Verbo + Objeto (+ 吗)",
+        "pt": "a ordem de quase toda frase"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "你 | 要 | 咖啡 | 吗？",
+        "pt": "você quer café?"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "我们 | 都 | 学习 | 汉语。",
+        "pt": "todos nós estudamos chinês"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "我 | 不 | 知道。",
+        "pt": "não sei"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "您 | 明天 | 有 | 时间 | 吗？",
+        "pt": "o senhor tem tempo amanhã?"
+      },
+      {
+        "tipo": "texto",
+        "pt": "O 不 vai antes do verbo. O 有 é a exceção: nega-se com 没 (没有时间)."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "O tempo (明天, 今天, 下午) nunca vai depois do verbo: 您明天有时间吗, e não 您有时间明天吗."
+      }
+    ]
+  },
+  {
+    "id": "c06-tracos",
+    "capitulo": "cap6",
+    "ordem": 13,
+    "titulo": "Mais três traços que dobram",
+    "resumo": "O vertical que vira para a direita, que sobe, e que dá duas voltas.",
+    "blocos": [
+      {
+        "tipo": "padrao",
+        "hanzi": "竖折 shùzhé",
+        "pt": "vertical que vira à direita: o 2º traço de 山"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "竖提 shùtí",
+        "pt": "vertical que sobe à direita: o 1º de 以"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "竖折折钩 shùzhézhégōu",
+        "pt": "vertical, direita, desce e faz gancho: o 2º de 马"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "山以马",
+        "pt": ""
+      },
+      {
+        "tipo": "texto",
+        "pt": "Com o cap. 1 (os 8 básicos) e o cap. 5 (os seis do horizontal), já são os traços de quase todo ideograma."
+      }
+    ]
   }
 ]

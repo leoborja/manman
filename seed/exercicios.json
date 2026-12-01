@@ -10308,5 +10308,1716 @@
         "pt": "O 不 vem antes do 是."
       }
     ]
+  },
+  {
+    "id": "c05-ouvir-sons",
+    "capitulo": "cap5",
+    "ordem": 11,
+    "tipo": "ouvir",
+    "titulo": "Ouça: qual som?",
+    "resumo": "Doze sílabas: z ou c, j ou q, -n ou -ng",
+    "origem": "Livro · p. 61 辨音 Sound discrimination",
+    "itens": [
+      {
+        "opcoes": [
+          "zǐ",
+          "cǐ"
+        ],
+        "sentidos": [
+          "filho",
+          "este"
+        ],
+        "resposta": "zǐ",
+        "pt": "filho"
+      },
+      {
+        "opcoes": [
+          "jiě",
+          "qiě"
+        ],
+        "sentidos": [
+          "irmã mais velha",
+          "e"
+        ],
+        "resposta": "qiě",
+        "pt": "e"
+      },
+      {
+        "opcoes": [
+          "jiàn",
+          "qiàn"
+        ],
+        "sentidos": [
+          "ver",
+          "dever"
+        ],
+        "resposta": "jiàn",
+        "pt": "ver"
+      },
+      {
+        "opcoes": [
+          "jīng",
+          "qīng"
+        ],
+        "sentidos": [
+          "olho",
+          "azul, verde"
+        ],
+        "resposta": "qīng",
+        "pt": "azul, verde"
+      },
+      {
+        "opcoes": [
+          "kuài",
+          "kuà"
+        ],
+        "sentidos": [
+          "rápido",
+          "dar uma passada"
+        ],
+        "resposta": "kuài",
+        "pt": "rápido"
+      },
+      {
+        "opcoes": [
+          "huāng",
+          "huān"
+        ],
+        "sentidos": [
+          "apressado",
+          "alegre"
+        ],
+        "resposta": "huān",
+        "pt": "alegre"
+      },
+      {
+        "opcoes": [
+          "cǐ",
+          "zǐ"
+        ],
+        "sentidos": [
+          "este",
+          "filho"
+        ],
+        "resposta": "cǐ",
+        "pt": "este"
+      },
+      {
+        "opcoes": [
+          "qiě",
+          "jiě"
+        ],
+        "sentidos": [
+          "e",
+          "irmã mais velha"
+        ],
+        "resposta": "jiě",
+        "pt": "irmã mais velha"
+      },
+      {
+        "opcoes": [
+          "qiàn",
+          "jiàn"
+        ],
+        "sentidos": [
+          "dever",
+          "ver"
+        ],
+        "resposta": "qiàn",
+        "pt": "dever"
+      },
+      {
+        "opcoes": [
+          "qīng",
+          "jīng"
+        ],
+        "sentidos": [
+          "azul, verde",
+          "olho"
+        ],
+        "resposta": "jīng",
+        "pt": "olho"
+      },
+      {
+        "opcoes": [
+          "kuà",
+          "kuài"
+        ],
+        "sentidos": [
+          "dar uma passada",
+          "rápido"
+        ],
+        "resposta": "kuà",
+        "pt": "dar uma passada"
+      },
+      {
+        "opcoes": [
+          "huān",
+          "huāng"
+        ],
+        "sentidos": [
+          "alegre",
+          "apressado"
+        ],
+        "resposta": "huāng",
+        "pt": "apressado"
+      }
+    ]
+  },
+  {
+    "id": "c05-ouvir-tons",
+    "capitulo": "cap5",
+    "ordem": 12,
+    "tipo": "ouvir",
+    "titulo": "Ouça: qual tom?",
+    "resumo": "Doze sílabas: a mesma, com tons diferentes",
+    "origem": "Livro · p. 61 辨调 Tone discrimination",
+    "itens": [
+      {
+        "opcoes": [
+          "sì",
+          "sī"
+        ],
+        "sentidos": [
+          "quatro",
+          "seda"
+        ],
+        "resposta": "sì",
+        "pt": "quatro"
+      },
+      {
+        "opcoes": [
+          "jīng",
+          "jǐng"
+        ],
+        "sentidos": [
+          "olho",
+          "poço"
+        ],
+        "resposta": "jǐng",
+        "pt": "poço"
+      },
+      {
+        "opcoes": [
+          "èr",
+          "ér"
+        ],
+        "sentidos": [
+          "dois",
+          "filho"
+        ],
+        "resposta": "èr",
+        "pt": "dois"
+      },
+      {
+        "opcoes": [
+          "yòng",
+          "yǒng"
+        ],
+        "sentidos": [
+          "usar",
+          "corajoso"
+        ],
+        "resposta": "yǒng",
+        "pt": "corajoso"
+      },
+      {
+        "opcoes": [
+          "wén",
+          "wèn"
+        ],
+        "sentidos": [
+          "escrita",
+          "perguntar"
+        ],
+        "resposta": "wén",
+        "pt": "escrita"
+      },
+      {
+        "opcoes": [
+          "xiōng",
+          "xióng"
+        ],
+        "sentidos": [
+          "irmão mais velho",
+          "urso"
+        ],
+        "resposta": "xióng",
+        "pt": "urso"
+      },
+      {
+        "opcoes": [
+          "sī",
+          "sì"
+        ],
+        "sentidos": [
+          "seda",
+          "quatro"
+        ],
+        "resposta": "sī",
+        "pt": "seda"
+      },
+      {
+        "opcoes": [
+          "jǐng",
+          "jīng"
+        ],
+        "sentidos": [
+          "poço",
+          "olho"
+        ],
+        "resposta": "jīng",
+        "pt": "olho"
+      },
+      {
+        "opcoes": [
+          "ér",
+          "èr"
+        ],
+        "sentidos": [
+          "filho",
+          "dois"
+        ],
+        "resposta": "ér",
+        "pt": "filho"
+      },
+      {
+        "opcoes": [
+          "yǒng",
+          "yòng"
+        ],
+        "sentidos": [
+          "corajoso",
+          "usar"
+        ],
+        "resposta": "yòng",
+        "pt": "usar"
+      },
+      {
+        "opcoes": [
+          "wèn",
+          "wén"
+        ],
+        "sentidos": [
+          "perguntar",
+          "escrita"
+        ],
+        "resposta": "wèn",
+        "pt": "perguntar"
+      },
+      {
+        "opcoes": [
+          "xióng",
+          "xiōng"
+        ],
+        "sentidos": [
+          "urso",
+          "irmão mais velho"
+        ],
+        "resposta": "xiōng",
+        "pt": "irmão mais velho"
+      }
+    ]
+  },
+  {
+    "id": "c05-qual-tom",
+    "capitulo": "cap5",
+    "ordem": 13,
+    "tipo": "ouvir",
+    "titulo": "Os quatro tons",
+    "resumo": "As sílabas da lição: ouça e ache o tom",
+    "origem": "Livro · p. 60 四声 The four tones",
+    "itens": [
+      {
+        "opcoes": [
+          "cān",
+          "cán",
+          "cǎn",
+          "càn"
+        ],
+        "resposta": "cān",
+        "pt": "餐 — (餐厅)"
+      },
+      {
+        "opcoes": [
+          "tīng",
+          "tíng",
+          "tǐng",
+          "tìng"
+        ],
+        "resposta": "tīng",
+        "pt": "厅 — (餐厅)"
+      },
+      {
+        "opcoes": [
+          "zāi",
+          "zái",
+          "zǎi",
+          "zài"
+        ],
+        "resposta": "zài",
+        "pt": "在 — estar em"
+      },
+      {
+        "opcoes": [
+          "cēng",
+          "céng",
+          "cěng",
+          "cèng"
+        ],
+        "resposta": "céng",
+        "pt": "层 — andar"
+      },
+      {
+        "opcoes": [
+          "sī",
+          "sí",
+          "sǐ",
+          "sì"
+        ],
+        "resposta": "sì",
+        "pt": "四 — quatro"
+      },
+      {
+        "opcoes": [
+          "hāo",
+          "háo",
+          "hǎo",
+          "hào"
+        ],
+        "resposta": "hào",
+        "pt": "号 — número"
+      },
+      {
+        "opcoes": [
+          "wēn",
+          "wén",
+          "wěn",
+          "wèn"
+        ],
+        "resposta": "wèn",
+        "pt": "问 — perguntar"
+      },
+      {
+        "opcoes": [
+          "xiē",
+          "xié",
+          "xiě",
+          "xiè"
+        ],
+        "resposta": "xiè",
+        "pt": "谢 — agradecer"
+      },
+      {
+        "opcoes": [
+          "wān",
+          "wán",
+          "wǎn",
+          "wàn"
+        ],
+        "resposta": "wǎn",
+        "pt": "晚 — tarde"
+      },
+      {
+        "opcoes": [
+          "yōng",
+          "yóng",
+          "yǒng",
+          "yòng"
+        ],
+        "resposta": "yòng",
+        "pt": "用 — (不用)"
+      },
+      {
+        "opcoes": [
+          "sōng",
+          "sóng",
+          "sǒng",
+          "sòng"
+        ],
+        "resposta": "sòng",
+        "pt": "宋 — (宋华)"
+      },
+      {
+        "opcoes": [
+          "huā",
+          "huá",
+          "huǎ",
+          "huà"
+        ],
+        "resposta": "huá",
+        "pt": "华 — (宋华)"
+      }
+    ]
+  },
+  {
+    "id": "c05-ler",
+    "capitulo": "cap5",
+    "ordem": 14,
+    "tipo": "ler",
+    "titulo": "Leia em voz alta",
+    "resumo": "O er, o 儿 que gruda, os lugares e o 听述",
+    "origem": "Livro · pp. 61–65 儿化韵 · 双音节 · 多音节 · 听述",
+    "itens": [
+      {
+        "texto": "二",
+        "pinyin": "èr",
+        "pt": "dois"
+      },
+      {
+        "texto": "儿子",
+        "pinyin": "érzi",
+        "pt": "filho"
+      },
+      {
+        "texto": "耳朵",
+        "pinyin": "ěrduo",
+        "pt": "orelha"
+      },
+      {
+        "texto": "女儿",
+        "pinyin": "nǚ'ér",
+        "pt": "filha"
+      },
+      {
+        "texto": "这儿",
+        "pinyin": "zhèr",
+        "pt": "aqui"
+      },
+      {
+        "texto": "那儿",
+        "pinyin": "nàr",
+        "pt": "ali"
+      },
+      {
+        "texto": "哪儿",
+        "pinyin": "nǎr",
+        "pt": "onde"
+      },
+      {
+        "texto": "玩儿",
+        "pinyin": "wánr",
+        "pt": "brincar"
+      },
+      {
+        "texto": "餐厅",
+        "pinyin": "cāntīng",
+        "pt": "ˉ + ˉ"
+      },
+      {
+        "texto": "高兴",
+        "pinyin": "gāoxìng",
+        "pt": "ˉ + ˋ"
+      },
+      {
+        "texto": "先生",
+        "pinyin": "xiānsheng",
+        "pt": "ˉ + neutro"
+      },
+      {
+        "texto": "教室",
+        "pinyin": "jiàoshì",
+        "pt": "sala de aula"
+      },
+      {
+        "texto": "礼堂",
+        "pinyin": "lǐtáng",
+        "pt": "auditório"
+      },
+      {
+        "texto": "操场",
+        "pinyin": "cāochǎng",
+        "pt": "pátio"
+      },
+      {
+        "texto": "厕所",
+        "pinyin": "cèsuǒ",
+        "pt": "banheiro"
+      },
+      {
+        "texto": "医院",
+        "pinyin": "yīyuàn",
+        "pt": "hospital"
+      },
+      {
+        "texto": "图书馆",
+        "pinyin": "túshūguǎn",
+        "pt": "biblioteca"
+      },
+      {
+        "texto": "办公室",
+        "pinyin": "bàngōngshì",
+        "pt": "escritório"
+      },
+      {
+        "texto": "体育馆",
+        "pinyin": "tǐyùguǎn",
+        "pt": "ginásio"
+      },
+      {
+        "texto": "请问，他的宿舍在哪儿？——在三层三一〇号。——谢谢。",
+        "pinyin": "Qǐngwèn, tā de sùshè zài nǎr? — Zài sān céng sān yāo líng hào. — Xièxie.",
+        "pt": "Com licença, onde é o quarto dele? — No 3º andar, número 310. — Obrigado."
+      },
+      {
+        "texto": "请问，您认识陈老师吗？——对不起，我不认识。——没关系。再见。——再见。",
+        "pinyin": "Qǐngwèn, nín rènshi Chén lǎoshī ma? — Duìbuqǐ, wǒ bú rènshi. — Méi guānxi. Zàijiàn. — Zàijiàn.",
+        "pt": "Com licença, conhece a professora Chen? — Desculpe, não conheço. — Tudo bem. Tchau. — Tchau."
+      }
+    ]
+  },
+  {
+    "id": "c05-livro-conversa",
+    "capitulo": "cap5",
+    "ordem": 15,
+    "tipo": "lacuna",
+    "titulo": "Complete a conversa",
+    "resumo": "Oito diálogos: procurar alguém, perguntar o caminho, pedir desculpas",
+    "origem": "Livro · pp. 63–65 会话练习 Conversation practice",
+    "glossario": [
+      {
+        "hanzi": "厕所",
+        "pinyin": "cèsuǒ",
+        "pt": "banheiro"
+      },
+      {
+        "hanzi": "教室",
+        "pinyin": "jiàoshì",
+        "pt": "sala de aula"
+      },
+      {
+        "hanzi": "外语",
+        "pinyin": "wàiyǔ",
+        "pt": "língua estrangeira"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "请问，林娜在吗？",
+            "pinyin": "Qǐngwèn, Lín Nà zài ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Tā bú zài."
+          },
+          {
+            "quem": "A",
+            "texto": "她在哪儿？",
+            "pinyin": "Tā zài nǎr?"
+          },
+          {
+            "quem": "B",
+            "texto": "对不起，我不知道。",
+            "pinyin": "Duìbuqǐ, wǒ bù zhīdào."
+          }
+        ],
+        "opcoes": [
+          "她不在",
+          "她没在",
+          "她在不"
+        ],
+        "resposta": "她不在",
+        "pt": "— A Lin Na está? — Não está. — Onde ela está? — Desculpe, não sei."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "她在哪儿？",
+            "pinyin": "Tā zài nǎr?"
+          },
+          {
+            "quem": "B",
+            "texto": "对不起，___。",
+            "pinyin": "Duìbuqǐ, wǒ bù zhīdào."
+          },
+          {
+            "quem": "A",
+            "texto": "没关系。再见！",
+            "pinyin": "Méi guānxi. Zàijiàn!"
+          },
+          {
+            "quem": "B",
+            "texto": "再见。",
+            "pinyin": "Zàijiàn."
+          }
+        ],
+        "opcoes": [
+          "我不知道",
+          "我知道",
+          "没关系"
+        ],
+        "resposta": "我不知道",
+        "pt": "对不起 pede desculpa; 没关系 responde."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "___？",
+            "pinyin": "Yáng lǎoshī zài ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "在。请进。",
+            "pinyin": "Zài. Qǐng jìn."
+          }
+        ],
+        "opcoes": [
+          "杨老师在吗",
+          "杨老师在哪儿吗",
+          "杨老师在"
+        ],
+        "resposta": "杨老师在吗",
+        "pt": "(看图会话: a aluna na porta) — O professor Yang está? — Está. Entre."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "请问，厕所在哪儿？",
+            "pinyin": "Qǐngwèn, cèsuǒ zài nǎr?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Zài yī céng."
+          },
+          {
+            "quem": "A",
+            "texto": "谢谢。",
+            "pinyin": "Xièxie."
+          },
+          {
+            "quem": "B",
+            "texto": "不用谢。",
+            "pinyin": "Búyòng xiè."
+          }
+        ],
+        "opcoes": [
+          "在一层",
+          "一层在",
+          "是一层吗"
+        ],
+        "resposta": "在一层",
+        "pt": "— Onde é o banheiro? — No térreo (一层). — Obrigado. — De nada."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "请问，厕所在哪儿？",
+            "pinyin": "Qǐngwèn, cèsuǒ zài nǎr?"
+          },
+          {
+            "quem": "B",
+            "texto": "在一层。",
+            "pinyin": "Zài yī céng."
+          },
+          {
+            "quem": "A",
+            "texto": "谢谢。",
+            "pinyin": "Xièxie."
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Búyòng xiè."
+          }
+        ],
+        "opcoes": [
+          "不用谢",
+          "没关系",
+          "对不起"
+        ],
+        "resposta": "不用谢",
+        "pt": "谢谢 se responde com 不用谢 (ou 不谢); 对不起, com 没关系."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "对不起，我来晚了。",
+            "pinyin": "Duìbuqǐ, wǒ láiwǎn le."
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Méi guānxi."
+          }
+        ],
+        "opcoes": [
+          "没关系",
+          "不用谢",
+          "再见"
+        ],
+        "resposta": "没关系",
+        "pt": "(看图会话: o aluno chegando atrasado na aula) — Desculpe o atraso. — Tudo bem."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "您是老师吗？",
+            "pinyin": "Nín shì lǎoshī ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "不是，我是___。",
+            "pinyin": "Bú shì, wǒ shì xuésheng."
+          },
+          {
+            "quem": "A",
+            "texto": "您呢？",
+            "pinyin": "Nín ne?"
+          },
+          {
+            "quem": "C",
+            "texto": "我也是学生，我学习汉语。",
+            "pinyin": "Wǒ yě shì xuésheng, wǒ xuéxí Hànyǔ."
+          }
+        ],
+        "opcoes": [
+          "学生",
+          "老师",
+          "汉语"
+        ],
+        "resposta": "学生",
+        "pt": "O 也 de C diz que B também é estudante."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "___？",
+            "pinyin": "Nín shì wàiyǔ lǎoshī ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "是，我是外语老师。",
+            "pinyin": "Shì, wǒ shì wàiyǔ lǎoshī."
+          }
+        ],
+        "opcoes": [
+          "您是外语老师吗",
+          "您外语老师吗",
+          "您是哪国老师"
+        ],
+        "resposta": "您是外语老师吗",
+        "pt": "Pergunta de sim ou não: a afirmação + 吗, com o 是."
+      }
+    ]
+  },
+  {
+    "id": "c05-tracos-livro",
+    "capitulo": "cap5",
+    "ordem": 16,
+    "tipo": "tracos",
+    "titulo": "Escreva os 汉字 do livro",
+    "resumo": "Os traços que dobram, e 二 儿 子",
+    "origem": "Livro · p. 67 汉字复合笔画 · 认写基本汉字",
+    "itens": [
+      {
+        "hanzi": "你",
+        "pinyin": "nǐ",
+        "pt": "você — o 4º traço é 横钩"
+      },
+      {
+        "hanzi": "马",
+        "pinyin": "mǎ",
+        "pt": "cavalo — o 1º é 横折"
+      },
+      {
+        "hanzi": "又",
+        "pinyin": "yòu",
+        "pt": "de novo — o 1º é 横撇"
+      },
+      {
+        "hanzi": "门",
+        "pinyin": "mén",
+        "pt": "porta — o 3º é 横折钩"
+      },
+      {
+        "hanzi": "语",
+        "pinyin": "yǔ",
+        "pt": "língua — o 2º é 横折提"
+      },
+      {
+        "hanzi": "丁",
+        "pinyin": "dīng",
+        "pt": "prego — o 2º é 竖钩"
+      },
+      {
+        "hanzi": "二",
+        "pinyin": "èr",
+        "pt": "dois"
+      },
+      {
+        "hanzi": "儿",
+        "pinyin": "ér",
+        "pt": "filho",
+        "em": "哪儿 这儿"
+      },
+      {
+        "hanzi": "子",
+        "pinyin": "zǐ",
+        "pt": "filho",
+        "em": "儿子"
+      }
+    ]
+  },
+  {
+    "id": "c06-ouvir-sons",
+    "capitulo": "cap6",
+    "ordem": 6,
+    "tipo": "ouvir",
+    "titulo": "Ouça: qual som?",
+    "resumo": "Doze sílabas: j ou x, s ou sh, c ou z, q ou j, g ou j",
+    "origem": "Livro · p. 76 辨音 Sound discrimination",
+    "itens": [
+      {
+        "opcoes": [
+          "jiǔ",
+          "xiǔ"
+        ],
+        "sentidos": [
+          "nove",
+          "podre"
+        ],
+        "resposta": "jiǔ",
+        "pt": "nove"
+      },
+      {
+        "opcoes": [
+          "shī",
+          "sī"
+        ],
+        "sentidos": [
+          "professor",
+          "particular"
+        ],
+        "resposta": "sī",
+        "pt": "particular"
+      },
+      {
+        "opcoes": [
+          "cùn",
+          "zùn"
+        ],
+        "sentidos": [
+          "polegada",
+          "apertar com o dedo"
+        ],
+        "resposta": "cùn",
+        "pt": "polegada"
+      },
+      {
+        "opcoes": [
+          "jì",
+          "qì"
+        ],
+        "sentidos": [
+          "lembrar",
+          "ar"
+        ],
+        "resposta": "qì",
+        "pt": "ar"
+      },
+      {
+        "opcoes": [
+          "duì",
+          "tuì"
+        ],
+        "sentidos": [
+          "trocar",
+          "recuar"
+        ],
+        "resposta": "duì",
+        "pt": "trocar"
+      },
+      {
+        "opcoes": [
+          "juǎn",
+          "guǎn"
+        ],
+        "sentidos": [
+          "enrolar",
+          "tubo"
+        ],
+        "resposta": "guǎn",
+        "pt": "tubo"
+      },
+      {
+        "opcoes": [
+          "xiǔ",
+          "jiǔ"
+        ],
+        "sentidos": [
+          "podre",
+          "nove"
+        ],
+        "resposta": "xiǔ",
+        "pt": "podre"
+      },
+      {
+        "opcoes": [
+          "sī",
+          "shī"
+        ],
+        "sentidos": [
+          "particular",
+          "professor"
+        ],
+        "resposta": "shī",
+        "pt": "professor"
+      },
+      {
+        "opcoes": [
+          "zùn",
+          "cùn"
+        ],
+        "sentidos": [
+          "apertar com o dedo",
+          "polegada"
+        ],
+        "resposta": "zùn",
+        "pt": "apertar com o dedo"
+      },
+      {
+        "opcoes": [
+          "qì",
+          "jì"
+        ],
+        "sentidos": [
+          "ar",
+          "lembrar"
+        ],
+        "resposta": "jì",
+        "pt": "lembrar"
+      },
+      {
+        "opcoes": [
+          "tuì",
+          "duì"
+        ],
+        "sentidos": [
+          "recuar",
+          "trocar"
+        ],
+        "resposta": "tuì",
+        "pt": "recuar"
+      },
+      {
+        "opcoes": [
+          "guǎn",
+          "juǎn"
+        ],
+        "sentidos": [
+          "tubo",
+          "enrolar"
+        ],
+        "resposta": "juǎn",
+        "pt": "enrolar"
+      }
+    ]
+  },
+  {
+    "id": "c06-ouvir-tons",
+    "capitulo": "cap6",
+    "ordem": 7,
+    "tipo": "ouvir",
+    "titulo": "Ouça: qual tom?",
+    "resumo": "Doze sílabas: a mesma, com tons diferentes",
+    "origem": "Livro · p. 76 辨调 Tone discrimination",
+    "itens": [
+      {
+        "opcoes": [
+          "wáng",
+          "wàng"
+        ],
+        "sentidos": [
+          "morrer",
+          "esquecer"
+        ],
+        "resposta": "wáng",
+        "pt": "morrer"
+      },
+      {
+        "opcoes": [
+          "kǎn",
+          "kàn"
+        ],
+        "sentidos": [
+          "cortar",
+          "ver"
+        ],
+        "resposta": "kàn",
+        "pt": "ver"
+      },
+      {
+        "opcoes": [
+          "gōng",
+          "gòng"
+        ],
+        "sentidos": [
+          "trabalho",
+          "junto"
+        ],
+        "resposta": "gōng",
+        "pt": "trabalho"
+      },
+      {
+        "opcoes": [
+          "sǎn",
+          "sān"
+        ],
+        "sentidos": [
+          "guarda-chuva",
+          "três"
+        ],
+        "resposta": "sān",
+        "pt": "três"
+      },
+      {
+        "opcoes": [
+          "shēn",
+          "shèn"
+        ],
+        "sentidos": [
+          "corpo",
+          "rim"
+        ],
+        "resposta": "shēn",
+        "pt": "corpo"
+      },
+      {
+        "opcoes": [
+          "guǎi",
+          "guāi"
+        ],
+        "sentidos": [
+          "virar",
+          "comportado"
+        ],
+        "resposta": "guāi",
+        "pt": "comportado"
+      },
+      {
+        "opcoes": [
+          "wàng",
+          "wáng"
+        ],
+        "sentidos": [
+          "esquecer",
+          "morrer"
+        ],
+        "resposta": "wàng",
+        "pt": "esquecer"
+      },
+      {
+        "opcoes": [
+          "kàn",
+          "kǎn"
+        ],
+        "sentidos": [
+          "ver",
+          "cortar"
+        ],
+        "resposta": "kǎn",
+        "pt": "cortar"
+      },
+      {
+        "opcoes": [
+          "gòng",
+          "gōng"
+        ],
+        "sentidos": [
+          "junto",
+          "trabalho"
+        ],
+        "resposta": "gòng",
+        "pt": "junto"
+      },
+      {
+        "opcoes": [
+          "sān",
+          "sǎn"
+        ],
+        "sentidos": [
+          "três",
+          "guarda-chuva"
+        ],
+        "resposta": "sǎn",
+        "pt": "guarda-chuva"
+      },
+      {
+        "opcoes": [
+          "shèn",
+          "shēn"
+        ],
+        "sentidos": [
+          "rim",
+          "corpo"
+        ],
+        "resposta": "shèn",
+        "pt": "rim"
+      },
+      {
+        "opcoes": [
+          "guāi",
+          "guǎi"
+        ],
+        "sentidos": [
+          "comportado",
+          "virar"
+        ],
+        "resposta": "guǎi",
+        "pt": "virar"
+      }
+    ]
+  },
+  {
+    "id": "c06-qual-tom",
+    "capitulo": "cap6",
+    "ordem": 8,
+    "tipo": "ouvir",
+    "titulo": "Os quatro tons",
+    "resumo": "As sílabas da lição: ouça e ache o tom",
+    "origem": "Livro · p. 76 四声 The four tones",
+    "itens": [
+      {
+        "opcoes": [
+          "yōu",
+          "yóu",
+          "yǒu",
+          "yòu"
+        ],
+        "resposta": "yóu",
+        "pt": "游 — (游泳)"
+      },
+      {
+        "opcoes": [
+          "yōng",
+          "yóng",
+          "yǒng",
+          "yòng"
+        ],
+        "resposta": "yǒng",
+        "pt": "泳 — (游泳)"
+      },
+      {
+        "opcoes": [
+          "zuō",
+          "zuó",
+          "zuǒ",
+          "zuò"
+        ],
+        "resposta": "zuó",
+        "pt": "昨 — (昨天)"
+      },
+      {
+        "opcoes": [
+          "tiān",
+          "tián",
+          "tiǎn",
+          "tiàn"
+        ],
+        "resposta": "tiān",
+        "pt": "天 — dia"
+      },
+      {
+        "opcoes": [
+          "jīn",
+          "jín",
+          "jǐn",
+          "jìn"
+        ],
+        "resposta": "jīn",
+        "pt": "今 — (今天)"
+      },
+      {
+        "opcoes": [
+          "mīng",
+          "míng",
+          "mǐng",
+          "mìng"
+        ],
+        "resposta": "míng",
+        "pt": "明 — (明天)"
+      },
+      {
+        "opcoes": [
+          "qī",
+          "qí",
+          "qǐ",
+          "qì"
+        ],
+        "resposta": "qì",
+        "pt": "气 — (天气)"
+      },
+      {
+        "opcoes": [
+          "xiān",
+          "xián",
+          "xiǎn",
+          "xiàn"
+        ],
+        "resposta": "xiàn",
+        "pt": "现 — (现在)"
+      },
+      {
+        "opcoes": [
+          "jū",
+          "jú",
+          "jǔ",
+          "jù"
+        ],
+        "resposta": "jù",
+        "pt": "剧 — (京剧)"
+      },
+      {
+        "opcoes": [
+          "bāo",
+          "báo",
+          "bǎo",
+          "bào"
+        ],
+        "resposta": "bào",
+        "pt": "抱 — (抱歉)"
+      },
+      {
+        "opcoes": [
+          "kōng",
+          "kóng",
+          "kǒng",
+          "kòng"
+        ],
+        "resposta": "kǒng",
+        "pt": "恐 — (恐怕)"
+      },
+      {
+        "opcoes": [
+          "xīng",
+          "xíng",
+          "xǐng",
+          "xìng"
+        ],
+        "resposta": "xíng",
+        "pt": "行 — (不行)"
+      }
+    ]
+  },
+  {
+    "id": "c06-ler",
+    "capitulo": "cap6",
+    "ordem": 9,
+    "tipo": "ler",
+    "titulo": "Leia em voz alta",
+    "resumo": "O dia a dia, a aula, o poema 登鹳雀楼 e o 听述",
+    "origem": "Livro · pp. 77–81 双音节 · 多音节 · 唐诗 · 听述",
+    "itens": [
+      {
+        "texto": "锻炼",
+        "pinyin": "duànliàn",
+        "pt": "fazer exercício"
+      },
+      {
+        "texto": "吃饭",
+        "pinyin": "chīfàn",
+        "pt": "comer"
+      },
+      {
+        "texto": "上课",
+        "pinyin": "shàngkè",
+        "pt": "ter aula"
+      },
+      {
+        "texto": "下课",
+        "pinyin": "xiàkè",
+        "pt": "acabar a aula"
+      },
+      {
+        "texto": "唱歌",
+        "pinyin": "chànggē",
+        "pt": "cantar"
+      },
+      {
+        "texto": "跳舞",
+        "pinyin": "tiàowǔ",
+        "pt": "dançar"
+      },
+      {
+        "texto": "洗澡",
+        "pinyin": "xǐzǎo",
+        "pt": "tomar banho"
+      },
+      {
+        "texto": "睡觉",
+        "pinyin": "shuìjiào",
+        "pt": "dormir"
+      },
+      {
+        "texto": "说汉语",
+        "pinyin": "shuō Hànyǔ",
+        "pt": "falar chinês"
+      },
+      {
+        "texto": "念生词",
+        "pinyin": "niàn shēngcí",
+        "pt": "ler as palavras novas"
+      },
+      {
+        "texto": "写汉字",
+        "pinyin": "xiě Hànzì",
+        "pt": "escrever ideogramas"
+      },
+      {
+        "texto": "听录音",
+        "pinyin": "tīng lùyīn",
+        "pt": "ouvir a gravação"
+      },
+      {
+        "texto": "看录像",
+        "pinyin": "kàn lùxiàng",
+        "pt": "ver o vídeo"
+      },
+      {
+        "texto": "做练习",
+        "pinyin": "zuò liànxí",
+        "pt": "fazer exercício"
+      },
+      {
+        "texto": "翻译句子",
+        "pinyin": "fānyì jùzi",
+        "pt": "traduzir frases"
+      },
+      {
+        "texto": "用电脑",
+        "pinyin": "yòng diànnǎo",
+        "pt": "usar o computador"
+      },
+      {
+        "texto": "登鹳雀楼",
+        "pinyin": "Dēng Guànquè Lóu",
+        "pt": "Subindo a Torre da Cegonha — Wang Zhihuan, dinastia Tang"
+      },
+      {
+        "texto": "白日依山尽，黄河入海流。",
+        "pinyin": "Bái rì yī shān jìn, Huáng Hé rù hǎi liú.",
+        "pt": "O sol branco se põe atrás da montanha; o Rio Amarelo corre para o mar."
+      },
+      {
+        "texto": "欲穷千里目，更上一层楼。",
+        "pinyin": "Yù qióng qiān lǐ mù, gèng shàng yì céng lóu.",
+        "pt": "Para ver mil li adiante, suba mais um andar da torre."
+      },
+      {
+        "texto": "请看书。",
+        "pinyin": "Qǐng kàn shū.",
+        "pt": "Leiam o livro."
+      },
+      {
+        "texto": "请写汉字。",
+        "pinyin": "Qǐng xiě Hànzì.",
+        "pt": "Escrevam os ideogramas."
+      },
+      {
+        "texto": "请再念一遍。",
+        "pinyin": "Qǐng zài niàn yí biàn.",
+        "pt": "Leiam de novo."
+      },
+      {
+        "texto": "我们听写。",
+        "pinyin": "Wǒmen tīngxiě.",
+        "pt": "Vamos fazer ditado."
+      },
+      {
+        "texto": "对不起，请再说一遍！",
+        "pinyin": "Duìbuqǐ, qǐng zài shuō yí biàn!",
+        "pt": "Desculpe, repita, por favor!"
+      },
+      {
+        "texto": "很抱歉，明天我没有时间，恐怕不行。",
+        "pinyin": "Hěn bàoqiàn, míngtiān wǒ méiyǒu shíjiān, kǒngpà bù xíng.",
+        "pt": "Sinto muito, amanhã não tenho tempo, acho que não vai dar."
+      }
+    ]
+  },
+  {
+    "id": "c06-livro-conversa",
+    "capitulo": "cap6",
+    "ordem": 10,
+    "tipo": "lacuna",
+    "titulo": "Complete a conversa",
+    "resumo": "Opinar, sugerir, recusar com educação e pedir para repetir",
+    "origem": "Livro · pp. 79–81 会话练习 Conversation practice",
+    "glossario": [
+      {
+        "hanzi": "武术",
+        "pinyin": "wǔshù",
+        "pt": "artes marciais"
+      },
+      {
+        "hanzi": "熊猫",
+        "pinyin": "xióngmāo",
+        "pt": "panda"
+      },
+      {
+        "hanzi": "打球",
+        "pinyin": "dǎ qiú",
+        "pt": "jogar bola"
+      },
+      {
+        "hanzi": "跳舞",
+        "pinyin": "tiàowǔ",
+        "pt": "dançar"
+      },
+      {
+        "hanzi": "办公室",
+        "pinyin": "bàngōngshì",
+        "pt": "escritório"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "请问，这是什么？",
+            "pinyin": "Qǐngwèn, zhè shì shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "这是武术。",
+            "pinyin": "Zhè shì wǔshù."
+          },
+          {
+            "quem": "A",
+            "texto": "武术怎么样？",
+            "pinyin": "Wǔshù zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Wǔshù hěn hǎo."
+          }
+        ],
+        "opcoes": [
+          "武术很好",
+          "武术是好",
+          "武术好吗"
+        ],
+        "resposta": "武术很好",
+        "pt": "怎么样 pede opinião; o adjetivo responde, com 很 e sem 是."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "这是什么？",
+            "pinyin": "Zhè shì shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "这是熊猫。",
+            "pinyin": "Zhè shì xióngmāo."
+          },
+          {
+            "quem": "A",
+            "texto": "熊猫怎么样？",
+            "pinyin": "Xióngmāo zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Xióngmāo hěn kě'ài."
+          }
+        ],
+        "opcoes": [
+          "熊猫很可爱",
+          "熊猫是可爱",
+          "熊猫可爱吗"
+        ],
+        "resposta": "熊猫很可爱",
+        "pt": "— O que acha do panda? — Muito fofo."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我们去打球，___？",
+            "pinyin": "Wǒmen qù dǎ qiú, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "太好了！什么时候去？",
+            "pinyin": "Tài hǎo le! Shénme shíhou qù?"
+          },
+          {
+            "quem": "A",
+            "texto": "现在去，可以吗？",
+            "pinyin": "Xiànzài qù, kěyǐ ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "可以。",
+            "pinyin": "Kěyǐ."
+          }
+        ],
+        "opcoes": [
+          "好吗",
+          "吗",
+          "怎么样吗"
+        ],
+        "resposta": "好吗",
+        "pt": "A sugestão vem primeiro; o 好吗 fecha, depois da vírgula."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我们去跳舞，好吗？",
+            "pinyin": "Wǒmen qù tiàowǔ, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "什么时候去？",
+            "pinyin": "Shénme shíhou qù?"
+          },
+          {
+            "quem": "A",
+            "texto": "明天去，可以吗？",
+            "pinyin": "Míngtiān qù, kěyǐ ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "对不起，明天我很忙，___。",
+            "pinyin": "Duìbuqǐ, míngtiān wǒ hěn máng, kǒngpà bù xíng."
+          },
+          {
+            "quem": "A",
+            "texto": "没关系。",
+            "pinyin": "Méi guānxi."
+          }
+        ],
+        "opcoes": [
+          "恐怕不行",
+          "不好",
+          "我不去跳舞"
+        ],
+        "resposta": "恐怕不行",
+        "pt": "Recusa educada: peça desculpa, dê o motivo e 恐怕不行. Nunca 不好."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "陈老师在吗？",
+            "pinyin": "Chén lǎoshī zài ma?"
+          },
+          {
+            "quem": "C",
+            "texto": "谁？对不起，___。",
+            "pinyin": "Shéi? Duìbuqǐ, qǐng zài shuō yí biàn."
+          },
+          {
+            "quem": "A",
+            "texto": "陈方方老师在吗？",
+            "pinyin": "Chén Fāngfāng lǎoshī zài ma?"
+          },
+          {
+            "quem": "C",
+            "texto": "她在。",
+            "pinyin": "Tā zài."
+          }
+        ],
+        "opcoes": [
+          "请再说一遍",
+          "请进",
+          "我不知道"
+        ],
+        "resposta": "请再说一遍",
+        "pt": "Não entendeu? 请再说一遍 — yí biàn, com o 一 em 2º antes do 4º."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "先生，请问，办公室在哪儿？",
+            "pinyin": "Xiānsheng, qǐngwèn, bàngōngshì zài nǎr?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。",
+            "pinyin": "Zài wǔ céng."
+          }
+        ],
+        "opcoes": [
+          "在五层",
+          "是五层",
+          "五层在"
+        ],
+        "resposta": "在五层",
+        "pt": "在 + lugar responde o 在哪儿."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "B",
+            "texto": "没关系。您要咖啡吗？",
+            "pinyin": "Méi guānxi. Nín yào kāfēi ma?"
+          },
+          {
+            "quem": "A",
+            "texto": "___。谢谢。明天我们去看京剧，好吗？",
+            "pinyin": "Wǒ bú yào. Xièxie. Míngtiān wǒmen qù kàn jīngjù, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "对不起，明天我很忙，恐怕不行。",
+            "pinyin": "Duìbuqǐ, míngtiān wǒ hěn máng, kǒngpà bù xíng."
+          }
+        ],
+        "opcoes": [
+          "我不要",
+          "我没要",
+          "我要不"
+        ],
+        "resposta": "我不要",
+        "pt": "要 se nega com 不 (bú yào); só o 有 vai com 没."
+      }
+    ]
+  },
+  {
+    "id": "c06-tracos-livro",
+    "capitulo": "cap6",
+    "ordem": 11,
+    "tipo": "tracos",
+    "titulo": "Escreva os traços que dobram",
+    "resumo": "竖折, 竖提 e 竖折折钩",
+    "origem": "Livro · p. 83 汉字复合笔画 (2)",
+    "itens": [
+      {
+        "hanzi": "山",
+        "pinyin": "shān",
+        "pt": "montanha — o 2º traço é 竖折"
+      },
+      {
+        "hanzi": "以",
+        "pinyin": "yǐ",
+        "pt": "(可以) — o 1º é 竖提",
+        "em": "可以"
+      },
+      {
+        "hanzi": "马",
+        "pinyin": "mǎ",
+        "pt": "cavalo — o 2º é 竖折折钩",
+        "em": "吗 妈"
+      }
+    ]
   }
 ]
