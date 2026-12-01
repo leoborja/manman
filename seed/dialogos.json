@@ -418,5 +418,56 @@
       { "quem": "voce", "card": "fr-todos-chineses", "dica": "diga que todos são chineses" },
       { "quem": "voce", "card": "fr-sem-estrangeiros", "dica": "diga que não tem professor estrangeiro" }
     ]
+  },
+  {
+    "id": "dl-cap9-aniversario-do-songhua",
+    "titulo": "Você tem tempo no domingo?",
+    "deck": "tempo",
+    "cena": "Você é a Lin Na. A Wang Xiaoyun te encontra no corredor querendo marcar alguma coisa.",
+    "falas": [
+      { "quem": "outro", "card": "fr-como-esta-ocupada" },
+      { "quem": "voce", "card": "fr-hoje-ocupado", "dica": "diga que hoje está muito ocupada" },
+      { "quem": "outro", "card": "fr-tem-aula-amanha" },
+      { "quem": "voce", "card": "fr-amanha-que-dia", "dica": "pergunte que dia da semana é amanhã" },
+      { "quem": "outro", "card": "fr-amanha-quinta" },
+      { "quem": "voce", "card": "fr-aula-manha-e-tarde", "dica": "diga que tem aula de manhã e de tarde" },
+      { "quem": "outro", "card": "fr-tempo-no-domingo" },
+      { "quem": "voce", "card": "fr-domingo-que-dia", "dica": "pergunte que dia do mês cai o domingo" },
+      { "quem": "outro", "card": "fr-aniversario-do-songhua" },
+      { "quem": "voce", "card": "fr-e-mesmo", "dica": "mostre surpresa" },
+      { "quem": "voce", "card": "fr-quantos-anos-ele", "dica": "pergunte quantos anos ele faz" },
+      { "quem": "outro", "card": "fr-songhua-nasceu" },
+      { "quem": "outro", "card": "fr-vinte-anos" },
+      { "quem": "voce", "card": "fr-de-onde-ele-e", "dica": "pergunte de onde ele é" },
+      { "quem": "outro", "card": "fr-ele-e-de-pequim" },
+      { "quem": "outro", "card": "fr-pais-em-pequim" },
+      { "quem": "outro", "card": "fr-festa-no-domingo" },
+      { "quem": "outro", "card": "fr-voce-vai-participar" },
+      { "quem": "voce", "card": "fr-claro-que-vou", "dica": "comemore e diga que vai, claro" },
+      { "quem": "voce", "card": "fr-chineses-comem-bolo", "dica": "pergunte se os chineses comem bolo no aniversário" },
+      { "quem": "outro", "card": "fr-comem-bolo" },
+      { "quem": "voce", "card": "fr-compro-um-bolo", "dica": "proponha comprar um bolo grande" },
+      { "quem": "outro", "card": "fr-duas-garrafas-de-vinho" }
+    ]
+  },
+  {
+    "id": "dl-cap9-festa-de-aniversario",
+    "titulo": "Feliz aniversário!",
+    "deck": "comida",
+    "cena": "Hoje é o seu aniversário (você é o Song Hua) e os amigos chegam com um bolo.",
+    "falas": [
+      { "quem": "outro", "card": "fr-bolo-de-aniversario" },
+      { "quem": "outro", "card": "fr-zhu-ni-shengri" },
+      { "quem": "voce", "card": "fr-bolo-bonito", "dica": "agradeça e elogie o bolo" },
+      { "quem": "voce", "card": "fr-que-bom-que-vieram", "dica": "diga que está contente por eles terem vindo" },
+      { "quem": "outro", "card": "fr-hoje-pato-laqueado" },
+      { "quem": "outro", "card": "fr-gosto-de-pato" },
+      { "quem": "outro", "card": "fr-que-bebida" },
+      { "quem": "outro", "card": "fr-vinho-e-macarrao" },
+      { "quem": "outro", "card": "fr-macarrao-interessante" },
+      { "quem": "voce", "card": "fr-seu-aniversario-que-dia", "dica": "pergunte à Lin Na quando é o aniversário dela" },
+      { "quem": "outro", "card": "fr-doze-de-novembro" },
+      { "quem": "voce", "card": "fr-voltamos-dia-doze", "dica": "combine de voltar nesse dia pra comer o macarrão da longevidade" }
+    ]
   }
 ]

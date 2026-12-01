@@ -573,3 +573,16 @@ Os arquivos do Shtooka (Zh-…) são nomeados por pinyin, não por caractere —
 | 这些 | zhèxiē | [Zh-zhèxiē.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C3%A8xi%C4%93.ogg) | 这些 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 正在 | zhèngzài | [Zh-zhèngzài.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C3%A8ngz%C3%A0i.ogg) | 正在 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 中学 | zhōngxué | [Zh-zhōngxué.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C5%8Dngxu%C3%A9.ogg) | 中学 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 属 | shǔ | [Zh-shǔ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C7%94.ogg) | 数 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 聚会 | jùhuì | [Zh-jùhuì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-j%C3%B9hu%C3%AC.ogg) | 聚会 | Yue Tan | CC BY-SA 3.0 us |
+| 会 | huì | [Zh-huì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-hu%C3%AC.ogg) | 会 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 祝贺 | zhùhè | [Zh-zhùhè.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C3%B9h%C3%A8.ogg) | 祝贺 | Yue Tan | CC BY-SA 3.0 us |
+| 祝 | zhù | [Zh-zhù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C3%B9.ogg) | 住 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 参加 | cānjiā | [Zh-cānjiā.ogg](https://commons.wikimedia.org/wiki/File%3AZh-c%C4%81nji%C4%81.ogg) | 参加 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 蛋 | dàn | [Zh-dàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C3%A0n.ogg) | 蛋 | Yue Tan | CC BY-SA 3.0 us |
+| 糕 | gāo | [Zh-gāo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-g%C4%81o.ogg) | 高 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 瓶 | píng | [Zh-píng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-p%C3%ADng.ogg) | 瓶 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 红 | hóng | [Zh-hóng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-h%C3%B3ng.ogg) | 红 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 上 | shàng | [Zh-shàng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C3%A0ng.ogg) | 上 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 鸭 | yā | [Zh-yā.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C4%81.ogg) | 呀 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 上海 | Shànghǎi | [Zh-上海.ogg](https://commons.wikimedia.org/wiki/File%3AZh-%E4%B8%8A%E6%B5%B7.ogg) | ? | Justinrleung | CC BY-SA 3.0 |

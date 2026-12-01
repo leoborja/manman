@@ -2294,5 +2294,125 @@
         "certa": 1
       }
     ]
+  },
+  {
+    "id": "h-aniversario-songhua",
+    "titulo": "宋华的生日",
+    "pinyin": "Sòng Huá de shēngri",
+    "pt": "O aniversário do Song Hua",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9"
+    ],
+    "linhas": [
+      {
+        "hanzi": "宋华是经济系的学生，北京人。",
+        "pinyin": "Sòng Huá shì jīngjì xì de xuésheng, Běijīng rén.",
+        "pt": "O Song Hua é aluno do departamento de economia, de Pequim."
+      },
+      {
+        "hanzi": "他一九八二年出生。",
+        "pinyin": "Tā yī jiǔ bā èr nián chūshēng.",
+        "pt": "Ele nasceu em 1982."
+      },
+      {
+        "hanzi": "今年十月二十七日是他二十岁的生日。",
+        "pinyin": "Jīnnián shíyuè èrshíqī rì shì tā èrshí suì de shēngri.",
+        "pt": "Este ano, 27 de outubro é o aniversário de vinte anos dele."
+      },
+      {
+        "hanzi": "星期天下午，他的好朋友们有一个聚会。",
+        "pinyin": "Xīngqītiān xiàwǔ, tā de hǎo péngyoumen yǒu yí ge jùhuì.",
+        "pt": "Domingo à tarde, os bons amigos dele fazem uma festa."
+      },
+      {
+        "hanzi": "王小云、林娜、丁力波和马大为都来祝贺他的生日。",
+        "pinyin": "Wáng Xiǎoyún, Lín Nà, Dīng Lìbō hé Mǎ Dàwéi dōu lái zhùhè tā de shēngri.",
+        "pt": "A Wang Xiaoyun, a Lin Na, o Ding Libo e o Ma Dawei vêm todos dar os parabéns."
+      },
+      {
+        "hanzi": "他们在北京烤鸭店吃烤鸭和寿面，喝红葡萄酒。",
+        "pinyin": "Tāmen zài Běijīng kǎoyā diàn chī kǎoyā hé shòumiàn, hē hóng pútaojiǔ.",
+        "pt": "Eles comem pato laqueado e macarrão da longevidade num restaurante de pato de Pequim, e tomam vinho tinto."
+      },
+      {
+        "hanzi": "朋友们祝宋华生日快乐，宋华很高兴。",
+        "pinyin": "Péngyoumen zhù Sòng Huá shēngri kuàilè, Sòng Huá hěn gāoxìng.",
+        "pt": "Os amigos desejam feliz aniversário ao Song Hua, e ele fica muito contente."
+      },
+      {
+        "hanzi": "林娜的生日是十一月十二号。",
+        "pinyin": "Lín Nà de shēngri shì shíyīyuè shí'èr hào.",
+        "pt": "O aniversário da Lin Na é 12 de novembro."
+      },
+      {
+        "hanzi": "宋华说那天他们再来吃寿面和烤鸭。",
+        "pinyin": "Sòng Huá shuō nà tiān tāmen zài lái chī shòumiàn hé kǎoyā.",
+        "pt": "O Song Hua diz que nesse dia eles voltam pra comer macarrão da longevidade e pato."
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "宋华是哪儿人？",
+        "pinyin": "Sòng Huá shì nǎr rén?",
+        "pt": "De onde é o Song Hua?",
+        "opcoes": [
+          {
+            "hanzi": "他是北京人。",
+            "pinyin": "Tā shì Běijīng rén.",
+            "pt": "De Pequim."
+          },
+          {
+            "hanzi": "他是上海人。",
+            "pinyin": "Tā shì Shànghǎi rén.",
+            "pt": "De Xangai."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "他们在哪儿吃烤鸭？",
+        "pinyin": "Tāmen zài nǎr chī kǎoyā?",
+        "pt": "Onde eles comem o pato?",
+        "opcoes": [
+          {
+            "hanzi": "在宋华家。",
+            "pinyin": "Zài Sòng Huá jiā.",
+            "pt": "Na casa do Song Hua."
+          },
+          {
+            "hanzi": "在北京烤鸭店。",
+            "pinyin": "Zài Běijīng kǎoyā diàn.",
+            "pt": "Num restaurante de pato de Pequim."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "林娜的生日是哪天？",
+        "pinyin": "Lín Nà de shēngri shì nǎ tiān?",
+        "pt": "Quando é o aniversário da Lin Na?",
+        "opcoes": [
+          {
+            "hanzi": "十月二十七号。",
+            "pinyin": "Shíyuè èrshíqī hào.",
+            "pt": "27 de outubro."
+          },
+          {
+            "hanzi": "十一月十二号。",
+            "pinyin": "Shíyīyuè shí'èr hào.",
+            "pt": "12 de novembro."
+          }
+        ],
+        "certa": 1
+      }
+    ]
   }
 ]
