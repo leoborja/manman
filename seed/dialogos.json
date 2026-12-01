@@ -490,5 +490,33 @@
       { "quem": "voce", "card": "fr-bem-e-voce", "dica": "diga que está bem e devolva a pergunta" },
       { "quem": "outro", "card": "fr-tambem-muito-bem" }
     ]
+  },
+  {
+    "id": "dl-cap2-voce-esta-ocupado",
+    "titulo": "Você está ocupado?",
+    "deck": "familia",
+    "cena": "Você é o Lu Yuping. A Lin Na te visita e pergunta como vai a família.",
+    "falas": [
+      { "quem": "outro", "card": "fr-luyuping-como-vai" },
+      { "quem": "voce", "card": "fr-estou-bem", "dica": "diga que está bem" },
+      { "quem": "voce", "card": "fr-pais-como-vao", "dica": "pergunte como vão o pai e a mãe dela" },
+      { "quem": "outro", "card": "fr-todos-bem" },
+      { "quem": "outro", "card": "fr-voce-ocupado" },
+      { "quem": "voce", "card": "fr-nao-ocupado", "dica": "diga que não está ocupado" },
+      { "quem": "voce", "card": "fr-e-namorado", "dica": "devolva a pergunta sobre o namorado dela" },
+      { "quem": "outro", "card": "fr-ele-muito-ocupado" }
+    ]
+  },
+  {
+    "id": "dl-cap2-cafe-para-todos",
+    "titulo": "Café para todos",
+    "deck": "comida",
+    "cena": "Você é o Ding Libo, no café com os seus dois irmãos. O garçom está esperando.",
+    "falas": [
+      { "quem": "voce", "card": "fr-gege-quer-cafe", "dica": "pergunte ao irmão mais velho se ele quer café" },
+      { "quem": "outro", "card": "fr-quero-cafe" },
+      { "quem": "outro", "card": "fr-tambem-cafe" },
+      { "quem": "voce", "card": "fr-entao-todos-cafe", "dica": "feche o pedido: café para todos" }
+    ]
   }
 ]
