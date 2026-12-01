@@ -126,16 +126,19 @@ Regras que importam:
   deck novo é mais um chip na tela de filtro.
 - **`fonte`** é a origem da palavra, e vira o filtro 📖 do app. A turma estuda pelo
   *New Practical Chinese Reader 1* (o `book-1.pdf` da pasta), então é o capítulo:
-  `"cap1"`, `"cap2"`, `"cap3"`… — vale o que está no 生词 da lição, na seção de 汉字 e
-  nas palavras dos exercícios dela. O que o professor trouxe na aula, fora do livro,
+  `"cap1"`, `"cap2"`, `"cap3"`… — vale o que está no 生词 da lição e as palavras dos
+  exercícios dela que o livro escreve em 汉字. O que aparece só em pinyin (os 双音节连读
+  e as frases de sala de aula, 听我发音, 跟我念…) é treino de pronúncia e não entra. O que o professor trouxe na aula, fora do livro,
   vai pro capítulo que a turma estudava naquele dia (pela `data_aula`) — não existe
   mais grupo de extras, a turma estuda as duas coisas juntas. Frase escrita pra
   praticar vai pro capítulo do caractere mais avançado dela, pra fase do Curso nunca
   perguntar o que ainda não veio. Fora da aula: `"duolingo"`. Capítulo novo não precisa de código, o chip "Cap. 3" aparece
   sozinho. `"caractere"` é a sala de espera: o ideograma que só entrou no deck por ter
   sido quebrado de uma palavra maior (啡 de 咖啡, 朋 e 友 de 朋友) e que a turma ainda
-  não estudou. Quando o livro o ensinar, a carta SAI de `caractere` e vai pro capítulo —
-  o critério é estar listado na seção 生词 ou 汉字 da lição. Por isso o chip fica logo
+  não estudou. Quando o livro o ensinar como palavra, a carta SAI de `caractere` e vai
+  pro capítulo — o critério é estar listado no 生词 da lição. Caractere solto que só
+  aparece na seção 汉字 (土, 可, 匕…) continua onde estava: lá o livro ensina a
+  escrever, não uma palavra nova. Por isso o chip fica logo
   depois dos capítulos, antes de "Extras da aula". Na dúvida sobre de onde veio, pergunte ao Leo em vez de chutar.
 - **`data_aula`** é o dia da aula em que a palavra entrou (`"2026-09-10"`). Fica como
   registro — não é mais filtro. Palavra que não veio de aula não leva.
