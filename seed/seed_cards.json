@@ -1498,5 +1498,6 @@
   {"id":"she-cobra","hanzi":"蛇","pinyin":"shé","pt":"cobra","deck":"animais","fonte":"cap9","nota":"虫 (bicho) + 它. Um dos 12 bichos do horóscopo: 属蛇 = do ano da cobra"},
   {"id":"jianbing","hanzi":"煎饼","pinyin":"jiānbing","pt":"crepe chinês","deck":"comida","fonte":"cap9","nota":"煎 (fritar na chapa) + 饼 (massa redonda). O café da manhã de rua do norte da China"},
   {"id":"qiyejia","hanzi":"企业家","pinyin":"qǐyèjiā","pt":"empresário","deck":"identidade","fonte":"cap9","nota":"企业 (empresa) + 家 (quem faz disso a vida). 我是企业家"},
-  {"id":"jingli","hanzi":"经理","pinyin":"jīnglǐ","pt":"gerente","deck":"identidade","fonte":"cap9","nota":"我是经理 = sou gerente. 总经理 = diretor-geral"}
+  {"id":"jingli","hanzi":"经理","pinyin":"jīnglǐ","pt":"gerente","deck":"identidade","fonte":"cap9","nota":"我是经理 = sou gerente. 总经理 = diretor-geral"},
+  {"id":"shoushu","hanzi":"手术","pinyin":"shǒushù","pt":"cirurgia","deck":"estados","fonte":"cap9","nota":"手 (mão) + 术 (técnica, o mesmo de 美术): o trabalho feito com a mão. 做手术 = fazer uma cirurgia"}
 ]
