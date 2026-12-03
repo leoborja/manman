@@ -587,3 +587,6 @@ Os arquivos do Shtooka (Zh-…) são nomeados por pinyin, não por caractere —
 | 鸭 | yā | [Zh-yā.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C4%81.ogg) | 呀 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 上海 | Shànghǎi | [Zh-上海.ogg](https://commons.wikimedia.org/wiki/File%3AZh-%E4%B8%8A%E6%B5%B7.ogg) | ? | Justinrleung | CC BY-SA 3.0 |
 | 尼 | ní | [Zh-ní.ogg](https://commons.wikimedia.org/wiki/File%3AZh-n%C3%AD.ogg) | 泥 | Yue Tan | CC BY-SA 3.0 us |
+| 吃饭 | chī fàn | [Zh-chīfàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ch%C4%ABf%C3%A0n.ogg) | ? | Sjors Provoost | CC BY-SA 3.0 |
+| 节 | jié | [Zh-jié.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C3%A9.ogg) | 节 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 蛇 | shé | [Zh-shé.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C3%A9.ogg) | 蛇 | Yue Tan | CC BY-SA 3.0 us |
