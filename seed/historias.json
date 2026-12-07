@@ -2721,5 +2721,795 @@
         "certa": 1
       }
     ]
+  },
+  {
+    "id": "h-mesa-para-dois",
+    "titulo": "请问，几位？",
+    "pinyin": "Qǐngwèn, jǐ wèi?",
+    "pt": "Mesa pra quantos?",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8"
+    ],
+    "linhas": [
+      {
+        "hanzi": "今天饭馆的人很多。",
+        "pinyin": "Jīntiān fànguǎn de rén hěn duō.",
+        "pt": "Hoje o restaurante está cheio."
+      },
+      {
+        "quem": "小姐",
+        "hanzi": "您好！请问，几位？",
+        "pinyin": "Nín hǎo! Qǐngwèn, jǐ wèi?",
+        "pt": "Olá! Mesa pra quantos?"
+      },
+      {
+        "quem": "马大为",
+        "hanzi": "两个人。我女朋友现在来。",
+        "pinyin": "Liǎng ge rén. Wǒ nǚpéngyou xiànzài lái.",
+        "pt": "Dois. Minha namorada já está vindo."
+      },
+      {
+        "quem": "小姐",
+        "hanzi": "好，请坐这儿。您喝什么？",
+        "pinyin": "Hǎo, qǐng zuò zhèr. Nín hē shénme?",
+        "pt": "Certo, sente-se aqui. O que vai beber?"
+      },
+      {
+        "quem": "马大为",
+        "hanzi": "我要两杯咖啡，还要一杯水。",
+        "pinyin": "Wǒ yào liǎng bēi kāfēi, hái yào yì bēi shuǐ.",
+        "pt": "Quero dois cafés e também um copo d'água."
+      },
+      {
+        "quem": "小姐",
+        "hanzi": "您还要什么？",
+        "pinyin": "Nín hái yào shénme?",
+        "pt": "Mais alguma coisa?"
+      },
+      {
+        "quem": "马大为",
+        "hanzi": "不要了，谢谢。",
+        "pinyin": "Bú yào le, xièxie.",
+        "pt": "Mais nada, obrigado."
+      },
+      {
+        "quem": "女朋友",
+        "hanzi": "大为，对不起！我来晚了，车太多了。",
+        "pinyin": "Dàwéi, duìbuqǐ! Wǒ lái wǎn le, chē tài duō le.",
+        "pt": "Dawei, desculpa! Cheguei tarde, tinha carro demais."
+      },
+      {
+        "quem": "马大为",
+        "hanzi": "没关系。请坐，这是你的咖啡。",
+        "pinyin": "Méi guānxi. Qǐng zuò, zhè shì nǐ de kāfēi.",
+        "pt": "Não tem problema. Senta, este é o seu café."
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "大为要几杯咖啡？",
+        "pinyin": "Dàwéi yào jǐ bēi kāfēi?",
+        "pt": "Quantos cafés o Dawei pede?",
+        "opcoes": [
+          {
+            "hanzi": "他要一杯。",
+            "pinyin": "Tā yào yì bēi.",
+            "pt": "Um."
+          },
+          {
+            "hanzi": "他要两杯。",
+            "pinyin": "Tā yào liǎng bēi.",
+            "pt": "Dois."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "谁来晚了？",
+        "pinyin": "Shéi lái wǎn le?",
+        "pt": "Quem chegou atrasado?",
+        "opcoes": [
+          {
+            "hanzi": "马大为来晚了。",
+            "pinyin": "Mǎ Dàwéi lái wǎn le.",
+            "pt": "O Ma Dawei."
+          },
+          {
+            "hanzi": "他女朋友来晚了。",
+            "pinyin": "Tā nǚpéngyou lái wǎn le.",
+            "pt": "A namorada dele."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "她为什么来晚了？",
+        "pinyin": "Tā wèishénme lái wǎn le?",
+        "pt": "Por que ela se atrasou?",
+        "opcoes": [
+          {
+            "hanzi": "车太多了。",
+            "pinyin": "Chē tài duō le.",
+            "pt": "Tinha carro demais."
+          },
+          {
+            "hanzi": "她的工作太多了。",
+            "pinyin": "Tā de gōngzuò tài duō le.",
+            "pt": "Ela tinha trabalho demais."
+          }
+        ],
+        "certa": 0
+      }
+    ]
+  },
+  {
+    "id": "h-de-quem-e-a-empresa",
+    "titulo": "您做什么工作？",
+    "pinyin": "Nín zuò shénme gōngzuò?",
+    "pt": "No que o senhor trabalha?",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8"
+    ],
+    "linhas": [
+      {
+        "hanzi": "陆雨平今天认识了一位巴西人。",
+        "pinyin": "Lù Yǔpíng jīntiān rènshile yí wèi Bāxī rén.",
+        "pt": "Hoje o Lu Yuping conheceu um brasileiro."
+      },
+      {
+        "quem": "陆雨平",
+        "hanzi": "您好！我是记者，这是我的名片。",
+        "pinyin": "Nín hǎo! Wǒ shì jìzhě, zhè shì wǒ de míngpiàn.",
+        "pt": "Olá! Sou jornalista, este é o meu cartão."
+      },
+      {
+        "quem": "巴西人",
+        "hanzi": "认识您很高兴。我的中文不太好，请慢慢说。",
+        "pinyin": "Rènshi nín hěn gāoxìng. Wǒ de Zhōngwén bú tài hǎo, qǐng mànmàn shuō.",
+        "pt": "Prazer. Meu chinês não é muito bom, fale devagar, por favor."
+      },
+      {
+        "quem": "陆雨平",
+        "hanzi": "不，您的中文很好！您做什么工作？",
+        "pinyin": "Bù, nín de Zhōngwén hěn hǎo! Nín zuò shénme gōngzuò?",
+        "pt": "Que nada, seu chinês é ótimo! No que o senhor trabalha?"
+      },
+      {
+        "quem": "巴西人",
+        "hanzi": "我在巴西有一家公司。",
+        "pinyin": "Wǒ zài Bāxī yǒu yì jiā gōngsī.",
+        "pt": "Tenho uma empresa no Brasil."
+      },
+      {
+        "quem": "陆雨平",
+        "hanzi": "你们公司有多少人？",
+        "pinyin": "Nǐmen gōngsī yǒu duōshao rén?",
+        "pt": "Quantas pessoas tem na sua empresa?"
+      },
+      {
+        "quem": "巴西人",
+        "hanzi": "有三十个人。我常常在家工作。",
+        "pinyin": "Yǒu sānshí ge rén. Wǒ chángcháng zài jiā gōngzuò.",
+        "pt": "Trinta. Eu trabalho muito de casa."
+      },
+      {
+        "quem": "陆雨平",
+        "hanzi": "您有孩子吗？",
+        "pinyin": "Nín yǒu háizi ma?",
+        "pt": "O senhor tem filhos?"
+      },
+      {
+        "quem": "巴西人",
+        "hanzi": "没有孩子，有一只狗。你看，我有照片。",
+        "pinyin": "Méiyǒu háizi, yǒu yì zhī gǒu. Nǐ kàn, wǒ yǒu zhàopiàn.",
+        "pt": "Não tenho filhos, tenho um cachorro. Olha, tenho foto."
+      },
+      {
+        "quem": "陆雨平",
+        "hanzi": "真可爱！",
+        "pinyin": "Zhēn kě'ài!",
+        "pt": "Que fofo!"
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "巴西人的公司有多少人？",
+        "pinyin": "Bāxī rén de gōngsī yǒu duōshao rén?",
+        "pt": "Quantas pessoas tem na empresa do brasileiro?",
+        "opcoes": [
+          {
+            "hanzi": "有三十个人。",
+            "pinyin": "Yǒu sānshí ge rén.",
+            "pt": "Trinta."
+          },
+          {
+            "hanzi": "有十三个人。",
+            "pinyin": "Yǒu shísān ge rén.",
+            "pt": "Treze."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "他常常在哪儿工作？",
+        "pinyin": "Tā chángcháng zài nǎr gōngzuò?",
+        "pt": "Onde ele costuma trabalhar?",
+        "opcoes": [
+          {
+            "hanzi": "在办公室。",
+            "pinyin": "Zài bàngōngshì.",
+            "pt": "No escritório."
+          },
+          {
+            "hanzi": "在家。",
+            "pinyin": "Zài jiā.",
+            "pt": "Em casa."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "他有没有孩子？",
+        "pinyin": "Tā yǒu méiyǒu háizi?",
+        "pt": "Ele tem filhos?",
+        "opcoes": [
+          {
+            "hanzi": "有，他有两个孩子。",
+            "pinyin": "Yǒu, tā yǒu liǎng ge háizi.",
+            "pt": "Sim, dois."
+          },
+          {
+            "hanzi": "没有，他有一只狗。",
+            "pinyin": "Méiyǒu, tā yǒu yì zhī gǒu.",
+            "pt": "Não, tem um cachorro."
+          }
+        ],
+        "certa": 1
+      }
+    ]
+  },
+  {
+    "id": "h-celular-de-quem",
+    "titulo": "这是谁的手机？",
+    "pinyin": "Zhè shì shéi de shǒujī?",
+    "pt": "De quem é este celular?",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8"
+    ],
+    "linhas": [
+      {
+        "hanzi": "今天林娜不高兴，她的手机不在宿舍。",
+        "pinyin": "Jīntiān Lín Nà bù gāoxìng, tā de shǒujī bú zài sùshè.",
+        "pt": "Hoje a Lin Na está chateada: o celular dela não está no dormitório."
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "小云，你知道我的手机在哪儿吗？",
+        "pinyin": "Xiǎoyún, nǐ zhīdào wǒ de shǒujī zài nǎr ma?",
+        "pt": "Xiaoyun, você sabe onde está meu celular?"
+      },
+      {
+        "quem": "王小云",
+        "hanzi": "我不知道。你今天去哪儿了？",
+        "pinyin": "Wǒ bù zhīdào. Nǐ jīntiān qù nǎr le?",
+        "pt": "Não sei. Aonde você foi hoje?"
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "我去超市了，还去餐厅了。",
+        "pinyin": "Wǒ qù chāoshì le, hái qù cāntīng le.",
+        "pt": "Fui ao supermercado e também ao refeitório."
+      },
+      {
+        "hanzi": "她们去餐厅。",
+        "pinyin": "Tāmen qù cāntīng.",
+        "pt": "Elas vão ao refeitório."
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "先生，请问一下，这儿有没有一个手机？",
+        "pinyin": "Xiānsheng, qǐngwèn yíxià, zhèr yǒu méiyǒu yí ge shǒujī?",
+        "pt": "Com licença, senhor, tem um celular por aqui?"
+      },
+      {
+        "quem": "先生",
+        "hanzi": "我看一下。这儿有两个手机，请看。",
+        "pinyin": "Wǒ kàn yíxià. Zhèr yǒu liǎng ge shǒujī, qǐng kàn.",
+        "pt": "Deixa eu ver. Tem dois celulares aqui, olhe."
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "这个是我的！你看，这是我和贝贝的照片。",
+        "pinyin": "Zhège shì wǒ de! Nǐ kàn, zhè shì wǒ hé Bèibei de zhàopiàn.",
+        "pt": "Este é o meu! Olha, é uma foto minha com a Beibei."
+      },
+      {
+        "quem": "王小云",
+        "hanzi": "那个也是你的吗？",
+        "pinyin": "Nàge yě shì nǐ de ma?",
+        "pt": "E aquele também é seu?"
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "不是。小云，那是你的手机！",
+        "pinyin": "Bú shì. Xiǎoyún, nà shì nǐ de shǒujī!",
+        "pt": "Não. Xiaoyun, aquele é o seu!"
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "林娜今天去哪儿了？",
+        "pinyin": "Lín Nà jīntiān qù nǎr le?",
+        "pt": "Aonde a Lin Na foi hoje?",
+        "opcoes": [
+          {
+            "hanzi": "她去超市和餐厅了。",
+            "pinyin": "Tā qù chāoshì hé cāntīng le.",
+            "pt": "Ao supermercado e ao refeitório."
+          },
+          {
+            "hanzi": "她去银行和医院了。",
+            "pinyin": "Tā qù yínháng hé yīyuàn le.",
+            "pt": "Ao banco e ao hospital."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "餐厅有几个手机？",
+        "pinyin": "Cāntīng yǒu jǐ ge shǒujī?",
+        "pt": "Quantos celulares tem no refeitório?",
+        "opcoes": [
+          {
+            "hanzi": "有一个。",
+            "pinyin": "Yǒu yí ge.",
+            "pt": "Um."
+          },
+          {
+            "hanzi": "有两个。",
+            "pinyin": "Yǒu liǎng ge.",
+            "pt": "Dois."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "那个手机是谁的？",
+        "pinyin": "Nàge shǒujī shì shéi de?",
+        "pt": "De quem é o outro celular?",
+        "opcoes": [
+          {
+            "hanzi": "是先生的。",
+            "pinyin": "Shì xiānsheng de.",
+            "pt": "Do senhor."
+          },
+          {
+            "hanzi": "是王小云的。",
+            "pinyin": "Shì Wáng Xiǎoyún de.",
+            "pt": "Da Wang Xiaoyun."
+          }
+        ],
+        "certa": 1
+      }
+    ]
+  },
+  {
+    "id": "h-que-dia-voce-pode",
+    "titulo": "你星期几有时间？",
+    "pinyin": "Nǐ xīngqī jǐ yǒu shíjiān?",
+    "pt": "Que dia você pode?",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9"
+    ],
+    "linhas": [
+      {
+        "quem": "丁力波",
+        "hanzi": "大为，星期五晚上我们去吃烤鸭，好吗？",
+        "pinyin": "Dàwéi, xīngqīwǔ wǎnshang wǒmen qù chī kǎoyā, hǎo ma?",
+        "pt": "Dawei, vamos comer pato laqueado na sexta à noite?"
+      },
+      {
+        "quem": "马大为",
+        "hanzi": "星期五晚上不行，我有中文课。",
+        "pinyin": "Xīngqīwǔ wǎnshang bù xíng, wǒ yǒu Zhōngwén kè.",
+        "pt": "Sexta à noite não dá, tenho aula de chinês."
+      },
+      {
+        "quem": "丁力波",
+        "hanzi": "星期六呢？",
+        "pinyin": "Xīngqīliù ne?",
+        "pt": "E sábado?"
+      },
+      {
+        "quem": "马大为",
+        "hanzi": "星期六我女朋友来北京。",
+        "pinyin": "Xīngqīliù wǒ nǚpéngyou lái Běijīng.",
+        "pt": "Sábado minha namorada vem a Pequim."
+      },
+      {
+        "quem": "丁力波",
+        "hanzi": "星期天你们有没有时间？",
+        "pinyin": "Xīngqītiān nǐmen yǒu méiyǒu shíjiān?",
+        "pt": "Domingo vocês têm tempo?"
+      },
+      {
+        "quem": "马大为",
+        "hanzi": "上午没有，晚上有。",
+        "pinyin": "Shàngwǔ méiyǒu, wǎnshang yǒu.",
+        "pt": "De manhã não, à noite sim."
+      },
+      {
+        "quem": "丁力波",
+        "hanzi": "太好了！星期天晚上我们三个人去。",
+        "pinyin": "Tài hǎo le! Xīngqītiān wǎnshang wǒmen sān ge rén qù.",
+        "pt": "Ótimo! Domingo à noite vamos nós três."
+      },
+      {
+        "quem": "马大为",
+        "hanzi": "好啊！我女朋友很喜欢吃烤鸭。",
+        "pinyin": "Hǎo a! Wǒ nǚpéngyou hěn xǐhuan chī kǎoyā.",
+        "pt": "Combinado! Minha namorada adora pato laqueado."
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "星期五晚上大为做什么？",
+        "pinyin": "Xīngqīwǔ wǎnshang Dàwéi zuò shénme?",
+        "pt": "O que o Dawei faz na sexta à noite?",
+        "opcoes": [
+          {
+            "hanzi": "他去吃烤鸭。",
+            "pinyin": "Tā qù chī kǎoyā.",
+            "pt": "Vai comer pato."
+          },
+          {
+            "hanzi": "他有中文课。",
+            "pinyin": "Tā yǒu Zhōngwén kè.",
+            "pt": "Tem aula de chinês."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "大为的女朋友星期几来北京？",
+        "pinyin": "Dàwéi de nǚpéngyou xīngqī jǐ lái Běijīng?",
+        "pt": "Que dia a namorada do Dawei vem a Pequim?",
+        "opcoes": [
+          {
+            "hanzi": "星期六。",
+            "pinyin": "Xīngqīliù.",
+            "pt": "Sábado."
+          },
+          {
+            "hanzi": "星期天。",
+            "pinyin": "Xīngqītiān.",
+            "pt": "Domingo."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "他们什么时候去吃烤鸭？",
+        "pinyin": "Tāmen shénme shíhou qù chī kǎoyā?",
+        "pt": "Quando eles vão comer pato?",
+        "opcoes": [
+          {
+            "hanzi": "星期天上午。",
+            "pinyin": "Xīngqītiān shàngwǔ.",
+            "pt": "Domingo de manhã."
+          },
+          {
+            "hanzi": "星期天晚上。",
+            "pinyin": "Xīngqītiān wǎnshang.",
+            "pt": "Domingo à noite."
+          }
+        ],
+        "certa": 1
+      }
+    ]
+  },
+  {
+    "id": "h-ja-comeu",
+    "titulo": "你吃饭了吗？",
+    "pinyin": "Nǐ chī fàn le ma?",
+    "pt": "Você já comeu?",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9"
+    ],
+    "linhas": [
+      {
+        "quem": "王小云",
+        "hanzi": "林娜，你吃饭了吗？",
+        "pinyin": "Lín Nà, nǐ chī fàn le ma?",
+        "pt": "Lin Na, você já comeu?"
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "还没吃，今天课太多了。",
+        "pinyin": "Hái méi chī, jīntiān kè tài duō le.",
+        "pt": "Ainda não, hoje tive aula demais."
+      },
+      {
+        "quem": "王小云",
+        "hanzi": "我也没吃。我们去哪儿吃饭？",
+        "pinyin": "Wǒ yě méi chī. Wǒmen qù nǎr chī fàn?",
+        "pt": "Eu também não. Onde a gente vai comer?"
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "那家饭馆怎么样？",
+        "pinyin": "Nà jiā fànguǎn zěnmeyàng?",
+        "pt": "Que tal aquele restaurante?"
+      },
+      {
+        "quem": "王小云",
+        "hanzi": "那家太贵了。你喜欢吃煎饼吗？",
+        "pinyin": "Nà jiā tài guì le. Nǐ xǐhuan chī jiānbing ma?",
+        "pt": "Aquele é caro demais. Você gosta de jianbing?"
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "非常喜欢！",
+        "pinyin": "Fēicháng xǐhuan!",
+        "pt": "Adoro!"
+      },
+      {
+        "hanzi": "她们去买煎饼。",
+        "pinyin": "Tāmen qù mǎi jiānbing.",
+        "pt": "Elas vão comprar jianbing."
+      },
+      {
+        "quem": "王小云",
+        "hanzi": "您好！我们要两个煎饼，还要一瓶水。",
+        "pinyin": "Nín hǎo! Wǒmen yào liǎng ge jiānbing, hái yào yì píng shuǐ.",
+        "pt": "Olá! Queremos dois jianbing e uma garrafa de água."
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "小云，一个煎饼不行，我太饿了！",
+        "pinyin": "Xiǎoyún, yí ge jiānbing bù xíng, wǒ tài è le!",
+        "pt": "Xiaoyun, um só não dá, estou com fome demais!"
+      },
+      {
+        "quem": "王小云",
+        "hanzi": "好，我们要三个！",
+        "pinyin": "Hǎo, wǒmen yào sān ge!",
+        "pt": "Tá bom, queremos três!"
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "林娜吃饭了吗？",
+        "pinyin": "Lín Nà chī fàn le ma?",
+        "pt": "A Lin Na já comeu?",
+        "opcoes": [
+          {
+            "hanzi": "还没吃。",
+            "pinyin": "Hái méi chī.",
+            "pt": "Ainda não."
+          },
+          {
+            "hanzi": "吃了。",
+            "pinyin": "Chī le.",
+            "pt": "Já."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "她们为什么不去那家饭馆？",
+        "pinyin": "Tāmen wèishénme bú qù nà jiā fànguǎn?",
+        "pt": "Por que elas não vão àquele restaurante?",
+        "opcoes": [
+          {
+            "hanzi": "人太多了。",
+            "pinyin": "Rén tài duō le.",
+            "pt": "Tem gente demais."
+          },
+          {
+            "hanzi": "太贵了。",
+            "pinyin": "Tài guì le.",
+            "pt": "É caro demais."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "她们买几个煎饼？",
+        "pinyin": "Tāmen mǎi jǐ ge jiānbing?",
+        "pt": "Quantos jianbing elas compram?",
+        "opcoes": [
+          {
+            "hanzi": "两个。",
+            "pinyin": "Liǎng ge.",
+            "pt": "Dois."
+          },
+          {
+            "hanzi": "三个。",
+            "pinyin": "Sān ge.",
+            "pt": "Três."
+          }
+        ],
+        "certa": 1
+      }
+    ]
+  },
+  {
+    "id": "h-viagem-a-xangai",
+    "titulo": "我去上海了",
+    "pinyin": "Wǒ qù Shànghǎi le",
+    "pt": "Fui a Xangai",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9"
+    ],
+    "linhas": [
+      {
+        "quem": "宋华",
+        "hanzi": "力波，上星期你在哪儿？",
+        "pinyin": "Lìbō, shàng xīngqī nǐ zài nǎr?",
+        "pt": "Libo, onde você estava semana passada?"
+      },
+      {
+        "quem": "丁力波",
+        "hanzi": "我去上海了。我哥哥在上海工作。",
+        "pinyin": "Wǒ qù Shànghǎi le. Wǒ gēge zài Shànghǎi gōngzuò.",
+        "pt": "Fui a Xangai. Meu irmão mais velho trabalha lá."
+      },
+      {
+        "quem": "宋华",
+        "hanzi": "他做什么工作？",
+        "pinyin": "Tā zuò shénme gōngzuò?",
+        "pt": "No que ele trabalha?"
+      },
+      {
+        "quem": "丁力波",
+        "hanzi": "他是一家公司的经理，非常忙。",
+        "pinyin": "Tā shì yì jiā gōngsī de jīnglǐ, fēicháng máng.",
+        "pt": "É gerente de uma empresa, é muito ocupado."
+      },
+      {
+        "quem": "宋华",
+        "hanzi": "上海怎么样？",
+        "pinyin": "Shànghǎi zěnmeyàng?",
+        "pt": "E como é Xangai?"
+      },
+      {
+        "quem": "丁力波",
+        "hanzi": "很大，也很漂亮。人真多！",
+        "pinyin": "Hěn dà, yě hěn piàoliang. Rén zhēn duō!",
+        "pt": "Enorme, e muito bonita. E quanta gente!"
+      },
+      {
+        "quem": "宋华",
+        "hanzi": "天气呢？",
+        "pinyin": "Tiānqì ne?",
+        "pt": "E o tempo?"
+      },
+      {
+        "quem": "丁力波",
+        "hanzi": "太热了！我和哥哥常常去游泳。",
+        "pinyin": "Tài rè le! Wǒ hé gēge chángcháng qù yóuyǒng.",
+        "pt": "Calor demais! Eu e meu irmão fomos nadar várias vezes."
+      },
+      {
+        "quem": "宋华",
+        "hanzi": "你什么时候再去？",
+        "pinyin": "Nǐ shénme shíhou zài qù?",
+        "pt": "Quando você vai de novo?"
+      },
+      {
+        "quem": "丁力波",
+        "hanzi": "下个月八号是我哥哥的生日，我再去。你也来，好吗？",
+        "pinyin": "Xià ge yuè bā hào shì wǒ gēge de shēngrì, wǒ zài qù. Nǐ yě lái, hǎo ma?",
+        "pt": "Dia 8 do mês que vem é aniversário dele, aí eu volto. Vem também?"
+      },
+      {
+        "quem": "宋华",
+        "hanzi": "太好了，我当然去！",
+        "pinyin": "Tài hǎo le, wǒ dāngrán qù!",
+        "pt": "Que ótimo, claro que vou!"
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "谁在上海工作？",
+        "pinyin": "Shéi zài Shànghǎi gōngzuò?",
+        "pt": "Quem trabalha em Xangai?",
+        "opcoes": [
+          {
+            "hanzi": "宋华。",
+            "pinyin": "Sòng Huá.",
+            "pt": "Song Hua."
+          },
+          {
+            "hanzi": "丁力波的哥哥。",
+            "pinyin": "Dīng Lìbō de gēge.",
+            "pt": "O irmão do Ding Libo."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "上海天气怎么样？",
+        "pinyin": "Shànghǎi tiānqì zěnmeyàng?",
+        "pt": "Como estava o tempo em Xangai?",
+        "opcoes": [
+          {
+            "hanzi": "很热。",
+            "pinyin": "Hěn rè.",
+            "pt": "Muito quente."
+          },
+          {
+            "hanzi": "很冷。",
+            "pinyin": "Hěn lěng.",
+            "pt": "Muito frio."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "哥哥的生日是几号？",
+        "pinyin": "Gēge de shēngrì shì jǐ hào?",
+        "pt": "Que dia é o aniversário do irmão?",
+        "opcoes": [
+          {
+            "hanzi": "下个月十八号。",
+            "pinyin": "Xià ge yuè shíbā hào.",
+            "pt": "Dia 18 do mês que vem."
+          },
+          {
+            "hanzi": "下个月八号。",
+            "pinyin": "Xià ge yuè bā hào.",
+            "pt": "Dia 8 do mês que vem."
+          }
+        ],
+        "certa": 1
+      }
+    ]
   }
 ]
