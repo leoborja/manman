@@ -648,5 +648,21 @@
  "fr-ela-adora-correr": "她=ela|非常=muito|喜欢=gostar|跑步=correr",
  "fr-correr-de-manha": "我=eu|明天=amanhã|上午=manhã|去=ir|跑步=correr",
  "fr-nao-vou-muito-academia": "我=eu|不=não|常=frequente|去=ir|健身房=academia",
- "fr-academia-hoje-noite": "你=você|今天=hoje|晚上=noite|去=ir|健身房=academia|吗=[pergunta]"
+ "fr-academia-hoje-noite": "你=você|今天=hoje|晚上=noite|去=ir|健身房=academia|吗=[pergunta]",
+ "fr-e-serio": "真=verdadeiro|的=[ênfase]|吗=[pergunta]",
+ "fr-puxa-minha-carteira": "哎呀=puxa|我=eu|的=[posse]|钱包=carteira|在=estar em|哪里=onde",
+ "fr-passagem-na-carteira": "我=eu|的=[posse]|车票=passagem|在=estar em|哪里=onde",
+ "fr-comprar-duas-passagens": "我=eu|要=querer|买=comprar|两=dois|张=[classificador]|车票=passagem",
+ "fr-onde-plataforma-dois": "请问=com licença|二=dois|号=número|站台=plataforma|在=estar em|哪里=onde",
+ "fr-vou-de-trem-pequim": "我=eu|坐=ir de|火车=trem|去=ir|北京=Pequim",
+ "fr-compro-lanche-mercado": "我=eu|去=ir|超市=supermercado|买=comprar|零食=lanche",
+ "fr-gosta-de-petisco": "你=você|喜欢=gostar|吃=comer|什么=qual|零食=petisco",
+ "fr-cha-verde-ou-leite": "你=você|要=querer|绿茶=chá verde|还是=ou|奶茶=chá com leite",
+ "fr-prefiro-cha-verde": "我=eu|比较=mais|喜欢=gostar|绿茶=chá verde",
+ "fr-basquete-ou-volei": "你=você|喜欢=gostar|打=jogar|篮球=basquete|还是=ou|打=jogar|排球=vôlei",
+ "fr-prefiro-jogar-tenis": "我=eu|比较=mais|喜欢=gostar|打=jogar|网球=tênis",
+ "fr-correr-no-parque": "我=eu|常常=sempre|在=em|公园=parque|跑步=correr",
+ "fr-parque-ou-academia": "你=você|去=ir|公园=parque|还是=ou|去=ir|健身房=academia",
+ "fr-domingo-no-parque": "星期天=domingo|我们=nós|去=ir|公园=parque|好=bom|吗=[pergunta]",
+ "fr-filho-ensino-medio": "他=ele|儿子=filho|是=ser|中学生=estudante de ensino médio"
 }
