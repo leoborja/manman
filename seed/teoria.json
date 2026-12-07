@@ -2781,9 +2781,388 @@
     ]
   },
   {
-    "id": "c09-predicado-nominal",
+    "id": "c09-tab-tempo",
     "capitulo": "cap9",
     "ordem": 4,
+    "titulo": "Tabela: antes, agora, depois",
+    "resumo": "上 é o que já passou, 下 é o que vem; ano e dia têm palavras próprias.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "A folha da aula, coluna por coluna. Em cada uma, de cima para baixo: dois antes, um antes, agora, um depois, dois depois."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Antes, agora, depois",
+        "linhas": [
+          {
+            "hanzi": "以前",
+            "pinyin": "yǐqián",
+            "pt": "antes"
+          },
+          {
+            "hanzi": "现在",
+            "pinyin": "xiànzài",
+            "pt": "agora"
+          },
+          {
+            "hanzi": "以后",
+            "pinyin": "yǐhòu",
+            "pt": "depois"
+          }
+        ],
+        "destaque": [
+          1
+        ]
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "上 = antes · 下 = depois",
+        "pt": "上 (shàng) é “em cima”, o que veio antes; 下 (xià) é “embaixo”, o que vem depois. Vale para o mês e a semana."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Ano · 年 nián",
+        "linhas": [
+          {
+            "hanzi": "前年",
+            "pinyin": "qiánnián",
+            "pt": "ano retrasado"
+          },
+          {
+            "hanzi": "去年",
+            "pinyin": "qùnián",
+            "pt": "ano passado"
+          },
+          {
+            "hanzi": "今年",
+            "pinyin": "jīnnián",
+            "pt": "este ano"
+          },
+          {
+            "hanzi": "明年",
+            "pinyin": "míngnián",
+            "pt": "ano que vem"
+          },
+          {
+            "hanzi": "后年",
+            "pinyin": "hòunián",
+            "pt": "daqui a dois anos"
+          }
+        ],
+        "destaque": [
+          2
+        ]
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Mês · 月 yuè",
+        "linhas": [
+          {
+            "hanzi": "上上个月",
+            "pinyin": "shàng shàng ge yuè",
+            "pt": "mês retrasado"
+          },
+          {
+            "hanzi": "上个月",
+            "pinyin": "shàng ge yuè",
+            "pt": "mês passado"
+          },
+          {
+            "hanzi": "这个月",
+            "pinyin": "zhège yuè",
+            "pt": "este mês"
+          },
+          {
+            "hanzi": "下个月",
+            "pinyin": "xià ge yuè",
+            "pt": "mês que vem"
+          },
+          {
+            "hanzi": "下下个月",
+            "pinyin": "xià xià ge yuè",
+            "pt": "daqui a dois meses"
+          }
+        ],
+        "destaque": [
+          2
+        ]
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Semana · 星期 xīngqī",
+        "linhas": [
+          {
+            "hanzi": "上上个星期",
+            "pinyin": "shàng shàng ge xīngqī",
+            "pt": "semana retrasada"
+          },
+          {
+            "hanzi": "上个星期",
+            "pinyin": "shàng ge xīngqī",
+            "pt": "semana passada"
+          },
+          {
+            "hanzi": "这个星期",
+            "pinyin": "zhège xīngqī",
+            "pt": "esta semana"
+          },
+          {
+            "hanzi": "下个星期",
+            "pinyin": "xià ge xīngqī",
+            "pt": "semana que vem"
+          },
+          {
+            "hanzi": "下下个星期",
+            "pinyin": "xià xià ge xīngqī",
+            "pt": "daqui a duas semanas"
+          }
+        ],
+        "destaque": [
+          2
+        ]
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Dia · 天 tiān",
+        "linhas": [
+          {
+            "hanzi": "前天",
+            "pinyin": "qiántiān",
+            "pt": "anteontem"
+          },
+          {
+            "hanzi": "昨天",
+            "pinyin": "zuótiān",
+            "pt": "ontem"
+          },
+          {
+            "hanzi": "今天",
+            "pinyin": "jīntiān",
+            "pt": "hoje"
+          },
+          {
+            "hanzi": "明天",
+            "pinyin": "míngtiān",
+            "pt": "amanhã"
+          },
+          {
+            "hanzi": "后天",
+            "pinyin": "hòutiān",
+            "pt": "depois de amanhã"
+          }
+        ],
+        "destaque": [
+          2
+        ]
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Parte do dia · 时 shí",
+        "linhas": [
+          {
+            "hanzi": "早上",
+            "pinyin": "zǎoshang",
+            "pt": "manhã cedo"
+          },
+          {
+            "hanzi": "上午",
+            "pinyin": "shàngwǔ",
+            "pt": "manhã (por volta das 9h)"
+          },
+          {
+            "hanzi": "中午",
+            "pinyin": "zhōngwǔ",
+            "pt": "meio-dia (12h)"
+          },
+          {
+            "hanzi": "下午",
+            "pinyin": "xiàwǔ",
+            "pt": "tarde (por volta das 15h)"
+          },
+          {
+            "hanzi": "晚上",
+            "pinyin": "wǎnshang",
+            "pt": "noite"
+          }
+        ],
+        "destaque": [
+          2
+        ]
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Ano e dia não usam 上/下: é 去年 e 明年, 昨天 e 明天. E mês e semana levam o 个 (ge) no meio: 上个月, não 上月."
+      }
+    ]
+  },
+  {
+    "id": "c09-tab-semana",
+    "capitulo": "cap9",
+    "ordem": 5,
+    "titulo": "Tabela: que dia da semana?",
+    "resumo": "星期几? — 星期 + o número; o domingo é 天 ou 日.",
+    "blocos": [
+      {
+        "tipo": "tabela",
+        "pt": "Que dia da semana?",
+        "linhas": [
+          {
+            "hanzi": "星期几？",
+            "pinyin": "xīngqī jǐ?",
+            "pt": "que dia da semana? (“semana quanto?”)"
+          }
+        ]
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Os dias",
+        "linhas": [
+          {
+            "hanzi": "星期一",
+            "pinyin": "xīngqīyī",
+            "pt": "segunda-feira"
+          },
+          {
+            "hanzi": "星期二",
+            "pinyin": "xīngqī'èr",
+            "pt": "terça-feira"
+          },
+          {
+            "hanzi": "星期三",
+            "pinyin": "xīngqīsān",
+            "pt": "quarta-feira"
+          },
+          {
+            "hanzi": "星期四",
+            "pinyin": "xīngqīsì",
+            "pt": "quinta-feira"
+          },
+          {
+            "hanzi": "星期五",
+            "pinyin": "xīngqīwǔ",
+            "pt": "sexta-feira"
+          },
+          {
+            "hanzi": "星期六",
+            "pinyin": "xīngqīliù",
+            "pt": "sábado"
+          },
+          {
+            "hanzi": "星期天",
+            "pinyin": "xīngqītiān",
+            "pt": "domingo (na fala)"
+          },
+          {
+            "hanzi": "星期日",
+            "pinyin": "xīngqīrì",
+            "pt": "domingo (na escrita)"
+          }
+        ]
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Fim de semana",
+        "linhas": [
+          {
+            "hanzi": "周末",
+            "pinyin": "zhōumò",
+            "pt": "fim de semana"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c09-tab-meses",
+    "capitulo": "cap9",
+    "ordem": 6,
+    "titulo": "Tabela: que mês?",
+    "resumo": "几月? — o número + 月, de 一月 a 十二月.",
+    "blocos": [
+      {
+        "tipo": "tabela",
+        "pt": "Que mês?",
+        "linhas": [
+          {
+            "hanzi": "几月？",
+            "pinyin": "jǐ yuè?",
+            "pt": "que mês? (“quanto mês?”)"
+          }
+        ]
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Os meses",
+        "linhas": [
+          {
+            "hanzi": "一月",
+            "pinyin": "yīyuè",
+            "pt": "janeiro"
+          },
+          {
+            "hanzi": "二月",
+            "pinyin": "èryuè",
+            "pt": "fevereiro"
+          },
+          {
+            "hanzi": "三月",
+            "pinyin": "sānyuè",
+            "pt": "março"
+          },
+          {
+            "hanzi": "四月",
+            "pinyin": "sìyuè",
+            "pt": "abril"
+          },
+          {
+            "hanzi": "五月",
+            "pinyin": "wǔyuè",
+            "pt": "maio"
+          },
+          {
+            "hanzi": "六月",
+            "pinyin": "liùyuè",
+            "pt": "junho"
+          },
+          {
+            "hanzi": "七月",
+            "pinyin": "qīyuè",
+            "pt": "julho"
+          },
+          {
+            "hanzi": "八月",
+            "pinyin": "bāyuè",
+            "pt": "agosto"
+          },
+          {
+            "hanzi": "九月",
+            "pinyin": "jiǔyuè",
+            "pt": "setembro"
+          },
+          {
+            "hanzi": "十月",
+            "pinyin": "shíyuè",
+            "pt": "outubro"
+          },
+          {
+            "hanzi": "十一月",
+            "pinyin": "shíyīyuè",
+            "pt": "novembro"
+          },
+          {
+            "hanzi": "十二月",
+            "pinyin": "shí'èryuè",
+            "pt": "dezembro"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c09-predicado-nominal",
+    "capitulo": "cap9",
+    "ordem": 7,
     "titulo": "他今年二十岁: sem 是",
     "resumo": "Idade, data e origem dispensam o verbo.",
     "blocos": [
@@ -2821,7 +3200,7 @@
   {
     "id": "c09-duoda",
     "capitulo": "cap9",
-    "ordem": 5,
+    "ordem": 8,
     "titulo": "多大 ou 几岁?",
     "resumo": "Perguntar a idade depende de para quem.",
     "blocos": [
@@ -2859,7 +3238,7 @@
   {
     "id": "c09-zenmeyang",
     "capitulo": "cap9",
-    "ordem": 6,
+    "ordem": 9,
     "titulo": "你怎么样?",
     "resumo": "Mais um “tudo bem?” entre conhecidos.",
     "blocos": [
@@ -2890,7 +3269,7 @@
   {
     "id": "c09-shima",
     "capitulo": "cap9",
-    "ordem": 7,
+    "ordem": 10,
     "titulo": "是吗? não é pergunta",
     "resumo": "É o “é mesmo?” de quem se surpreende.",
     "blocos": [
@@ -2913,7 +3292,7 @@
   {
     "id": "c09-shu",
     "capitulo": "cap9",
-    "ordem": 8,
+    "ordem": 11,
     "titulo": "属狗: o ano do bicho",
     "resumo": "Cada ano tem um dos 12 animais, num ciclo de 12.",
     "blocos": [
@@ -2962,7 +3341,7 @@
   {
     "id": "c09-naer-ren",
     "capitulo": "cap9",
-    "ordem": 9,
+    "ordem": 12,
     "titulo": "哪儿人 ou 哪国人?",
     "resumo": "A cidade, ou o país.",
     "blocos": [
@@ -2991,7 +3370,7 @@
   {
     "id": "c09-haoma",
     "capitulo": "cap9",
-    "ordem": 10,
+    "ordem": 13,
     "titulo": "……，好吗? Sugerir",
     "resumo": "Primeiro a proposta, depois o 好吗 — ou 可以吗.",
     "blocos": [
@@ -3037,7 +3416,7 @@
   {
     "id": "c09-zhu",
     "capitulo": "cap9",
-    "ordem": 11,
+    "ordem": 14,
     "titulo": "祝 ou 祝贺?",
     "resumo": "Desejar o que vem, ou parabenizar o que já foi.",
     "blocos": [
@@ -3074,7 +3453,7 @@
   {
     "id": "c09-xihuan-chi",
     "capitulo": "cap9",
-    "ordem": 12,
+    "ordem": 15,
     "titulo": "喜欢吃: verbo depois de verbo",
     "resumo": "O que se gosta pode ser uma ação.",
     "blocos": [
@@ -3110,7 +3489,7 @@
   {
     "id": "c09-shoumian",
     "capitulo": "cap9",
-    "ordem": 13,
+    "ordem": 16,
     "titulo": "寿面: o macarrão da vida longa",
     "resumo": "No aniversário chinês, além do bolo.",
     "blocos": [
@@ -3135,7 +3514,7 @@
   {
     "id": "c09-hanzi",
     "capitulo": "cap9",
-    "ordem": 14,
+    "ordem": 17,
     "titulo": "Esquerda, meio e direita",
     "resumo": "Três partes lado a lado, do mesmo tamanho.",
     "blocos": [
