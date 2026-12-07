@@ -136,7 +136,7 @@ EX_TIPOS.lacuna = {
 
     el.innerHTML = '<div class="exe-fr">' + desenhaFrase(null) + '</div>' + (glossas.length ? exGlossas(glossas) : '');
     // opção em texto ("sem 吗") não cabe no corpo do ideograma
-    const bt = exBotoes(el, ex.opcoes || [], o => o.includes(' ') ? '<span class="exe-optx">' + esc(o) + '</span>'
+    const bt = exBotoes(el, item.opcoes || ex.opcoes || [], o => o.includes(' ') ? '<span class="exe-optx">' + esc(o) + '</span>'
       : '<span class="zh exe-ozh" lang="zh-Hans">' + esc(o) + '</span>', escolhida => {
       const acertou = escolhida === resposta;
       api.responde(acertou);
