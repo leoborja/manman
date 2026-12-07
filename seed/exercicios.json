@@ -14839,5 +14839,703 @@
         "pt": "o nosso departamento e o de vocês"
       }
     ]
+  },
+  {
+    "id": "c09-dia-responda",
+    "capitulo": "cap9",
+    "ordem": 11,
+    "tipo": "responda",
+    "titulo": "Dia a dia: o que você responde?",
+    "resumo": "Dez situações reais: restaurante, convite, atraso, trabalho",
+    "origem": "Mànmàn · dia a dia",
+    "itens": [
+      {
+        "texto": "你吃饭了吗？",
+        "opcoes": [
+          "还没吃，你呢？",
+          "我很喜欢吃饭。",
+          "我是饭馆的经理。"
+        ],
+        "resposta": "还没吃，你呢？",
+        "pinyin": "Hái méi chī, nǐ ne?",
+        "pt": "— Já comeu? — Ainda não, e você?"
+      },
+      {
+        "texto": "请问，几位？",
+        "opcoes": [
+          "我要两瓶。",
+          "我们两个人。",
+          "今天二号。"
+        ],
+        "resposta": "我们两个人。",
+        "pinyin": "Wǒmen liǎng ge rén.",
+        "pt": "Na porta do restaurante: — Mesa pra quantos? — Somos dois."
+      },
+      {
+        "texto": "这儿有人吗？",
+        "opcoes": [
+          "我是巴西人。",
+          "我不认识他。",
+          "没有，请坐。"
+        ],
+        "resposta": "没有，请坐。",
+        "pinyin": "Méiyǒu, qǐng zuò.",
+        "pt": "A cadeira está livre? — Está, pode sentar."
+      },
+      {
+        "texto": "你还要什么？",
+        "opcoes": [
+          "没关系。",
+          "不要了，谢谢。",
+          "我姓王。"
+        ],
+        "resposta": "不要了，谢谢。",
+        "pinyin": "Bú yào le, xièxie.",
+        "pt": "— Quer mais alguma coisa? — Mais nada, obrigado."
+      },
+      {
+        "texto": "对不起，我来晚了。",
+        "opcoes": [
+          "没关系，请坐。",
+          "不用谢。",
+          "我来介绍一下。"
+        ],
+        "resposta": "没关系，请坐。",
+        "pinyin": "Méi guānxi, qǐng zuò.",
+        "pt": "— Desculpa o atraso. — Não tem problema, senta aí."
+      },
+      {
+        "texto": "星期六晚上我们去吃烤鸭，好吗？",
+        "opcoes": [
+          "昨天很有意思。",
+          "星期六是六号。",
+          "太好了，我当然去！"
+        ],
+        "resposta": "太好了，我当然去！",
+        "pinyin": "Tài hǎo le, wǒ dāngrán qù!",
+        "pt": "— Pato laqueado no sábado à noite? — Ótimo, claro que vou!"
+      },
+      {
+        "texto": "你做什么工作？",
+        "opcoes": [
+          "我在家吃饭。",
+          "我是企业家，有一家公司。",
+          "今天工作太多了。"
+        ],
+        "resposta": "我是企业家，有一家公司。",
+        "pinyin": "Wǒ shì qǐyèjiā, yǒu yì jiā gōngsī.",
+        "pt": "— No que você trabalha? — Sou empresário, tenho uma empresa."
+      },
+      {
+        "texto": "你属什么？",
+        "opcoes": [
+          "我属蛇。",
+          "我是一个人。",
+          "我的生日是八号。"
+        ],
+        "resposta": "我属蛇。",
+        "pinyin": "Wǒ shǔ shé.",
+        "pt": "— Qual é o seu signo chinês? — Sou do ano da cobra."
+      },
+      {
+        "texto": "今天是我的生日。",
+        "opcoes": [
+          "祝你生日快乐！",
+          "没关系。",
+          "很抱歉，恐怕不行。"
+        ],
+        "resposta": "祝你生日快乐！",
+        "pinyin": "Zhù nǐ shēngrì kuàilè!",
+        "pt": "— Hoje é meu aniversário. — Feliz aniversário!"
+      },
+      {
+        "texto": "你明天有没有时间？",
+        "opcoes": [
+          "今天是星期三。",
+          "明天是五号。",
+          "上午没有，下午有。"
+        ],
+        "resposta": "上午没有，下午有。",
+        "pinyin": "Shàngwǔ méiyǒu, xiàwǔ yǒu.",
+        "pt": "— Tem tempo amanhã? — De manhã não, à tarde sim."
+      }
+    ]
+  },
+  {
+    "id": "c09-dia-restaurante",
+    "capitulo": "cap9",
+    "ordem": 12,
+    "tipo": "lacuna",
+    "titulo": "Dia a dia: no restaurante",
+    "resumo": "Da porta até a conta, em oito falas",
+    "origem": "Mànmàn · dia a dia",
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "请问，几位？",
+            "pinyin": "Qǐngwèn, jǐ wèi?"
+          },
+          {
+            "quem": "B",
+            "texto": "我们三___人。",
+            "pinyin": "Wǒmen sān ge rén."
+          }
+        ],
+        "opcoes": [
+          "个",
+          "口",
+          "本"
+        ],
+        "resposta": "个",
+        "pt": "— Mesa pra quantos? — Somos três."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我们___，行吗？",
+            "pinyin": "Wǒmen zuò zhèr, xíng ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "行，请坐。",
+            "pinyin": "Xíng, qǐng zuò."
+          }
+        ],
+        "opcoes": [
+          "这儿坐了",
+          "坐这儿",
+          "在这儿来"
+        ],
+        "resposta": "坐这儿",
+        "pt": "— A gente senta aqui, pode ser? — Pode, sentem."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们___？",
+            "pinyin": "Nǐmen hē shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "来两瓶啤酒。",
+            "pinyin": "Lái liǎng píng píjiǔ."
+          }
+        ],
+        "opcoes": [
+          "吃什么",
+          "是谁",
+          "喝什么"
+        ],
+        "resposta": "喝什么",
+        "pt": "— O que vão beber? — Duas cervejas."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你要什么？",
+            "pinyin": "Nǐ yào shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我要___杯咖啡，我太太要一杯水。",
+            "pinyin": "Wǒ yào liǎng bēi kāfēi, wǒ tàitai yào yì bēi shuǐ."
+          }
+        ],
+        "opcoes": [
+          "二",
+          "两",
+          "第二"
+        ],
+        "resposta": "两",
+        "pt": "— Quero dois cafés, e minha esposa quer um copo d'água."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你们的烤鸭___？",
+            "pinyin": "Nǐmen de kǎoyā zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "非常好，北京人都喜欢吃。",
+            "pinyin": "Fēicháng hǎo, Běijīng rén dōu xǐhuan chī."
+          }
+        ],
+        "opcoes": [
+          "怎么样",
+          "在哪儿",
+          "是谁的"
+        ],
+        "resposta": "怎么样",
+        "pt": "— O pato de vocês é bom? — Muito, todo pequinês gosta."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你还要什么？",
+            "pinyin": "Nǐ hái yào shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "___，谢谢。",
+            "pinyin": "Bú yào le, xièxie."
+          }
+        ],
+        "opcoes": [
+          "没要",
+          "要不要",
+          "不要了"
+        ],
+        "resposta": "不要了",
+        "pt": "— Quer mais alguma coisa? — Mais nada, obrigado."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "请问，厕所___？",
+            "pinyin": "Qǐngwèn, cèsuǒ zài nǎr?"
+          },
+          {
+            "quem": "B",
+            "texto": "在二层。",
+            "pinyin": "Zài èr céng."
+          }
+        ],
+        "opcoes": [
+          "哪儿在",
+          "在哪儿",
+          "是哪儿人"
+        ],
+        "resposta": "在哪儿",
+        "pt": "— Com licença, onde fica o banheiro? — No segundo andar."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "一共___？",
+            "pinyin": "Yígòng duōshao?"
+          },
+          {
+            "quem": "B",
+            "texto": "一百二十。",
+            "pinyin": "Yìbǎi èrshí."
+          }
+        ],
+        "opcoes": [
+          "多少",
+          "几",
+          "多大"
+        ],
+        "resposta": "多少",
+        "pt": "— Quanto dá tudo? — Cento e vinte."
+      }
+    ]
+  },
+  {
+    "id": "c09-dia-mensagens",
+    "capitulo": "cap9",
+    "ordem": 13,
+    "tipo": "leitura",
+    "titulo": "Dia a dia: leia a conversa",
+    "resumo": "A Lin Na e o Dawei combinam uma festa por mensagem",
+    "origem": "Mànmàn · dia a dia",
+    "opcoes": [
+      "V",
+      "F"
+    ],
+    "leitura": {
+      "dialogo": [
+        {
+          "quem": "娜",
+          "texto": "大为，你星期六晚上有时间吗？"
+        },
+        {
+          "quem": "马",
+          "texto": "星期六我有课，恐怕不行。"
+        },
+        {
+          "quem": "娜",
+          "texto": "星期六是我的生日，我们有个聚会。"
+        },
+        {
+          "quem": "马",
+          "texto": "是吗？祝你生日快乐！我上午、下午有课，晚上没有课。"
+        },
+        {
+          "quem": "娜",
+          "texto": "太好了！我们去学院路的饭馆吃中餐。"
+        },
+        {
+          "quem": "马",
+          "texto": "我买蛋糕，好吗？"
+        },
+        {
+          "quem": "娜",
+          "texto": "不用，我妈妈买了。你买两瓶酒，行吗？"
+        },
+        {
+          "quem": "马",
+          "texto": "行！力波也去吗？"
+        },
+        {
+          "quem": "娜",
+          "texto": "他不去，他星期六去上海。"
+        }
+      ]
+    },
+    "itens": [
+      {
+        "afirmacao": "星期六是林娜的生日。",
+        "resposta": "V",
+        "pinyin": "Xīngqīliù shì Lín Nà de shēngrì.",
+        "pt": "Sábado é o aniversário da Lin Na.",
+        "por": "星期六是我的生日。"
+      },
+      {
+        "afirmacao": "大为星期六晚上有课。",
+        "resposta": "F",
+        "pinyin": "Dàwéi xīngqīliù wǎnshang yǒu kè.",
+        "pt": "Dawei tem aula sábado à noite.",
+        "por": "晚上没有课。"
+      },
+      {
+        "afirmacao": "他们在林娜家吃饭。",
+        "resposta": "F",
+        "pinyin": "Tāmen zài Lín Nà jiā chī fàn.",
+        "pt": "Eles vão comer na casa da Lin Na.",
+        "por": "我们去学院路的饭馆吃中餐。"
+      },
+      {
+        "afirmacao": "大为买蛋糕。",
+        "resposta": "F",
+        "pinyin": "Dàwéi mǎi dàngāo.",
+        "pt": "O Dawei compra o bolo.",
+        "por": "不用，我妈妈买了。"
+      },
+      {
+        "afirmacao": "大为买两瓶酒。",
+        "resposta": "V",
+        "pinyin": "Dàwéi mǎi liǎng píng jiǔ.",
+        "pt": "O Dawei compra duas garrafas de bebida.",
+        "por": "你买两瓶酒，行吗？"
+      },
+      {
+        "afirmacao": "力波也参加聚会。",
+        "resposta": "F",
+        "pinyin": "Lìbō yě cānjiā jùhuì.",
+        "pt": "O Libo também vai à festa.",
+        "por": "他不去，他星期六去上海。"
+      }
+    ]
+  },
+  {
+    "id": "c09-dia-ordenar",
+    "capitulo": "cap9",
+    "ordem": 14,
+    "tipo": "ordenar",
+    "titulo": "Dia a dia: monte a frase",
+    "resumo": "Dez frases que você usaria hoje",
+    "origem": "Mànmàn · dia a dia",
+    "itens": [
+      {
+        "pecas": [
+          "有时间",
+          "你",
+          "吗",
+          "晚上",
+          "今天"
+        ],
+        "respostas": [
+          "你今天晚上有时间吗？",
+          "今天晚上你有时间吗？"
+        ],
+        "pinyin": "Nǐ jīntiān wǎnshang yǒu shíjiān ma?",
+        "pt": "Você tem tempo hoje à noite?"
+      },
+      {
+        "pecas": [
+          "吃饭",
+          "我们",
+          "哪儿",
+          "去"
+        ],
+        "respostas": [
+          "我们去哪儿吃饭？"
+        ],
+        "pinyin": "Wǒmen qù nǎr chī fàn?",
+        "pt": "Onde a gente vai comer?"
+      },
+      {
+        "pecas": [
+          "面包",
+          "去",
+          "我",
+          "买",
+          "超市"
+        ],
+        "respostas": [
+          "我去超市买面包。"
+        ],
+        "pinyin": "Wǒ qù chāoshì mǎi miànbāo.",
+        "pt": "Vou ao supermercado comprar pão."
+      },
+      {
+        "pecas": [
+          "没",
+          "我",
+          "吃饭",
+          "还"
+        ],
+        "respostas": [
+          "我还没吃饭。"
+        ],
+        "pinyin": "Wǒ hái méi chī fàn.",
+        "pt": "Ainda não comi."
+      },
+      {
+        "pecas": [
+          "工作",
+          "我",
+          "在",
+          "上午",
+          "家"
+        ],
+        "respostas": [
+          "我上午在家工作。",
+          "上午我在家工作。"
+        ],
+        "pinyin": "Wǒ shàngwǔ zài jiā gōngzuò.",
+        "pt": "De manhã eu trabalho em casa."
+      },
+      {
+        "pecas": [
+          "杯",
+          "还",
+          "一",
+          "要",
+          "水",
+          "我"
+        ],
+        "respostas": [
+          "我还要一杯水。"
+        ],
+        "pinyin": "Wǒ hái yào yì bēi shuǐ.",
+        "pt": "Quero também um copo d'água."
+      },
+      {
+        "pecas": [
+          "用一下",
+          "可以",
+          "你的手机",
+          "我",
+          "吗"
+        ],
+        "respostas": [
+          "我可以用一下你的手机吗？"
+        ],
+        "pinyin": "Wǒ kěyǐ yòng yíxià nǐ de shǒujī ma?",
+        "pt": "Posso usar seu celular rapidinho?"
+      },
+      {
+        "pecas": [
+          "了",
+          "上海",
+          "上星期",
+          "去",
+          "我"
+        ],
+        "respostas": [
+          "上星期我去上海了。",
+          "我上星期去上海了。",
+          "上星期我去了上海。",
+          "我上星期去了上海。"
+        ],
+        "pinyin": "Shàng xīngqī wǒ qù Shànghǎi le.",
+        "pt": "Semana passada eu fui a Xangai."
+      },
+      {
+        "pecas": [
+          "有",
+          "我",
+          "一家公司",
+          "巴西",
+          "在"
+        ],
+        "respostas": [
+          "我在巴西有一家公司。",
+          "在巴西我有一家公司。"
+        ],
+        "pinyin": "Wǒ zài Bāxī yǒu yì jiā gōngsī.",
+        "pt": "Tenho uma empresa no Brasil."
+      },
+      {
+        "pecas": [
+          "有",
+          "晚上",
+          "中文课",
+          "星期五",
+          "我"
+        ],
+        "respostas": [
+          "我星期五晚上有中文课。",
+          "星期五晚上我有中文课。",
+          "星期五我晚上有中文课。"
+        ],
+        "pinyin": "Wǒ xīngqīwǔ wǎnshang yǒu Zhōngwén kè.",
+        "pt": "Sexta à noite tenho aula de chinês."
+      }
+    ]
+  },
+  {
+    "id": "c09-dia-marcar",
+    "capitulo": "cap9",
+    "ordem": 15,
+    "tipo": "traducao",
+    "titulo": "Dia a dia: marque um jantar",
+    "resumo": "Escreva a conversa inteira, do convite ao pedido",
+    "origem": "Mànmàn · dia a dia",
+    "itens": [
+      {
+        "quem": "A",
+        "pt": "Você tem tempo hoje à noite?",
+        "respostas": [
+          "你今天晚上有时间吗？",
+          "你今天晚上有没有时间？",
+          "今天晚上你有时间吗？",
+          "今天晚上你有没有时间？"
+        ],
+        "pinyin": "Nǐ jīntiān wǎnshang yǒu shíjiān ma?"
+      },
+      {
+        "quem": "B",
+        "pt": "Desculpa, hoje à noite eu tenho aula.",
+        "respostas": [
+          "对不起，我今天晚上有课。",
+          "对不起，今天晚上我有课。",
+          "抱歉，我今天晚上有课。",
+          "抱歉，今天晚上我有课。",
+          "很抱歉，我今天晚上有课。",
+          "很抱歉，今天晚上我有课。"
+        ],
+        "pinyin": "Duìbuqǐ, wǒ jīntiān wǎnshang yǒu kè."
+      },
+      {
+        "quem": "A",
+        "pt": "E sexta à noite?",
+        "respostas": [
+          "星期五晚上呢？"
+        ],
+        "pinyin": "Xīngqīwǔ wǎnshang ne?"
+      },
+      {
+        "quem": "B",
+        "pt": "Sexta à noite eu tenho tempo.",
+        "respostas": [
+          "我星期五晚上有时间。",
+          "星期五晚上我有时间。"
+        ],
+        "pinyin": "Wǒ xīngqīwǔ wǎnshang yǒu shíjiān."
+      },
+      {
+        "quem": "A",
+        "pt": "Vamos comer comida chinesa, que tal?",
+        "respostas": [
+          "我们去吃中餐，好吗？",
+          "我们去吃中餐，行吗？",
+          "我们去吃中餐，可以吗？",
+          "我们去吃中餐，怎么样？",
+          "我们去吃中餐，好不好？",
+          "我们去吃中餐，行不行？",
+          "我们去吃中国菜，好吗？",
+          "我们去吃中国菜，行吗？",
+          "我们去吃中国菜，可以吗？",
+          "我们去吃中国菜，怎么样？",
+          "我们去吃中国菜，好不好？",
+          "我们去吃中国菜，行不行？",
+          "我们吃中餐，好吗？",
+          "我们吃中餐，行吗？",
+          "我们吃中餐，可以吗？",
+          "我们吃中餐，怎么样？",
+          "我们吃中餐，好不好？",
+          "我们吃中餐，行不行？",
+          "我们吃中国菜，好吗？",
+          "我们吃中国菜，行吗？",
+          "我们吃中国菜，可以吗？",
+          "我们吃中国菜，怎么样？",
+          "我们吃中国菜，好不好？",
+          "我们吃中国菜，行不行？"
+        ],
+        "pinyin": "Wǒmen qù chī zhōngcān, hǎo ma?"
+      },
+      {
+        "quem": "B",
+        "pt": "Que ótimo! Onde a gente vai comer?",
+        "respostas": [
+          "太好了！我们去哪儿吃饭？",
+          "太好了！我们去哪儿吃？",
+          "太好了！我们在哪儿吃饭？",
+          "太好了！我们在哪儿吃？",
+          "太好了！去哪儿吃饭？",
+          "太好了！去哪儿吃？",
+          "太好了！在哪儿吃饭？",
+          "太好了！在哪儿吃？"
+        ],
+        "pinyin": "Tài hǎo le! Wǒmen qù nǎr chī fàn?"
+      },
+      {
+        "quem": "A",
+        "pt": "O restaurante fica no segundo andar.",
+        "respostas": [
+          "饭馆在二层。",
+          "餐厅在二层。",
+          "饭店在二层。"
+        ],
+        "pinyin": "Fànguǎn zài èr céng."
+      },
+      {
+        "quem": "B",
+        "pt": "Desculpa, cheguei atrasado.",
+        "respostas": [
+          "对不起，我来晚了。",
+          "对不起，来晚了。",
+          "抱歉，我来晚了。",
+          "抱歉，来晚了。",
+          "很抱歉，我来晚了。",
+          "很抱歉，来晚了。",
+          "我来晚了，对不起。"
+        ],
+        "pinyin": "Duìbuqǐ, wǒ lái wǎn le."
+      },
+      {
+        "quem": "A",
+        "pt": "Não tem problema. O que você quer comer?",
+        "respostas": [
+          "没关系。你要吃什么？",
+          "没关系。你想吃什么？",
+          "没关系。你吃什么？"
+        ],
+        "pinyin": "Méi guānxi. Nǐ yào chī shénme?"
+      },
+      {
+        "quem": "B",
+        "pt": "Quero pato laqueado e duas garrafas de cerveja.",
+        "respostas": [
+          "我要烤鸭和两瓶啤酒。",
+          "来烤鸭和两瓶啤酒。",
+          "我要吃烤鸭，还要两瓶啤酒。",
+          "我要烤鸭，还要两瓶啤酒。"
+        ],
+        "pinyin": "Wǒ yào kǎoyā hé liǎng píng píjiǔ."
+      }
+    ]
   }
 ]
