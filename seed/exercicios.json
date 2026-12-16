@@ -24248,5 +24248,1726 @@
         "pt": "pedir ao meu amigo que me ensine"
       }
     ]
+  },
+  {
+    "id": "c14-ordenar",
+    "capitulo": "cap14",
+    "ordem": 1,
+    "tipo": "ordenar",
+    "titulo": "Organize as frases",
+    "resumo": "As seis frases-chave da lição, e mais seis do texto e do diário",
+    "origem": "Livro · p. 241 核心句 Key Sentences",
+    "itens": [
+      {
+        "pecas": [
+          "打",
+          "你",
+          "给你",
+          "她",
+          "再",
+          "中午",
+          "我",
+          "让",
+          "不在"
+        ],
+        "respostas": [
+          "你不在，我让她中午再给你打。"
+        ],
+        "pinyin": "Nǐ bú zài, wǒ ràng tā zhōngwǔ zài gěi nǐ dǎ.",
+        "pt": "Você não estava, pedi pra ela ligar de novo ao meio-dia."
+      },
+      {
+        "pecas": [
+          "我",
+          "寄了",
+          "刚才",
+          "去邮局",
+          "给我妈妈",
+          "点儿东西"
+        ],
+        "respostas": [
+          "我刚才去邮局给我妈妈寄了点儿东西。",
+          "刚才我去邮局给我妈妈寄了点儿东西。"
+        ],
+        "pinyin": "Wǒ gāngcái qù yóujú gěi wǒ māma jì le diǎnr dōngxi.",
+        "pt": "Agora há pouco fui ao correio mandar umas coisas pra minha mãe."
+      },
+      {
+        "pecas": [
+          "好",
+          "让",
+          "你们",
+          "我",
+          "她",
+          "问"
+        ],
+        "respostas": [
+          "她让我问你们好。"
+        ],
+        "pinyin": "Tā ràng wǒ wèn nǐmen hǎo.",
+        "pt": "Ela mandou lembranças pra vocês."
+      },
+      {
+        "pecas": [
+          "她",
+          "我们",
+          "也",
+          "好",
+          "问"
+        ],
+        "respostas": [
+          "我们也问她好。"
+        ],
+        "pinyin": "Wǒmen yě wèn tā hǎo.",
+        "pt": "Mande lembranças nossas pra ela também."
+      },
+      {
+        "pecas": [
+          "大不大",
+          "宿舍",
+          "你",
+          "的",
+          "住"
+        ],
+        "respostas": [
+          "你住的宿舍大不大？"
+        ],
+        "pinyin": "Nǐ zhù de sùshè dà bu dà?",
+        "pt": "O quarto onde você mora é grande?"
+      },
+      {
+        "pecas": [
+          "圣诞",
+          "你",
+          "和爸爸",
+          "快乐",
+          "祝"
+        ],
+        "respostas": [
+          "祝你和爸爸圣诞快乐！"
+        ],
+        "pinyin": "Zhù nǐ hé bàba Shèngdàn kuàilè!",
+        "pt": "Feliz Natal pra você e pro papai!"
+      },
+      {
+        "pecas": [
+          "太",
+          "忙",
+          "我",
+          "了",
+          "这两天"
+        ],
+        "respostas": [
+          "这两天我太忙了。",
+          "我这两天太忙了。"
+        ],
+        "pinyin": "Zhè liǎng tiān wǒ tài máng le.",
+        "pt": "Esses dias ando muito ocupado."
+      },
+      {
+        "pecas": [
+          "我们",
+          "留学生楼",
+          "两个人",
+          "一间",
+          "住"
+        ],
+        "respostas": [
+          "我们留学生楼两个人住一间。"
+        ],
+        "pinyin": "Wǒmen liúxuéshēng lóu liǎng ge rén zhù yì jiān.",
+        "pt": "No prédio dos estrangeiros, são dois por quarto."
+      },
+      {
+        "pecas": [
+          "我",
+          "常常",
+          "帮助",
+          "口语",
+          "他们",
+          "练习"
+        ],
+        "respostas": [
+          "他们常常帮助我练习口语。"
+        ],
+        "pinyin": "Tāmen chángcháng bāngzhù wǒ liànxí kǒuyǔ.",
+        "pt": "Eles sempre me ajudam a praticar a conversação."
+      },
+      {
+        "pecas": [
+          "圣诞节",
+          "过",
+          "要",
+          "在中国",
+          "今年",
+          "你"
+        ],
+        "respostas": [
+          "今年你要在中国过圣诞节。",
+          "你今年要在中国过圣诞节。"
+        ],
+        "pinyin": "Jīnnián nǐ yào zài Zhōngguó guò Shèngdàn Jié.",
+        "pt": "Este ano você vai passar o Natal na China."
+      },
+      {
+        "pecas": [
+          "这",
+          "过圣诞节",
+          "在中国",
+          "是",
+          "第一次",
+          "我"
+        ],
+        "respostas": [
+          "这是我第一次在中国过圣诞节。"
+        ],
+        "pinyin": "Zhè shì wǒ dì yī cì zài Zhōngguó guò Shèngdàn Jié.",
+        "pt": "É a primeira vez que passo o Natal na China."
+      },
+      {
+        "pecas": [
+          "商场",
+          "常",
+          "买东西",
+          "很大",
+          "他",
+          "去",
+          "的"
+        ],
+        "respostas": [
+          "他常去买东西的商场很大。"
+        ],
+        "pinyin": "Tā cháng qù mǎi dōngxi de shāngchǎng hěn dà.",
+        "pt": "O shopping onde ele costuma comprar é grande."
+      }
+    ]
+  },
+  {
+    "id": "c14-escolha",
+    "capitulo": "cap14",
+    "ordem": 2,
+    "tipo": "responda",
+    "titulo": "问, 再, 刚才 ou 的?",
+    "resumo": "Catorze escolhas: lembranças, 再, 刚才, 给, 的, votos e os tipos de pergunta",
+    "origem": "Livro · pp. 238–250 注释 e 语法",
+    "itens": [
+      {
+        "texto": "Lembranças: 她让我___你们好。",
+        "opcoes": [
+          "问",
+          "说",
+          "请"
+        ],
+        "resposta": "问",
+        "pinyin": "Tā ràng wǒ wèn nǐmen hǎo.",
+        "pt": "问 + pessoa + 好"
+      },
+      {
+        "texto": "De novo, mais tarde: 我让她中午___给你打。",
+        "opcoes": [
+          "再",
+          "又",
+          "还"
+        ],
+        "resposta": "再",
+        "pinyin": "Wǒ ràng tā zhōngwǔ zài gěi nǐ dǎ.",
+        "pt": "Repetição no futuro: 再"
+      },
+      {
+        "texto": "Agora há pouco: 我___去了邮局。",
+        "opcoes": [
+          "刚才",
+          "现在",
+          "常常"
+        ],
+        "resposta": "刚才",
+        "pinyin": "Wǒ gāngcái qù le yóujú.",
+        "pt": "Momento que acabou de passar: 刚才"
+      },
+      {
+        "texto": "Pra quem: 我___妈妈寄了一件礼物。",
+        "opcoes": [
+          "给",
+          "跟",
+          "让"
+        ],
+        "resposta": "给",
+        "pinyin": "Wǒ gěi māma jì le yí jiàn lǐwù.",
+        "pt": "给 + pessoa + verbo"
+      },
+      {
+        "texto": "O quarto onde você mora: 你住___宿舍大不大？",
+        "opcoes": [
+          "的",
+          "了",
+          "地"
+        ],
+        "resposta": "的",
+        "pinyin": "Nǐ zhù de sùshè dà bu dà?",
+        "pt": "Sujeito + verbo + 的 + substantivo"
+      },
+      {
+        "texto": "Votos: ___你生日快乐！",
+        "opcoes": [
+          "祝",
+          "问",
+          "让"
+        ],
+        "resposta": "祝",
+        "pinyin": "Zhù nǐ shēngrì kuàilè!",
+        "pt": "祝 + pessoa + desejo"
+      },
+      {
+        "texto": "Comemorar: 今年你在哪儿___圣诞节？",
+        "opcoes": [
+          "过",
+          "做",
+          "看"
+        ],
+        "resposta": "过",
+        "pinyin": "Jīnnián nǐ zài nǎr guò Shèngdàn Jié?",
+        "pt": "过 + data = passar, comemorar"
+      },
+      {
+        "texto": "Desculpa: ___，我来晚了。",
+        "opcoes": [
+          "不好意思",
+          "没关系",
+          "不客气"
+        ],
+        "resposta": "不好意思",
+        "pinyin": "Bù hǎoyìsi, wǒ lái wǎn le.",
+        "pt": "Pedido de desculpas: 不好意思"
+      },
+      {
+        "texto": "Mandar pelo correio: 我去邮局___东西。",
+        "opcoes": [
+          "寄",
+          "送",
+          "买"
+        ],
+        "resposta": "寄",
+        "pinyin": "Wǒ qù yóujú jì dōngxi.",
+        "pt": "Pelo correio: 寄"
+      },
+      {
+        "texto": "Pergunta com 还是: 你喜欢香蕉___喜欢苹果？",
+        "opcoes": [
+          "还是",
+          "或者",
+          "和"
+        ],
+        "resposta": "还是",
+        "pinyin": "Nǐ xǐhuan xiāngjiāo háishi xǐhuan píngguǒ?",
+        "pt": "Ou isto ou aquilo, na pergunta: 还是"
+      },
+      {
+        "texto": "Pergunta curta: 我很好，你___？",
+        "opcoes": [
+          "呢",
+          "吗",
+          "吧"
+        ],
+        "resposta": "呢",
+        "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+        "pt": "E você? = 你呢"
+      },
+      {
+        "texto": "Passado: 他去___去那个公司？",
+        "opcoes": [
+          "没",
+          "不",
+          "了"
+        ],
+        "resposta": "没",
+        "pinyin": "Tā qù méi qù nàge gōngsī?",
+        "pt": "V + 没 + V"
+      },
+      {
+        "texto": "Adjetivo de predicado: 我身体___好。",
+        "opcoes": [
+          "很",
+          "是",
+          "的"
+        ],
+        "resposta": "很",
+        "pinyin": "Wǒ shēntǐ hěn hǎo.",
+        "pt": "Predicado adjetivo leva 很, sem 是"
+      },
+      {
+        "texto": "Bagunça: 你的书太___了。",
+        "opcoes": [
+          "乱",
+          "脏",
+          "忙"
+        ],
+        "resposta": "乱",
+        "pinyin": "Nǐ de shū tài luàn le.",
+        "pt": "Livros fora do lugar: 乱"
+      }
+    ]
+  },
+  {
+    "id": "c14-substituir-1",
+    "capitulo": "cap14",
+    "ordem": 3,
+    "tipo": "substituir",
+    "titulo": "Substitua 1",
+    "resumo": "Recados, desculpas e lembranças: 9 trocas",
+    "origem": "Livro · p. 242 句型替换 Pattern drills (1)–(3)",
+    "glossario": [
+      {
+        "hanzi": "教授",
+        "pinyin": "jiàoshòu",
+        "pt": "professor titular"
+      },
+      {
+        "hanzi": "学院",
+        "pinyin": "xuéyuàn",
+        "pt": "instituto"
+      },
+      {
+        "hanzi": "整理",
+        "pinyin": "zhěnglǐ",
+        "pt": "arrumar"
+      },
+      {
+        "hanzi": "乱",
+        "pinyin": "luàn",
+        "pt": "bagunçado"
+      },
+      {
+        "hanzi": "厨房",
+        "pinyin": "chúfáng",
+        "pt": "cozinha"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "刚才{0}给你来了一个电话。",
+            "pinyin": "Gāngcái nǐ gēge gěi nǐ lái le yí ge diànhuà."
+          },
+          {
+            "quem": "B",
+            "texto": "他说什么？",
+            "pinyin": "Tā shuō shénme?"
+          },
+          {
+            "quem": "A",
+            "texto": "他{1}。",
+            "pinyin": "Tā ràng nǐ qù yóujú."
+          }
+        ],
+        "modelo": [
+          "丁力波",
+          "下午再给你打"
+        ],
+        "cartao": "你哥哥 · 让你去邮局",
+        "respostas": [
+          "你哥哥",
+          "让你去邮局"
+        ],
+        "distratores": [
+          "陆雨平",
+          "张教授"
+        ],
+        "pt": "Seu irmão ligou: pediu pra você ir ao correio."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "刚才{0}给你来了一个电话。",
+            "pinyin": "Gāngcái Lù Yǔpíng gěi nǐ lái le yí ge diànhuà."
+          },
+          {
+            "quem": "B",
+            "texto": "他说什么？",
+            "pinyin": "Tā shuō shénme?"
+          },
+          {
+            "quem": "A",
+            "texto": "他{1}。",
+            "pinyin": "Tā gěi nǐ zū le yí tào dà fángzi."
+          }
+        ],
+        "modelo": [
+          "丁力波",
+          "下午再给你打"
+        ],
+        "cartao": "陆雨平 · 给你租了一套大房子",
+        "respostas": [
+          "陆雨平",
+          "给你租了一套大房子"
+        ],
+        "distratores": [
+          "你哥哥",
+          "张教授"
+        ],
+        "pt": "O Lu Yuping ligou: alugou um apartamento grande pra você."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "刚才{0}给你来了一个电话。",
+            "pinyin": "Gāngcái Zhāng jiàoshòu gěi nǐ lái le yí ge diànhuà."
+          },
+          {
+            "quem": "B",
+            "texto": "他说什么？",
+            "pinyin": "Tā shuō shénme?"
+          },
+          {
+            "quem": "A",
+            "texto": "他{1}。",
+            "pinyin": "Tā qǐng nǐ míngtiān qù yíxià xuéyuàn."
+          }
+        ],
+        "modelo": [
+          "丁力波",
+          "下午再给你打"
+        ],
+        "cartao": "张教授 · 请你明天去一下学院",
+        "respostas": [
+          "张教授",
+          "请你明天去一下学院"
+        ],
+        "distratores": [
+          "你哥哥",
+          "陆雨平"
+        ],
+        "pt": "O professor Zhang ligou: pede que você passe no instituto amanhã."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你的{0}太{1}了。",
+            "pinyin": "Nǐ de yīfu tài zāng le."
+          },
+          {
+            "quem": "B",
+            "texto": "不好意思。这两天太忙了，我想明天{2}。",
+            "pinyin": "Bù hǎoyìsi. Zhè liǎng tiān tài máng le, wǒ xiǎng míngtiān xǐ."
+          }
+        ],
+        "modelo": [
+          "宿舍",
+          "脏",
+          "打扫"
+        ],
+        "cartao": "衣服 · 脏 · 洗",
+        "respostas": [
+          "衣服",
+          "脏",
+          "洗"
+        ],
+        "distratores": [
+          "书",
+          "厨房"
+        ],
+        "pt": "— Sua roupa está suja demais. — Foi mal, lavo amanhã."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你的{0}太{1}了。",
+            "pinyin": "Nǐ de shū tài luàn le."
+          },
+          {
+            "quem": "B",
+            "texto": "不好意思。这两天太忙了，我想明天{2}。",
+            "pinyin": "Bù hǎoyìsi. Zhè liǎng tiān tài máng le, wǒ xiǎng míngtiān zhěnglǐ."
+          }
+        ],
+        "modelo": [
+          "宿舍",
+          "脏",
+          "打扫"
+        ],
+        "cartao": "书 · 乱 · 整理",
+        "respostas": [
+          "书",
+          "乱",
+          "整理"
+        ],
+        "distratores": [
+          "衣服",
+          "厨房"
+        ],
+        "pt": "— Seus livros estão uma bagunça. — Foi mal, arrumo amanhã."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你的{0}太{1}了。",
+            "pinyin": "Nǐ de chúfáng tài zāng le."
+          },
+          {
+            "quem": "B",
+            "texto": "不好意思。这两天太忙了，我想明天{2}。",
+            "pinyin": "Bù hǎoyìsi. Zhè liǎng tiān tài máng le, wǒ xiǎng míngtiān dǎsǎo."
+          }
+        ],
+        "modelo": [
+          "宿舍",
+          "脏",
+          "打扫"
+        ],
+        "cartao": "厨房 · 脏 · 打扫",
+        "respostas": [
+          "厨房",
+          "脏",
+          "打扫"
+        ],
+        "distratores": [
+          "衣服",
+          "书"
+        ],
+        "pt": "— A cozinha está suja demais. — Foi mal, limpo amanhã."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "{0}，您身体好吗？",
+            "pinyin": "Wáng yīshēng, nín shēntǐ hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我身体很好。{1}问你好。",
+            "pinyin": "Wǒ shēntǐ hěn hǎo. Chén lǎoshī wèn nǐ hǎo."
+          },
+          {
+            "quem": "A",
+            "texto": "我也问她好。",
+            "pinyin": "Wǒ yě wèn tā hǎo."
+          }
+        ],
+        "modelo": [
+          "爸爸",
+          "你妈妈"
+        ],
+        "cartao": "王医生 · 陈老师",
+        "respostas": [
+          "王医生",
+          "陈老师"
+        ],
+        "distratores": [
+          "外婆",
+          "张教授"
+        ],
+        "pt": "O doutor Wang está bem; a professora Chen manda lembranças."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "{0}，您身体好吗？",
+            "pinyin": "Wàipó, nín shēntǐ hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我身体很好。{1}问你好。",
+            "pinyin": "Wǒ shēntǐ hěn hǎo. Nǐ jiějie wèn nǐ hǎo."
+          },
+          {
+            "quem": "A",
+            "texto": "我也问她好。",
+            "pinyin": "Wǒ yě wèn tā hǎo."
+          }
+        ],
+        "modelo": [
+          "爸爸",
+          "你妈妈"
+        ],
+        "cartao": "外婆 · 你姐姐",
+        "respostas": [
+          "外婆",
+          "你姐姐"
+        ],
+        "distratores": [
+          "王医生",
+          "张教授"
+        ],
+        "pt": "A vovó está bem; sua irmã manda lembranças."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "{0}，您身体好吗？",
+            "pinyin": "Zhāng jiàoshòu, nín shēntǐ hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我身体很好。{1}问你好。",
+            "pinyin": "Wǒ shēntǐ hěn hǎo. Lín Nà wèn nǐ hǎo."
+          },
+          {
+            "quem": "A",
+            "texto": "我也问她好。",
+            "pinyin": "Wǒ yě wèn tā hǎo."
+          }
+        ],
+        "modelo": [
+          "爸爸",
+          "你妈妈"
+        ],
+        "cartao": "张教授 · 林娜",
+        "respostas": [
+          "张教授",
+          "林娜"
+        ],
+        "distratores": [
+          "王医生",
+          "外婆"
+        ],
+        "pt": "O professor Zhang está bem; a Lin Na manda lembranças."
+      }
+    ]
+  },
+  {
+    "id": "c14-substituir-2",
+    "capitulo": "cap14",
+    "ordem": 4,
+    "tipo": "substituir",
+    "titulo": "Substitua 2",
+    "resumo": "Rotina, o que ele fez e as datas: 10 trocas",
+    "origem": "Livro · p. 243 句型替换 Pattern drills (4)–(6)",
+    "glossario": [
+      {
+        "hanzi": "元旦",
+        "pinyin": "Yuándàn",
+        "pt": "Ano-Novo"
+      },
+      {
+        "hanzi": "春节",
+        "pinyin": "Chūn Jié",
+        "pt": "Festa da Primavera"
+      },
+      {
+        "hanzi": "复活节",
+        "pinyin": "Fùhuó Jié",
+        "pt": "Páscoa"
+      },
+      {
+        "hanzi": "舒服",
+        "pinyin": "shūfu",
+        "pt": "confortável"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你每天下午做什么？",
+            "pinyin": "Nǐ měi tiān xiàwǔ zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我每天下午{0}。",
+            "pinyin": "Wǒ měi tiān xiàwǔ shàngkè."
+          },
+          {
+            "quem": "A",
+            "texto": "晚上呢？",
+            "pinyin": "Wǎnshang ne?"
+          },
+          {
+            "quem": "B",
+            "texto": "晚上{1}。",
+            "pinyin": "Wǎnshang zuò liànxí."
+          }
+        ],
+        "modelo": [
+          "锻炼",
+          "复习课文"
+        ],
+        "cartao": "上课 · 做练习",
+        "respostas": [
+          "上课",
+          "做练习"
+        ],
+        "distratores": [
+          "复习语法",
+          "练习口语"
+        ],
+        "pt": "À tarde tem aula; à noite faz exercícios."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你每天下午做什么？",
+            "pinyin": "Nǐ měi tiān xiàwǔ zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我每天下午{0}。",
+            "pinyin": "Wǒ měi tiān xiàwǔ fùxí yǔfǎ."
+          },
+          {
+            "quem": "A",
+            "texto": "晚上呢？",
+            "pinyin": "Wǎnshang ne?"
+          },
+          {
+            "quem": "B",
+            "texto": "晚上{1}。",
+            "pinyin": "Wǎnshang xiě Hànzì."
+          }
+        ],
+        "modelo": [
+          "锻炼",
+          "复习课文"
+        ],
+        "cartao": "复习语法 · 写汉字",
+        "respostas": [
+          "复习语法",
+          "写汉字"
+        ],
+        "distratores": [
+          "上课",
+          "练习口语"
+        ],
+        "pt": "À tarde revisa gramática; à noite escreve caracteres."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你每天下午做什么？",
+            "pinyin": "Nǐ měi tiān xiàwǔ zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我每天下午{0}。",
+            "pinyin": "Wǒ měi tiān xiàwǔ liànxí kǒuyǔ."
+          },
+          {
+            "quem": "A",
+            "texto": "晚上呢？",
+            "pinyin": "Wǎnshang ne?"
+          },
+          {
+            "quem": "B",
+            "texto": "晚上{1}。",
+            "pinyin": "Wǎnshang kàn diànshì."
+          }
+        ],
+        "modelo": [
+          "锻炼",
+          "复习课文"
+        ],
+        "cartao": "练习口语 · 看电视",
+        "respostas": [
+          "练习口语",
+          "看电视"
+        ],
+        "distratores": [
+          "上课",
+          "复习语法"
+        ],
+        "pt": "À tarde pratica conversação; à noite vê TV."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他{0}的{1}怎么样？",
+            "pinyin": "Tā zū de fángzi zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "他{0}的{1}很{2}。",
+            "pinyin": "Tā zū de fángzi hěn shūfu."
+          }
+        ],
+        "modelo": [
+          "住",
+          "宿舍",
+          "大"
+        ],
+        "cartao": "租 · 房子 · 舒服",
+        "respostas": [
+          "租",
+          "房子",
+          "舒服"
+        ],
+        "distratores": [
+          "买",
+          "寄"
+        ],
+        "pt": "A casa que ele alugou é confortável."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他{0}的{1}怎么样？",
+            "pinyin": "Tā mǎi de lǐwù zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "他{0}的{1}很{2}。",
+            "pinyin": "Tā mǎi de lǐwù hěn piàoliang."
+          }
+        ],
+        "modelo": [
+          "住",
+          "宿舍",
+          "大"
+        ],
+        "cartao": "买 · 礼物 · 漂亮",
+        "respostas": [
+          "买",
+          "礼物",
+          "漂亮"
+        ],
+        "distratores": [
+          "租",
+          "寄"
+        ],
+        "pt": "O presente que ele comprou é bonito."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他{0}的{1}怎么样？",
+            "pinyin": "Tā jì de dōngxi zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "他{0}的{1}很{2}。",
+            "pinyin": "Tā jì de dōngxi hěn guì."
+          }
+        ],
+        "modelo": [
+          "住",
+          "宿舍",
+          "大"
+        ],
+        "cartao": "寄 · 东西 · 贵",
+        "respostas": [
+          "寄",
+          "东西",
+          "贵"
+        ],
+        "distratores": [
+          "租",
+          "买"
+        ],
+        "pt": "As coisas que ele mandou são caras."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "今年你在哪儿过{0}？",
+            "pinyin": "Jīnnián nǐ zài nǎr guò Yuándàn?"
+          },
+          {
+            "quem": "B",
+            "texto": "我在北京过{0}。",
+            "pinyin": "Wǒ zài Běijīng guò Yuándàn."
+          },
+          {
+            "quem": "A",
+            "texto": "祝你{1}！",
+            "pinyin": "Zhù nǐ Yuándàn kuàilè!"
+          }
+        ],
+        "modelo": [
+          "圣诞节",
+          "圣诞快乐"
+        ],
+        "cartao": "元旦 · 元旦快乐",
+        "respostas": [
+          "元旦",
+          "元旦快乐"
+        ],
+        "distratores": [
+          "春节",
+          "复活节"
+        ],
+        "pt": "Passa o Ano-Novo em Pequim: feliz Ano-Novo!"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "今年你在哪儿过{0}？",
+            "pinyin": "Jīnnián nǐ zài nǎr guò Chūn Jié?"
+          },
+          {
+            "quem": "B",
+            "texto": "我在北京过{0}。",
+            "pinyin": "Wǒ zài Běijīng guò Chūn Jié."
+          },
+          {
+            "quem": "A",
+            "texto": "祝你{1}！",
+            "pinyin": "Zhù nǐ Chūn Jié kuàilè!"
+          }
+        ],
+        "modelo": [
+          "圣诞节",
+          "圣诞快乐"
+        ],
+        "cartao": "春节 · 春节快乐",
+        "respostas": [
+          "春节",
+          "春节快乐"
+        ],
+        "distratores": [
+          "元旦",
+          "复活节"
+        ],
+        "pt": "Passa a Festa da Primavera em Pequim: feliz Ano-Novo chinês!"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "今年你在哪儿过{0}？",
+            "pinyin": "Jīnnián nǐ zài nǎr guò Fùhuó Jié?"
+          },
+          {
+            "quem": "B",
+            "texto": "我在北京过{0}。",
+            "pinyin": "Wǒ zài Běijīng guò Fùhuó Jié."
+          },
+          {
+            "quem": "A",
+            "texto": "祝你{1}！",
+            "pinyin": "Zhù nǐ Fùhuó Jié kuàilè!"
+          }
+        ],
+        "modelo": [
+          "圣诞节",
+          "圣诞快乐"
+        ],
+        "cartao": "复活节 · 复活节快乐",
+        "respostas": [
+          "复活节",
+          "复活节快乐"
+        ],
+        "distratores": [
+          "元旦",
+          "春节"
+        ],
+        "pt": "Passa a Páscoa em Pequim: feliz Páscoa!"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "今年你在哪儿过{0}？",
+            "pinyin": "Jīnnián nǐ zài nǎr guò shēngrì?"
+          },
+          {
+            "quem": "B",
+            "texto": "我在北京过{0}。",
+            "pinyin": "Wǒ zài Běijīng guò shēngrì."
+          },
+          {
+            "quem": "A",
+            "texto": "祝你{1}！",
+            "pinyin": "Zhù nǐ shēngrì kuàilè!"
+          }
+        ],
+        "modelo": [
+          "圣诞节",
+          "圣诞快乐"
+        ],
+        "cartao": "生日 · 生日快乐",
+        "respostas": [
+          "生日",
+          "生日快乐"
+        ],
+        "distratores": [
+          "元旦",
+          "春节"
+        ],
+        "pt": "Faz aniversário em Pequim: feliz aniversário!"
+      }
+    ]
+  },
+  {
+    "id": "c14-conversa",
+    "capitulo": "cap14",
+    "ordem": 5,
+    "tipo": "lacuna",
+    "titulo": "Complete a conversa",
+    "resumo": "Onze diálogos: reclamar e pedir desculpas, lembranças, votos e convites",
+    "origem": "Livro · pp. 244–245 会话练习",
+    "glossario": [
+      {
+        "hanzi": "表",
+        "pinyin": "biǎo",
+        "pt": "relógio"
+      },
+      {
+        "hanzi": "聚会",
+        "pinyin": "jùhuì",
+        "pt": "festa"
+      },
+      {
+        "hanzi": "抱歉",
+        "pinyin": "bàoqiàn",
+        "pt": "lamentar"
+      },
+      {
+        "hanzi": "光盘",
+        "pinyin": "guāngpán",
+        "pt": "CD"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "刚才你男朋友来了。你不在，我让他___再来。",
+            "pinyin": "Gāngcái nǐ nánpéngyou lái le. Nǐ bú zài, wǒ ràng tā xiàwǔ zài lái."
+          },
+          {
+            "quem": "B",
+            "texto": "谢谢。",
+            "pinyin": "Xièxie."
+          }
+        ],
+        "opcoes": [
+          "下午",
+          "刚才",
+          "昨天"
+        ],
+        "resposta": "下午",
+        "pt": "Voltar mais tarde: 下午再来"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你看一下你的表，现在几点了？",
+            "pinyin": "Nǐ kàn yíxià nǐ de biǎo, xiànzài jǐ diǎn le?"
+          },
+          {
+            "quem": "B",
+            "texto": "___，我刚才有点儿事儿，来晚了。",
+            "pinyin": "Bù hǎoyìsi, wǒ gāngcái yǒu diǎnr shìr, lái wǎn le."
+          }
+        ],
+        "opcoes": [
+          "不好意思",
+          "不客气",
+          "没问题"
+        ],
+        "resposta": "不好意思",
+        "pt": "Chegou atrasado: 不好意思"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你能不能整理一下你的书？你的东西太多了。",
+            "pinyin": "Nǐ néng bu néng zhěnglǐ yíxià nǐ de shū? Nǐ de dōngxi tài duō le."
+          },
+          {
+            "quem": "B",
+            "texto": "不好意思。我现在___，我不想今天整理。",
+            "pinyin": "Bù hǎoyìsi. Wǒ xiànzài hěn lèi, wǒ bù xiǎng jīntiān zhěnglǐ."
+          },
+          {
+            "quem": "A",
+            "texto": "你想什么时候整理呢？",
+            "pinyin": "Nǐ xiǎng shénme shíhou zhěnglǐ ne?"
+          }
+        ],
+        "opcoes": [
+          "很累",
+          "很好",
+          "很高兴"
+        ],
+        "resposta": "很累",
+        "pt": "Desculpa pra não arrumar: 很累"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "张先生，你好吗？",
+            "pinyin": "Zhāng xiānsheng, nǐ hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我___。你爸爸、妈妈身体怎么样？",
+            "pinyin": "Wǒ hěn hǎo. Nǐ bàba, māma shēntǐ zěnmeyàng?"
+          }
+        ],
+        "opcoes": [
+          "很好",
+          "很忙吗",
+          "好吗"
+        ],
+        "resposta": "很好",
+        "pt": "Responder: 我很好"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你爸爸、妈妈身体都很好。",
+            "pinyin": "Nǐ bàba, māma shēntǐ dōu hěn hǎo."
+          },
+          {
+            "quem": "B",
+            "texto": "请你___他们好。",
+            "pinyin": "Qǐng nǐ wèn tāmen hǎo."
+          }
+        ],
+        "opcoes": [
+          "问",
+          "说",
+          "祝"
+        ],
+        "resposta": "问",
+        "pt": "Mandar lembranças: 问…好"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你女朋友好吗？",
+            "pinyin": "Nǐ nǚpéngyou hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "她很好。她让我问你好。",
+            "pinyin": "Tā hěn hǎo. Tā ràng wǒ wèn nǐ hǎo."
+          },
+          {
+            "quem": "A",
+            "texto": "谢谢。请你也___。",
+            "pinyin": "Xièxie. Qǐng nǐ yě wèn tā hǎo."
+          }
+        ],
+        "opcoes": [
+          "问她好",
+          "问她",
+          "她好"
+        ],
+        "resposta": "问她好",
+        "pt": "Retribuir: 问她好"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "今天是元旦，祝你___！",
+            "pinyin": "Jīntiān shì Yuándàn, zhù nǐ Yuándàn kuàilè!"
+          },
+          {
+            "quem": "B",
+            "texto": "谢谢！也祝你元旦快乐！",
+            "pinyin": "Xièxie! Yě zhù nǐ Yuándàn kuàilè!"
+          }
+        ],
+        "opcoes": [
+          "元旦快乐",
+          "生日快乐",
+          "圣诞快乐"
+        ],
+        "resposta": "元旦快乐",
+        "pt": "Primeiro de janeiro: 元旦快乐"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我有一件礼物给你。",
+            "pinyin": "Wǒ yǒu yí jiàn lǐwù gěi nǐ."
+          },
+          {
+            "quem": "B",
+            "texto": "谢谢你。啊，是___！我很喜欢。",
+            "pinyin": "Xièxie nǐ. À, shì guāngpán! Wǒ hěn xǐhuan."
+          }
+        ],
+        "opcoes": [
+          "光盘",
+          "你",
+          "邮局"
+        ],
+        "resposta": "光盘",
+        "pt": "O presente é uma coisa: 光盘"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "今天是你的二十岁生日，我要祝你___！",
+            "pinyin": "Jīntiān shì nǐ de èrshí suì shēngrì, wǒ yào zhù nǐ shēngrì kuàilè!"
+          },
+          {
+            "quem": "B",
+            "texto": "谢谢。你的生日是哪天？",
+            "pinyin": "Xièxie. Nǐ de shēngrì shì nǎ tiān?"
+          }
+        ],
+        "opcoes": [
+          "生日快乐",
+          "旅行快乐",
+          "春节快乐"
+        ],
+        "resposta": "生日快乐",
+        "pt": "Aniversário: 生日快乐"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "明天你有时间吗？我们去游泳，好吗？",
+            "pinyin": "Míngtiān nǐ yǒu shíjiān ma? Wǒmen qù yóuyǒng, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "太好了！___去？",
+            "pinyin": "Tài hǎo le! Jǐ diǎn qù?"
+          }
+        ],
+        "opcoes": [
+          "几点",
+          "几个",
+          "多少"
+        ],
+        "resposta": "几点",
+        "pt": "Que horas: 几点"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我们有个聚会，你能不能参加？",
+            "pinyin": "Wǒmen yǒu ge jùhuì, nǐ néng bu néng cānjiā?"
+          },
+          {
+            "quem": "B",
+            "texto": "很抱歉，___。",
+            "pinyin": "Hěn bàoqiàn, wǒ yǒu shìr, bù néng cānjiā."
+          }
+        ],
+        "opcoes": [
+          "我有事儿，不能参加",
+          "我很喜欢参加",
+          "我能参加"
+        ],
+        "resposta": "我有事儿，不能参加",
+        "pt": "Recusar: 很抱歉 + o motivo"
+      }
+    ]
+  },
+  {
+    "id": "c14-leitura",
+    "capitulo": "cap14",
+    "ordem": 6,
+    "tipo": "leitura",
+    "titulo": "Leitura: V ou F",
+    "resumo": "O diário do Ding Libo, em oito afirmações",
+    "origem": "Livro · p. 246 阅读与复述 Reading Comprehension",
+    "opcoes": [
+      "V",
+      "F"
+    ],
+    "leitura": {
+      "texto": "十二月二十日　星期一　天气晴\n这个星期六是圣诞节。这是我第一次在中国过圣诞节。我要跟小云一起去上海旅行。现在中国年轻人也很喜欢过圣诞节。很多商场都有圣诞老人。商场东西很多，买东西的人也很多。\n上午十点，我去邮局给爸爸、妈妈寄了一个包裹，是十张京剧光盘。爸爸很喜欢京剧，妈妈也喜欢，我想给他们一个惊喜。我很想家，也想加拿大。\n上午十点半，妈妈给我打了一个电话。我不在，大为让妈妈中午再给我打。\n中午我接到了妈妈的电话。我真高兴。爸爸、妈妈身体都很好，他们工作都很忙。妈妈让我问外婆好。我告诉她哥哥、弟弟也都很好，哥哥在中学打工，教英语；弟弟在南方旅行。我还给她介绍了我的好朋友马大为。爸爸、妈妈圣诞节要去欧洲旅行，我祝他们旅行快乐。\n爸爸、妈妈也给我寄了一件圣诞礼物，我还不知道那是什么礼物。"
+    },
+    "glossario": [
+      {
+        "hanzi": "日记",
+        "pinyin": "rìjì",
+        "pt": "diário"
+      },
+      {
+        "hanzi": "晴",
+        "pinyin": "qíng",
+        "pt": "céu limpo"
+      },
+      {
+        "hanzi": "圣诞老人",
+        "pinyin": "Shèngdàn Lǎorén",
+        "pt": "Papai Noel"
+      },
+      {
+        "hanzi": "包裹",
+        "pinyin": "bāoguǒ",
+        "pt": "pacote"
+      },
+      {
+        "hanzi": "惊喜",
+        "pinyin": "jīngxǐ",
+        "pt": "surpresa"
+      },
+      {
+        "hanzi": "接到",
+        "pinyin": "jiēdào",
+        "pt": "receber"
+      }
+    ],
+    "itens": [
+      {
+        "afirmacao": "今天是圣诞节。",
+        "resposta": "F",
+        "pinyin": "Jīntiān shì Shèngdàn Jié.",
+        "pt": "Hoje é Natal.",
+        "por": "这个星期六是圣诞节。"
+      },
+      {
+        "afirmacao": "这是力波第一次在中国过圣诞节。",
+        "resposta": "V",
+        "pinyin": "Zhè shì Lìbō dì yī cì zài Zhōngguó guò Shèngdàn Jié.",
+        "pt": "É a primeira vez que o Libo passa o Natal na China.",
+        "por": "这是我第一次在中国过圣诞节。"
+      },
+      {
+        "afirmacao": "圣诞节力波要跟小云去上海。",
+        "resposta": "V",
+        "pinyin": "Shèngdàn Jié Lìbō yào gēn Xiǎoyún qù Shànghǎi.",
+        "pt": "No Natal o Libo vai a Xangai com a Xiaoyun.",
+        "por": "我要跟小云一起去上海旅行。"
+      },
+      {
+        "afirmacao": "力波给爸爸、妈妈寄了十本书。",
+        "resposta": "F",
+        "pinyin": "Lìbō gěi bàba, māma jì le shí běn shū.",
+        "pt": "O Libo mandou dez livros pros pais.",
+        "por": "是十张京剧光盘。"
+      },
+      {
+        "afirmacao": "上午十点半力波在宿舍。",
+        "resposta": "F",
+        "pinyin": "Shàngwǔ shí diǎn bàn Lìbō zài sùshè.",
+        "pt": "Às dez e meia o Libo estava no quarto.",
+        "por": "妈妈给我打了一个电话。我不在"
+      },
+      {
+        "afirmacao": "力波的哥哥在中学教英语。",
+        "resposta": "V",
+        "pinyin": "Lìbō de gēge zài zhōngxué jiāo Yīngyǔ.",
+        "pt": "O irmão mais velho do Libo ensina inglês numa escola.",
+        "por": "哥哥在中学打工，教英语"
+      },
+      {
+        "afirmacao": "圣诞节力波的爸爸、妈妈要去欧洲。",
+        "resposta": "V",
+        "pinyin": "Shèngdàn Jié Lìbō de bàba, māma yào qù Ōuzhōu.",
+        "pt": "No Natal os pais do Libo vão à Europa.",
+        "por": "爸爸、妈妈圣诞节要去欧洲旅行"
+      },
+      {
+        "afirmacao": "力波知道爸爸、妈妈寄了什么礼物。",
+        "resposta": "F",
+        "pinyin": "Lìbō zhīdào bàba, māma jì le shénme lǐwù.",
+        "pt": "O Libo sabe que presente os pais mandaram.",
+        "por": "我还不知道那是什么礼物。"
+      }
+    ]
+  },
+  {
+    "id": "c14-corrigir",
+    "capitulo": "cap14",
+    "ordem": 7,
+    "tipo": "corrigir",
+    "titulo": "Corrija as frases",
+    "resumo": "Onze frases: 问…好, 再, 的, 刚才, 过, 是 e as perguntas",
+    "origem": "Livro · pp. 238–250 注释 e 语法",
+    "itens": [
+      {
+        "errada": "她让我问好你们。",
+        "respostas": [
+          "她让我问你们好。"
+        ],
+        "pinyin": "Tā ràng wǒ wèn nǐmen hǎo.",
+        "nota": "A pessoa fica entre 问 e 好."
+      },
+      {
+        "errada": "我让她中午又给你打。",
+        "respostas": [
+          "我让她中午再给你打。"
+        ],
+        "pinyin": "Wǒ ràng tā zhōngwǔ zài gěi nǐ dǎ.",
+        "nota": "De novo no futuro: 再."
+      },
+      {
+        "errada": "你住宿舍大不大？",
+        "respostas": [
+          "你住的宿舍大不大？"
+        ],
+        "pinyin": "Nǐ zhù de sùshè dà bu dà?",
+        "nota": "Sujeito + verbo descrevendo o substantivo pede 的."
+      },
+      {
+        "errada": "宿舍你住的大不大？",
+        "respostas": [
+          "你住的宿舍大不大？"
+        ],
+        "pinyin": "Nǐ zhù de sùshè dà bu dà?",
+        "nota": "A descrição vem antes do substantivo."
+      },
+      {
+        "errada": "我寄了点儿东西给妈妈刚才。",
+        "respostas": [
+          "我刚才给妈妈寄了点儿东西。",
+          "刚才我给妈妈寄了点儿东西。"
+        ],
+        "pinyin": "Wǒ gāngcái gěi māma jì le diǎnr dōngxi.",
+        "nota": "刚才 e 给妈妈 vêm antes do verbo."
+      },
+      {
+        "errada": "祝你快乐圣诞！",
+        "respostas": [
+          "祝你圣诞快乐！"
+        ],
+        "pinyin": "Zhù nǐ Shèngdàn kuàilè!",
+        "nota": "A data vem antes de 快乐."
+      },
+      {
+        "errada": "今年你在哪儿做圣诞节？",
+        "respostas": [
+          "今年你在哪儿过圣诞节？"
+        ],
+        "pinyin": "Jīnnián nǐ zài nǎr guò Shèngdàn Jié?",
+        "nota": "Passar uma data: 过."
+      },
+      {
+        "errada": "马大为是二十二岁。",
+        "respostas": [
+          "马大为二十二岁。"
+        ],
+        "pinyin": "Mǎ Dàwéi èrshí'èr suì.",
+        "nota": "Idade dispensa 是."
+      },
+      {
+        "errada": "你朋友认识不认识他吗？",
+        "respostas": [
+          "你朋友认识不认识他？",
+          "你朋友认识他吗？"
+        ],
+        "pinyin": "Nǐ péngyou rènshi bu rènshi tā?",
+        "nota": "Pergunta afirmativo-negativo não leva 吗."
+      },
+      {
+        "errada": "他是英国人或者美国人？",
+        "respostas": [
+          "他是英国人还是美国人？"
+        ],
+        "pinyin": "Tā shì Yīngguó rén háishi Měiguó rén?",
+        "nota": "Na pergunta, “ou” é 还是."
+      },
+      {
+        "errada": "我身体很好，你吗？",
+        "respostas": [
+          "我身体很好，你呢？"
+        ],
+        "pinyin": "Wǒ shēntǐ hěn hǎo, nǐ ne?",
+        "nota": "E você? = 你呢."
+      }
+    ]
+  },
+  {
+    "id": "c14-ler-1",
+    "capitulo": "cap14",
+    "ordem": 8,
+    "tipo": "ler",
+    "titulo": "Leia: pra quem, de novo e agora há pouco",
+    "resumo": "Vinte locuções com 给, 再 e 刚才",
+    "origem": "Livro · p. 241 熟读下列词组 (1)–(3)",
+    "itens": [
+      {
+        "texto": "给司机钱",
+        "pinyin": "gěi sījī qián",
+        "pt": "dar dinheiro ao motorista"
+      },
+      {
+        "texto": "给他香蕉",
+        "pinyin": "gěi tā xiāngjiāo",
+        "pt": "dar banana pra ele"
+      },
+      {
+        "texto": "给大为中药",
+        "pinyin": "gěi Dàwéi zhōngyào",
+        "pt": "dar remédio chinês ao Dawei"
+      },
+      {
+        "texto": "给他打了一个电话",
+        "pinyin": "gěi tā dǎ le yí ge diànhuà",
+        "pt": "ligou pra ele"
+      },
+      {
+        "texto": "给妈妈寄了一件礼物",
+        "pinyin": "gěi māma jì le yí jiàn lǐwù",
+        "pt": "mandou um presente pra mãe"
+      },
+      {
+        "texto": "给他做了一件事儿",
+        "pinyin": "gěi tā zuò le yí jiàn shìr",
+        "pt": "fez uma coisa pra ele"
+      },
+      {
+        "texto": "给宋华买了一个生日蛋糕",
+        "pinyin": "gěi Sòng Huá mǎi le yí ge shēngrì dàngāo",
+        "pt": "comprou um bolo de aniversário pro Song Hua"
+      },
+      {
+        "texto": "给马大为租了一套房子",
+        "pinyin": "gěi Mǎ Dàwéi zū le yí tào fángzi",
+        "pt": "alugou um apartamento pro Ma Dawei"
+      },
+      {
+        "texto": "再打一个电话",
+        "pinyin": "zài dǎ yí ge diànhuà",
+        "pt": "ligar de novo"
+      },
+      {
+        "texto": "再吃一个苹果",
+        "pinyin": "zài chī yí ge píngguǒ",
+        "pt": "comer mais uma maçã"
+      },
+      {
+        "texto": "再洗一件衣服",
+        "pinyin": "zài xǐ yí jiàn yīfu",
+        "pt": "lavar mais uma roupa"
+      },
+      {
+        "texto": "再说一遍",
+        "pinyin": "zài shuō yí biàn",
+        "pt": "falar mais uma vez"
+      },
+      {
+        "texto": "刚才在餐厅",
+        "pinyin": "gāngcái zài cāntīng",
+        "pt": "agora há pouco no refeitório"
+      },
+      {
+        "texto": "刚才在汉语系",
+        "pinyin": "gāngcái zài Hànyǔ xì",
+        "pt": "agora há pouco no departamento de chinês"
+      },
+      {
+        "texto": "刚才在留学生楼",
+        "pinyin": "gāngcái zài liúxuéshēng lóu",
+        "pt": "agora há pouco no prédio dos estrangeiros"
+      },
+      {
+        "texto": "刚才在陆雨平家",
+        "pinyin": "gāngcái zài Lù Yǔpíng jiā",
+        "pt": "agora há pouco na casa do Lu Yuping"
+      },
+      {
+        "texto": "刚才去了邮局",
+        "pinyin": "gāngcái qù le yóujú",
+        "pt": "foi ao correio agora há pouco"
+      },
+      {
+        "texto": "刚才看了电影",
+        "pinyin": "gāngcái kàn le diànyǐng",
+        "pt": "viu um filme agora há pouco"
+      },
+      {
+        "texto": "刚才看了外婆",
+        "pinyin": "gāngcái kàn le wàipó",
+        "pt": "visitou a vovó agora há pouco"
+      },
+      {
+        "texto": "刚才打扫了宿舍",
+        "pinyin": "gāngcái dǎsǎo le sùshè",
+        "pt": "limpou o quarto agora há pouco"
+      }
+    ]
+  },
+  {
+    "id": "c14-ler-2",
+    "capitulo": "cap14",
+    "ordem": 9,
+    "tipo": "ler",
+    "titulo": "Leia: lembranças, costume e votos",
+    "resumo": "Treze locuções com 问…好, 常常 e 祝",
+    "origem": "Livro · p. 241 熟读下列词组 (4)–(6)",
+    "itens": [
+      {
+        "texto": "他问你好",
+        "pinyin": "tā wèn nǐ hǎo",
+        "pt": "ele te manda lembranças"
+      },
+      {
+        "texto": "杨老师问白小姐好",
+        "pinyin": "Yáng lǎoshī wèn Bái xiǎojiě hǎo",
+        "pt": "a professora Yang manda lembranças à senhorita Bai"
+      },
+      {
+        "texto": "外婆问丁云和古波好",
+        "pinyin": "wàipó wèn Dīng Yún hé Gǔbō hǎo",
+        "pt": "a vovó manda lembranças à Ding Yun e ao Gubo"
+      },
+      {
+        "texto": "请你问林娜好",
+        "pinyin": "qǐng nǐ wèn Lín Nà hǎo",
+        "pt": "mande lembranças à Lin Na"
+      },
+      {
+        "texto": "常常去锻炼",
+        "pinyin": "chángcháng qù duànliàn",
+        "pt": "sempre vai se exercitar"
+      },
+      {
+        "texto": "常常回家",
+        "pinyin": "chángcháng huí jiā",
+        "pt": "sempre volta pra casa"
+      },
+      {
+        "texto": "常常去旅行",
+        "pinyin": "chángcháng qù lǚxíng",
+        "pt": "sempre viaja"
+      },
+      {
+        "texto": "常常在家喝咖啡",
+        "pinyin": "chángcháng zài jiā hē kāfēi",
+        "pt": "sempre toma café em casa"
+      },
+      {
+        "texto": "常常在一起说汉语",
+        "pinyin": "chángcháng zài yìqǐ shuō Hànyǔ",
+        "pt": "sempre falam chinês juntos"
+      },
+      {
+        "texto": "祝你生日快乐",
+        "pinyin": "zhù nǐ shēngrì kuàilè",
+        "pt": "feliz aniversário"
+      },
+      {
+        "texto": "祝你旅行快乐",
+        "pinyin": "zhù nǐ lǚxíng kuàilè",
+        "pt": "boa viagem"
+      },
+      {
+        "texto": "祝你圣诞快乐",
+        "pinyin": "zhù nǐ Shèngdàn kuàilè",
+        "pt": "feliz Natal"
+      },
+      {
+        "texto": "祝你工作快乐",
+        "pinyin": "zhù nǐ gōngzuò kuàilè",
+        "pt": "bom trabalho"
+      }
+    ]
   }
 ]

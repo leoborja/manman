@@ -4986,5 +4986,351 @@
         "certa": 1
       }
     ]
+  },
+  {
+    "id": "h-diario-libo",
+    "titulo": "力波的日记",
+    "pinyin": "Lìbō de rìjì",
+    "pt": "O diário do Libo",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10",
+      "cap11",
+      "cap12",
+      "cap13",
+      "cap14"
+    ],
+    "linhas": [
+      {
+        "hanzi": "十二月二十日，星期一，天气晴。",
+        "pinyin": "Shí'èr yuè èrshí rì, xīngqīyī, tiānqì qíng.",
+        "pt": "20 de dezembro, segunda-feira, tempo bom."
+      },
+      {
+        "hanzi": "这是我第一次在中国过圣诞节。",
+        "pinyin": "Zhè shì wǒ dì yī cì zài Zhōngguó guò Shèngdàn Jié.",
+        "pt": "É a primeira vez que passo o Natal na China."
+      },
+      {
+        "hanzi": "上午我去邮局给爸爸、妈妈寄了一个包裹。",
+        "pinyin": "Shàngwǔ wǒ qù yóujú gěi bàba, māma jì le yí ge bāoguǒ.",
+        "pt": "De manhã fui ao correio mandar um pacote pros meus pais."
+      },
+      {
+        "hanzi": "包裹里是十张京剧光盘。",
+        "pinyin": "Bāoguǒ lǐ shì shí zhāng jīngjù guāngpán.",
+        "pt": "Dentro, dez CDs de ópera de Pequim."
+      },
+      {
+        "hanzi": "我想给他们一个惊喜。",
+        "pinyin": "Wǒ xiǎng gěi tāmen yí ge jīngxǐ.",
+        "pt": "Quero fazer uma surpresa pra eles."
+      },
+      {
+        "hanzi": "中午我接到了妈妈的电话，我真高兴。",
+        "pinyin": "Zhōngwǔ wǒ jiēdào le māma de diànhuà, wǒ zhēn gāoxìng.",
+        "pt": "Ao meio-dia recebi a ligação da minha mãe e fiquei muito feliz."
+      },
+      {
+        "hanzi": "我很想家，也想加拿大。",
+        "pinyin": "Wǒ hěn xiǎng jiā, yě xiǎng Jiānádà.",
+        "pt": "Sinto falta de casa e do Canadá."
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "力波给爸爸、妈妈寄了什么？",
+        "pinyin": "Lìbō gěi bàba, māma jì le shénme?",
+        "pt": "O que o Libo mandou pros pais?",
+        "opcoes": [
+          {
+            "hanzi": "十张京剧光盘。",
+            "pinyin": "Shí zhāng jīngjù guāngpán.",
+            "pt": "Dez CDs de ópera de Pequim."
+          },
+          {
+            "hanzi": "一件衣服。",
+            "pinyin": "Yí jiàn yīfu.",
+            "pt": "Uma roupa."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "这是力波第几次在中国过圣诞节？",
+        "pinyin": "Zhè shì Lìbō dì jǐ cì zài Zhōngguó guò Shèngdàn Jié?",
+        "pt": "É a vez número quanto que o Libo passa o Natal na China?",
+        "opcoes": [
+          {
+            "hanzi": "第二次。",
+            "pinyin": "Dì èr cì.",
+            "pt": "A segunda."
+          },
+          {
+            "hanzi": "第一次。",
+            "pinyin": "Dì yī cì.",
+            "pt": "A primeira."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "中午力波接到了谁的电话？",
+        "pinyin": "Zhōngwǔ Lìbō jiēdào le shéi de diànhuà?",
+        "pt": "De quem o Libo recebeu ligação ao meio-dia?",
+        "opcoes": [
+          {
+            "hanzi": "妈妈的电话。",
+            "pinyin": "Māma de diànhuà.",
+            "pt": "Da mãe."
+          },
+          {
+            "hanzi": "大为的电话。",
+            "pinyin": "Dàwéi de diànhuà.",
+            "pt": "Do Dawei."
+          }
+        ],
+        "certa": 0
+      }
+    ]
+  },
+  {
+    "id": "h-quarto-baguncado",
+    "titulo": "你的书太乱了",
+    "pinyin": "Nǐ de shū tài luàn le",
+    "pt": "Seus livros estão uma bagunça",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10",
+      "cap11",
+      "cap12",
+      "cap13",
+      "cap14"
+    ],
+    "linhas": [
+      {
+        "quem": "丁力波",
+        "hanzi": "“大为，我今天打扫了宿舍。”",
+        "pinyin": "“Dàwéi, wǒ jīntiān dǎsǎo le sùshè.”",
+        "pt": "“Dawei, hoje eu limpei o quarto.”"
+      },
+      {
+        "quem": "马大为",
+        "hanzi": "“谢谢你！”",
+        "pinyin": "“Xièxie nǐ!”",
+        "pt": "“Valeu!”"
+      },
+      {
+        "quem": "丁力波",
+        "hanzi": "“你的脏衣服太多了，你的书也太乱了。”",
+        "pinyin": "“Nǐ de zāng yīfu tài duō le, nǐ de shū yě tài luàn le.”",
+        "pt": "“Você tem roupa suja demais, e seus livros estão uma bagunça.”"
+      },
+      {
+        "quem": "马大为",
+        "hanzi": "“不好意思。这两天我太忙了。”",
+        "pinyin": "“Bù hǎoyìsi. Zhè liǎng tiān wǒ tài máng le.”",
+        "pt": "“Foi mal. Esses dias ando muito ocupado.”"
+      },
+      {
+        "quem": "丁力波",
+        "hanzi": "“你什么时候洗衣服？”",
+        "pinyin": "“Nǐ shénme shíhou xǐ yīfu?”",
+        "pt": "“Quando você vai lavar a roupa?”"
+      },
+      {
+        "quem": "马大为",
+        "hanzi": "“星期六我一起洗，也整理一下我的书。”",
+        "pinyin": "“Xīngqīliù wǒ yìqǐ xǐ, yě zhěnglǐ yíxià wǒ de shū.”",
+        "pt": "“No sábado eu lavo tudo junto e arrumo meus livros.”"
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "今天谁打扫了宿舍？",
+        "pinyin": "Jīntiān shéi dǎsǎo le sùshè?",
+        "pt": "Quem limpou o quarto hoje?",
+        "opcoes": [
+          {
+            "hanzi": "马大为。",
+            "pinyin": "Mǎ Dàwéi.",
+            "pt": "O Ma Dawei."
+          },
+          {
+            "hanzi": "丁力波。",
+            "pinyin": "Dīng Lìbō.",
+            "pt": "O Ding Libo."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "大为的书怎么样？",
+        "pinyin": "Dàwéi de shū zěnmeyàng?",
+        "pt": "Como estão os livros do Dawei?",
+        "opcoes": [
+          {
+            "hanzi": "太乱了。",
+            "pinyin": "Tài luàn le.",
+            "pt": "Uma bagunça."
+          },
+          {
+            "hanzi": "很好。",
+            "pinyin": "Hěn hǎo.",
+            "pt": "Ótimos."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "大为想什么时候洗衣服？",
+        "pinyin": "Dàwéi xiǎng shénme shíhou xǐ yīfu?",
+        "pt": "Quando o Dawei quer lavar a roupa?",
+        "opcoes": [
+          {
+            "hanzi": "今天。",
+            "pinyin": "Jīntiān.",
+            "pt": "Hoje."
+          },
+          {
+            "hanzi": "星期六。",
+            "pinyin": "Xīngqīliù.",
+            "pt": "No sábado."
+          }
+        ],
+        "certa": 1
+      }
+    ]
+  },
+  {
+    "id": "h-natal-xangai",
+    "titulo": "圣诞节去旅行",
+    "pinyin": "Shèngdàn Jié qù lǚxíng",
+    "pt": "Viagem de Natal",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10",
+      "cap11",
+      "cap12",
+      "cap13",
+      "cap14"
+    ],
+    "linhas": [
+      {
+        "hanzi": "这个星期六是圣诞节。",
+        "pinyin": "Zhège xīngqīliù shì Shèngdàn Jié.",
+        "pt": "Este sábado é Natal."
+      },
+      {
+        "hanzi": "力波不能回家，他要跟小云一起去上海旅行。",
+        "pinyin": "Lìbō bù néng huí jiā, tā yào gēn Xiǎoyún yìqǐ qù Shànghǎi lǚxíng.",
+        "pt": "O Libo não pode ir pra casa; vai viajar pra Xangai com a Xiaoyun."
+      },
+      {
+        "hanzi": "他爸爸、妈妈想去欧洲旅行。",
+        "pinyin": "Tā bàba, māma xiǎng qù Ōuzhōu lǚxíng.",
+        "pt": "Os pais dele querem viajar pela Europa."
+      },
+      {
+        "hanzi": "他哥哥在一个中学打工，教英语。",
+        "pinyin": "Tā gēge zài yí ge zhōngxué dǎgōng, jiāo Yīngyǔ.",
+        "pt": "O irmão mais velho trabalha numa escola, ensinando inglês."
+      },
+      {
+        "hanzi": "他弟弟在南方旅行。",
+        "pinyin": "Tā dìdi zài nánfāng lǚxíng.",
+        "pt": "O mais novo está viajando pelo sul."
+      },
+      {
+        "hanzi": "现在中国年轻人也很喜欢过圣诞节。",
+        "pinyin": "Xiànzài Zhōngguó niánqīng rén yě hěn xǐhuan guò Shèngdàn Jié.",
+        "pt": "Hoje os jovens chineses também gostam de comemorar o Natal."
+      },
+      {
+        "hanzi": "妈妈说：“祝你旅行快乐！”",
+        "pinyin": "Māma shuō: “Zhù nǐ lǚxíng kuàilè!”",
+        "pt": "A mãe disse: “Boa viagem!”"
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "圣诞节力波去哪儿？",
+        "pinyin": "Shèngdàn Jié Lìbō qù nǎr?",
+        "pt": "Aonde o Libo vai no Natal?",
+        "opcoes": [
+          {
+            "hanzi": "去上海旅行。",
+            "pinyin": "Qù Shànghǎi lǚxíng.",
+            "pt": "Viajar pra Xangai."
+          },
+          {
+            "hanzi": "回加拿大。",
+            "pinyin": "Huí Jiānádà.",
+            "pt": "Volta pro Canadá."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "他爸爸、妈妈想去哪儿？",
+        "pinyin": "Tā bàba, māma xiǎng qù nǎr?",
+        "pt": "Aonde os pais dele querem ir?",
+        "opcoes": [
+          {
+            "hanzi": "去北京。",
+            "pinyin": "Qù Běijīng.",
+            "pt": "Pequim."
+          },
+          {
+            "hanzi": "去欧洲旅行。",
+            "pinyin": "Qù Ōuzhōu lǚxíng.",
+            "pt": "Viajar pela Europa."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "他哥哥做什么？",
+        "pinyin": "Tā gēge zuò shénme?",
+        "pt": "O que o irmão mais velho faz?",
+        "opcoes": [
+          {
+            "hanzi": "在中学打工，教英语。",
+            "pinyin": "Zài zhōngxué dǎgōng, jiāo Yīngyǔ.",
+            "pt": "Trabalha numa escola ensinando inglês."
+          },
+          {
+            "hanzi": "在南方旅行。",
+            "pinyin": "Zài nánfāng lǚxíng.",
+            "pt": "Viaja pelo sul."
+          }
+        ],
+        "certa": 0
+      }
+    ]
   }
 ]

@@ -650,3 +650,25 @@ Os arquivos do Shtooka (Zh-…) são nomeados por pinyin, não por caractere —
 | 信 | xìn | [Zh-xìn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-x%C3%ACn.ogg) | 信 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 封 | fēng | [Zh-fēng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C4%93ng.ogg) | 封 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 白 | bái | [Zh-bái.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C3%A1i.ogg) | 白 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 刚才 | gāngcái | [Zh-gāngcái.ogg](https://commons.wikimedia.org/wiki/File%3AZh-g%C4%81ngc%C3%A1i.ogg) | 刚才 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 邮局 | yóujú | [Zh-yóujú.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C3%B3uj%C3%BA.ogg) | 邮局 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 邮 | yóu | [Zh-yóu.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C3%B3u.ogg) | 由 | Yue Tan | CC BY-SA 3.0 us |
+| 局 | jú | [Zh-jú.ogg](https://commons.wikimedia.org/wiki/File%3AZh-j%C3%BA.ogg) | 局 | Yue Tan | CC BY-SA 3.0 us |
+| 寄 | jì | [Zh-jì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-j%C3%AC.ogg) | 记 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 扫 | sǎo | [Zh-sǎo.oga](https://commons.wikimedia.org/wiki/File%3AZh-s%C7%8Eo.oga) | 扫 | Yue Tan | CC BY-SA 3.0 us |
+| 脏 | zāng | [Zh-zāng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-z%C4%81ng.ogg) | 脏 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 旅行 | lǚxíng | [Zh-lǚxíng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-l%C7%9Ax%C3%ADng.ogg) | 旅行 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 留学生 | liúxuéshēng | [Zh-liúxuéshēng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-li%C3%BAxu%C3%A9sh%C4%93ng.ogg) | 留学生 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 生词 | shēngcí | [Zh-shēngcí.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C4%93ngc%C3%AD.ogg) | 生词 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 复习 | fùxí | [Zh-fùxí.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C3%B9x%C3%AD.ogg) | 复习 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 课文 | kèwén | [Zh-kèwén.ogg](https://commons.wikimedia.org/wiki/File%3AZh-k%C3%A8w%C3%A9n.ogg) | 课文 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 练 | liàn | [Zh-liàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-li%C3%A0n.ogg) | 炼 | Yue Tan | CC BY-SA 3.0 us |
+| 口语 | kǒuyǔ | [Zh-kǒuyǔ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-k%C7%92uy%C7%94.ogg) | 口语 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 语法 | yǔfǎ | [Zh-yǔfǎ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C7%94f%C7%8E.ogg) | 语法 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 节 | jié | [Zh-jié.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C3%A9.ogg) | 节 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 问好 | wènhǎo | [Zh-wènhǎo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-w%C3%A8nh%C7%8Eo.ogg) | 问好 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 乱 | luàn | [Zh-luàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-lu%C3%A0n.ogg) | 乱 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 元旦 | Yuándàn | [Zh-yuándàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-yu%C3%A1nd%C3%A0n.ogg) | 元旦 | Yue Tan | CC BY-SA 3.0 us |
+| 日记 | rìjì | [Zh-rìjì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-r%C3%ACj%C3%AC.ogg) | 日记 | Yue Tan | CC BY-SA 3.0 us |
+| 年轻 | niánqīng | [Zh-niánqīng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ni%C3%A1nq%C4%ABng.ogg) | 年轻 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 包裹 | bāoguǒ | [Zh-bāoguǒ.oga](https://commons.wikimedia.org/wiki/File%3AZh-b%C4%81ogu%C7%92.oga) | 包裹 | Yue Tan | CC BY-SA 3.0 us |

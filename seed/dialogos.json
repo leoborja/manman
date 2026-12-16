@@ -813,5 +813,50 @@
       { "quem": "voce", "card": "fr-convidamos-jantar", "dica": "convide ele e o amigo pra jantar" },
       { "quem": "outro", "card": "fr-me-esperem" }
     ]
+  },
+  {
+    "id": "dl-cap14-recado",
+    "titulo": "Sua mãe ligou",
+    "deck": "familia",
+    "cena": "Você é o Ding Libo. Chega no quarto e o Ma Dawei tem um recado.",
+    "falas": [
+      { "quem": "outro", "card": "fr-mae-ligou-dez-e-meia" },
+      { "quem": "outro", "card": "fr-disse-que-nao-estava" },
+      { "quem": "outro", "card": "fr-ela-liga-meio-dia" },
+      { "quem": "voce", "card": "fr-fui-ao-correio", "dica": "agradeça e conte que foi ao correio" },
+      { "quem": "voce", "card": "fr-limpei-o-quarto", "dica": "conte que limpou o quarto hoje" },
+      { "quem": "voce", "card": "fr-roupa-suja-demais", "dica": "reclame da roupa suja dele" },
+      { "quem": "outro", "card": "fr-desculpa-sem-graca" },
+      { "quem": "outro", "card": "fr-ocupado-lavo-sabado" }
+    ]
+  },
+  {
+    "id": "dl-cap14-telefonema",
+    "titulo": "Oi, mãe!",
+    "deck": "familia",
+    "cena": "Você é o Ding Libo. Ao meio-dia sua mãe, Ding Yun, liga do Canadá.",
+    "falas": [
+      { "quem": "voce", "card": "fr-oi-mae", "dica": "atenda a sua mãe" },
+      { "quem": "outro", "card": "fr-libo-tudo-bem" },
+      { "quem": "voce", "card": "fr-voce-e-papai", "dica": "pergunte como ela e o papai estão" },
+      { "quem": "outro", "card": "fr-trabalho-ocupado" },
+      { "quem": "outro", "card": "fr-e-a-vovo" },
+      { "quem": "voce", "card": "fr-manda-lembrancas", "dica": "diga que a vovó está bem e mandou lembranças" },
+      { "quem": "outro", "card": "fr-lembrancas-pra-ela" },
+      { "quem": "outro", "card": "fr-e-os-irmaos" },
+      { "quem": "voce", "card": "fr-irmao-trabalha-escola", "dica": "conte dos seus irmãos" },
+      { "quem": "voce", "card": "fr-saudade-de-voces", "dica": "diga que estão com saudade" },
+      { "quem": "outro", "card": "fr-quarto-grande" },
+      { "quem": "voce", "card": "fr-dois-por-quarto", "dica": "explique como é o prédio" },
+      { "quem": "voce", "card": "fr-moro-com-americano", "dica": "conte com quem você mora" },
+      { "quem": "outro", "card": "fr-natal-na-china" },
+      { "quem": "outro", "card": "fr-mandar-presente" },
+      { "quem": "voce", "card": "fr-tambem-mandei-presente", "dica": "agradeça e diga que também mandou presente" },
+      { "quem": "outro", "card": "fr-natal-europa" },
+      { "quem": "outro", "card": "fr-vai-viajar" },
+      { "quem": "voce", "card": "fr-vou-a-xangai", "dica": "diga que vai a Xangai" },
+      { "quem": "outro", "card": "fr-boa-viagem" },
+      { "quem": "voce", "card": "fr-feliz-natal-papai", "dica": "deseje feliz Natal pra ela e pro papai" }
+    ]
   }
 ]

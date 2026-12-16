@@ -7060,5 +7060,506 @@
         "pt": "děng — esperar · 12 traços (竹 + 土 + 寸)"
       }
     ]
+  },
+  {
+    "id": "c14-wenhao",
+    "capitulo": "cap14",
+    "ordem": 1,
+    "titulo": "问…好: mandar lembranças",
+    "resumo": "她让我问你们好 · 我们也问她好.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Pra mandar lembranças a alguém, o chinês põe a pessoa entre 问 e 好. Com 让 ou 请 na frente, vira recado: fulano pediu pra eu mandar lembranças."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "问 + pessoa + 好",
+        "linhas": [
+          {
+            "hanzi": "他问你好。",
+            "pinyin": "Tā wèn nǐ hǎo.",
+            "pt": "Ele te manda lembranças."
+          },
+          {
+            "hanzi": "她让我问你们好。",
+            "pinyin": "Tā ràng wǒ wèn nǐmen hǎo.",
+            "pt": "Ela pediu pra eu mandar lembranças a vocês."
+          },
+          {
+            "hanzi": "我们也问她好。",
+            "pinyin": "Wǒmen yě wèn tā hǎo.",
+            "pt": "Mande lembranças nossas pra ela também."
+          },
+          {
+            "hanzi": "请你问林娜好。",
+            "pinyin": "Qǐng nǐ wèn Lín Nà hǎo.",
+            "pt": "Mande lembranças minhas pra Lin Na."
+          },
+          {
+            "hanzi": "外婆问丁云和古波好。",
+            "pinyin": "Wàipó wèn Dīng Yún hé Gǔbō hǎo.",
+            "pt": "A vovó manda lembranças pra Ding Yun e o Gubo."
+          }
+        ]
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Não é uma pergunta: 问你好 não quer dizer “perguntar se você está bem”, é só a saudação."
+      }
+    ]
+  },
+  {
+    "id": "c14-buhaoyisi",
+    "capitulo": "cap14",
+    "ordem": 2,
+    "titulo": "不好意思 e 这两天",
+    "resumo": "不好意思，我来晚了 · 这两天我太忙了.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "不好意思 é “ficar sem graça”. Antes de um verbo, diz que a pessoa tem vergonha de fazer algo; sozinho, é o pedido de desculpas leve do dia a dia."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他不好意思说。",
+        "pinyin": "Tā bù hǎoyìsi shuō.",
+        "pt": "Ele ficou com vergonha de falar."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "不好意思，我的宿舍很脏。",
+        "pinyin": "Bù hǎoyìsi, wǒ de sùshè hěn zāng.",
+        "pt": "Desculpa, meu quarto está sujo."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "让你们等我，真不好意思。",
+        "pinyin": "Ràng nǐmen děng wǒ, zhēn bù hǎoyìsi.",
+        "pt": "Desculpa fazer vocês esperarem."
+      },
+      {
+        "tipo": "texto",
+        "pt": "这两天 não é “estes dois dias” ao pé da letra: quer dizer “esses últimos dias”, um período curto até agora."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "这两天我太忙了，我想星期六一起洗。",
+        "pinyin": "Zhè liǎng tiān wǒ tài máng le, wǒ xiǎng xīngqīliù yìqǐ xǐ.",
+        "pt": "Esses dias ando muito ocupado; quero lavar tudo junto no sábado."
+      }
+    ]
+  },
+  {
+    "id": "c14-de-sujeito-verbo",
+    "capitulo": "cap14",
+    "ordem": 3,
+    "titulo": "你住的宿舍: a ação com quem fez",
+    "resumo": "你住的宿舍 · 他租的房子 · 谁给你的书.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "No cap. 13 a ação descrevia a coisa (有厨房的房子). Agora a descrição traz também quem faz: sujeito + verbo + 的 + substantivo. Em português, “o quarto onde você mora”, “a casa que ele alugou”."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Sujeito + verbo + 的 + substantivo",
+        "linhas": [
+          {
+            "hanzi": "你住的宿舍",
+            "pinyin": "nǐ zhù de sùshè",
+            "pt": "o quarto onde você mora"
+          },
+          {
+            "hanzi": "他租的房子",
+            "pinyin": "tā zū de fángzi",
+            "pt": "a casa que ele alugou"
+          },
+          {
+            "hanzi": "他买的礼物",
+            "pinyin": "tā mǎi de lǐwù",
+            "pt": "o presente que ele comprou"
+          },
+          {
+            "hanzi": "谁给你的书",
+            "pinyin": "shéi gěi nǐ de shū",
+            "pt": "o livro que alguém te deu"
+          },
+          {
+            "hanzi": "他常去买东西的商场",
+            "pinyin": "tā cháng qù mǎi dōngxi de shāngchǎng",
+            "pt": "o shopping onde ele costuma comprar"
+          }
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "你住的宿舍大不大？",
+        "pinyin": "Nǐ zhù de sùshè dà bu dà?",
+        "pt": "O quarto onde você mora é grande?"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "O 的 não pode faltar, e o bloco todo vem antes do substantivo: 宿舍你住 está errado."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Outra frase do texto: 我们留学生楼两个人住一间. É “no nosso prédio, duas pessoas por quarto”: o número de pessoas vem antes do verbo e o 一间 depois."
+      }
+    ]
+  },
+  {
+    "id": "c14-gangcai-zai",
+    "capitulo": "cap14",
+    "ordem": 4,
+    "titulo": "刚才, 再 e 给",
+    "resumo": "我刚才去邮局 · 中午再给你打 · 给妈妈寄东西.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "刚才 é “agora há pouco”, um momento que já passou. Vem antes do verbo (ou no começo da frase), como outras palavras de tempo."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我刚才去邮局给我妈妈寄了点儿东西。",
+        "pinyin": "Wǒ gāngcái qù yóujú gěi wǒ māma jì le diǎnr dōngxi.",
+        "pt": "Agora há pouco fui ao correio mandar umas coisas pra minha mãe."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "刚才丁力波给你来了一个电话。",
+        "pinyin": "Gāngcái Dīng Lìbō gěi nǐ lái le yí ge diànhuà.",
+        "pt": "Agora há pouco o Ding Libo te ligou."
+      },
+      {
+        "tipo": "texto",
+        "pt": "再 + verbo é “de novo”, mas pra algo que ainda vai acontecer. Pra repetição que já aconteceu, o livro usa 又."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "再 = de novo (no futuro)",
+        "linhas": [
+          {
+            "hanzi": "我让她中午再给你打。",
+            "pinyin": "Wǒ ràng tā zhōngwǔ zài gěi nǐ dǎ.",
+            "pt": "Pedi pra ela ligar de novo ao meio-dia."
+          },
+          {
+            "hanzi": "再说一遍。",
+            "pinyin": "Zài shuō yí biàn.",
+            "pt": "Fala mais uma vez."
+          },
+          {
+            "hanzi": "再吃一个苹果。",
+            "pinyin": "Zài chī yí ge píngguǒ.",
+            "pt": "Come mais uma maçã."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "pt": "E 给 + pessoa antes do verbo marca pra quem é a ação: 给他打电话, 给妈妈寄礼物, 给宋华买蛋糕."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "寄 é mandar pelo correio. 给他寄 = mandar pra ele; 寄给他 também existe, mas aqui o livro usa 给 antes."
+      }
+    ]
+  },
+  {
+    "id": "c14-votos",
+    "capitulo": "cap14",
+    "ordem": 5,
+    "titulo": "Votos e datas comemorativas",
+    "resumo": "祝你圣诞快乐 · 春节快乐 · 过生日.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "祝 + pessoa + desejo. Com 快乐 (feliz) serve pra qualquer data; sem 祝, só a data + 快乐 já é o cumprimento."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Votos",
+        "linhas": [
+          {
+            "hanzi": "祝你生日快乐！",
+            "pinyin": "Zhù nǐ shēngrì kuàilè!",
+            "pt": "Feliz aniversário!"
+          },
+          {
+            "hanzi": "祝你旅行快乐！",
+            "pinyin": "Zhù nǐ lǚxíng kuàilè!",
+            "pt": "Boa viagem!"
+          },
+          {
+            "hanzi": "圣诞快乐！",
+            "pinyin": "Shèngdàn kuàilè!",
+            "pt": "Feliz Natal!"
+          },
+          {
+            "hanzi": "元旦快乐！",
+            "pinyin": "Yuándàn kuàilè!",
+            "pt": "Feliz Ano-Novo!"
+          },
+          {
+            "hanzi": "春节快乐！",
+            "pinyin": "Chūn Jié kuàilè!",
+            "pt": "Feliz Festa da Primavera!"
+          },
+          {
+            "hanzi": "复活节快乐！",
+            "pinyin": "Fùhuó Jié kuàilè!",
+            "pt": "Feliz Páscoa!"
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "pt": "过 + data = passar, comemorar: 过圣诞节, 过生日, 在北京过春节."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "节 aqui é festa (圣诞节, 春节). É o mesmo caractere do classificador de aula do cap. 9 (一节课), com outro sentido."
+      }
+    ]
+  },
+  {
+    "id": "c14-frases-revisao",
+    "capitulo": "cap14",
+    "ordem": 6,
+    "titulo": "Revisão: os quatro tipos de frase",
+    "resumo": "O que vem depois do sujeito: verbo, adjetivo, substantivo ou outra frase.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Toda frase chinesa tem sujeito e predicado. O que muda é o que faz o papel de predicado."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "1. Predicado verbal (o mais comum)",
+        "linhas": [
+          {
+            "hanzi": "林娜的男朋友是医生。",
+            "pinyin": "Lín Nà de nánpéngyou shì yīshēng.",
+            "pt": "O namorado da Lin Na é médico."
+          },
+          {
+            "hanzi": "他有一个姐姐。",
+            "pinyin": "Tā yǒu yí ge jiějie.",
+            "pt": "Ele tem uma irmã mais velha."
+          },
+          {
+            "hanzi": "我们请他吃饭。",
+            "pinyin": "Wǒmen qǐng tā chīfàn.",
+            "pt": "Convidamos ele pra comer."
+          }
+        ]
+      },
+      {
+        "tipo": "tabela",
+        "pt": "2. Predicado adjetivo, sem 是",
+        "linhas": [
+          {
+            "hanzi": "我很好。",
+            "pinyin": "Wǒ hěn hǎo.",
+            "pt": "Estou bem."
+          },
+          {
+            "hanzi": "他这两天太忙。",
+            "pinyin": "Tā zhè liǎng tiān tài máng.",
+            "pt": "Ele anda ocupado demais."
+          }
+        ]
+      },
+      {
+        "tipo": "tabela",
+        "pt": "3. Predicado nominal: idade, preço, hora, data, origem",
+        "linhas": [
+          {
+            "hanzi": "马大为二十二岁。",
+            "pinyin": "Mǎ Dàwéi èrshí'èr suì.",
+            "pt": "O Ma Dawei tem 22 anos."
+          },
+          {
+            "hanzi": "一斤苹果两块五。",
+            "pinyin": "Yì jīn píngguǒ liǎng kuài wǔ.",
+            "pt": "Meio quilo de maçã, 2,50."
+          },
+          {
+            "hanzi": "现在八点半。",
+            "pinyin": "Xiànzài bā diǎn bàn.",
+            "pt": "Agora são oito e meia."
+          },
+          {
+            "hanzi": "今天星期天。",
+            "pinyin": "Jīntiān xīngqītiān.",
+            "pt": "Hoje é domingo."
+          }
+        ]
+      },
+      {
+        "tipo": "tabela",
+        "pt": "4. Predicado que é outra frase (sujeito + predicado)",
+        "linhas": [
+          {
+            "hanzi": "你身体怎么样？",
+            "pinyin": "Nǐ shēntǐ zěnmeyàng?",
+            "pt": "Como vai a sua saúde?"
+          },
+          {
+            "hanzi": "我头疼。",
+            "pinyin": "Wǒ tóu téng.",
+            "pt": "Estou com dor de cabeça."
+          },
+          {
+            "hanzi": "他学习很好。",
+            "pinyin": "Tā xuéxí hěn hǎo.",
+            "pt": "Ele vai bem nos estudos."
+          }
+        ]
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Na negativa, o predicado nominal ganha 不是: 今天不是星期天."
+      }
+    ]
+  },
+  {
+    "id": "c14-perguntas-revisao",
+    "capitulo": "cap14",
+    "ordem": 7,
+    "titulo": "Revisão: os seis jeitos de perguntar",
+    "resumo": "吗, 不, quem/onde, 还是, 好吗 e 呢.",
+    "blocos": [
+      {
+        "tipo": "tabela",
+        "pt": "Os seis tipos",
+        "linhas": [
+          {
+            "hanzi": "您是张教授吗？",
+            "pinyin": "Nín shì Zhāng jiàoshòu ma?",
+            "pt": "1. 吗 no fim: sim ou não"
+          },
+          {
+            "hanzi": "你们学院大不大？",
+            "pinyin": "Nǐmen xuéyuàn dà bu dà?",
+            "pt": "2. afirmativo + negativo"
+          },
+          {
+            "hanzi": "他去没去那个公司？",
+            "pinyin": "Tā qù méi qù nàge gōngsī?",
+            "pt": "2. no passado, V没V"
+          },
+          {
+            "hanzi": "他是哪国人？",
+            "pinyin": "Tā shì nǎ guó rén?",
+            "pt": "3. palavra interrogativa no lugar da resposta"
+          },
+          {
+            "hanzi": "我们上午去还是下午去？",
+            "pinyin": "Wǒmen shàngwǔ qù háishi xiàwǔ qù?",
+            "pt": "4. 还是: ou isto ou aquilo"
+          },
+          {
+            "hanzi": "我们去锻炼，好吗？",
+            "pinyin": "Wǒmen qù duànliàn, hǎo ma?",
+            "pt": "5. proposta + 好吗 / 是不是 / 是吗 / 可以吗"
+          },
+          {
+            "hanzi": "我很好，你呢？",
+            "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+            "pt": "6. 呢: e você?"
+          }
+        ]
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Não se junta 吗 com os outros tipos: 你去不去吗 e 他是哪国人吗 estão errados."
+      }
+    ]
+  },
+  {
+    "id": "c14-hanzi",
+    "capitulo": "cap14",
+    "ordem": 8,
+    "titulo": "Procurar pelo pinyin",
+    "resumo": "O dicionário em ordem de pinyin, e os radicais 廴, 亍 e o boi à esquerda.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Quando se sabe a pronúncia, o mais rápido é o índice por pinyin (音序): as sílabas vêm em ordem alfabética e, dentro de cada uma, os caracteres pelos tons. 刚 fica em gāng; 邮 em yóu."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Caracteres básicos",
+        "linhas": [
+          {
+            "hanzi": "才",
+            "pinyin": "cái",
+            "pt": "talento; só então"
+          },
+          {
+            "hanzi": "由",
+            "pinyin": "yóu",
+            "pt": "de, por (um broto saindo do campo)"
+          },
+          {
+            "hanzi": "州",
+            "pinyin": "zhōu",
+            "pt": "um rio com três ilhotas: estado, região"
+          }
+        ]
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Radicais novos",
+        "linhas": [
+          {
+            "hanzi": "廴",
+            "pinyin": "jiànzhīpángr",
+            "pt": "o passo largo, por baixo: 诞, 建"
+          },
+          {
+            "hanzi": "o lado do 旅",
+            "pinyin": "lǚzìbiānr",
+            "pt": "方 + uma cobertura: 旅, 族"
+          },
+          {
+            "hanzi": "亍",
+            "pinyin": "chù",
+            "pt": "o passo da direita: 行 = 彳 + 亍"
+          },
+          {
+            "hanzi": "牛 à esquerda",
+            "pinyin": "niúzìpángr",
+            "pt": "o boi achatado, com o último traço subindo: 物"
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "pt": "E eles voltam: 由 dá o som de 邮 (由 + 阝); 州 está em 洲 (氵 + 州, terra cercada de água); 圣 = 又 + 土; 诞 = 讠 + 延; 刚 = 冈 + 刂; 寄 = 宀 + 大 + 可; 扫 = 扌 + 彐; 洗 = 氵 + 先; 婆 = 波 + 女; 念 = 今 + 心; 练 = 纟 + 东; 法 = 氵 + 去; 礼 = 礻 + 乚; 欧 = 区 + 欠; 海 = 氵 + 每."
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "寄",
+        "pt": "jì — mandar pelo correio · 11 traços (宀 + 大 + 可)"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "扫",
+        "pt": "sǎo — varrer · 6 traços (扌 + 彐)"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "旅",
+        "pt": "lǚ — viajar · 10 traços"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "物",
+        "pt": "wù — coisa · 8 traços (牛 + 勿)"
+      }
+    ]
   }
 ]
