@@ -15537,5 +15537,2221 @@
         "pinyin": "Wǒ yào kǎoyā hé liǎng píng píjiǔ."
       }
     ]
+  },
+  {
+    "id": "c10-ordenar",
+    "capitulo": "cap10",
+    "ordem": 1,
+    "tipo": "ordenar",
+    "titulo": "Organize as frases",
+    "resumo": "As oito frases-chave da lição, e mais duas do texto",
+    "origem": "Livro · p. 159 核心句 Key Sentences",
+    "itens": [
+      {
+        "pecas": [
+          "常常",
+          "小",
+          "跟",
+          "商场",
+          "林娜",
+          "我",
+          "去"
+        ],
+        "respostas": [
+          "我常常跟林娜去小商场。"
+        ],
+        "pinyin": "Wǒ chángcháng gēn Lín Nà qù xiǎo shāngchǎng.",
+        "pt": "Costumo ir com a Lin Na ao shopping pequeno."
+      },
+      {
+        "pecas": [
+          "这个",
+          "很",
+          "大",
+          "商场"
+        ],
+        "respostas": [
+          "这个商场很大。"
+        ],
+        "pinyin": "Zhège shāngchǎng hěn dà.",
+        "pt": "Este shopping é grande."
+      },
+      {
+        "pecas": [
+          "汉语",
+          "这个",
+          "说",
+          "怎么"
+        ],
+        "respostas": [
+          "这个汉语怎么说？"
+        ],
+        "pinyin": "Zhège Hànyǔ zěnme shuō?",
+        "pt": "Como se diz isto em chinês?"
+      },
+      {
+        "pecas": [
+          "一斤",
+          "钱",
+          "三块"
+        ],
+        "respostas": [
+          "三块钱一斤。",
+          "一斤三块钱。"
+        ],
+        "pinyin": "Sān kuài qián yì jīn.",
+        "pt": "Três yuan o meio quilo."
+      },
+      {
+        "pecas": [
+          "香蕉",
+          "钱",
+          "一斤",
+          "多少"
+        ],
+        "respostas": [
+          "一斤香蕉多少钱？",
+          "多少钱一斤香蕉？"
+        ],
+        "pinyin": "Yì jīn xiāngjiāo duōshao qián?",
+        "pt": "Quanto custa meio quilo de banana?"
+      },
+      {
+        "pecas": [
+          "工作",
+          "在",
+          "您",
+          "哪儿"
+        ],
+        "respostas": [
+          "您在哪儿工作？"
+        ],
+        "pinyin": "Nín zài nǎr gōngzuò?",
+        "pt": "Onde o senhor trabalha?"
+      },
+      {
+        "pecas": [
+          "再",
+          "一个",
+          "苹果",
+          "您",
+          "送"
+        ],
+        "respostas": [
+          "再送您一个苹果。"
+        ],
+        "pinyin": "Zài sòng nín yí ge píngguǒ.",
+        "pt": "Ainda te dou uma maçã."
+      },
+      {
+        "pecas": [
+          "六块",
+          "给",
+          "您",
+          "二十块钱",
+          "我",
+          "找",
+          "您",
+          "我"
+        ],
+        "respostas": [
+          "您给我二十块钱，我找您六块。"
+        ],
+        "pinyin": "Nín gěi wǒ èrshí kuài qián, wǒ zhǎo nín liù kuài.",
+        "pt": "O senhor me deu vinte, te dou seis de troco."
+      },
+      {
+        "pecas": [
+          "学习",
+          "在",
+          "我",
+          "语言学院"
+        ],
+        "respostas": [
+          "我在语言学院学习。"
+        ],
+        "pinyin": "Wǒ zài Yǔyán Xuéyuàn xuéxí.",
+        "pt": "Estudo no Instituto de Línguas."
+      },
+      {
+        "pecas": [
+          "他",
+          "光盘",
+          "他朋友",
+          "一张",
+          "送"
+        ],
+        "respostas": [
+          "他送他朋友一张光盘。"
+        ],
+        "pinyin": "Tā sòng tā péngyou yì zhāng guāngpán.",
+        "pt": "Ele dá um CD de presente pro amigo."
+      }
+    ]
+  },
+  {
+    "id": "c10-substituir-1",
+    "capitulo": "cap10",
+    "ordem": 2,
+    "tipo": "substituir",
+    "titulo": "Substitua 1",
+    "resumo": "Onde estuda, onde trabalha, com quem vai e o que dá: 12 trocas",
+    "origem": "Livro · pp. 159–160 句型替换 Pattern drills (1)–(4)",
+    "glossario": [
+      {
+        "hanzi": "中文系",
+        "pinyin": "Zhōngwén xì",
+        "pt": "departamento de chinês"
+      },
+      {
+        "hanzi": "外语学院",
+        "pinyin": "Wàiyǔ Xuéyuàn",
+        "pt": "Instituto de Línguas Estrangeiras"
+      },
+      {
+        "hanzi": "文学",
+        "pinyin": "wénxué",
+        "pt": "literatura"
+      },
+      {
+        "hanzi": "英语",
+        "pinyin": "Yīngyǔ",
+        "pt": "inglês"
+      },
+      {
+        "hanzi": "教授",
+        "pinyin": "jiàoshòu",
+        "pt": "professor universitário"
+      },
+      {
+        "hanzi": "售货员",
+        "pinyin": "shòuhuòyuán",
+        "pt": "vendedor"
+      },
+      {
+        "hanzi": "作家",
+        "pinyin": "zuòjiā",
+        "pt": "escritor"
+      },
+      {
+        "hanzi": "体育馆",
+        "pinyin": "tǐyùguǎn",
+        "pt": "ginásio"
+      },
+      {
+        "hanzi": "公园",
+        "pinyin": "gōngyuán",
+        "pt": "parque"
+      },
+      {
+        "hanzi": "有意思",
+        "pinyin": "yǒu yìsi",
+        "pt": "interessante"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你在哪儿学习？",
+            "pinyin": "Nǐ zài nǎr xuéxí?"
+          },
+          {
+            "quem": "B",
+            "texto": "我在{0}学习。",
+            "pinyin": "Wǒ zài Zhōngwén xì xuéxí."
+          },
+          {
+            "quem": "A",
+            "texto": "你学习什么专业？",
+            "pinyin": "Nǐ xuéxí shénme zhuānyè?"
+          },
+          {
+            "quem": "B",
+            "texto": "我学习{1}专业。",
+            "pinyin": "Wǒ xuéxí wénxué zhuānyè."
+          },
+          {
+            "quem": "A",
+            "texto": "你忙不忙？",
+            "pinyin": "Nǐ máng bu máng?"
+          },
+          {
+            "quem": "B",
+            "texto": "我很忙。",
+            "pinyin": "Wǒ hěn máng."
+          }
+        ],
+        "modelo": [
+          "语言学院",
+          "汉语"
+        ],
+        "cartao": "中文系 · 文学",
+        "respostas": [
+          "中文系",
+          "文学"
+        ],
+        "distratores": [
+          "外语系",
+          "外语学院"
+        ],
+        "pt": "— Onde você estuda? — No departamento de chinês. — Que curso? — Literatura."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你在哪儿学习？",
+            "pinyin": "Nǐ zài nǎr xuéxí?"
+          },
+          {
+            "quem": "B",
+            "texto": "我在{0}学习。",
+            "pinyin": "Wǒ zài wàiyǔ xì xuéxí."
+          },
+          {
+            "quem": "A",
+            "texto": "你学习什么专业？",
+            "pinyin": "Nǐ xuéxí shénme zhuānyè?"
+          },
+          {
+            "quem": "B",
+            "texto": "我学习{1}专业。",
+            "pinyin": "Wǒ xuéxí yǔyán zhuānyè."
+          },
+          {
+            "quem": "A",
+            "texto": "你忙不忙？",
+            "pinyin": "Nǐ máng bu máng?"
+          },
+          {
+            "quem": "B",
+            "texto": "我很忙。",
+            "pinyin": "Wǒ hěn máng."
+          }
+        ],
+        "modelo": [
+          "语言学院",
+          "汉语"
+        ],
+        "cartao": "外语系 · 语言",
+        "respostas": [
+          "外语系",
+          "语言"
+        ],
+        "distratores": [
+          "中文系",
+          "外语学院"
+        ],
+        "pt": "— Onde você estuda? — No departamento de línguas estrangeiras. — Que curso? — Línguas."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你在哪儿学习？",
+            "pinyin": "Nǐ zài nǎr xuéxí?"
+          },
+          {
+            "quem": "B",
+            "texto": "我在{0}学习。",
+            "pinyin": "Wǒ zài Wàiyǔ Xuéyuàn xuéxí."
+          },
+          {
+            "quem": "A",
+            "texto": "你学习什么专业？",
+            "pinyin": "Nǐ xuéxí shénme zhuānyè?"
+          },
+          {
+            "quem": "B",
+            "texto": "我学习{1}专业。",
+            "pinyin": "Wǒ xuéxí Yīngyǔ zhuānyè."
+          },
+          {
+            "quem": "A",
+            "texto": "你忙不忙？",
+            "pinyin": "Nǐ máng bu máng?"
+          },
+          {
+            "quem": "B",
+            "texto": "我很忙。",
+            "pinyin": "Wǒ hěn máng."
+          }
+        ],
+        "modelo": [
+          "语言学院",
+          "汉语"
+        ],
+        "cartao": "外语学院 · 英语",
+        "respostas": [
+          "外语学院",
+          "英语"
+        ],
+        "distratores": [
+          "中文系",
+          "外语系"
+        ],
+        "pt": "— Onde você estuda? — No Instituto de Línguas Estrangeiras. — Que curso? — Inglês."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你爸爸在哪儿工作？",
+            "pinyin": "Nǐ bàba zài nǎr gōngzuò?"
+          },
+          {
+            "quem": "B",
+            "texto": "他在{0}工作。",
+            "pinyin": "Tā zài shāngchǎng gōngzuò."
+          },
+          {
+            "quem": "A",
+            "texto": "他做什么工作？",
+            "pinyin": "Tā zuò shénme gōngzuò?"
+          },
+          {
+            "quem": "B",
+            "texto": "他是{1}。",
+            "pinyin": "Tā shì shòuhuòyuán."
+          }
+        ],
+        "modelo": [
+          "北京",
+          "教授"
+        ],
+        "cartao": "商场 · 售货员",
+        "respostas": [
+          "商场",
+          "售货员"
+        ],
+        "distratores": [
+          "北京",
+          "学校"
+        ],
+        "pt": "— Onde seu pai trabalha? — No shopping. — Fazendo o quê? — É vendedor."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你爸爸在哪儿工作？",
+            "pinyin": "Nǐ bàba zài nǎr gōngzuò?"
+          },
+          {
+            "quem": "B",
+            "texto": "他在{0}工作。",
+            "pinyin": "Tā zài Běijīng gōngzuò."
+          },
+          {
+            "quem": "A",
+            "texto": "他做什么工作？",
+            "pinyin": "Tā zuò shénme gōngzuò?"
+          },
+          {
+            "quem": "B",
+            "texto": "他是{1}。",
+            "pinyin": "Tā shì zuòjiā."
+          }
+        ],
+        "modelo": [
+          "北京",
+          "教授"
+        ],
+        "cartao": "北京 · 作家",
+        "respostas": [
+          "北京",
+          "作家"
+        ],
+        "distratores": [
+          "商场",
+          "学校"
+        ],
+        "pt": "— Onde seu pai trabalha? — Em Pequim. — Fazendo o quê? — É escritor."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你爸爸在哪儿工作？",
+            "pinyin": "Nǐ bàba zài nǎr gōngzuò?"
+          },
+          {
+            "quem": "B",
+            "texto": "他在{0}工作。",
+            "pinyin": "Tā zài xuéxiào gōngzuò."
+          },
+          {
+            "quem": "A",
+            "texto": "他做什么工作？",
+            "pinyin": "Tā zuò shénme gōngzuò?"
+          },
+          {
+            "quem": "B",
+            "texto": "他是{1}。",
+            "pinyin": "Tā shì lǎoshī."
+          }
+        ],
+        "modelo": [
+          "北京",
+          "教授"
+        ],
+        "cartao": "学校 · 老师",
+        "respostas": [
+          "学校",
+          "老师"
+        ],
+        "distratores": [
+          "商场",
+          "北京"
+        ],
+        "pt": "— Onde seu pai trabalha? — Numa escola. — Fazendo o quê? — É professor."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "星期天你常常去哪儿？",
+            "pinyin": "Xīngqītiān nǐ chángcháng qù nǎr?"
+          },
+          {
+            "quem": "B",
+            "texto": "星期天我常常去{0}。",
+            "pinyin": "Xīngqītiān wǒ chángcháng qù shūdiàn."
+          },
+          {
+            "quem": "A",
+            "texto": "你跟谁去{0}？",
+            "pinyin": "Nǐ gēn shéi qù shūdiàn?"
+          },
+          {
+            "quem": "B",
+            "texto": "我跟{1}去{0}。",
+            "pinyin": "Wǒ gēn wǒ péngyou qù shūdiàn."
+          }
+        ],
+        "modelo": [
+          "商场",
+          "林娜"
+        ],
+        "cartao": "书店 · 我朋友",
+        "respostas": [
+          "书店",
+          "我朋友"
+        ],
+        "distratores": [
+          "体育馆",
+          "公园"
+        ],
+        "pt": "— Aonde você vai no domingo? — À livraria. — Com quem? — Com um amigo."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "星期天你常常去哪儿？",
+            "pinyin": "Xīngqītiān nǐ chángcháng qù nǎr?"
+          },
+          {
+            "quem": "B",
+            "texto": "星期天我常常去{0}。",
+            "pinyin": "Xīngqītiān wǒ chángcháng qù tǐyùguǎn."
+          },
+          {
+            "quem": "A",
+            "texto": "你跟谁去{0}？",
+            "pinyin": "Nǐ gēn shéi qù tǐyùguǎn?"
+          },
+          {
+            "quem": "B",
+            "texto": "我跟{1}去{0}。",
+            "pinyin": "Wǒ gēn Mǎ Dàwéi qù tǐyùguǎn."
+          }
+        ],
+        "modelo": [
+          "商场",
+          "林娜"
+        ],
+        "cartao": "体育馆 · 马大为",
+        "respostas": [
+          "体育馆",
+          "马大为"
+        ],
+        "distratores": [
+          "书店",
+          "公园"
+        ],
+        "pt": "— Aonde você vai no domingo? — Ao ginásio. — Com quem? — Com o Ma Dawei."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "星期天你常常去哪儿？",
+            "pinyin": "Xīngqītiān nǐ chángcháng qù nǎr?"
+          },
+          {
+            "quem": "B",
+            "texto": "星期天我常常去{0}。",
+            "pinyin": "Xīngqītiān wǒ chángcháng qù gōngyuán."
+          },
+          {
+            "quem": "A",
+            "texto": "你跟谁去{0}？",
+            "pinyin": "Nǐ gēn shéi qù gōngyuán?"
+          },
+          {
+            "quem": "B",
+            "texto": "我跟{1}去{0}。",
+            "pinyin": "Wǒ gēn wǒ dìdi qù gōngyuán."
+          }
+        ],
+        "modelo": [
+          "商场",
+          "林娜"
+        ],
+        "cartao": "公园 · 我弟弟",
+        "respostas": [
+          "公园",
+          "我弟弟"
+        ],
+        "distratores": [
+          "书店",
+          "体育馆"
+        ],
+        "pt": "— Aonde você vai no domingo? — Ao parque. — Com quem? — Com meu irmão mais novo."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他送他朋友什么？",
+            "pinyin": "Tā sòng tā péngyou shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "他送他朋友{0}。",
+            "pinyin": "Tā sòng tā péngyou yí ge dà dàngāo."
+          },
+          {
+            "quem": "A",
+            "texto": "这{1}怎么样？",
+            "pinyin": "Zhè ge dàngāo zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "这{1}很{2}。",
+            "pinyin": "Zhè ge dàngāo hěn piàoliang."
+          }
+        ],
+        "modelo": [
+          "一张光盘",
+          "张光盘",
+          "好"
+        ],
+        "cartao": "一个大蛋糕 · 个蛋糕 · 漂亮",
+        "respostas": [
+          "一个大蛋糕",
+          "个蛋糕",
+          "漂亮"
+        ],
+        "distratores": [
+          "一瓶葡萄酒",
+          "一本书"
+        ],
+        "pt": "— O que ele dá pro amigo? — Um bolo grande. — Como é? — Muito bonito."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他送他朋友什么？",
+            "pinyin": "Tā sòng tā péngyou shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "他送他朋友{0}。",
+            "pinyin": "Tā sòng tā péngyou yì píng pútaojiǔ."
+          },
+          {
+            "quem": "A",
+            "texto": "这{1}怎么样？",
+            "pinyin": "Zhè píng pútaojiǔ zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "这{1}很{2}。",
+            "pinyin": "Zhè píng pútaojiǔ hěn piányi."
+          }
+        ],
+        "modelo": [
+          "一张光盘",
+          "张光盘",
+          "好"
+        ],
+        "cartao": "一瓶葡萄酒 · 瓶葡萄酒 · 便宜",
+        "respostas": [
+          "一瓶葡萄酒",
+          "瓶葡萄酒",
+          "便宜"
+        ],
+        "distratores": [
+          "一个大蛋糕",
+          "一本书"
+        ],
+        "pt": "— O que ele dá pro amigo? — Uma garrafa de vinho. — Como é? — Bem barato."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他送他朋友什么？",
+            "pinyin": "Tā sòng tā péngyou shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "他送他朋友{0}。",
+            "pinyin": "Tā sòng tā péngyou yì běn shū."
+          },
+          {
+            "quem": "A",
+            "texto": "这{1}怎么样？",
+            "pinyin": "Zhè běn shū zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "这{1}很{2}。",
+            "pinyin": "Zhè běn shū hěn yǒu yìsi."
+          }
+        ],
+        "modelo": [
+          "一张光盘",
+          "张光盘",
+          "好"
+        ],
+        "cartao": "一本书 · 本书 · 有意思",
+        "respostas": [
+          "一本书",
+          "本书",
+          "有意思"
+        ],
+        "distratores": [
+          "一个大蛋糕",
+          "一瓶葡萄酒"
+        ],
+        "pt": "— O que ele dá pro amigo? — Um livro. — Como é? — Muito interessante."
+      }
+    ]
+  },
+  {
+    "id": "c10-substituir-2",
+    "capitulo": "cap10",
+    "ordem": 3,
+    "tipo": "substituir",
+    "titulo": "Substitua 2",
+    "resumo": "Para quem dá, quanto custa e qual é mais caro: 10 trocas",
+    "origem": "Livro · p. 160 句型替换 Pattern drills (5)–(7)",
+    "glossario": [
+      {
+        "hanzi": "名片",
+        "pinyin": "míngpiàn",
+        "pt": "cartão de visita"
+      },
+      {
+        "hanzi": "支",
+        "pinyin": "zhī",
+        "pt": "(classificador: canetas)"
+      },
+      {
+        "hanzi": "笔",
+        "pinyin": "bǐ",
+        "pt": "caneta"
+      },
+      {
+        "hanzi": "份",
+        "pinyin": "fèn",
+        "pt": "(classificador: jornais)"
+      },
+      {
+        "hanzi": "课",
+        "pinyin": "kè",
+        "pt": "lição"
+      },
+      {
+        "hanzi": "烤鸭",
+        "pinyin": "kǎoyā",
+        "pt": "pato laqueado"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他给谁{0}？",
+            "pinyin": "Tā gěi shéi yì zhāng míngpiàn?"
+          },
+          {
+            "quem": "B",
+            "texto": "他给{1}{0}。",
+            "pinyin": "Tā gěi Lìbō yì zhāng míngpiàn."
+          }
+        ],
+        "modelo": [
+          "二十块钱",
+          "师傅"
+        ],
+        "cartao": "一张名片 · 力波",
+        "respostas": [
+          "一张名片",
+          "力波"
+        ],
+        "distratores": [
+          "一张照片",
+          "一本外语书"
+        ],
+        "pt": "— Pra quem ele dá um cartão? — Pro Libo."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他给谁{0}？",
+            "pinyin": "Tā gěi shéi yì zhāng zhàopiàn?"
+          },
+          {
+            "quem": "B",
+            "texto": "他给{1}{0}。",
+            "pinyin": "Tā gěi lǎoshī yì zhāng zhàopiàn."
+          }
+        ],
+        "modelo": [
+          "二十块钱",
+          "师傅"
+        ],
+        "cartao": "一张照片 · 老师",
+        "respostas": [
+          "一张照片",
+          "老师"
+        ],
+        "distratores": [
+          "一张名片",
+          "一本外语书"
+        ],
+        "pt": "— Pra quem ele dá uma foto? — Pro professor."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他给谁{0}？",
+            "pinyin": "Tā gěi shéi yì běn wàiyǔ shū?"
+          },
+          {
+            "quem": "B",
+            "texto": "他给{1}{0}。",
+            "pinyin": "Tā gěi dìdi yì běn wàiyǔ shū."
+          }
+        ],
+        "modelo": [
+          "二十块钱",
+          "师傅"
+        ],
+        "cartao": "一本外语书 · 弟弟",
+        "respostas": [
+          "一本外语书",
+          "弟弟"
+        ],
+        "distratores": [
+          "一张名片",
+          "一张照片"
+        ],
+        "pt": "— Pra quem ele dá um livro em língua estrangeira? — Pro irmão mais novo."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "您买什么？",
+            "pinyin": "Nín mǎi shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我买{0}。一共多少钱？",
+            "pinyin": "Wǒ mǎi liǎng píng jiǔ. Yígòng duōshao qián?"
+          },
+          {
+            "quem": "A",
+            "texto": "一共{1}。",
+            "pinyin": "Yígòng yìbǎi bāshí kuài."
+          }
+        ],
+        "modelo": [
+          "两斤葡萄",
+          "五块钱"
+        ],
+        "cartao": "两瓶酒 · 一百八十块",
+        "respostas": [
+          "两瓶酒",
+          "一百八十块"
+        ],
+        "distratores": [
+          "三支笔",
+          "一份报纸"
+        ],
+        "pt": "— Duas garrafas de bebida. — Ao todo, 180 yuan."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "您买什么？",
+            "pinyin": "Nín mǎi shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我买{0}。一共多少钱？",
+            "pinyin": "Wǒ mǎi sān zhī bǐ. Yígòng duōshao qián?"
+          },
+          {
+            "quem": "A",
+            "texto": "一共{1}。",
+            "pinyin": "Yígòng qī kuài wǔ."
+          }
+        ],
+        "modelo": [
+          "两斤葡萄",
+          "五块钱"
+        ],
+        "cartao": "三支笔 · 七块五",
+        "respostas": [
+          "三支笔",
+          "七块五"
+        ],
+        "distratores": [
+          "两瓶酒",
+          "一份报纸"
+        ],
+        "pt": "— Três canetas. — Ao todo, 7,50."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "您买什么？",
+            "pinyin": "Nín mǎi shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我买{0}。一共多少钱？",
+            "pinyin": "Wǒ mǎi yí fèn bàozhǐ. Yígòng duōshao qián?"
+          },
+          {
+            "quem": "A",
+            "texto": "一共{1}。",
+            "pinyin": "Yígòng liǎng kuài liù."
+          }
+        ],
+        "modelo": [
+          "两斤葡萄",
+          "五块钱"
+        ],
+        "cartao": "一份报纸 · 两块六",
+        "respostas": [
+          "一份报纸",
+          "两块六"
+        ],
+        "distratores": [
+          "两瓶酒",
+          "三支笔"
+        ],
+        "pt": "— Um jornal. — Ao todo, 2,60."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "{0}{1}不{1}？",
+            "pinyin": "Wàiyǔ xì de xuésheng duō bu duō?"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}不{1}，{2}{1}。",
+            "pinyin": "Wàiyǔ xì de xuésheng bù duō, Hànyǔ xì de xuésheng duō."
+          }
+        ],
+        "modelo": [
+          "这个师傅的葡萄",
+          "贵",
+          "那个师傅的葡萄"
+        ],
+        "cartao": "外语系的学生 · 多 · 汉语系的学生",
+        "respostas": [
+          "外语系的学生",
+          "多",
+          "汉语系的学生"
+        ],
+        "distratores": [
+          "这一课",
+          "这儿的烤鸭"
+        ],
+        "pt": "— Os alunos de línguas estrangeiras são muitos? — Não, os de chinês é que são."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "{0}{1}不{1}？",
+            "pinyin": "Zhè yí kè róngyì bu róngyì?"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}不{1}，{2}{1}。",
+            "pinyin": "Zhè yí kè bù róngyì, nà yí kè róngyì."
+          }
+        ],
+        "modelo": [
+          "这个师傅的葡萄",
+          "贵",
+          "那个师傅的葡萄"
+        ],
+        "cartao": "这一课 · 容易 · 那一课",
+        "respostas": [
+          "这一课",
+          "容易",
+          "那一课"
+        ],
+        "distratores": [
+          "外语系的学生",
+          "这儿的烤鸭"
+        ],
+        "pt": "— Esta lição é fácil? — Esta não, aquela é."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "{0}{1}不{1}？",
+            "pinyin": "Zhèr de kǎoyā guì bu guì?"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}不{1}，{2}{1}。",
+            "pinyin": "Zhèr de kǎoyā bú guì, nàr de kǎoyā guì."
+          }
+        ],
+        "modelo": [
+          "这个师傅的葡萄",
+          "贵",
+          "那个师傅的葡萄"
+        ],
+        "cartao": "这儿的烤鸭 · 贵 · 那儿的烤鸭",
+        "respostas": [
+          "这儿的烤鸭",
+          "贵",
+          "那儿的烤鸭"
+        ],
+        "distratores": [
+          "外语系的学生",
+          "这一课"
+        ],
+        "pt": "— O pato daqui é caro? — O daqui não, o de lá é."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "{0}{1}不{1}？",
+            "pinyin": "Zhè zhāng zhàopiàn piàoliang bu piàoliang?"
+          },
+          {
+            "quem": "B",
+            "texto": "{0}不{1}，{2}{1}。",
+            "pinyin": "Zhè zhāng zhàopiàn bú piàoliang, nà zhāng zhàopiàn piàoliang."
+          }
+        ],
+        "modelo": [
+          "这个师傅的葡萄",
+          "贵",
+          "那个师傅的葡萄"
+        ],
+        "cartao": "这张照片 · 漂亮 · 那张照片",
+        "respostas": [
+          "这张照片",
+          "漂亮",
+          "那张照片"
+        ],
+        "distratores": [
+          "外语系的学生",
+          "这一课"
+        ],
+        "pt": "— Esta foto é bonita? — Esta não, aquela é."
+      }
+    ]
+  },
+  {
+    "id": "c10-troco",
+    "capitulo": "cap10",
+    "ordem": 4,
+    "tipo": "responda",
+    "titulo": "O jogo do troco",
+    "resumo": "Oito contas: quanto volta de troco?",
+    "origem": "Livro · p. 161 A game of giving change",
+    "itens": [
+      {
+        "texto": "一共三块两毛四，我给您五块。您找我多少？",
+        "opcoes": [
+          "一块七毛六",
+          "两块七毛六",
+          "一块六毛七"
+        ],
+        "resposta": "一块七毛六",
+        "pinyin": "Wǒ zhǎo nín yí kuài qī máo liù.",
+        "pt": "5 − 3,24 = 1,76"
+      },
+      {
+        "texto": "一共七块六毛九，我给您八块。您找我多少？",
+        "opcoes": [
+          "三毛一",
+          "一块三毛一",
+          "两毛一"
+        ],
+        "resposta": "三毛一",
+        "pinyin": "Wǒ zhǎo nín sān máo yī.",
+        "pt": "8 − 7,69 = 0,31"
+      },
+      {
+        "texto": "一共十三块一毛二，我给您十五块。您找我多少？",
+        "opcoes": [
+          "一块八毛八",
+          "两块八毛八",
+          "一块八毛二"
+        ],
+        "resposta": "一块八毛八",
+        "pinyin": "Wǒ zhǎo nín yí kuài bā máo bā.",
+        "pt": "15 − 13,12 = 1,88"
+      },
+      {
+        "texto": "一共二十二块七毛八，我给您三十块。您找我多少？",
+        "opcoes": [
+          "八块二毛二",
+          "七块二毛二",
+          "七块三毛二"
+        ],
+        "resposta": "七块二毛二",
+        "pinyin": "Wǒ zhǎo nín qī kuài èr máo èr.",
+        "pt": "30 − 22,78 = 7,22"
+      },
+      {
+        "texto": "一共三十一块四毛九，我给您五十块。您找我多少？",
+        "opcoes": [
+          "十八块五毛一",
+          "十九块五毛一",
+          "十八块六毛一"
+        ],
+        "resposta": "十八块五毛一",
+        "pinyin": "Wǒ zhǎo nín shíbā kuài wǔ máo yī.",
+        "pt": "50 − 31,49 = 18,51"
+      },
+      {
+        "texto": "一共八十四块九毛二，我给您一百块。您找我多少？",
+        "opcoes": [
+          "十五块零八分",
+          "十六块零八分",
+          "十五块八毛"
+        ],
+        "resposta": "十五块零八分",
+        "pinyin": "Wǒ zhǎo nín shíwǔ kuài líng bā fēn.",
+        "pt": "100 − 84,92 = 15,08 — o 毛 que falta vira 零"
+      },
+      {
+        "texto": "一斤苹果三块，我买两斤，给您十块。您找我多少？",
+        "opcoes": [
+          "四块",
+          "七块",
+          "六块"
+        ],
+        "resposta": "四块",
+        "pinyin": "Wǒ zhǎo nín sì kuài.",
+        "pt": "2 × 3 = 6; 10 − 6 = 4"
+      },
+      {
+        "texto": "葡萄两块五一斤，我要四斤，给您五十。您找我多少？",
+        "opcoes": [
+          "四十块",
+          "四十七块五",
+          "三十块"
+        ],
+        "resposta": "四十块",
+        "pinyin": "Wǒ zhǎo nín sìshí kuài.",
+        "pt": "4 × 2,50 = 10; 50 − 10 = 40"
+      }
+    ]
+  },
+  {
+    "id": "c10-perguntas",
+    "capitulo": "cap10",
+    "ordem": 5,
+    "tipo": "lacuna",
+    "titulo": "Pergunte",
+    "resumo": "Onze perguntas com 谁, 什么, 哪儿, 哪个, 几, 多少 e 怎么样",
+    "origem": "Livro · p. 161 根据下列陈述句用疑问代词提问",
+    "regras": {
+      "谁": "Pergunta a pessoa, e fica no lugar dela.",
+      "什么": "Pergunta a coisa.",
+      "哪儿": "Pergunta o lugar: 在哪儿 + verbo.",
+      "哪个": "Pergunta qual, com o classificador: 哪个商场.",
+      "几": "Número pequeno, com classificador: 几瓶.",
+      "多少": "Quantidade ou preço: 多少钱.",
+      "怎么样": "Pergunta a opinião, no fim da frase."
+    },
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "这个商场很有名。"
+          },
+          {
+            "quem": "B",
+            "texto": "___商场很有名？",
+            "pinyin": "Nǎge shāngchǎng hěn yǒumíng?"
+          }
+        ],
+        "opcoes": [
+          "哪个",
+          "什么",
+          "谁"
+        ],
+        "resposta": "哪个",
+        "pt": "Qual shopping é famoso? 这个 → 哪个"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "这个商场很有名。"
+          },
+          {
+            "quem": "B",
+            "texto": "这个商场___？",
+            "pinyin": "Zhège shāngchǎng zěnmeyàng?"
+          }
+        ],
+        "opcoes": [
+          "怎么样",
+          "多少",
+          "哪儿"
+        ],
+        "resposta": "怎么样",
+        "pt": "Como é este shopping? A opinião se pergunta com 怎么样"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "一斤葡萄两块七毛钱。"
+          },
+          {
+            "quem": "B",
+            "texto": "一斤葡萄___钱？",
+            "pinyin": "Yì jīn pútao duōshao qián?"
+          }
+        ],
+        "opcoes": [
+          "多少",
+          "几",
+          "什么"
+        ],
+        "resposta": "多少",
+        "pt": "Quanto custa meio quilo de uva? Preço: 多少钱"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "一斤葡萄两块七毛钱。"
+          },
+          {
+            "quem": "B",
+            "texto": "一斤___两块七毛钱？",
+            "pinyin": "Yì jīn shénme liǎng kuài qī máo qián?"
+          }
+        ],
+        "opcoes": [
+          "什么",
+          "谁",
+          "哪儿"
+        ],
+        "resposta": "什么",
+        "pt": "Meio quilo de quê custa 2,70?"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他送我三瓶酒。"
+          },
+          {
+            "quem": "B",
+            "texto": "___送你三瓶酒？",
+            "pinyin": "Shéi sòng nǐ sān píng jiǔ?"
+          }
+        ],
+        "opcoes": [
+          "谁",
+          "什么",
+          "哪个"
+        ],
+        "resposta": "谁",
+        "pt": "Quem te deu três garrafas? A pessoa vira 谁, no mesmo lugar"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他送我三瓶酒。"
+          },
+          {
+            "quem": "B",
+            "texto": "他送你___瓶酒？",
+            "pinyin": "Tā sòng nǐ jǐ píng jiǔ?"
+          }
+        ],
+        "opcoes": [
+          "几",
+          "什么",
+          "怎么"
+        ],
+        "resposta": "几",
+        "pt": "Quantas garrafas? Número pequeno com classificador: 几"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他送我三瓶酒。"
+          },
+          {
+            "quem": "B",
+            "texto": "他送___三瓶酒？",
+            "pinyin": "Tā sòng shéi sān píng jiǔ?"
+          }
+        ],
+        "opcoes": [
+          "谁",
+          "哪儿",
+          "什么"
+        ],
+        "resposta": "谁",
+        "pt": "Pra quem ele deu? O primeiro objeto vira 谁"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我哥哥在商场卖光盘。"
+          },
+          {
+            "quem": "B",
+            "texto": "你哥哥在___卖光盘？",
+            "pinyin": "Nǐ gēge zài nǎr mài guāngpán?"
+          }
+        ],
+        "opcoes": [
+          "哪儿",
+          "谁",
+          "什么"
+        ],
+        "resposta": "哪儿",
+        "pt": "Onde ele vende CDs? 在 + 哪儿, antes do verbo"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我哥哥在商场卖光盘。"
+          },
+          {
+            "quem": "B",
+            "texto": "你哥哥在商场卖___？",
+            "pinyin": "Nǐ gēge zài shāngchǎng mài shénme?"
+          }
+        ],
+        "opcoes": [
+          "什么",
+          "哪儿",
+          "谁"
+        ],
+        "resposta": "什么",
+        "pt": "O que ele vende no shopping?"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "林娜常常跟宋华学习汉语。"
+          },
+          {
+            "quem": "B",
+            "texto": "林娜常常跟___学习汉语？",
+            "pinyin": "Lín Nà chángcháng gēn shéi xuéxí Hànyǔ?"
+          }
+        ],
+        "opcoes": [
+          "谁",
+          "什么",
+          "哪儿"
+        ],
+        "resposta": "谁",
+        "pt": "Com quem a Lin Na estuda chinês? 跟 + 谁"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "林娜常常跟宋华学习汉语。"
+          },
+          {
+            "quem": "B",
+            "texto": "林娜常常跟宋华学习___？",
+            "pinyin": "Lín Nà chángcháng gēn Sòng Huá xuéxí shénme?"
+          }
+        ],
+        "opcoes": [
+          "什么",
+          "谁",
+          "哪个"
+        ],
+        "resposta": "什么",
+        "pt": "O que a Lin Na estuda com o Song Hua?"
+      }
+    ]
+  },
+  {
+    "id": "c10-conversa",
+    "capitulo": "cap10",
+    "ordem": 6,
+    "tipo": "lacuna",
+    "titulo": "Complete a conversa",
+    "resumo": "Doze diálogos: gostos, como se diz e na loja",
+    "origem": "Livro · pp. 161–164 会话练习 e 看图会话",
+    "glossario": [
+      {
+        "hanzi": "哲学",
+        "pinyin": "zhéxué",
+        "pt": "filosofia"
+      },
+      {
+        "hanzi": "历史",
+        "pinyin": "lìshǐ",
+        "pt": "história"
+      },
+      {
+        "hanzi": "知道",
+        "pinyin": "zhīdao",
+        "pt": "saber"
+      },
+      {
+        "hanzi": "词典",
+        "pinyin": "cídiǎn",
+        "pt": "dicionário"
+      },
+      {
+        "hanzi": "马年",
+        "pinyin": "mǎ nián",
+        "pt": "ano do cavalo"
+      },
+      {
+        "hanzi": "一遍",
+        "pinyin": "yí biàn",
+        "pt": "uma vez (do começo ao fim)"
+      },
+      {
+        "hanzi": "杯",
+        "pinyin": "bēi",
+        "pt": "xícara, copo"
+      },
+      {
+        "hanzi": "种",
+        "pinyin": "zhǒng",
+        "pt": "tipo"
+      },
+      {
+        "hanzi": "还是",
+        "pinyin": "háishi",
+        "pt": "ou (na pergunta)"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你喜欢哪国文学？",
+            "pinyin": "Nǐ xǐhuan nǎ guó wénxué?"
+          },
+          {
+            "quem": "B",
+            "texto": "我喜欢___文学。中国有很多有名的作家。",
+            "pinyin": "Wǒ xǐhuan Zhōngguó wénxué. Zhōngguó yǒu hěn duō yǒumíng de zuòjiā."
+          }
+        ],
+        "opcoes": [
+          "中国",
+          "汉语",
+          "中文系"
+        ],
+        "resposta": "中国",
+        "pt": "— Literatura de que país? — Chinesa. A China tem muitos escritores famosos."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你喜欢不喜欢哲学？",
+            "pinyin": "Nǐ xǐhuan bu xǐhuan zhéxué?"
+          },
+          {
+            "quem": "B",
+            "texto": "我___哲学，我喜欢历史。",
+            "pinyin": "Wǒ bù xǐhuan zhéxué, wǒ xǐhuan lìshǐ."
+          },
+          {
+            "quem": "A",
+            "texto": "历史很有意思，我哥哥也喜欢历史。",
+            "pinyin": "Lìshǐ hěn yǒu yìsi, wǒ gēge yě xǐhuan lìshǐ."
+          }
+        ],
+        "opcoes": [
+          "不喜欢",
+          "没有",
+          "不是"
+        ],
+        "resposta": "不喜欢",
+        "pt": "— Gosta de filosofia? — Não, gosto de história."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "这本书怎么样？",
+            "pinyin": "Zhè běn shū zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "这本书不太好，我___。你喜欢不喜欢？",
+            "pinyin": "Zhè běn shū bú tài hǎo, wǒ bú tài xǐhuan. Nǐ xǐhuan bu xǐhuan?"
+          },
+          {
+            "quem": "A",
+            "texto": "我也不太喜欢。",
+            "pinyin": "Wǒ yě bú tài xǐhuan."
+          }
+        ],
+        "opcoes": [
+          "不太喜欢",
+          "很喜欢",
+          "不很好"
+        ],
+        "resposta": "不太喜欢",
+        "pt": "— Que tal o livro? — Não é muito bom, não gosto muito. — Eu também não."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "请问，这个___怎么说？",
+            "pinyin": "Qǐngwèn, zhège Hànyǔ zěnme shuō?"
+          },
+          {
+            "quem": "B",
+            "texto": "对不起，我也不知道。",
+            "pinyin": "Duìbuqǐ, wǒ yě bù zhīdao."
+          },
+          {
+            "quem": "C",
+            "texto": "这叫“词典”，汉语词典。",
+            "pinyin": "Zhè jiào “cídiǎn”, Hànyǔ cídiǎn."
+          }
+        ],
+        "opcoes": [
+          "汉语",
+          "汉字",
+          "怎么样"
+        ],
+        "resposta": "汉语",
+        "pt": "— Como se diz isto em chinês? — Também não sei. — Chama-se 词典, dicionário."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "老师，“cheap”___？",
+            "pinyin": "Lǎoshī, “cheap” Hànyǔ zěnme shuō?"
+          },
+          {
+            "quem": "B",
+            "texto": "“便宜”。",
+            "pinyin": "“Piányi”."
+          },
+          {
+            "quem": "A",
+            "texto": "谢谢。这个本子很便宜。",
+            "pinyin": "Xièxie. Zhège běnzi hěn piányi."
+          }
+        ],
+        "opcoes": [
+          "汉语怎么说",
+          "是什么人",
+          "怎么样"
+        ],
+        "resposta": "汉语怎么说",
+        "pt": "— Professor, como se diz “cheap” em chinês? — 便宜."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "今年是马年，你属什么？",
+            "pinyin": "Jīnnián shì mǎ nián, nǐ shǔ shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "对不起，___。",
+            "pinyin": "Duìbuqǐ, qǐng nín zài shuō yí biàn."
+          }
+        ],
+        "opcoes": [
+          "请您再说一遍",
+          "不要了，谢谢",
+          "再见"
+        ],
+        "resposta": "请您再说一遍",
+        "pt": "Não entendeu? Peça pra repetir."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "您买什么？",
+            "pinyin": "Nín mǎi shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "师傅，有好的葡萄吗？",
+            "pinyin": "Shīfu, yǒu hǎo de pútao ma?"
+          },
+          {
+            "quem": "A",
+            "texto": "有，这都是。",
+            "pinyin": "Yǒu, zhè dōu shì."
+          },
+          {
+            "quem": "B",
+            "texto": "___？",
+            "pinyin": "Duōshao qián yì jīn?"
+          },
+          {
+            "quem": "A",
+            "texto": "两块五一斤。您要多少？",
+            "pinyin": "Liǎng kuài wǔ yì jīn. Nín yào duōshao?"
+          }
+        ],
+        "opcoes": [
+          "多少钱一斤",
+          "您要什么",
+          "怎么说"
+        ],
+        "resposta": "多少钱一斤",
+        "pt": "— Quanto é o meio quilo? — Dois e cinquenta."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "B",
+            "texto": "我要四斤。",
+            "pinyin": "Wǒ yào sì jīn."
+          },
+          {
+            "quem": "A",
+            "texto": "___。您给我五十，我找您四十。",
+            "pinyin": "Yígòng shí kuài. Nín gěi wǒ wǔshí, wǒ zhǎo nín sìshí."
+          }
+        ],
+        "opcoes": [
+          "一共十块",
+          "一共四块",
+          "两块五一斤"
+        ],
+        "resposta": "一共十块",
+        "pt": "4 × 2,50 = 10. De 50, o troco é 40."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "好，我都要，买两个。",
+            "pinyin": "Hǎo, wǒ dōu yào, mǎi liǎng ge."
+          },
+          {
+            "quem": "B",
+            "texto": "一共___。您给我二十，我找您两毛。",
+            "pinyin": "Yígòng shíjiǔ kuài bā. Nín gěi wǒ èrshí, wǒ zhǎo nín liǎng máo."
+          }
+        ],
+        "opcoes": [
+          "十九块八",
+          "二十块",
+          "两毛"
+        ],
+        "resposta": "十九块八",
+        "pt": "Se de 20 o troco é 2 毛, a conta deu 19,80."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "先生，您要什么？",
+            "pinyin": "Xiānsheng, nín yào shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我要一杯咖啡。",
+            "pinyin": "Wǒ yào yì bēi kāfēi."
+          },
+          {
+            "quem": "A",
+            "texto": "___？",
+            "pinyin": "Nín hái yào shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "不要了，谢谢。",
+            "pinyin": "Bú yào le, xièxie."
+          }
+        ],
+        "opcoes": [
+          "您还要什么",
+          "您要什么",
+          "多少钱"
+        ],
+        "resposta": "您还要什么",
+        "pt": "— Mais alguma coisa? — Mais nada, obrigado."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你喜欢喝什么？茶还是咖啡？",
+            "pinyin": "Nǐ xǐhuan hē shénme? Chá háishi kāfēi?"
+          },
+          {
+            "quem": "B",
+            "texto": "我喜欢___。咖啡也很好。",
+            "pinyin": "Wǒ xǐhuan hē chá. Kāfēi yě hěn hǎo."
+          }
+        ],
+        "opcoes": [
+          "喝茶",
+          "喝咖啡",
+          "喝酒"
+        ],
+        "resposta": "喝茶",
+        "pt": "— Chá ou café? — Gosto de chá. Café também é bom."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "请问，这种英文报纸多少钱？",
+            "pinyin": "Qǐngwèn, zhè zhǒng Yīngwén bàozhǐ duōshao qián?"
+          },
+          {
+            "quem": "B",
+            "texto": "两块。您要吗？",
+            "pinyin": "Liǎng kuài. Nín yào ma?"
+          },
+          {
+            "quem": "A",
+            "texto": "要，那种呢？",
+            "pinyin": "Yào, nà zhǒng ne?"
+          },
+          {
+            "quem": "B",
+            "texto": "那种三块。",
+            "pinyin": "Nà zhǒng sān kuài."
+          },
+          {
+            "quem": "A",
+            "texto": "好的，两种我都要。给您___钱。",
+            "pinyin": "Hǎo de, liǎng zhǒng wǒ dōu yào. Gěi nín wǔ kuài qián."
+          }
+        ],
+        "opcoes": [
+          "五块",
+          "三块",
+          "两块"
+        ],
+        "resposta": "五块",
+        "pt": "2 + 3 = 5."
+      }
+    ]
+  },
+  {
+    "id": "c10-leitura",
+    "capitulo": "cap10",
+    "ordem": 7,
+    "tipo": "leitura",
+    "titulo": "Leitura: V ou F",
+    "resumo": "O Ma Dawei no shopping e na livraria, em nove afirmações",
+    "origem": "Livro · p. 164 阅读与复述 Reading Comprehension",
+    "opcoes": [
+      "V",
+      "F"
+    ],
+    "leitura": {
+      "texto": "马大为星期天常常跟林娜去小商场。今天他去一个大商场，商场里东西很多。他在那儿买音乐光盘，王小云也在。马大为喜欢中国音乐。他问王小云什么音乐光盘好，王小云说《梁祝》很有名，外国朋友也喜欢。马大为很高兴，他说：“好，我买这张光盘。”马大为还要买书和报纸，这个商场不卖书，也不卖报纸。他跟王小云去买本子。\n马大为还常常去书店。那个书店也很大，书很多。他在书店买书，也看书。中国的书不贵。下月二十号是他弟弟的生日。他弟弟喜欢中国功夫，他要送弟弟一本《中国功夫》。"
+    },
+    "glossario": [
+      {
+        "hanzi": "东西",
+        "pinyin": "dōngxi",
+        "pt": "coisa(s)"
+      },
+      {
+        "hanzi": "里",
+        "pinyin": "li",
+        "pt": "dentro"
+      },
+      {
+        "hanzi": "卖",
+        "pinyin": "mài",
+        "pt": "vender"
+      },
+      {
+        "hanzi": "功夫",
+        "pinyin": "gōngfu",
+        "pt": "kung fu"
+      },
+      {
+        "hanzi": "下月",
+        "pinyin": "xià yuè",
+        "pt": "mês que vem"
+      }
+    ],
+    "itens": [
+      {
+        "afirmacao": "马大为星期天常常跟林娜去小商场。",
+        "resposta": "V",
+        "pinyin": "Mǎ Dàwéi xīngqītiān chángcháng gēn Lín Nà qù xiǎo shāngchǎng.",
+        "pt": "Aos domingos o Ma Dawei vai muito com a Lin Na ao shopping pequeno.",
+        "por": "马大为星期天常常跟林娜去小商场。"
+      },
+      {
+        "afirmacao": "今天马大为去一个小商场。",
+        "resposta": "F",
+        "pinyin": "Jīntiān Mǎ Dàwéi qù yí ge xiǎo shāngchǎng.",
+        "pt": "Hoje o Ma Dawei foi a um shopping pequeno.",
+        "por": "今天他去一个大商场，商场里东西很多。"
+      },
+      {
+        "afirmacao": "马大为不喜欢中国音乐。",
+        "resposta": "F",
+        "pinyin": "Mǎ Dàwéi bù xǐhuan Zhōngguó yīnyuè.",
+        "pt": "O Ma Dawei não gosta de música chinesa.",
+        "por": "马大为喜欢中国音乐。"
+      },
+      {
+        "afirmacao": "王小云说《梁祝》很有名。",
+        "resposta": "V",
+        "pinyin": "Wáng Xiǎoyún shuō 《Liáng Zhù》 hěn yǒumíng.",
+        "pt": "A Wang Xiaoyun diz que o Liang Zhu é famoso.",
+        "por": "王小云说《梁祝》很有名，外国朋友也喜欢。"
+      },
+      {
+        "afirmacao": "这个商场卖书，也卖报纸。",
+        "resposta": "F",
+        "pinyin": "Zhège shāngchǎng mài shū, yě mài bàozhǐ.",
+        "pt": "Esse shopping vende livro e jornal.",
+        "por": "这个商场不卖书，也不卖报纸。"
+      },
+      {
+        "afirmacao": "马大为跟王小云去买本子。",
+        "resposta": "V",
+        "pinyin": "Mǎ Dàwéi gēn Wáng Xiǎoyún qù mǎi běnzi.",
+        "pt": "O Ma Dawei vai com a Wang Xiaoyun comprar caderno.",
+        "por": "他跟王小云去买本子。"
+      },
+      {
+        "afirmacao": "中国的书很贵。",
+        "resposta": "F",
+        "pinyin": "Zhōngguó de shū hěn guì.",
+        "pt": "Os livros chineses são caros.",
+        "por": "中国的书不贵。"
+      },
+      {
+        "afirmacao": "下月二十号是马大为的生日。",
+        "resposta": "F",
+        "pinyin": "Xià yuè èrshí hào shì Mǎ Dàwéi de shēngri.",
+        "pt": "Dia 20 do mês que vem é o aniversário do Ma Dawei.",
+        "por": "下月二十号是他弟弟的生日。"
+      },
+      {
+        "afirmacao": "马大为要送弟弟一本书。",
+        "resposta": "V",
+        "pinyin": "Mǎ Dàwéi yào sòng dìdi yì běn shū.",
+        "pt": "O Ma Dawei vai dar um livro ao irmão.",
+        "por": "他要送弟弟一本《中国功夫》。"
+      }
+    ]
+  },
+  {
+    "id": "c10-corrigir",
+    "capitulo": "cap10",
+    "ordem": 8,
+    "tipo": "corrigir",
+    "titulo": "Corrija as frases",
+    "resumo": "Dez frases: 在 e 跟 fora do lugar, os dois objetos, o 很 e o 两",
+    "origem": "Livro · pp. 164–166 语法 Grammar",
+    "itens": [
+      {
+        "errada": "我买光盘在商场。",
+        "respostas": [
+          "我在商场买光盘。"
+        ],
+        "pinyin": "Wǒ zài shāngchǎng mǎi guāngpán.",
+        "nota": "在 + lugar vem antes do verbo, nunca no fim."
+      },
+      {
+        "errada": "我学习在语言学院。",
+        "respostas": [
+          "我在语言学院学习。"
+        ],
+        "pinyin": "Wǒ zài Yǔyán Xuéyuàn xuéxí.",
+        "nota": "O livro dá este exemplo: o lugar antes do 学习."
+      },
+      {
+        "errada": "你来跟我。",
+        "respostas": [
+          "你跟我来。",
+          "跟我来。"
+        ],
+        "pinyin": "Nǐ gēn wǒ lái.",
+        "nota": "跟 + pessoa também vem antes do verbo."
+      },
+      {
+        "errada": "我去商场跟林娜。",
+        "respostas": [
+          "我跟林娜去商场。"
+        ],
+        "pinyin": "Wǒ gēn Lín Nà qù shāngchǎng.",
+        "nota": "Com quem: 跟 + pessoa, antes do 去."
+      },
+      {
+        "errada": "我送一个苹果您。",
+        "respostas": [
+          "我送您一个苹果。"
+        ],
+        "pinyin": "Wǒ sòng nín yí ge píngguǒ.",
+        "nota": "Dois objetos: primeiro quem recebe, depois o que recebe."
+      },
+      {
+        "errada": "我找六块您。",
+        "respostas": [
+          "我找您六块。",
+          "我找您六块钱。"
+        ],
+        "pinyin": "Wǒ zhǎo nín liù kuài.",
+        "nota": "找 + pessoa + quantia."
+      },
+      {
+        "errada": "他很高兴不很高兴？",
+        "respostas": [
+          "他高兴不高兴？"
+        ],
+        "pinyin": "Tā gāoxìng bu gāoxìng?",
+        "nota": "Na pergunta A不A o 很 não entra."
+      },
+      {
+        "errada": "这商场很大。",
+        "respostas": [
+          "这个商场很大。"
+        ],
+        "pinyin": "Zhège shāngchǎng hěn dà.",
+        "nota": "Entre 这 e o substantivo vai o classificador."
+      },
+      {
+        "errada": "一斤苹果是多少钱？",
+        "respostas": [
+          "一斤苹果多少钱？",
+          "多少钱一斤苹果？"
+        ],
+        "pinyin": "Yì jīn píngguǒ duōshao qián?",
+        "nota": "O preço é predicado sozinho, sem 是."
+      },
+      {
+        "errada": "这个本子二毛五。",
+        "respostas": [
+          "这个本子两毛五。"
+        ],
+        "pinyin": "Zhège běnzi liǎng máo wǔ.",
+        "nota": "No começo da quantia, o 2 é 两: 两毛五."
+      }
+    ]
+  },
+  {
+    "id": "c10-ler-1",
+    "capitulo": "cap10",
+    "ordem": 9,
+    "tipo": "ler",
+    "titulo": "Leia: este, aquele, qual",
+    "resumo": "Dezoito locuções com 这, 那 e 哪 + classificador",
+    "origem": "Livro · p. 159 熟读下列词组 (1)",
+    "itens": [
+      {
+        "texto": "这张光盘",
+        "pinyin": "zhè zhāng guāngpán",
+        "pt": "este CD"
+      },
+      {
+        "texto": "这个学生",
+        "pinyin": "zhège xuésheng",
+        "pt": "este aluno"
+      },
+      {
+        "texto": "这个人",
+        "pinyin": "zhège rén",
+        "pt": "esta pessoa"
+      },
+      {
+        "texto": "这个学院",
+        "pinyin": "zhège xuéyuàn",
+        "pt": "este instituto"
+      },
+      {
+        "texto": "这个苹果",
+        "pinyin": "zhège píngguǒ",
+        "pt": "esta maçã"
+      },
+      {
+        "texto": "这个蛋糕",
+        "pinyin": "zhège dàngāo",
+        "pt": "este bolo"
+      },
+      {
+        "texto": "那张名片",
+        "pinyin": "nà zhāng míngpiàn",
+        "pt": "aquele cartão de visita"
+      },
+      {
+        "texto": "那个朋友",
+        "pinyin": "nàge péngyou",
+        "pt": "aquele amigo"
+      },
+      {
+        "texto": "那个小姐",
+        "pinyin": "nàge xiǎojiě",
+        "pt": "aquela moça"
+      },
+      {
+        "texto": "那个系",
+        "pinyin": "nàge xì",
+        "pt": "aquele departamento"
+      },
+      {
+        "texto": "那个学生",
+        "pinyin": "nàge xuésheng",
+        "pt": "aquele aluno"
+      },
+      {
+        "texto": "那瓶酒",
+        "pinyin": "nà píng jiǔ",
+        "pt": "aquela garrafa de bebida"
+      },
+      {
+        "texto": "哪张照片",
+        "pinyin": "nǎ zhāng zhàopiàn",
+        "pt": "qual foto"
+      },
+      {
+        "texto": "哪个老师",
+        "pinyin": "nǎge lǎoshī",
+        "pt": "qual professor"
+      },
+      {
+        "texto": "哪个先生",
+        "pinyin": "nǎge xiānsheng",
+        "pt": "qual senhor"
+      },
+      {
+        "texto": "哪个专业",
+        "pinyin": "nǎge zhuānyè",
+        "pt": "qual curso"
+      },
+      {
+        "texto": "哪个苹果",
+        "pinyin": "nǎge píngguǒ",
+        "pt": "qual maçã"
+      },
+      {
+        "texto": "哪个本子",
+        "pinyin": "nǎge běnzi",
+        "pt": "qual caderno"
+      }
+    ]
+  },
+  {
+    "id": "c10-ler-2",
+    "capitulo": "cap10",
+    "ordem": 10,
+    "tipo": "ler",
+    "titulo": "Leia: verbo e coisa",
+    "resumo": "Dezesseis locuções de verbo + objeto",
+    "origem": "Livro · p. 159 熟读下列词组 (2)",
+    "itens": [
+      {
+        "texto": "买光盘",
+        "pinyin": "mǎi guāngpán",
+        "pt": "comprar CD"
+      },
+      {
+        "texto": "送名片",
+        "pinyin": "sòng míngpiàn",
+        "pt": "dar o cartão de visita"
+      },
+      {
+        "texto": "给钱",
+        "pinyin": "gěi qián",
+        "pt": "dar o dinheiro"
+      },
+      {
+        "texto": "吃寿面",
+        "pinyin": "chī shòumiàn",
+        "pt": "comer o macarrão da longevidade"
+      },
+      {
+        "texto": "看书",
+        "pinyin": "kàn shū",
+        "pt": "ler livro"
+      },
+      {
+        "texto": "做工作",
+        "pinyin": "zuò gōngzuò",
+        "pt": "fazer o trabalho"
+      },
+      {
+        "texto": "认识你",
+        "pinyin": "rènshi nǐ",
+        "pt": "te conhecer"
+      },
+      {
+        "texto": "喜欢音乐",
+        "pinyin": "xǐhuan yīnyuè",
+        "pt": "gostar de música"
+      },
+      {
+        "texto": "买苹果",
+        "pinyin": "mǎi píngguǒ",
+        "pt": "comprar maçã"
+      },
+      {
+        "texto": "给照片",
+        "pinyin": "gěi zhàopiàn",
+        "pt": "dar a foto"
+      },
+      {
+        "texto": "找钱",
+        "pinyin": "zhǎo qián",
+        "pt": "dar o troco"
+      },
+      {
+        "texto": "喝酒",
+        "pinyin": "hē jiǔ",
+        "pt": "beber"
+      },
+      {
+        "texto": "看报",
+        "pinyin": "kàn bào",
+        "pt": "ler jornal"
+      },
+      {
+        "texto": "学专业",
+        "pinyin": "xué zhuānyè",
+        "pt": "estudar o curso"
+      },
+      {
+        "texto": "给他",
+        "pinyin": "gěi tā",
+        "pt": "dar a ele"
+      },
+      {
+        "texto": "学习汉语",
+        "pinyin": "xuéxí Hànyǔ",
+        "pt": "estudar chinês"
+      }
+    ]
+  },
+  {
+    "id": "c10-ler-3",
+    "capitulo": "cap10",
+    "ordem": 11,
+    "tipo": "ler",
+    "titulo": "Leia: em e com",
+    "resumo": "Dez locuções com 在 e 跟 antes do verbo",
+    "origem": "Livro · p. 159 熟读下列词组 (3)",
+    "itens": [
+      {
+        "texto": "在中国学习",
+        "pinyin": "zài Zhōngguó xuéxí",
+        "pt": "estudar na China"
+      },
+      {
+        "texto": "在外国工作",
+        "pinyin": "zài wàiguó gōngzuò",
+        "pt": "trabalhar no exterior"
+      },
+      {
+        "texto": "在这儿买书",
+        "pinyin": "zài zhèr mǎi shū",
+        "pt": "comprar livro aqui"
+      },
+      {
+        "texto": "在那儿看报",
+        "pinyin": "zài nàr kàn bào",
+        "pt": "ler jornal lá"
+      },
+      {
+        "texto": "在商场工作",
+        "pinyin": "zài shāngchǎng gōngzuò",
+        "pt": "trabalhar no shopping"
+      },
+      {
+        "texto": "跟我来",
+        "pinyin": "gēn wǒ lái",
+        "pt": "vir comigo"
+      },
+      {
+        "texto": "跟他去",
+        "pinyin": "gēn tā qù",
+        "pt": "ir com ele"
+      },
+      {
+        "texto": "跟我学",
+        "pinyin": "gēn wǒ xué",
+        "pt": "aprender comigo"
+      },
+      {
+        "texto": "跟老师说汉语",
+        "pinyin": "gēn lǎoshī shuō Hànyǔ",
+        "pt": "falar chinês com o professor"
+      },
+      {
+        "texto": "跟朋友去商场",
+        "pinyin": "gēn péngyou qù shāngchǎng",
+        "pt": "ir ao shopping com um amigo"
+      }
+    ]
   }
 ]

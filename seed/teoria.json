@@ -4962,5 +4962,466 @@
         "pt": ""
       }
     ]
+  },
+  {
+    "id": "c10-zai-lugar",
+    "capitulo": "cap10",
+    "ordem": 1,
+    "titulo": "在 + lugar + verbo",
+    "resumo": "Onde a ação acontece vem ANTES do verbo.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "No cap. 5 o 在 era o verbo estar: 他在家. Agora ele também é preposição: 在 + lugar diz ONDE se faz alguma coisa, e o verbo vem depois."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "Sujeito + 在 + lugar + verbo (+ objeto)",
+        "pt": "fulano faz tal coisa em tal lugar"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我在这儿买光盘。",
+        "pinyin": "Wǒ zài zhèr mǎi guāngpán.",
+        "pt": "Compro CDs aqui."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "您在哪儿工作？",
+        "pinyin": "Nín zài nǎr gōngzuò?",
+        "pt": "Onde o senhor trabalha?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我在语言学院学习。",
+        "pinyin": "Wǒ zài Yǔyán Xuéyuàn xuéxí.",
+        "pt": "Estudo no Instituto de Línguas."
+      },
+      {
+        "tipo": "texto",
+        "pt": "A negação vai antes do 在, não do verbo: 他不在语言学院学习."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "O português põe o lugar no fim (“estudo no instituto”), o chinês nunca: 我学习在语言学院 está errado."
+      }
+    ]
+  },
+  {
+    "id": "c10-gen",
+    "capitulo": "cap10",
+    "ordem": 2,
+    "titulo": "跟 + pessoa + verbo",
+    "resumo": "Com quem se faz: também antes do verbo.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "跟 + pessoa forma o “com fulano”, e fica no mesmo lugar do 在: entre o sujeito e o verbo."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "Sujeito + 跟 + pessoa + verbo (+ objeto)",
+        "pt": "fulano faz tal coisa com alguém"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我常常跟林娜去小商场。",
+        "pinyin": "Wǒ chángcháng gēn Lín Nà qù xiǎo shāngchǎng.",
+        "pt": "Costumo ir com a Lin Na ao shopping pequeno."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "跟我来。",
+        "pinyin": "Gēn wǒ lái.",
+        "pt": "Venha comigo."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "您跟我学，很容易。",
+        "pinyin": "Nín gēn wǒ xué, hěn róngyì.",
+        "pt": "Aprenda comigo, é fácil."
+      },
+      {
+        "tipo": "texto",
+        "pt": "A pergunta troca a pessoa por 谁: 你跟谁去商场？"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Nunca depois do verbo: 你来跟我 e 我去商场跟林娜 estão errados."
+      }
+    ]
+  },
+  {
+    "id": "c10-dois-objetos",
+    "capitulo": "cap10",
+    "ordem": 3,
+    "titulo": "给, 送, 找: dois objetos",
+    "resumo": "Primeiro quem recebe, depois o que recebe.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Alguns verbos levam dois objetos: a pessoa e a coisa. A pessoa vem primeiro, sem preposição nenhuma."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "给 / 送 / 找 + pessoa + coisa",
+        "pt": "dar / dar de presente / dar de troco — a alguém — alguma coisa"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "您给我二十块钱。",
+        "pinyin": "Nín gěi wǒ èrshí kuài qián.",
+        "pt": "O senhor me dá vinte yuan."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我再送您一个苹果。",
+        "pinyin": "Wǒ zài sòng nín yí ge píngguǒ.",
+        "pt": "Ainda te dou uma maçã de presente."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我找您六块。",
+        "pinyin": "Wǒ zhǎo nín liù kuài.",
+        "pt": "Te dou seis de troco."
+      },
+      {
+        "tipo": "texto",
+        "pt": "送 é dar de presente; 给 é entregar, passar às mãos; 找 é devolver o troco."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Nem todo verbo aceita dois objetos. E a ordem não inverte: 我送一个苹果您 está errado."
+      }
+    ]
+  },
+  {
+    "id": "c10-hen",
+    "capitulo": "cap10",
+    "ordem": 4,
+    "titulo": "Adjetivo como predicado, e o 很",
+    "resumo": "这个商场很大: sem 是, com 很.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "O adjetivo vem logo depois do sujeito, sem 是. Se não houver outro advérbio (真, 太, 不), entra o 很 — fraco, quase sem o sentido de “muito”."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "Sujeito + 很 + adjetivo",
+        "pt": "fulano é (bem) tal coisa"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "这个商场很大。",
+        "pinyin": "Zhège shāngchǎng hěn dà.",
+        "pt": "Este shopping é grande."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "您的苹果真贵。",
+        "pinyin": "Nín de píngguǒ zhēn guì.",
+        "pt": "Suas maçãs são caras mesmo."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Sem advérbio nenhum, a frase compara: 我忙，他不忙 (eu estou ocupado, ele não). É o 我的苹果大 do vendedor — maiores que as dos outros."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Na pergunta 贵不贵 o 很 não entra: 他高兴不高兴？, nunca 他很高兴不很高兴？"
+      }
+    ]
+  },
+  {
+    "id": "c10-zhe-ge",
+    "capitulo": "cap10",
+    "ordem": 5,
+    "titulo": "这 / 那 / 哪 + classificador",
+    "resumo": "这个商场, 这张光盘, 那瓶酒.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Antes de um substantivo, 这, 那 e 哪 pedem o classificador no meio, como o número."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "这 / 那 / 哪 + classificador + substantivo",
+        "pt": "este / aquele / qual + coisa"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "这张光盘怎么样？",
+        "pinyin": "Zhè zhāng guāngpán zěnmeyàng?",
+        "pt": "Que tal este CD?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "那个朋友是中国人。",
+        "pinyin": "Nàge péngyou shì Zhōngguó rén.",
+        "pt": "Aquele amigo é chinês."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Já dito o substantivo, o classificador basta: 这张很好, 我买这张."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "这商场 sozinho soa errado: é 这个商场."
+      }
+    ]
+  },
+  {
+    "id": "c10-dinheiro",
+    "capitulo": "cap10",
+    "ordem": 6,
+    "titulo": "块, 毛, 分: o dinheiro",
+    "resumo": "Escrito 元 角 分; falado 块 毛 分.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "A moeda chinesa é o 人民币 (Rénmínbì). Cada unidade vale dez da seguinte: 1 块 = 10 毛, 1 毛 = 10 分."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "O dinheiro",
+        "linhas": [
+          {
+            "hanzi": "元 · 块",
+            "pinyin": "yuán · kuài",
+            "pt": "yuan — escrito 元, falado 块"
+          },
+          {
+            "hanzi": "角 · 毛",
+            "pinyin": "jiǎo · máo",
+            "pt": "dez centavos — escrito 角, falado 毛"
+          },
+          {
+            "hanzi": "分",
+            "pinyin": "fēn",
+            "pt": "centavo"
+          }
+        ]
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "1.75元 — 一块七毛五(分钱)",
+        "pt": "yí kuài qī máo wǔ"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "4.80元 — 四块八(毛钱)",
+        "pt": "sì kuài bā"
+      },
+      {
+        "tipo": "texto",
+        "pt": "A última unidade cai, junto com o 钱: 三块二毛钱 vira 三块二."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "O 2 no começo da quantia é 两 (两块, 两毛); no fim é 二: 0.22元 é 两毛二."
+      }
+    ]
+  },
+  {
+    "id": "c10-preco",
+    "capitulo": "cap10",
+    "ordem": 7,
+    "titulo": "一斤……多少钱？",
+    "resumo": "O preço sem verbo, e o 斤 da feira.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Pergunta-se o preço juntando a coisa e 多少钱, sem 是. A quantidade e o preço podem trocar de lugar."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "一斤 + coisa + 多少钱？ — 多少钱一斤？",
+        "pt": "quanto custa meio quilo de…?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "一斤香蕉多少钱？",
+        "pinyin": "Yì jīn xiāngjiāo duōshao qián?",
+        "pt": "Quanto custa meio quilo de banana?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "三块钱一斤。",
+        "pinyin": "Sān kuài qián yì jīn.",
+        "pt": "Três yuan o meio quilo."
+      },
+      {
+        "tipo": "texto",
+        "pt": "O quilo oficial é 公斤 (gōngjīn), mas na feira todo mundo conta em 斤, que é meio quilo."
+      },
+      {
+        "tipo": "texto",
+        "pt": "No supermercado não se pechincha; na feira e na barraca, sim — e 做个朋友 é o jeito simpático de baixar o preço."
+      }
+    ]
+  },
+  {
+    "id": "c10-zenme",
+    "capitulo": "cap10",
+    "ordem": 8,
+    "titulo": "怎么 + verbo",
+    "resumo": "De que jeito: 怎么说？ 怎么去？",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "怎么 antes do verbo pergunta o jeito de fazer."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "怎么 + verbo",
+        "pt": "como (de que jeito) se faz"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "这个汉语怎么说？",
+        "pinyin": "Zhège Hànyǔ zěnme shuō?",
+        "pt": "Como se diz isto em chinês?"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "怎么说？ · 怎么做？ · 怎么去？ · 怎么介绍？",
+        "pt": "como se diz? · como se faz? · como se vai? · como se apresenta?"
+      },
+      {
+        "tipo": "texto",
+        "pt": "A frase de sobrevivência: aponte e pergunte 这个汉语怎么说？ Não entendeu? 请您再说一遍."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "怎么样 é outra coisa: pergunta a opinião (这张光盘怎么样？ = que tal?)."
+      }
+    ]
+  },
+  {
+    "id": "c10-shibushi",
+    "capitulo": "cap10",
+    "ordem": 9,
+    "titulo": "……，是不是？",
+    "resumo": "Pedir confirmação do que já se imagina.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "No fim da afirmação, 是不是？ (ou 是吗？) pergunta esperando um sim."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "您学习汉语，是不是？",
+        "pinyin": "Nín xuéxí Hànyǔ, shì bu shì?",
+        "pt": "O senhor estuda chinês, não é?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "你喜欢中国音乐，是吗？",
+        "pinyin": "Nǐ xǐhuan Zhōngguó yīnyuè, shì ma?",
+        "pt": "Você gosta de música chinesa, né?"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "是啊！ — 不(是)。",
+        "pt": "sim! — não."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "No cap. 7 o 是不是 vinha no meio (他是不是老师？). Aqui ele fecha a frase, depois da vírgula."
+      }
+    ]
+  },
+  {
+    "id": "c10-chamar",
+    "capitulo": "cap10",
+    "ordem": 10,
+    "titulo": "先生, 师傅 e o vendedor",
+    "resumo": "Como chamar, e como o vendedor te atende.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "先生 é “senhor” para qualquer homem adulto, e também título de respeito para um professor ou especialista — de qualquer sexo. A mulher às vezes diz 我先生 do marido."
+      },
+      {
+        "tipo": "texto",
+        "pt": "师傅 é o tratamento respeitoso de quem trabalha: motorista, cozinheiro, vendedor, funcionário."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "您好，师傅。",
+        "pinyin": "Nín hǎo, shīfu.",
+        "pt": "Olá, mestre."
+      },
+      {
+        "tipo": "texto",
+        "pt": "As frases do balcão:"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "先生，您要什么？",
+        "pinyin": "Xiānsheng, nín yào shénme?",
+        "pt": "O que o senhor deseja?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "您还要什么？",
+        "pinyin": "Nín hái yào shénme?",
+        "pt": "Deseja mais alguma coisa?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "不要了，谢谢。",
+        "pinyin": "Bú yào le, xièxie.",
+        "pt": "Mais nada, obrigado."
+      }
+    ]
+  },
+  {
+    "id": "c10-hanzi",
+    "capitulo": "cap10",
+    "ordem": 11,
+    "titulo": "Em cima e embaixo",
+    "resumo": "Peças empilhadas: do mesmo tamanho, ou uma maior.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "A estrutura de cima para baixo tem quatro jeitos:"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "男 · 是",
+        "pt": "as duas partes do mesmo tamanho"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "兴 · 然 · 您",
+        "pt": "a de cima grande, a de baixo pequena"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "家 · 宿",
+        "pt": "a de cima pequena, a de baixo grande"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "意",
+        "pt": "três andares do mesmo tamanho"
+      },
+      {
+        "tipo": "texto",
+        "pt": "E o 斤, a medida da feira: o desenho antigo era um machado."
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "斤",
+        "pt": "jīn — meio quilo · 4 traços"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "毛",
+        "pt": "máo — pelo; dez centavos · 4 traços"
+      }
+    ]
   }
 ]
