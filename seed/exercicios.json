@@ -20108,5 +20108,2027 @@
         "pt": "ter um tempinho"
       }
     ]
+  },
+  {
+    "id": "c12-ordenar",
+    "capitulo": "cap12",
+    "ordem": 1,
+    "tipo": "ordenar",
+    "titulo": "Organize as frases",
+    "resumo": "As nove frases-chave da lição, e mais três do texto",
+    "origem": "Livro · p. 201 核心句 Key Sentences",
+    "itens": [
+      {
+        "pecas": [
+          "你",
+          "怎么",
+          "起床",
+          "还",
+          "不"
+        ],
+        "respostas": [
+          "你怎么还不起床？"
+        ],
+        "pinyin": "Nǐ zěnme hái bù qǐchuáng?",
+        "pt": "Por que você ainda não levantou?"
+      },
+      {
+        "pecas": [
+          "也",
+          "疼",
+          "疼",
+          "我",
+          "嗓子",
+          "头"
+        ],
+        "respostas": [
+          "我头疼，嗓子也疼。"
+        ],
+        "pinyin": "Wǒ tóu téng, sǎngzi yě téng.",
+        "pt": "Estou com dor de cabeça e de garganta."
+      },
+      {
+        "pecas": [
+          "去",
+          "我",
+          "看病",
+          "身体",
+          "不用",
+          "没问题"
+        ],
+        "respostas": [
+          "我身体没问题，不用去看病。"
+        ],
+        "pinyin": "Wǒ shēntǐ méi wèntí, búyòng qù kànbìng.",
+        "pt": "Estou bem, não preciso ir ao médico."
+      },
+      {
+        "pecas": [
+          "我",
+          "睡觉",
+          "不想",
+          "要",
+          "去",
+          "医院"
+        ],
+        "respostas": [
+          "我要睡觉，不想去医院。"
+        ],
+        "pinyin": "Wǒ yào shuìjiào, bù xiǎng qù yīyuàn.",
+        "pt": "Quero dormir, não quero ir ao hospital."
+      },
+      {
+        "pecas": [
+          "去",
+          "一起",
+          "我",
+          "你",
+          "跟"
+        ],
+        "respostas": [
+          "我跟你一起去。"
+        ],
+        "pinyin": "Wǒ gēn nǐ yìqǐ qù.",
+        "pt": "Vou com você."
+      },
+      {
+        "pecas": [
+          "穿",
+          "衣服",
+          "多",
+          "你",
+          "要",
+          "点儿"
+        ],
+        "respostas": [
+          "你要多穿点儿衣服。"
+        ],
+        "pinyin": "Nǐ yào duō chuān diǎnr yīfu.",
+        "pt": "Você precisa se agasalhar mais."
+      },
+      {
+        "pecas": [
+          "嗓子",
+          "有点儿",
+          "你",
+          "发炎"
+        ],
+        "respostas": [
+          "你嗓子有点儿发炎。"
+        ],
+        "pinyin": "Nǐ sǎngzi yǒudiǎnr fāyán.",
+        "pt": "Sua garganta está meio inflamada."
+      },
+      {
+        "pecas": [
+          "要不要",
+          "住院",
+          "他"
+        ],
+        "respostas": [
+          "他要不要住院？"
+        ],
+        "pinyin": "Tā yào bu yào zhùyuàn?",
+        "pt": "Ele precisa ser internado?"
+      },
+      {
+        "pecas": [
+          "吃",
+          "西药",
+          "还是",
+          "愿意",
+          "你",
+          "吃",
+          "中药",
+          "愿意"
+        ],
+        "respostas": [
+          "你愿意吃中药还是愿意吃西药？"
+        ],
+        "pinyin": "Nǐ yuànyì chī zhōngyào háishi yuànyì chī xīyào?",
+        "pt": "Você prefere remédio chinês ou ocidental?"
+      },
+      {
+        "pecas": [
+          "休息",
+          "你",
+          "这儿",
+          "在",
+          "一下"
+        ],
+        "respostas": [
+          "你在这儿休息一下。"
+        ],
+        "pinyin": "Nǐ zài zhèr xiūxi yíxià.",
+        "pt": "Descansa aqui um pouco."
+      },
+      {
+        "pecas": [
+          "你",
+          "我",
+          "给",
+          "去",
+          "挂号"
+        ],
+        "respostas": [
+          "我去给你挂号。"
+        ],
+        "pinyin": "Wǒ qù gěi nǐ guàhào.",
+        "pt": "Vou pegar a senha pra você."
+      },
+      {
+        "pecas": [
+          "你",
+          "不",
+          "哪儿",
+          "舒服"
+        ],
+        "respostas": [
+          "你哪儿不舒服？"
+        ],
+        "pinyin": "Nǐ nǎr bù shūfu?",
+        "pt": "O que você está sentindo?"
+      }
+    ]
+  },
+  {
+    "id": "c12-querer",
+    "capitulo": "cap12",
+    "ordem": 2,
+    "tipo": "responda",
+    "titulo": "Quer, precisa ou prefere?",
+    "resumo": "Doze escolhas: 要, 想, 愿意, 不用, 有点儿, 怎么, 每",
+    "origem": "Livro · pp. 196–207 注释 e 语法",
+    "itens": [
+      {
+        "texto": "Não precisa. — 他要不要住院？— ___。",
+        "opcoes": [
+          "不用",
+          "不要",
+          "不想"
+        ],
+        "resposta": "不用",
+        "pinyin": "Búyòng.",
+        "pt": "O “não precisa” do 要 é 不用"
+      },
+      {
+        "texto": "Não quer. — 你想不想去医院？— 我___去。",
+        "opcoes": [
+          "不想",
+          "不用",
+          "没有"
+        ],
+        "resposta": "不想",
+        "pinyin": "Wǒ bù xiǎng qù.",
+        "pt": "O “não quero” é 不想"
+      },
+      {
+        "texto": "Prefere o remédio chinês: 我___吃中药。",
+        "opcoes": [
+          "愿意",
+          "会",
+          "能"
+        ],
+        "resposta": "愿意",
+        "pinyin": "Wǒ yuànyì chī zhōngyào.",
+        "pt": "Estar disposto, preferir: 愿意"
+      },
+      {
+        "texto": "Ele acha que você devia ir: 我___，你应该去看病。",
+        "opcoes": [
+          "想",
+          "要",
+          "愿意"
+        ],
+        "resposta": "想",
+        "pinyin": "Wǒ xiǎng, nǐ yīnggāi qù kànbìng.",
+        "pt": "Aqui 想 é verbo comum: achar"
+      },
+      {
+        "texto": "Por causa do frio: 天气很冷，你___多穿衣服。",
+        "opcoes": [
+          "要",
+          "想",
+          "愿意"
+        ],
+        "resposta": "要",
+        "pinyin": "Tiānqì hěn lěng, nǐ yào duō chuān yīfu.",
+        "pt": "Necessidade: 要"
+      },
+      {
+        "texto": "Quer muito: 我很___学习音乐。",
+        "opcoes": [
+          "想",
+          "要",
+          "会"
+        ],
+        "resposta": "想",
+        "pinyin": "Wǒ hěn xiǎng xuéxí yīnyuè.",
+        "pt": "想 aceita 很; 要 não"
+      },
+      {
+        "texto": "Uma febre leve: 我___发烧。",
+        "opcoes": [
+          "有点儿",
+          "一点儿",
+          "一下"
+        ],
+        "resposta": "有点儿",
+        "pinyin": "Wǒ yǒudiǎnr fāshāo.",
+        "pt": "Antes do verbo: 有点儿"
+      },
+      {
+        "texto": "Um pouco de remédio: 你吃___药。",
+        "opcoes": [
+          "一点儿",
+          "有点儿",
+          "一下"
+        ],
+        "resposta": "一点儿",
+        "pinyin": "Nǐ chī yìdiǎnr yào.",
+        "pt": "Antes do substantivo: 一点儿"
+      },
+      {
+        "texto": "Espanto: 现在九点了，你___还不起床？",
+        "opcoes": [
+          "怎么",
+          "怎么样",
+          "什么"
+        ],
+        "resposta": "怎么",
+        "pinyin": "Nǐ zěnme hái bù qǐchuáng?",
+        "pt": "O motivo com surpresa: 怎么"
+      },
+      {
+        "texto": "Todo dia: 他___天都锻炼。",
+        "opcoes": [
+          "每",
+          "都",
+          "个"
+        ],
+        "resposta": "每",
+        "pinyin": "Tā měi tiān dōu duànliàn.",
+        "pt": "每天, sem classificador"
+      },
+      {
+        "texto": "Junto: 我跟你___去。",
+        "opcoes": [
+          "一起",
+          "也",
+          "都"
+        ],
+        "resposta": "一起",
+        "pinyin": "Wǒ gēn nǐ yìqǐ qù.",
+        "pt": "跟…一起"
+      },
+      {
+        "texto": "Pra ele: 我去___他挂号。",
+        "opcoes": [
+          "给",
+          "跟",
+          "在"
+        ],
+        "resposta": "给",
+        "pinyin": "Wǒ qù gěi tā guàhào.",
+        "pt": "给 + pessoa = para alguém"
+      }
+    ]
+  },
+  {
+    "id": "c12-substituir-1",
+    "capitulo": "cap12",
+    "ordem": 3,
+    "tipo": "substituir",
+    "titulo": "Substitua 1",
+    "resumo": "Querer, escolher com 还是 e precisar: 14 trocas",
+    "origem": "Livro · p. 202 句型替换 Pattern drills (1)–(4)",
+    "glossario": [
+      {
+        "hanzi": "加拿大",
+        "pinyin": "Jiānádà",
+        "pt": "Canadá"
+      },
+      {
+        "hanzi": "京剧",
+        "pinyin": "jīngjù",
+        "pt": "ópera de Pequim"
+      },
+      {
+        "hanzi": "商场",
+        "pinyin": "shāngchǎng",
+        "pt": "shopping"
+      },
+      {
+        "hanzi": "英文",
+        "pinyin": "Yīngwén",
+        "pt": "inglês (escrito)"
+      },
+      {
+        "hanzi": "报",
+        "pinyin": "bào",
+        "pt": "jornal"
+      },
+      {
+        "hanzi": "寿面",
+        "pinyin": "shòumiàn",
+        "pt": "macarrão da longevidade"
+      },
+      {
+        "hanzi": "开刀",
+        "pinyin": "kāidāo",
+        "pt": "operar"
+      },
+      {
+        "hanzi": "化验",
+        "pinyin": "huàyàn",
+        "pt": "fazer exame"
+      },
+      {
+        "hanzi": "血",
+        "pinyin": "xiě",
+        "pt": "sangue"
+      },
+      {
+        "hanzi": "大便",
+        "pinyin": "dàbiàn",
+        "pt": "fezes"
+      },
+      {
+        "hanzi": "小便",
+        "pinyin": "xiǎobiàn",
+        "pt": "urina"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你想不想{0}{1}？",
+            "pinyin": "Nǐ xiǎng bu xiǎng qù Jiānádà?"
+          },
+          {
+            "quem": "B",
+            "texto": "我很想{0}{1}。",
+            "pinyin": "Wǒ hěn xiǎng qù Jiānádà."
+          }
+        ],
+        "modelo": [
+          "学习",
+          "音乐"
+        ],
+        "cartao": "去 · 加拿大",
+        "respostas": [
+          "去",
+          "加拿大"
+        ],
+        "distratores": [
+          "认识",
+          "看"
+        ],
+        "pt": "— Quer ir ao Canadá? — Quero muito."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你想不想{0}{1}？",
+            "pinyin": "Nǐ xiǎng bu xiǎng rènshi Chén lǎoshī?"
+          },
+          {
+            "quem": "B",
+            "texto": "我很想{0}{1}。",
+            "pinyin": "Wǒ hěn xiǎng rènshi Chén lǎoshī."
+          }
+        ],
+        "modelo": [
+          "学习",
+          "音乐"
+        ],
+        "cartao": "认识 · 陈老师",
+        "respostas": [
+          "认识",
+          "陈老师"
+        ],
+        "distratores": [
+          "去",
+          "看"
+        ],
+        "pt": "— Quer conhecer a professora Chen? — Quero muito."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你想不想{0}{1}？",
+            "pinyin": "Nǐ xiǎng bu xiǎng kàn jīngjù?"
+          },
+          {
+            "quem": "B",
+            "texto": "我很想{0}{1}。",
+            "pinyin": "Wǒ hěn xiǎng kàn jīngjù."
+          }
+        ],
+        "modelo": [
+          "学习",
+          "音乐"
+        ],
+        "cartao": "看 · 京剧",
+        "respostas": [
+          "看",
+          "京剧"
+        ],
+        "distratores": [
+          "去",
+          "认识"
+        ],
+        "pt": "— Quer ver ópera de Pequim? — Quero muito."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在五点，你要{0}还是要{1}？",
+            "pinyin": "Xiànzài wǔ diǎn, nǐ yào huí jiā háishi yào qù shāngchǎng?"
+          },
+          {
+            "quem": "B",
+            "texto": "我要{1}。",
+            "pinyin": "Wǒ yào qù shāngchǎng."
+          },
+          {
+            "quem": "A",
+            "texto": "我不想{1}，我要{0}。",
+            "pinyin": "Wǒ bù xiǎng qù shāngchǎng, wǒ yào huí jiā."
+          }
+        ],
+        "modelo": [
+          "学习",
+          "锻炼"
+        ],
+        "cartao": "回家 · 去商场",
+        "respostas": [
+          "回家",
+          "去商场"
+        ],
+        "distratores": [
+          "看书",
+          "写汉字"
+        ],
+        "pt": "— Vai pra casa ou ao shopping? — Ao shopping."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在五点，你要{0}还是要{1}？",
+            "pinyin": "Xiànzài wǔ diǎn, nǐ yào kàn shū háishi yào xiě Hànzì?"
+          },
+          {
+            "quem": "B",
+            "texto": "我要{1}。",
+            "pinyin": "Wǒ yào xiě Hànzì."
+          },
+          {
+            "quem": "A",
+            "texto": "我不想{1}，我要{0}。",
+            "pinyin": "Wǒ bù xiǎng xiě Hànzì, wǒ yào kàn shū."
+          }
+        ],
+        "modelo": [
+          "学习",
+          "锻炼"
+        ],
+        "cartao": "看书 · 写汉字",
+        "respostas": [
+          "看书",
+          "写汉字"
+        ],
+        "distratores": [
+          "回家",
+          "去商场"
+        ],
+        "pt": "— Vai ler ou escrever caracteres? — Escrever."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在五点，你要{0}还是要{1}？",
+            "pinyin": "Xiànzài wǔ diǎn, nǐ yào qù mǎi yīfu háishi yào qù mǎi píngguǒ?"
+          },
+          {
+            "quem": "B",
+            "texto": "我要{1}。",
+            "pinyin": "Wǒ yào qù mǎi píngguǒ."
+          },
+          {
+            "quem": "A",
+            "texto": "我不想{1}，我要{0}。",
+            "pinyin": "Wǒ bù xiǎng qù mǎi píngguǒ, wǒ yào qù mǎi yīfu."
+          }
+        ],
+        "modelo": [
+          "学习",
+          "锻炼"
+        ],
+        "cartao": "去买衣服 · 去买苹果",
+        "respostas": [
+          "去买衣服",
+          "去买苹果"
+        ],
+        "distratores": [
+          "回家",
+          "去商场"
+        ],
+        "pt": "— Vai comprar roupa ou maçã? — Maçã."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在五点，你要{0}还是要{1}？",
+            "pinyin": "Xiànzài wǔ diǎn, nǐ yào kàn Zhōngwén bào háishi yào kàn Yīngwén bào?"
+          },
+          {
+            "quem": "B",
+            "texto": "我要{1}。",
+            "pinyin": "Wǒ yào kàn Yīngwén bào."
+          },
+          {
+            "quem": "A",
+            "texto": "我不想{1}，我要{0}。",
+            "pinyin": "Wǒ bù xiǎng kàn Yīngwén bào, wǒ yào kàn Zhōngwén bào."
+          }
+        ],
+        "modelo": [
+          "学习",
+          "锻炼"
+        ],
+        "cartao": "看中文报 · 看英文报",
+        "respostas": [
+          "看中文报",
+          "看英文报"
+        ],
+        "distratores": [
+          "回家",
+          "去商场"
+        ],
+        "pt": "— Vai ler jornal em chinês ou em inglês? — Em inglês."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你愿意{0}还是愿意{1}？",
+            "pinyin": "Nǐ yuànyì chī dàngāo háishi yuànyì chī shòumiàn?"
+          },
+          {
+            "quem": "B",
+            "texto": "我愿意{0}。你呢？",
+            "pinyin": "Wǒ yuànyì chī dàngāo. Nǐ ne?"
+          },
+          {
+            "quem": "A",
+            "texto": "我愿意{1}。",
+            "pinyin": "Wǒ yuànyì chī shòumiàn."
+          }
+        ],
+        "modelo": [
+          "吃中药",
+          "吃西药"
+        ],
+        "cartao": "吃蛋糕 · 吃寿面",
+        "respostas": [
+          "吃蛋糕",
+          "吃寿面"
+        ],
+        "distratores": [
+          "学习语言",
+          "学习文学"
+        ],
+        "pt": "— Prefere bolo ou macarrão da longevidade?"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你愿意{0}还是愿意{1}？",
+            "pinyin": "Nǐ yuànyì xuéxí yǔyán háishi yuànyì xuéxí wénxué?"
+          },
+          {
+            "quem": "B",
+            "texto": "我愿意{0}。你呢？",
+            "pinyin": "Wǒ yuànyì xuéxí yǔyán. Nǐ ne?"
+          },
+          {
+            "quem": "A",
+            "texto": "我愿意{1}。",
+            "pinyin": "Wǒ yuànyì xuéxí wénxué."
+          }
+        ],
+        "modelo": [
+          "吃中药",
+          "吃西药"
+        ],
+        "cartao": "学习语言 · 学习文学",
+        "respostas": [
+          "学习语言",
+          "学习文学"
+        ],
+        "distratores": [
+          "吃蛋糕",
+          "吃寿面"
+        ],
+        "pt": "— Prefere estudar línguas ou literatura?"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你愿意{0}还是愿意{1}？",
+            "pinyin": "Nǐ yuànyì qù yóuyǒng háishi yuànyì qù dǎ qiú?"
+          },
+          {
+            "quem": "B",
+            "texto": "我愿意{0}。你呢？",
+            "pinyin": "Wǒ yuànyì qù yóuyǒng. Nǐ ne?"
+          },
+          {
+            "quem": "A",
+            "texto": "我愿意{1}。",
+            "pinyin": "Wǒ yuànyì qù dǎ qiú."
+          }
+        ],
+        "modelo": [
+          "吃中药",
+          "吃西药"
+        ],
+        "cartao": "去游泳 · 去打球",
+        "respostas": [
+          "去游泳",
+          "去打球"
+        ],
+        "distratores": [
+          "吃蛋糕",
+          "吃寿面"
+        ],
+        "pt": "— Prefere nadar ou jogar bola?"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你愿意{0}还是愿意{1}？",
+            "pinyin": "Nǐ yuànyì jīntiān qù háishi yuànyì míngtiān qù?"
+          },
+          {
+            "quem": "B",
+            "texto": "我愿意{0}。你呢？",
+            "pinyin": "Wǒ yuànyì jīntiān qù. Nǐ ne?"
+          },
+          {
+            "quem": "A",
+            "texto": "我愿意{1}。",
+            "pinyin": "Wǒ yuànyì míngtiān qù."
+          }
+        ],
+        "modelo": [
+          "吃中药",
+          "吃西药"
+        ],
+        "cartao": "今天去 · 明天去",
+        "respostas": [
+          "今天去",
+          "明天去"
+        ],
+        "distratores": [
+          "吃蛋糕",
+          "吃寿面"
+        ],
+        "pt": "— Prefere ir hoje ou amanhã?"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你愿意{0}还是愿意{1}？",
+            "pinyin": "Nǐ yuànyì shàngwǔ shàngkè háishi yuànyì xiàwǔ shàngkè?"
+          },
+          {
+            "quem": "B",
+            "texto": "我愿意{0}。你呢？",
+            "pinyin": "Wǒ yuànyì shàngwǔ shàngkè. Nǐ ne?"
+          },
+          {
+            "quem": "A",
+            "texto": "我愿意{1}。",
+            "pinyin": "Wǒ yuànyì xiàwǔ shàngkè."
+          }
+        ],
+        "modelo": [
+          "吃中药",
+          "吃西药"
+        ],
+        "cartao": "上午上课 · 下午上课",
+        "respostas": [
+          "上午上课",
+          "下午上课"
+        ],
+        "distratores": [
+          "吃蛋糕",
+          "吃寿面"
+        ],
+        "pt": "— Prefere aula de manhã ou à tarde?"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "医生，他要不要{0}？",
+            "pinyin": "Yīshēng, tā yào bu yào kāidāo?"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}。",
+            "pinyin": "Búyòng."
+          }
+        ],
+        "modelo": [
+          "住院",
+          "不用"
+        ],
+        "cartao": "开刀 · 不用",
+        "respostas": [
+          "开刀",
+          "不用"
+        ],
+        "distratores": [
+          "化验血",
+          "化验大便"
+        ],
+        "pt": "— Precisa operar? — Não precisa."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "医生，他要不要{0}？",
+            "pinyin": "Yīshēng, tā yào bu yào huàyàn xiě?"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}。",
+            "pinyin": "Yào."
+          }
+        ],
+        "modelo": [
+          "住院",
+          "不用"
+        ],
+        "cartao": "化验血 · 要",
+        "respostas": [
+          "化验血",
+          "要"
+        ],
+        "distratores": [
+          "开刀",
+          "化验大便"
+        ],
+        "pt": "— Precisa fazer exame de sangue? — Precisa."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "医生，他要不要{0}？",
+            "pinyin": "Yīshēng, tā yào bu yào huàyàn dàbiàn?"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}。",
+            "pinyin": "Búyòng."
+          }
+        ],
+        "modelo": [
+          "住院",
+          "不用"
+        ],
+        "cartao": "化验大便 · 不用",
+        "respostas": [
+          "化验大便",
+          "不用"
+        ],
+        "distratores": [
+          "开刀",
+          "化验血"
+        ],
+        "pt": "— Precisa fazer exame de fezes? — Não precisa."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "医生，他要不要{0}？",
+            "pinyin": "Yīshēng, tā yào bu yào huàyàn xiǎobiàn?"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}。",
+            "pinyin": "Yào."
+          }
+        ],
+        "modelo": [
+          "住院",
+          "不用"
+        ],
+        "cartao": "化验小便 · 要",
+        "respostas": [
+          "化验小便",
+          "要"
+        ],
+        "distratores": [
+          "开刀",
+          "化验血"
+        ],
+        "pt": "— Precisa fazer exame de urina? — Precisa."
+      }
+    ]
+  },
+  {
+    "id": "c12-substituir-2",
+    "capitulo": "cap12",
+    "ordem": 4,
+    "tipo": "substituir",
+    "titulo": "Substitua 2",
+    "resumo": "O que dói, como vai, com quem e todo dia: 12 trocas",
+    "origem": "Livro · pp. 202–203 句型替换 Pattern drills (5)–(8)",
+    "glossario": [
+      {
+        "hanzi": "牙",
+        "pinyin": "yá",
+        "pt": "dente"
+      },
+      {
+        "hanzi": "肚子",
+        "pinyin": "dùzi",
+        "pt": "barriga"
+      },
+      {
+        "hanzi": "生活",
+        "pinyin": "shēnghuó",
+        "pt": "vida"
+      },
+      {
+        "hanzi": "快乐",
+        "pinyin": "kuàilè",
+        "pt": "alegre"
+      },
+      {
+        "hanzi": "中午",
+        "pinyin": "zhōngwǔ",
+        "pt": "meio-dia"
+      },
+      {
+        "hanzi": "住",
+        "pinyin": "zhù",
+        "pt": "morar"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在是{0}，你怎么还不{1}？",
+            "pinyin": "Xiànzài shì jiǔ diǎn wǔshíwǔ, nǐ zěnme hái bù qù shàngkè?"
+          },
+          {
+            "quem": "B",
+            "texto": "我不太舒服。",
+            "pinyin": "Wǒ bú tài shūfu."
+          },
+          {
+            "quem": "A",
+            "texto": "你哪儿不舒服？",
+            "pinyin": "Nǐ nǎr bù shūfu?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{2}有点儿疼。",
+            "pinyin": "Wǒ sǎngzi yǒudiǎnr téng."
+          }
+        ],
+        "modelo": [
+          "八点一刻",
+          "起床",
+          "头"
+        ],
+        "cartao": "九点五十五 · 去上课 · 嗓子",
+        "respostas": [
+          "九点五十五",
+          "去上课",
+          "嗓子"
+        ],
+        "distratores": [
+          "四点五十五",
+          "十一点五十五"
+        ],
+        "pt": "9:55, ainda não foi à aula: a garganta dói."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在是{0}，你怎么还不{1}？",
+            "pinyin": "Xiànzài shì sì diǎn wǔshíwǔ, nǐ zěnme hái bù qù duànliàn?"
+          },
+          {
+            "quem": "B",
+            "texto": "我不太舒服。",
+            "pinyin": "Wǒ bú tài shūfu."
+          },
+          {
+            "quem": "A",
+            "texto": "你哪儿不舒服？",
+            "pinyin": "Nǐ nǎr bù shūfu?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{2}有点儿疼。",
+            "pinyin": "Wǒ yá yǒudiǎnr téng."
+          }
+        ],
+        "modelo": [
+          "八点一刻",
+          "起床",
+          "头"
+        ],
+        "cartao": "四点五十五 · 去锻炼 · 牙",
+        "respostas": [
+          "四点五十五",
+          "去锻炼",
+          "牙"
+        ],
+        "distratores": [
+          "九点五十五",
+          "十一点五十五"
+        ],
+        "pt": "4:55, ainda não foi se exercitar: o dente dói."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在是{0}，你怎么还不{1}？",
+            "pinyin": "Xiànzài shì shíyī diǎn wǔshíwǔ, nǐ zěnme hái bù shuìjiào?"
+          },
+          {
+            "quem": "B",
+            "texto": "我不太舒服。",
+            "pinyin": "Wǒ bú tài shūfu."
+          },
+          {
+            "quem": "A",
+            "texto": "你哪儿不舒服？",
+            "pinyin": "Nǐ nǎr bù shūfu?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{2}有点儿疼。",
+            "pinyin": "Wǒ dùzi yǒudiǎnr téng."
+          }
+        ],
+        "modelo": [
+          "八点一刻",
+          "起床",
+          "头"
+        ],
+        "cartao": "十一点五十五 · 睡觉 · 肚子",
+        "respostas": [
+          "十一点五十五",
+          "睡觉",
+          "肚子"
+        ],
+        "distratores": [
+          "九点五十五",
+          "四点五十五"
+        ],
+        "pt": "11:55, ainda não foi dormir: a barriga dói."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你常常去看你朋友吗？",
+            "pinyin": "Nǐ chángcháng qù kàn nǐ péngyou ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我常常去看他。",
+            "pinyin": "Wǒ chángcháng qù kàn tā."
+          },
+          {
+            "quem": "A",
+            "texto": "他{0}怎么样？",
+            "pinyin": "Tā gōngzuò zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "他{0}{1}。",
+            "pinyin": "Tā gōngzuò yǒudiǎnr máng."
+          }
+        ],
+        "modelo": [
+          "身体",
+          "没问题"
+        ],
+        "cartao": "工作 · 有点儿忙",
+        "respostas": [
+          "工作",
+          "有点儿忙"
+        ],
+        "distratores": [
+          "学习",
+          "生活"
+        ],
+        "pt": "— Como vai o trabalho dele? — Meio corrido."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你常常去看你朋友吗？",
+            "pinyin": "Nǐ chángcháng qù kàn nǐ péngyou ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我常常去看他。",
+            "pinyin": "Wǒ chángcháng qù kàn tā."
+          },
+          {
+            "quem": "A",
+            "texto": "他{0}怎么样？",
+            "pinyin": "Tā xuéxí zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "他{0}{1}。",
+            "pinyin": "Tā xuéxí bú tài hǎo."
+          }
+        ],
+        "modelo": [
+          "身体",
+          "没问题"
+        ],
+        "cartao": "学习 · 不太好",
+        "respostas": [
+          "学习",
+          "不太好"
+        ],
+        "distratores": [
+          "工作",
+          "生活"
+        ],
+        "pt": "— E os estudos? — Não muito bem."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你常常去看你朋友吗？",
+            "pinyin": "Nǐ chángcháng qù kàn nǐ péngyou ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我常常去看他。",
+            "pinyin": "Wǒ chángcháng qù kàn tā."
+          },
+          {
+            "quem": "A",
+            "texto": "他{0}怎么样？",
+            "pinyin": "Tā shēnghuó zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "他{0}{1}。",
+            "pinyin": "Tā shēnghuó hěn kuàilè."
+          }
+        ],
+        "modelo": [
+          "身体",
+          "没问题"
+        ],
+        "cartao": "生活 · 很快乐",
+        "respostas": [
+          "生活",
+          "很快乐"
+        ],
+        "distratores": [
+          "工作",
+          "学习"
+        ],
+        "pt": "— E a vida? — Muito alegre."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他跟谁一起{0}？",
+            "pinyin": "Tā gēn shéi yìqǐ zhù?"
+          },
+          {
+            "quem": "B",
+            "texto": "他跟{1}一起{0}。",
+            "pinyin": "Tā gēn tā péngyou yìqǐ zhù."
+          }
+        ],
+        "modelo": [
+          "去",
+          "力波"
+        ],
+        "cartao": "住 · 他朋友",
+        "respostas": [
+          "住",
+          "他朋友"
+        ],
+        "distratores": [
+          "锻炼",
+          "打球"
+        ],
+        "pt": "— Com quem ele mora? — Com o amigo."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他跟谁一起{0}？",
+            "pinyin": "Tā gēn shéi yìqǐ duànliàn?"
+          },
+          {
+            "quem": "B",
+            "texto": "他跟{1}一起{0}。",
+            "pinyin": "Tā gēn lǎoshī yìqǐ duànliàn."
+          }
+        ],
+        "modelo": [
+          "去",
+          "力波"
+        ],
+        "cartao": "锻炼 · 老师",
+        "respostas": [
+          "锻炼",
+          "老师"
+        ],
+        "distratores": [
+          "住",
+          "打球"
+        ],
+        "pt": "— Com quem ele se exercita? — Com o professor."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他跟谁一起{0}？",
+            "pinyin": "Tā gēn shéi yìqǐ dǎ qiú?"
+          },
+          {
+            "quem": "B",
+            "texto": "他跟{1}一起{0}。",
+            "pinyin": "Tā gēn Zhōngguó péngyou yìqǐ dǎ qiú."
+          }
+        ],
+        "modelo": [
+          "去",
+          "力波"
+        ],
+        "cartao": "打球 · 中国朋友",
+        "respostas": [
+          "打球",
+          "中国朋友"
+        ],
+        "distratores": [
+          "住",
+          "锻炼"
+        ],
+        "pt": "— Com quem ele joga bola? — Com amigos chineses."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你每天{0}都做什么？",
+            "pinyin": "Nǐ měi tiān zhōngwǔ dōu zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我每天{0}都{1}。",
+            "pinyin": "Wǒ měi tiān zhōngwǔ dōu kàn shū."
+          }
+        ],
+        "modelo": [
+          "晚上",
+          "写汉字"
+        ],
+        "cartao": "中午 · 看书",
+        "respostas": [
+          "中午",
+          "看书"
+        ],
+        "distratores": [
+          "下午",
+          "上午"
+        ],
+        "pt": "— O que faz todo dia ao meio-dia? — Leio."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你每天{0}都做什么？",
+            "pinyin": "Nǐ měi tiān xiàwǔ dōu zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我每天{0}都{1}。",
+            "pinyin": "Wǒ měi tiān xiàwǔ dōu duànliàn shēntǐ."
+          }
+        ],
+        "modelo": [
+          "晚上",
+          "写汉字"
+        ],
+        "cartao": "下午 · 锻炼身体",
+        "respostas": [
+          "下午",
+          "锻炼身体"
+        ],
+        "distratores": [
+          "中午",
+          "上午"
+        ],
+        "pt": "— E toda tarde? — Me exercito."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你每天{0}都做什么？",
+            "pinyin": "Nǐ měi tiān shàngwǔ dōu zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我每天{0}都{1}。",
+            "pinyin": "Wǒ měi tiān shàngwǔ dōu shàngkè."
+          }
+        ],
+        "modelo": [
+          "晚上",
+          "写汉字"
+        ],
+        "cartao": "上午 · 上课",
+        "respostas": [
+          "上午",
+          "上课"
+        ],
+        "distratores": [
+          "中午",
+          "下午"
+        ],
+        "pt": "— E toda manhã? — Tenho aula."
+      }
+    ]
+  },
+  {
+    "id": "c12-conversa",
+    "capitulo": "cap12",
+    "ordem": 5,
+    "tipo": "lacuna",
+    "titulo": "Complete a conversa",
+    "resumo": "Dez diálogos: a saúde, a vontade e a necessidade",
+    "origem": "Livro · p. 204 会话练习",
+    "glossario": [
+      {
+        "hanzi": "很少",
+        "pinyin": "hěn shǎo",
+        "pt": "raramente"
+      },
+      {
+        "hanzi": "市场",
+        "pinyin": "shìchǎng",
+        "pt": "mercado"
+      },
+      {
+        "hanzi": "太极拳",
+        "pinyin": "tàijíquán",
+        "pt": "tai chi"
+      },
+      {
+        "hanzi": "孩子们",
+        "pinyin": "háizimen",
+        "pt": "as crianças"
+      },
+      {
+        "hanzi": "当然",
+        "pinyin": "dāngrán",
+        "pt": "claro"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你怎么样？不太舒服吗？",
+            "pinyin": "Nǐ zěnmeyàng? Bú tài shūfu ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我___有点儿疼。",
+            "pinyin": "Wǒ tóu yǒudiǎnr téng."
+          },
+          {
+            "quem": "A",
+            "texto": "要不要去医院？",
+            "pinyin": "Yào bu yào qù yīyuàn?"
+          },
+          {
+            "quem": "B",
+            "texto": "不用，我想休息一下。",
+            "pinyin": "Búyòng, wǒ xiǎng xiūxi yíxià."
+          }
+        ],
+        "opcoes": [
+          "头",
+          "衣服",
+          "身体好"
+        ],
+        "resposta": "头",
+        "pt": "— Não está bem? — A cabeça dói um pouco. — Vai ao hospital? — Não, só quero descansar."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我今天怎么全身不舒服？",
+            "pinyin": "Wǒ jīntiān zěnme quánshēn bù shūfu?"
+          },
+          {
+            "quem": "B",
+            "texto": "啊，你___发烧。你现在不能去上课，要休息一下。",
+            "pinyin": "À, nǐ yǒudiǎnr fāshāo. Nǐ xiànzài bù néng qù shàngkè, yào xiūxi yíxià."
+          },
+          {
+            "quem": "A",
+            "texto": "你跟陈老师说一下，好吗？",
+            "pinyin": "Nǐ gēn Chén lǎoshī shuō yíxià, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "没问题。",
+            "pinyin": "Méi wèntí."
+          }
+        ],
+        "opcoes": [
+          "有点儿",
+          "一点儿",
+          "一下"
+        ],
+        "resposta": "有点儿",
+        "pt": "Febre leve, antes do verbo: 有点儿"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你身体真好。",
+            "pinyin": "Nǐ shēntǐ zhēn hǎo."
+          },
+          {
+            "quem": "B",
+            "texto": "是啊，我___去医院。",
+            "pinyin": "Shì a, wǒ hěn shǎo qù yīyuàn."
+          }
+        ],
+        "opcoes": [
+          "很少",
+          "很多",
+          "都"
+        ],
+        "resposta": "很少",
+        "pt": "— Que saúde! — É, quase nunca vou ao hospital."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你每天都___身体吗？",
+            "pinyin": "Nǐ měi tiān dōu duànliàn shēntǐ ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我每天下午都锻炼。",
+            "pinyin": "Wǒ měi tiān xiàwǔ dōu duànliàn."
+          }
+        ],
+        "opcoes": [
+          "锻炼",
+          "休息",
+          "看病"
+        ],
+        "resposta": "锻炼",
+        "pt": "— Você se exercita todo dia? — Toda tarde."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "明天是星期天，你想做什么？",
+            "pinyin": "Míngtiān shì xīngqītiān, nǐ xiǎng zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我___在家休息。",
+            "pinyin": "Wǒ xiǎng zài jiā xiūxi."
+          },
+          {
+            "quem": "A",
+            "texto": "我要去市场买点儿东西。",
+            "pinyin": "Wǒ yào qù shìchǎng mǎi diǎnr dōngxi."
+          }
+        ],
+        "opcoes": [
+          "想",
+          "会",
+          "能"
+        ],
+        "resposta": "想",
+        "pt": "Plano, vontade: 想"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你明天有时间吗？我们去打球，___？",
+            "pinyin": "Nǐ míngtiān yǒu shíjiān ma? Wǒmen qù dǎ qiú, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "对不起，我明天要去学太极拳。",
+            "pinyin": "Duìbuqǐ, wǒ míngtiān yào qù xué tàijíquán."
+          }
+        ],
+        "opcoes": [
+          "好吗",
+          "还是",
+          "是吗"
+        ],
+        "resposta": "好吗",
+        "pt": "O convite fecha com 好吗"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你会打太极拳吗？",
+            "pinyin": "Nǐ huì dǎ tàijíquán ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我会一点儿。",
+            "pinyin": "Wǒ huì yìdiǎnr."
+          },
+          {
+            "quem": "A",
+            "texto": "太好了！我___学，你能教我吗？",
+            "pinyin": "Tài hǎo le! Wǒ xiǎng xué, nǐ néng jiāo wǒ ma?"
+          }
+        ],
+        "opcoes": [
+          "想",
+          "会",
+          "能"
+        ],
+        "resposta": "想",
+        "pt": "Ainda não sabe: quer aprender"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你为什么想学习汉语？",
+            "pinyin": "Nǐ wèi shénme xiǎng xuéxí Hànyǔ?"
+          },
+          {
+            "quem": "B",
+            "texto": "我喜欢汉语。我___做一个汉语老师。",
+            "pinyin": "Wǒ xǐhuan Hànyǔ. Wǒ xiǎng zuò yí ge Hànyǔ lǎoshī."
+          },
+          {
+            "quem": "A",
+            "texto": "我也喜欢教孩子们汉语。",
+            "pinyin": "Wǒ yě xǐhuan jiāo háizimen Hànyǔ."
+          }
+        ],
+        "opcoes": [
+          "想",
+          "会",
+          "不用"
+        ],
+        "resposta": "想",
+        "pt": "Um plano: 想做"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "医生，他要不要住院？",
+            "pinyin": "Yīshēng, tā yào bu yào zhùyuàn?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。他要多喝水，还要吃点儿药。",
+            "pinyin": "Búyòng. Tā yào duō hē shuǐ, hái yào chī diǎnr yào."
+          }
+        ],
+        "opcoes": [
+          "不用",
+          "不要",
+          "没有"
+        ],
+        "resposta": "不用",
+        "pt": "Não precisa: 不用"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在去___下午去？",
+            "pinyin": "Xiànzài qù háishi xiàwǔ qù?"
+          },
+          {
+            "quem": "B",
+            "texto": "当然现在去，我跟你一起去。",
+            "pinyin": "Dāngrán xiànzài qù, wǒ gēn nǐ yìqǐ qù."
+          }
+        ],
+        "opcoes": [
+          "还是",
+          "或者",
+          "吗"
+        ],
+        "resposta": "还是",
+        "pt": "Pergunta de escolha: 还是"
+      }
+    ]
+  },
+  {
+    "id": "c12-leitura",
+    "capitulo": "cap12",
+    "ordem": 6,
+    "tipo": "leitura",
+    "titulo": "Leitura: V ou F",
+    "resumo": "O Ma Dawei no médico, contado pelo Ding Libo, em oito afirmações",
+    "origem": "Livro · p. 205 阅读与复述 Reading Comprehension",
+    "opcoes": [
+      "V",
+      "F"
+    ],
+    "leitura": {
+      "texto": "大为，你怎么还不起床？什么？你头疼？你全身都不舒服？你要睡觉，不想起床？你应该去看病。你要睡觉，不愿意去医院？大为，你不能睡觉，你应该去医院看病。我跟你一起去。现在去还是下午去？当然现在去。我们应该现在去。\n医生，他是8号，他的中文名字叫马大为，今年22岁。他头疼，全身都不舒服。您给他看一下吧。您说他发烧，嗓子还有点儿发炎，是感冒。他要不要住院？不用住院，要吃药。大为，你愿意吃中药还是愿意吃西药？你可以吃西药。你不愿意吃西药？你愿意吃中药？好吧，医生，您能不能给他开一点儿中药？"
+    },
+    "glossario": [
+      {
+        "hanzi": "名字",
+        "pinyin": "míngzi",
+        "pt": "nome"
+      },
+      {
+        "hanzi": "开",
+        "pinyin": "kāi",
+        "pt": "receitar"
+      },
+      {
+        "hanzi": "号",
+        "pinyin": "hào",
+        "pt": "número"
+      }
+    ],
+    "itens": [
+      {
+        "afirmacao": "马大为头疼，全身都不舒服。",
+        "resposta": "V",
+        "pinyin": "Mǎ Dàwéi tóu téng, quánshēn dōu bù shūfu.",
+        "pt": "O Ma Dawei está com dor de cabeça e mal no corpo todo.",
+        "por": "你头疼？你全身都不舒服？"
+      },
+      {
+        "afirmacao": "马大为很想去医院。",
+        "resposta": "F",
+        "pinyin": "Mǎ Dàwéi hěn xiǎng qù yīyuàn.",
+        "pt": "O Ma Dawei quer muito ir ao hospital.",
+        "por": "你要睡觉，不愿意去医院？"
+      },
+      {
+        "afirmacao": "他们下午去医院。",
+        "resposta": "F",
+        "pinyin": "Tāmen xiàwǔ qù yīyuàn.",
+        "pt": "Eles vão ao hospital à tarde.",
+        "por": "当然现在去。"
+      },
+      {
+        "afirmacao": "马大为是8号。",
+        "resposta": "V",
+        "pinyin": "Mǎ Dàwéi shì bā hào.",
+        "pt": "O Ma Dawei é o número 8.",
+        "por": "医生，他是8号。"
+      },
+      {
+        "afirmacao": "马大为今年二十岁。",
+        "resposta": "F",
+        "pinyin": "Mǎ Dàwéi jīnnián èrshí suì.",
+        "pt": "O Ma Dawei tem vinte anos.",
+        "por": "今年22岁。"
+      },
+      {
+        "afirmacao": "医生说马大为是感冒。",
+        "resposta": "V",
+        "pinyin": "Yīshēng shuō Mǎ Dàwéi shì gǎnmào.",
+        "pt": "O médico diz que o Ma Dawei está gripado.",
+        "por": "您说他发烧，嗓子还有点儿发炎，是感冒。"
+      },
+      {
+        "afirmacao": "马大为要住院。",
+        "resposta": "F",
+        "pinyin": "Mǎ Dàwéi yào zhùyuàn.",
+        "pt": "O Ma Dawei precisa ser internado.",
+        "por": "不用住院，要吃药。"
+      },
+      {
+        "afirmacao": "马大为愿意吃中药。",
+        "resposta": "V",
+        "pinyin": "Mǎ Dàwéi yuànyì chī zhōngyào.",
+        "pt": "O Ma Dawei prefere remédio chinês.",
+        "por": "你不愿意吃西药？你愿意吃中药？"
+      }
+    ]
+  },
+  {
+    "id": "c12-corrigir",
+    "capitulo": "cap12",
+    "ordem": 7,
+    "tipo": "corrigir",
+    "titulo": "Corrija as frases",
+    "resumo": "Onze frases: 有点儿 / 一点儿, 还是, 不想 / 不用, 每 e 一起",
+    "origem": "Livro · pp. 196–207 注释 e 语法",
+    "itens": [
+      {
+        "errada": "我一点儿发烧。",
+        "respostas": [
+          "我有点儿发烧。"
+        ],
+        "pinyin": "Wǒ yǒudiǎnr fāshāo.",
+        "nota": "Antes do verbo é 有点儿."
+      },
+      {
+        "errada": "你吃有点儿药。",
+        "respostas": [
+          "你吃一点儿药。",
+          "你吃点儿药。"
+        ],
+        "pinyin": "Nǐ chī yìdiǎnr yào.",
+        "nota": "Antes do substantivo é 一点儿."
+      },
+      {
+        "errada": "你怎么样还不起床？",
+        "respostas": [
+          "你怎么还不起床？"
+        ],
+        "pinyin": "Nǐ zěnme hái bù qǐchuáng?",
+        "nota": "Pro motivo, só 怎么."
+      },
+      {
+        "errada": "你愿意吃中药还是愿意吃西药吗？",
+        "respostas": [
+          "你愿意吃中药还是愿意吃西药？"
+        ],
+        "pinyin": "Nǐ yuànyì chī zhōngyào háishi yuànyì chī xīyào?",
+        "nota": "Pergunta com 还是 não leva 吗."
+      },
+      {
+        "errada": "你是老师还是是学生？",
+        "respostas": [
+          "你是老师还是学生？"
+        ],
+        "pinyin": "Nǐ shì lǎoshī háishi xuésheng?",
+        "nota": "Com 是, o segundo 是 some."
+      },
+      {
+        "errada": "我每个天都锻炼。",
+        "respostas": [
+          "我每天都锻炼。"
+        ],
+        "pinyin": "Wǒ měi tiān dōu duànliàn.",
+        "nota": "每天, sem classificador."
+      },
+      {
+        "errada": "明天不要多穿衣服。",
+        "respostas": [
+          "明天不用多穿衣服。"
+        ],
+        "pinyin": "Míngtiān búyòng duō chuān yīfu.",
+        "nota": "Não precisar é 不用."
+      },
+      {
+        "errada": "我不要去医院，我要睡觉。",
+        "respostas": [
+          "我不想去医院，我要睡觉。"
+        ],
+        "pinyin": "Wǒ bù xiǎng qù yīyuàn, wǒ yào shuìjiào.",
+        "nota": "O “não quero” é 不想."
+      },
+      {
+        "errada": "我跟你去一起。",
+        "respostas": [
+          "我跟你一起去。"
+        ],
+        "pinyin": "Wǒ gēn nǐ yìqǐ qù.",
+        "nota": "一起 vem antes do verbo."
+      },
+      {
+        "errada": "我疼头。",
+        "respostas": [
+          "我头疼。"
+        ],
+        "pinyin": "Wǒ tóu téng.",
+        "nota": "A parte do corpo vem antes do 疼."
+      },
+      {
+        "errada": "我很要学习音乐。",
+        "respostas": [
+          "我很想学习音乐。"
+        ],
+        "pinyin": "Wǒ hěn xiǎng xuéxí yīnyuè.",
+        "nota": "很 vai com 想, não com 要."
+      }
+    ]
+  },
+  {
+    "id": "c12-ler-1",
+    "capitulo": "cap12",
+    "ordem": 8,
+    "tipo": "ler",
+    "titulo": "Leia: dói, e isto ou aquilo",
+    "resumo": "Vinte e uma locuções com 疼, 很 e 还是",
+    "origem": "Livro · p. 201 熟读下列词组 (1)–(2)",
+    "itens": [
+      {
+        "texto": "头疼",
+        "pinyin": "tóu téng",
+        "pt": "dor de cabeça"
+      },
+      {
+        "texto": "手疼",
+        "pinyin": "shǒu téng",
+        "pt": "dor na mão"
+      },
+      {
+        "texto": "全身疼",
+        "pinyin": "quánshēn téng",
+        "pt": "dor no corpo todo"
+      },
+      {
+        "texto": "学习很好",
+        "pinyin": "xuéxí hěn hǎo",
+        "pt": "ir muito bem nos estudos"
+      },
+      {
+        "texto": "身体不太好",
+        "pinyin": "shēntǐ bú tài hǎo",
+        "pt": "saúde não muito boa"
+      },
+      {
+        "texto": "天气很冷",
+        "pinyin": "tiānqì hěn lěng",
+        "pt": "tempo muito frio"
+      },
+      {
+        "texto": "下午还是晚上",
+        "pinyin": "xiàwǔ háishi wǎnshang",
+        "pt": "à tarde ou à noite"
+      },
+      {
+        "texto": "今天还是明天",
+        "pinyin": "jīntiān háishi míngtiān",
+        "pt": "hoje ou amanhã"
+      },
+      {
+        "texto": "两点还是三点",
+        "pinyin": "liǎng diǎn háishi sān diǎn",
+        "pt": "às duas ou às três"
+      },
+      {
+        "texto": "你还是我",
+        "pinyin": "nǐ háishi wǒ",
+        "pt": "você ou eu"
+      },
+      {
+        "texto": "他们还是她们",
+        "pinyin": "tāmen háishi tāmen",
+        "pt": "eles ou elas"
+      },
+      {
+        "texto": "老师还是学生",
+        "pinyin": "lǎoshī háishi xuésheng",
+        "pt": "professor ou aluno"
+      },
+      {
+        "texto": "睡觉还是起床",
+        "pinyin": "shuìjiào háishi qǐchuáng",
+        "pt": "dormir ou levantar"
+      },
+      {
+        "texto": "工作还是休息",
+        "pinyin": "gōngzuò háishi xiūxi",
+        "pt": "trabalhar ou descansar"
+      },
+      {
+        "texto": "学习还是玩儿",
+        "pinyin": "xuéxí háishi wánr",
+        "pt": "estudar ou se divertir"
+      },
+      {
+        "texto": "认识还是不认识",
+        "pinyin": "rènshi háishi bú rènshi",
+        "pt": "conhece ou não conhece"
+      },
+      {
+        "texto": "买衣服还是买本子",
+        "pinyin": "mǎi yīfu háishi mǎi běnzi",
+        "pt": "comprar roupa ou caderno"
+      },
+      {
+        "texto": "吃中药还是吃西药",
+        "pinyin": "chī zhōngyào háishi chī xīyào",
+        "pt": "remédio chinês ou ocidental"
+      },
+      {
+        "texto": "要香蕉还是要苹果",
+        "pinyin": "yào xiāngjiāo háishi yào píngguǒ",
+        "pt": "quer banana ou maçã"
+      },
+      {
+        "texto": "学习语言还是学习文学",
+        "pinyin": "xuéxí yǔyán háishi xuéxí wénxué",
+        "pt": "estudar línguas ou literatura"
+      },
+      {
+        "texto": "喜欢香蕉还是喜欢苹果",
+        "pinyin": "xǐhuan xiāngjiāo háishi xǐhuan píngguǒ",
+        "pt": "gosta de banana ou de maçã"
+      }
+    ]
+  },
+  {
+    "id": "c12-ler-2",
+    "capitulo": "cap12",
+    "ordem": 9,
+    "tipo": "ler",
+    "titulo": "Leia: querer e precisar",
+    "resumo": "Dezoito locuções com 要, 想, 愿意 e 不用",
+    "origem": "Livro · p. 201 熟读下列词组 (3)–(5)",
+    "itens": [
+      {
+        "texto": "要喝水",
+        "pinyin": "yào hē shuǐ",
+        "pt": "querer beber água"
+      },
+      {
+        "texto": "要回家",
+        "pinyin": "yào huí jiā",
+        "pt": "querer voltar pra casa"
+      },
+      {
+        "texto": "想认识他",
+        "pinyin": "xiǎng rènshi tā",
+        "pt": "querer conhecê-lo"
+      },
+      {
+        "texto": "想看京剧",
+        "pinyin": "xiǎng kàn jīngjù",
+        "pt": "querer ver ópera de Pequim"
+      },
+      {
+        "texto": "不想吃",
+        "pinyin": "bù xiǎng chī",
+        "pt": "não querer comer"
+      },
+      {
+        "texto": "不想学美术",
+        "pinyin": "bù xiǎng xué měishù",
+        "pt": "não querer estudar belas-artes"
+      },
+      {
+        "texto": "愿意参加",
+        "pinyin": "yuànyì cānjiā",
+        "pt": "estar disposto a participar"
+      },
+      {
+        "texto": "愿意写汉字",
+        "pinyin": "yuànyì xiě Hànzì",
+        "pt": "estar disposto a escrever caracteres"
+      },
+      {
+        "texto": "愿意学习汉语",
+        "pinyin": "yuànyì xuéxí Hànyǔ",
+        "pt": "estar disposto a estudar chinês"
+      },
+      {
+        "texto": "不愿意喝酒",
+        "pinyin": "bú yuànyì hē jiǔ",
+        "pt": "não querer beber"
+      },
+      {
+        "texto": "不愿意住院",
+        "pinyin": "bú yuànyì zhùyuàn",
+        "pt": "não querer ser internado"
+      },
+      {
+        "texto": "不愿意起床",
+        "pinyin": "bú yuànyì qǐchuáng",
+        "pt": "não querer levantar"
+      },
+      {
+        "texto": "要看病",
+        "pinyin": "yào kànbìng",
+        "pt": "precisar ir ao médico"
+      },
+      {
+        "texto": "要挂号",
+        "pinyin": "yào guàhào",
+        "pt": "precisar pegar senha"
+      },
+      {
+        "texto": "要锻炼",
+        "pinyin": "yào duànliàn",
+        "pt": "precisar se exercitar"
+      },
+      {
+        "texto": "要不要吃药",
+        "pinyin": "yào bu yào chī yào",
+        "pt": "precisa ou não tomar remédio"
+      },
+      {
+        "texto": "不用介绍",
+        "pinyin": "búyòng jièshào",
+        "pt": "não precisa apresentar"
+      },
+      {
+        "texto": "不用找钱",
+        "pinyin": "búyòng zhǎo qián",
+        "pt": "não precisa de troco"
+      }
+    ]
   }
 ]

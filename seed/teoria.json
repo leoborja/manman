@@ -6004,5 +6004,594 @@
         "pt": "shuì — dormir · 13 traços (目 + 垂)"
       }
     ]
+  },
+  {
+    "id": "c12-sujeito-predicado",
+    "capitulo": "cap12",
+    "ordem": 1,
+    "titulo": "我头疼: a frase dentro da frase",
+    "resumo": "Quem + (parte do corpo + como está).",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Em 我头疼, o predicado de 我 é uma frase inteira: 头疼 (a cabeça dói). Quase sempre o segundo sujeito é uma parte do primeiro: a cabeça, a garganta, o corpo, os estudos."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Sujeito 1 · (sujeito 2 + predicado 2)",
+        "linhas": [
+          {
+            "hanzi": "马大为 · 头疼。",
+            "pinyin": "Mǎ Dàwéi tóu téng.",
+            "pt": "O Ma Dawei está com dor de cabeça."
+          },
+          {
+            "hanzi": "他 · 全身都不舒服。",
+            "pinyin": "Tā quánshēn dōu bù shūfu.",
+            "pt": "Ele está mal no corpo todo."
+          },
+          {
+            "hanzi": "你 · 身体好吗？",
+            "pinyin": "Nǐ shēntǐ hǎo ma?",
+            "pt": "Você está bem de saúde?"
+          },
+          {
+            "hanzi": "宋华 · 学习怎么样？",
+            "pinyin": "Sòng Huá xuéxí zěnmeyàng?",
+            "pt": "Como vai o Song Hua nos estudos?"
+          },
+          {
+            "hanzi": "今天 · 天气冷不冷？",
+            "pinyin": "Jīntiān tiānqì lěng bu lěng?",
+            "pt": "Está frio hoje?"
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "pt": "O 不 e o sim-ou-não ficam no segundo predicado: 他身体不好 · 天气冷不冷？"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Não se diz 我的头疼 nem 我疼头: é 我头疼, com a parte do corpo antes do 疼."
+      }
+    ]
+  },
+  {
+    "id": "c12-haishi",
+    "capitulo": "cap12",
+    "ordem": 2,
+    "titulo": "还是: isto ou aquilo?",
+    "resumo": "A pergunta de escolha: 现在去还是下午去？",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "还是 liga duas opções numa pergunta. Quem responde escolhe uma delas e repete."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Pergunta → resposta",
+        "linhas": [
+          {
+            "hanzi": "现在去还是下午去？",
+            "pinyin": "Xiànzài qù háishi xiàwǔ qù?",
+            "pt": "→ 现在去。"
+          },
+          {
+            "hanzi": "你看病还是他看病？",
+            "pinyin": "Nǐ kànbìng háishi tā kànbìng?",
+            "pt": "→ 他看病。"
+          },
+          {
+            "hanzi": "你愿意吃中药还是愿意吃西药？",
+            "pinyin": "Nǐ yuànyì chī zhōngyào háishi yuànyì chī xīyào?",
+            "pt": "→ 我愿意吃中药。"
+          },
+          {
+            "hanzi": "你是老师还是学生？",
+            "pinyin": "Nǐ shì lǎoshī háishi xuésheng?",
+            "pt": "→ 我是学生。"
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "pt": "Com 是, o segundo 是 some: 你是老师还是学生？, nunca 还是是学生."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "A pergunta com 还是 não leva 吗 no fim. E na afirmação, o “ou” é 或者, não 还是."
+      }
+    ]
+  },
+  {
+    "id": "c12-yao-xiang-yuanyi",
+    "capitulo": "cap12",
+    "ordem": 3,
+    "titulo": "要, 想, 愿意: querer",
+    "resumo": "Três vontades antes do verbo.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Os três são verbos modais e vêm antes do verbo principal."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Qual usar",
+        "linhas": [
+          {
+            "hanzi": "要",
+            "pinyin": "yào",
+            "pt": "vontade firme, quase decisão: 我要睡觉 = vou dormir"
+          },
+          {
+            "hanzi": "想",
+            "pinyin": "xiǎng",
+            "pt": "desejo, plano: 我想去北京吃烤鸭 = queria ir a Pequim"
+          },
+          {
+            "hanzi": "愿意",
+            "pinyin": "yuànyì",
+            "pt": "estar disposto, preferir: 我愿意吃中药"
+          }
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "马大为要睡觉。",
+        "pinyin": "Mǎ Dàwéi yào shuìjiào.",
+        "pt": "O Ma Dawei vai dormir."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "丁力波想学习美术。",
+        "pinyin": "Dīng Lìbō xiǎng xuéxí měishù.",
+        "pt": "O Ding Libo quer estudar belas-artes."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "她愿意不愿意参加聚会？",
+        "pinyin": "Tā yuànyì bu yuànyì cānjiā jùhuì?",
+        "pt": "Ela está a fim de ir à festa?"
+      },
+      {
+        "tipo": "texto",
+        "pt": "想 e 愿意 aceitam 很: 我很想学习音乐. O 要 não: 很要 está errado."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "A negação do querer, tanto do 要 quanto do 想, é 不想: 我要睡觉，不想去医院. 不要 soa como ordem: não faça!"
+      }
+    ]
+  },
+  {
+    "id": "c12-yao-precisar",
+    "capitulo": "cap12",
+    "ordem": 4,
+    "titulo": "要 e 不用: precisar",
+    "resumo": "你要多穿衣服 · 明天不用多穿衣服.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "O 要 também diz necessidade: precisar, ter que. Aí a negação é 不用 (não precisa)."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "今天天气很冷，你要多穿点儿衣服。",
+        "pinyin": "Jīntiān tiānqì hěn lěng, nǐ yào duō chuān diǎnr yīfu.",
+        "pt": "Hoje está frio, você precisa se agasalhar."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "— 他要不要住院？— 不用。",
+        "pinyin": "— Tā yào bu yào zhùyuàn? — Búyòng.",
+        "pt": "— Ele precisa internar? — Não precisa."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "不用住院，要吃药。",
+        "pinyin": "Búyòng zhùyuàn, yào chī yào.",
+        "pt": "Não precisa internar, tem que tomar remédio."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "要 + 多 + verbo",
+        "pt": "precisar fazer mais: 要多喝水, 要多穿衣服"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Responder 不要 a 要不要住院？ soa como recusar. “Não precisa” é 不用."
+      }
+    ]
+  },
+  {
+    "id": "c12-youdianr",
+    "capitulo": "cap12",
+    "ordem": 5,
+    "titulo": "有点儿 e 一点儿",
+    "resumo": "有点儿发烧 · 吃一点儿药.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Os dois são “um pouco”, mas em lugares diferentes."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Onde fica",
+        "linhas": [
+          {
+            "hanzi": "有(一)点儿 + adjetivo/verbo",
+            "pinyin": "yǒu (yì)diǎnr",
+            "pt": "antes: 有点儿贵, 有点儿晚, 有点儿发烧"
+          },
+          {
+            "hanzi": "verbo + 一点儿 + substantivo",
+            "pinyin": "yìdiǎnr",
+            "pt": "depois do verbo: 吃一点儿药, 买一点儿东西"
+          }
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "你嗓子有点儿发炎。",
+        "pinyin": "Nǐ sǎngzi yǒudiǎnr fāyán.",
+        "pt": "Sua garganta está meio inflamada."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我去买一点儿东西。",
+        "pinyin": "Wǒ qù mǎi yìdiǎnr dōngxi.",
+        "pt": "Vou comprar umas coisinhas."
+      },
+      {
+        "tipo": "texto",
+        "pt": "有点儿 antes do adjetivo quase sempre traz incômodo: 有点儿不高兴 (meio chateado), 有点儿贵 (meio caro)."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "他一点儿不高兴 e 我一点儿发烧 estão errados: antes do adjetivo ou verbo é 有点儿."
+      }
+    ]
+  },
+  {
+    "id": "c12-zenme",
+    "capitulo": "cap12",
+    "ordem": 6,
+    "titulo": "怎么: por quê?! (com surpresa)",
+    "resumo": "你怎么还不起床？",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Antes do verbo, 怎么 pergunta o motivo com espanto: algo fora do esperado. 为什么 é a pergunta neutra."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "八点上课，你怎么八点半才来？",
+        "pinyin": "Bā diǎn shàngkè, nǐ zěnme bā diǎn bàn cái lái?",
+        "pt": "A aula é às oito, como é que você só chegou às oito e meia?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "今天天气很好，你怎么不去锻炼？",
+        "pinyin": "Jīntiān tiānqì hěn hǎo, nǐ zěnme bú qù duànliàn?",
+        "pt": "O tempo está ótimo, por que você não vai se exercitar?"
+      },
+      {
+        "tipo": "texto",
+        "pt": "怎么样 é outra coisa: fica no fim e pergunta “como está”: 你身体怎么样？"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Não se diz 你怎么样还不起床？: pro motivo, só 怎么."
+      }
+    ]
+  },
+  {
+    "id": "c12-mei-dou",
+    "capitulo": "cap12",
+    "ordem": 7,
+    "titulo": "每…都: todo, cada",
+    "resumo": "他每天都来学院.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "每 é “cada, todo”. Com substantivo comum entra o classificador; com 天 e 年, não; com 月, tanto faz."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Com ou sem classificador",
+        "linhas": [
+          {
+            "hanzi": "每天 · 每年",
+            "pinyin": "měi tiān · měi nián",
+            "pt": "sem classificador"
+          },
+          {
+            "hanzi": "每月 · 每个月",
+            "pinyin": "měi yuè · měi ge yuè",
+            "pt": "tanto faz"
+          },
+          {
+            "hanzi": "每个学生 · 每斤苹果",
+            "pinyin": "měi ge xuésheng · měi jīn píngguǒ",
+            "pt": "com classificador"
+          }
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他每天都来学院。",
+        "pinyin": "Tā měi tiān dōu lái xuéyuàn.",
+        "pt": "Ele vem ao instituto todo dia."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我每月都回家。",
+        "pinyin": "Wǒ měi yuè dōu huí jiā.",
+        "pt": "Volto pra casa todo mês."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Quase sempre o 都 vem logo depois, antes do verbo. E 每个天 está errado."
+      }
+    ]
+  },
+  {
+    "id": "c12-gen-yiqi",
+    "capitulo": "cap12",
+    "ordem": 8,
+    "titulo": "跟…一起: junto com",
+    "resumo": "我跟你一起去.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "跟 + pessoa antes do verbo diz com quem. Quase sempre vem com 一起 (junto)."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "跟 + pessoa + 一起 + verbo",
+        "pt": "fazer junto com alguém"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他跟他的朋友一起做练习。",
+        "pinyin": "Tā gēn tā de péngyou yìqǐ zuò liànxí.",
+        "pt": "Ele faz os exercícios com o amigo."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他跟谁一起去？",
+        "pinyin": "Tā gēn shéi yìqǐ qù?",
+        "pt": "Com quem ele vai?"
+      },
+      {
+        "tipo": "texto",
+        "pt": "Com 说 não precisa do 一起: 你跟陈老师说一下 = fala com a professora Chen."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "我跟你去一起 está errado: o 一起 fica antes do verbo."
+      }
+    ]
+  },
+  {
+    "id": "c12-ba-gei",
+    "capitulo": "cap12",
+    "ordem": 9,
+    "titulo": "吧 que amacia, e 给 = para",
+    "resumo": "好吧 · 请坐吧 · 我去给你挂号.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "吧 no fim deixa a fala mais macia: aceitar, pedir, sugerir."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "好吧，我去医院。",
+        "pinyin": "Hǎo ba, wǒ qù yīyuàn.",
+        "pt": "Tá bom, eu vou ao hospital."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "请坐吧。· 请说吧。· 我问一下吧。",
+        "pinyin": "Qǐng zuò ba. · Qǐng shuō ba. · Wǒ wèn yíxià ba.",
+        "pt": "Sente-se. · Pode falar. · Deixa eu perguntar."
+      },
+      {
+        "tipo": "texto",
+        "pt": "No cap. 10 o 给 era verbo (dar). Antes de outro verbo, 给 + pessoa vira “para alguém”: quem recebe o efeito."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我去给你挂号。",
+        "pinyin": "Wǒ qù gěi nǐ guàhào.",
+        "pt": "Vou pegar a senha pra você."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "医生，您给他看一下吧。",
+        "pinyin": "Yīshēng, nín gěi tā kàn yíxià ba.",
+        "pt": "Doutor, dá uma olhada nele."
+      }
+    ]
+  },
+  {
+    "id": "c12-saude",
+    "capitulo": "cap12",
+    "ordem": 10,
+    "titulo": "No médico",
+    "resumo": "身体, 没问题, 你哪儿不舒服？ e as partes que doem.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "身体 é o corpo, mas na conversa é a saúde: 你身体怎么样？ também é cumprimento. 没问题 = sem problema, tudo certo."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "O que dói",
+        "linhas": [
+          {
+            "hanzi": "头疼",
+            "pinyin": "tóu téng",
+            "pt": "dor de cabeça"
+          },
+          {
+            "hanzi": "嗓子疼",
+            "pinyin": "sǎngzi téng",
+            "pt": "dor de garganta"
+          },
+          {
+            "hanzi": "牙疼",
+            "pinyin": "yá téng",
+            "pt": "dor de dente"
+          },
+          {
+            "hanzi": "肚子疼",
+            "pinyin": "dùzi téng",
+            "pt": "dor de barriga"
+          },
+          {
+            "hanzi": "全身不舒服",
+            "pinyin": "quánshēn bù shūfu",
+            "pt": "mal no corpo todo"
+          }
+        ]
+      },
+      {
+        "tipo": "tabela",
+        "pt": "No hospital",
+        "linhas": [
+          {
+            "hanzi": "挂号",
+            "pinyin": "guàhào",
+            "pt": "pegar a senha"
+          },
+          {
+            "hanzi": "看病",
+            "pinyin": "kànbìng",
+            "pt": "consultar"
+          },
+          {
+            "hanzi": "发烧 · 发炎 · 感冒",
+            "pinyin": "fāshāo · fāyán · gǎnmào",
+            "pt": "febre · inflamação · gripe"
+          },
+          {
+            "hanzi": "打针 · 吃药 · 住院",
+            "pinyin": "dǎzhēn · chī yào · zhùyuàn",
+            "pt": "injeção · remédio · internação"
+          },
+          {
+            "hanzi": "中药 · 西药",
+            "pinyin": "zhōngyào · xīyào",
+            "pt": "remédio chinês · ocidental"
+          }
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "你哪儿不舒服？",
+        "pinyin": "Nǐ nǎr bù shūfu?",
+        "pt": "O que você está sentindo?"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Na China o paciente primeiro 挂号 e espera o número ser chamado: 八号！"
+      }
+    ]
+  },
+  {
+    "id": "c12-hanzi",
+    "capitulo": "cap12",
+    "ordem": 11,
+    "titulo": "Envolver por baixo, e os radicais da doença",
+    "resumo": "画 · 这, 起, 题 · 疒, 冫, 火.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Mais dois jeitos de envolver. 画: a moldura abraça por baixo e pelos lados. 这, 起, 题: o 辶 ou o 走 abraça por baixo e pela esquerda, e é escrito por último (exceto no 起 e no 题, em que vem primeiro)."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "画",
+        "pt": "esquerda, baixo e direita"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "这 · 起 · 题",
+        "pt": "esquerda e baixo"
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Radicais novos",
+        "linhas": [
+          {
+            "hanzi": "疒",
+            "pinyin": "bìngzìpángr",
+            "pt": "a doença: 病, 疼"
+          },
+          {
+            "hanzi": "冫",
+            "pinyin": "liǎngdiǎnshuǐr",
+            "pt": "duas gotas, o gelo: 冷"
+          },
+          {
+            "hanzi": "火",
+            "pinyin": "huǒzìpángr",
+            "pt": "o fogo à esquerda, com o último traço virando ponto: 炼, 烧"
+          },
+          {
+            "hanzi": "每",
+            "pinyin": "wòrénpángr",
+            "pt": "a pessoa deitada, em cima do 每"
+          },
+          {
+            "hanzi": "尧 · 烧",
+            "pinyin": "yáozìtóur",
+            "pt": "a parte de cima do 尧: parece 戈, mas não é"
+          }
+        ]
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Caracteres básicos",
+        "linhas": [
+          {
+            "hanzi": "予 · 母 · 冬",
+            "pinyin": "yǔ · mǔ · dōng",
+            "pt": "dar · mãe · inverno"
+          },
+          {
+            "hanzi": "令 · 牙 · 衣",
+            "pinyin": "lìng · yá · yī",
+            "pt": "ordem · dente · roupa"
+          },
+          {
+            "hanzi": "自 · 发 · 主 · 厂",
+            "pinyin": "zì · fā · zhǔ · chǎng",
+            "pt": "si mesmo · soltar · dono · fábrica"
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "pt": "E eles voltam: 母 está em 每; 冬 dá o som de 疼; 令 o de 冷; 牙 está em 穿; 自 em 息; 主 dá o som de 住; 厂 envolve 愿."
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "疼",
+        "pt": "téng — doer · 10 traços (疒 + 冬)"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "舒",
+        "pt": "shū — confortável · 12 traços (舍 + 予)"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "愿",
+        "pt": "yuàn — desejar · 14 traços (厂 + 白 + 小 + 心)"
+      }
+    ]
   }
 ]

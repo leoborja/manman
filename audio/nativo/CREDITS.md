@@ -619,3 +619,16 @@ Os arquivos do Shtooka (Zh-…) são nomeados por pinyin, não por caractere —
 | 难 | nán | [Zh-nán.ogg](https://commons.wikimedia.org/wiki/File%3AZh-n%C3%A1n.ogg) | 难 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 便条 | biàntiáo | [Zh-biàntiáo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-bi%C3%A0nti%C3%A1o.ogg) | 便条 | Yue Tan | CC BY-SA 3.0 us |
 | 练习 | liànxí | [Zh-liànxí.ogg](https://commons.wikimedia.org/wiki/File%3AZh-li%C3%A0nx%C3%AD.ogg) | 练习 | Yue Tan | CC BY-SA 3.0 us |
+| 全 | quán | [Zh-quán.ogg](https://commons.wikimedia.org/wiki/File%3AZh-qu%C3%A1n.ogg) | 全 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 身 | shēn | [Zh-shēn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C4%93n.ogg) | 深 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 锻炼 | duànliàn | [Zh-duànliàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-du%C3%A0nli%C3%A0n.ogg) | 锻炼 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 挂号 | guàhào | [Zh-guàhào.ogg](https://commons.wikimedia.org/wiki/File%3AZh-gu%C3%A0h%C3%A0o.ogg) | 挂号 | Yue Tan | CC BY-SA 3.0 us |
+| 发烧 | fāshāo | [Zh-fāshāo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C4%81sh%C4%81o.ogg) | 发烧 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 烧 | shāo | [Zh-shāo.oga](https://commons.wikimedia.org/wiki/File%3AZh-sh%C4%81o.oga) | 梢 | Yue Tan | CC BY-SA 3.0 us |
+| 感冒 | gǎnmào | [Zh-gǎnmào.ogg](https://commons.wikimedia.org/wiki/File%3AZh-g%C7%8Enm%C3%A0o.ogg) | 感冒 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 愿意 | yuànyì | [Zh-yuànyì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-yu%C3%A0ny%C3%AC.ogg) | 愿意 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 化验 | huàyàn | [Zh-huàyàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-hu%C3%A0y%C3%A0n.ogg) | 化验 | Yue Tan | CC BY-SA 3.0 us |
+| 血 | xiě | [Zh-xiě.ogg](https://commons.wikimedia.org/wiki/File%3AZh-xi%C4%9B.ogg) | 写 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 肚子 | dùzi | [Zh-dùzi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C3%B9zi.ogg) | 肚子 | Yue Tan | CC BY-SA 3.0 us |
+| 生活 | shēnghuó | [Zh-shēnghuó.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C4%93nghu%C3%B3.ogg) | 生活 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 才 | cái | [Zh-cái.ogg](https://commons.wikimedia.org/wiki/File%3AZh-c%C3%A1i.ogg) | 才 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |

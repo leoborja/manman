@@ -4270,5 +4270,372 @@
         "certa": 1
       }
     ]
+  },
+  {
+    "id": "h-dawei-gripado",
+    "titulo": "马大为感冒了",
+    "pinyin": "Mǎ Dàwéi gǎnmào le",
+    "pt": "O Ma Dawei pegou gripe",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10",
+      "cap11",
+      "cap12"
+    ],
+    "linhas": [
+      {
+        "hanzi": "马大为每天都六点起床去锻炼。",
+        "pinyin": "Mǎ Dàwéi měi tiān dōu liù diǎn qǐchuáng qù duànliàn.",
+        "pt": "Todo dia o Ma Dawei levanta às seis pra se exercitar."
+      },
+      {
+        "hanzi": "今天九点一刻他还没有起床。",
+        "pinyin": "Jīntiān jiǔ diǎn yí kè tā hái méiyǒu qǐchuáng.",
+        "pt": "Hoje, às nove e quinze, ele ainda não tinha levantado."
+      },
+      {
+        "hanzi": "他头疼，嗓子也疼，全身都不舒服。",
+        "pinyin": "Tā tóu téng, sǎngzi yě téng, quánshēn dōu bù shūfu.",
+        "pt": "Estava com dor de cabeça, de garganta, e mal no corpo todo."
+      },
+      {
+        "hanzi": "丁力波说：“你应该去医院看病。”",
+        "pinyin": "Dīng Lìbō shuō: “Nǐ yīnggāi qù yīyuàn kànbìng.”",
+        "pt": "O Ding Libo disse: “Você devia ir ao médico.”"
+      },
+      {
+        "hanzi": "马大为不想去医院，他要睡觉。",
+        "pinyin": "Mǎ Dàwéi bù xiǎng qù yīyuàn, tā yào shuìjiào.",
+        "pt": "O Ma Dawei não queria ir ao hospital, queria dormir."
+      },
+      {
+        "hanzi": "可是他不去看病，明天还不能上课。",
+        "pinyin": "Kěshì tā bú qù kànbìng, míngtiān hái bù néng shàngkè.",
+        "pt": "Mas, sem ir ao médico, amanhã também não ia poder ir à aula."
+      },
+      {
+        "hanzi": "今天天气很冷，力波跟他一起去医院。",
+        "pinyin": "Jīntiān tiānqì hěn lěng, Lìbō gēn tā yìqǐ qù yīyuàn.",
+        "pt": "Fazia muito frio, e o Libo foi com ele ao hospital."
+      },
+      {
+        "hanzi": "医生说他有点儿发烧，是感冒，不用住院。",
+        "pinyin": "Yīshēng shuō tā yǒudiǎnr fāshāo, shì gǎnmào, búyòng zhùyuàn.",
+        "pt": "O médico disse que ele tinha um pouco de febre, era gripe, e não precisava internar."
+      },
+      {
+        "hanzi": "大为愿意吃中药，他要多喝水，下星期一再来。",
+        "pinyin": "Dàwéi yuànyì chī zhōngyào, tā yào duō hē shuǐ, xià xīngqīyī zài lái.",
+        "pt": "O Dawei preferiu remédio chinês; tem que beber bastante água e voltar na segunda que vem."
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "马大为每天几点起床？",
+        "pinyin": "Mǎ Dàwéi měi tiān jǐ diǎn qǐchuáng?",
+        "pt": "A que horas o Ma Dawei levanta todo dia?",
+        "opcoes": [
+          {
+            "hanzi": "六点。",
+            "pinyin": "Liù diǎn.",
+            "pt": "Às seis."
+          },
+          {
+            "hanzi": "九点一刻。",
+            "pinyin": "Jiǔ diǎn yí kè.",
+            "pt": "Às nove e quinze."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "马大为想不想去医院？",
+        "pinyin": "Mǎ Dàwéi xiǎng bu xiǎng qù yīyuàn?",
+        "pt": "O Ma Dawei queria ir ao hospital?",
+        "opcoes": [
+          {
+            "hanzi": "想去。",
+            "pinyin": "Xiǎng qù.",
+            "pt": "Queria."
+          },
+          {
+            "hanzi": "不想去，他要睡觉。",
+            "pinyin": "Bù xiǎng qù, tā yào shuìjiào.",
+            "pt": "Não, queria dormir."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "他要不要住院？",
+        "pinyin": "Tā yào bu yào zhùyuàn?",
+        "pt": "Ele precisa internar?",
+        "opcoes": [
+          {
+            "hanzi": "要住院。",
+            "pinyin": "Yào zhùyuàn.",
+            "pt": "Precisa."
+          },
+          {
+            "hanzi": "不用住院。",
+            "pinyin": "Búyòng zhùyuàn.",
+            "pt": "Não precisa."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "他吃中药还是吃西药？",
+        "pinyin": "Tā chī zhōngyào háishi chī xīyào?",
+        "pt": "Ele vai tomar remédio chinês ou ocidental?",
+        "opcoes": [
+          {
+            "hanzi": "吃中药。",
+            "pinyin": "Chī zhōngyào.",
+            "pt": "Chinês."
+          },
+          {
+            "hanzi": "吃西药。",
+            "pinyin": "Chī xīyào.",
+            "pt": "Ocidental."
+          }
+        ],
+        "certa": 0
+      }
+    ]
+  },
+  {
+    "id": "h-bilhete-de-falta",
+    "titulo": "林娜的请假条",
+    "pinyin": "Lín Nà de qǐngjiàtiáo",
+    "pt": "O bilhete de falta da Lin Na",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10",
+      "cap11",
+      "cap12"
+    ],
+    "linhas": [
+      {
+        "hanzi": "星期三早上林娜六点半起床，她全身都不舒服。",
+        "pinyin": "Xīngqīsān zǎoshang Lín Nà liù diǎn bàn qǐchuáng, tā quánshēn dōu bù shūfu.",
+        "pt": "Quarta de manhã a Lin Na levantou às seis e meia, mal no corpo todo."
+      },
+      {
+        "hanzi": "她头有点儿疼，嗓子也有点儿疼。",
+        "pinyin": "Tā tóu yǒudiǎnr téng, sǎngzi yě yǒudiǎnr téng.",
+        "pt": "Estava com um pouco de dor de cabeça e de garganta."
+      },
+      {
+        "hanzi": "王小云说：“你有点儿发烧，今天不能去上课，要休息一下。”",
+        "pinyin": "Wáng Xiǎoyún shuō: “Nǐ yǒudiǎnr fāshāo, jīntiān bù néng qù shàngkè, yào xiūxi yíxià.”",
+        "pt": "A Wang Xiaoyun disse: “Você está com um pouco de febre, hoje não pode ir à aula, tem que descansar.”"
+      },
+      {
+        "hanzi": "林娜给陈老师写一个请假条：",
+        "pinyin": "Lín Nà gěi Chén lǎoshī xiě yí ge qǐngjiàtiáo:",
+        "pt": "A Lin Na escreveu um bilhete de falta pra professora Chen:"
+      },
+      {
+        "hanzi": "“陈老师：我今天头疼，还有点儿发烧，很不舒服。对不起，我今天不能来上课。林娜”",
+        "pinyin": "“Chén lǎoshī: Wǒ jīntiān tóu téng, hái yǒudiǎnr fāshāo, hěn bù shūfu. Duìbuqǐ, wǒ jīntiān bù néng lái shàngkè. Lín Nà”",
+        "pt": "“Professora Chen: hoje estou com dor de cabeça e um pouco de febre, bem mal. Desculpe, hoje não posso ir à aula. Lin Na”"
+      },
+      {
+        "hanzi": "小云说：“没问题，我给你送去。”",
+        "pinyin": "Xiǎoyún shuō: “Méi wèntí, wǒ gěi nǐ sòng qu.”",
+        "pt": "A Xiaoyun disse: “Sem problema, eu levo pra você.”"
+      },
+      {
+        "hanzi": "她还给林娜买了一点儿药。",
+        "pinyin": "Tā hái gěi Lín Nà mǎi le yìdiǎnr yào.",
+        "pt": "E ainda comprou um pouco de remédio pra Lin Na."
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "林娜哪儿不舒服？",
+        "pinyin": "Lín Nà nǎr bù shūfu?",
+        "pt": "O que a Lin Na estava sentindo?",
+        "opcoes": [
+          {
+            "hanzi": "她肚子疼。",
+            "pinyin": "Tā dùzi téng.",
+            "pt": "Dor de barriga."
+          },
+          {
+            "hanzi": "她头疼，嗓子也疼。",
+            "pinyin": "Tā tóu téng, sǎngzi yě téng.",
+            "pt": "Dor de cabeça e de garganta."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "林娜给谁写请假条？",
+        "pinyin": "Lín Nà gěi shéi xiě qǐngjiàtiáo?",
+        "pt": "Pra quem a Lin Na escreveu o bilhete?",
+        "opcoes": [
+          {
+            "hanzi": "给陈老师。",
+            "pinyin": "Gěi Chén lǎoshī.",
+            "pt": "Pra professora Chen."
+          },
+          {
+            "hanzi": "给王小云。",
+            "pinyin": "Gěi Wáng Xiǎoyún.",
+            "pt": "Pra Wang Xiaoyun."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "小云给林娜买了什么？",
+        "pinyin": "Xiǎoyún gěi Lín Nà mǎi le shénme?",
+        "pt": "O que a Xiaoyun comprou pra Lin Na?",
+        "opcoes": [
+          {
+            "hanzi": "一点儿药。",
+            "pinyin": "Yìdiǎnr yào.",
+            "pt": "Um pouco de remédio."
+          },
+          {
+            "hanzi": "一点儿水果。",
+            "pinyin": "Yìdiǎnr shuǐguǒ.",
+            "pt": "Umas frutas."
+          }
+        ],
+        "certa": 0
+      }
+    ]
+  },
+  {
+    "id": "h-songhua-taiji",
+    "titulo": "宋华的生活",
+    "pinyin": "Sòng Huá de shēnghuó",
+    "pt": "A vida do Song Hua",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10",
+      "cap11",
+      "cap12"
+    ],
+    "linhas": [
+      {
+        "hanzi": "宋华身体很好，他很少去医院。",
+        "pinyin": "Sòng Huá shēntǐ hěn hǎo, tā hěn shǎo qù yīyuàn.",
+        "pt": "O Song Hua tem saúde de ferro e quase nunca vai ao hospital."
+      },
+      {
+        "hanzi": "他每天早上都锻炼身体，他会打太极拳。",
+        "pinyin": "Tā měi tiān zǎoshang dōu duànliàn shēntǐ, tā huì dǎ tàijíquán.",
+        "pt": "Toda manhã ele se exercita: sabe tai chi."
+      },
+      {
+        "hanzi": "丁力波也想学太极拳，他问宋华：“你能教我吗？”",
+        "pinyin": "Dīng Lìbō yě xiǎng xué tàijíquán, tā wèn Sòng Huá: “Nǐ néng jiāo wǒ ma?”",
+        "pt": "O Ding Libo também quer aprender e perguntou: “Você me ensina?”"
+      },
+      {
+        "hanzi": "宋华说：“没问题！你愿意早上学还是愿意晚上学？”",
+        "pinyin": "Sòng Huá shuō: “Méi wèntí! Nǐ yuànyì zǎoshang xué háishi yuànyì wǎnshang xué?”",
+        "pt": "O Song Hua disse: “Sem problema! Você prefere aprender de manhã ou à noite?”"
+      },
+      {
+        "hanzi": "力波说：“早上我要上课，晚上吧。”",
+        "pinyin": "Lìbō shuō: “Zǎoshang wǒ yào shàngkè, wǎnshang ba.”",
+        "pt": "O Libo respondeu: “De manhã tenho aula, à noite então.”"
+      },
+      {
+        "hanzi": "现在力波每天晚上都跟宋华一起打太极拳。",
+        "pinyin": "Xiànzài Lìbō měi tiān wǎnshang dōu gēn Sòng Huá yìqǐ dǎ tàijíquán.",
+        "pt": "Agora toda noite o Libo pratica tai chi com o Song Hua."
+      },
+      {
+        "hanzi": "他说：“我的生活很快乐！”",
+        "pinyin": "Tā shuō: “Wǒ de shēnghuó hěn kuàilè!”",
+        "pt": "Ele diz: “Minha vida está muito alegre!”"
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "宋华常常去医院吗？",
+        "pinyin": "Sòng Huá chángcháng qù yīyuàn ma?",
+        "pt": "O Song Hua vai sempre ao hospital?",
+        "opcoes": [
+          {
+            "hanzi": "他很少去医院。",
+            "pinyin": "Tā hěn shǎo qù yīyuàn.",
+            "pt": "Quase nunca."
+          },
+          {
+            "hanzi": "他每天都去。",
+            "pinyin": "Tā měi tiān dōu qù.",
+            "pt": "Vai todo dia."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "宋华会做什么？",
+        "pinyin": "Sòng Huá huì zuò shénme?",
+        "pt": "O que o Song Hua sabe fazer?",
+        "opcoes": [
+          {
+            "hanzi": "他会打太极拳。",
+            "pinyin": "Tā huì dǎ tàijíquán.",
+            "pt": "Sabe tai chi."
+          },
+          {
+            "hanzi": "他会开车。",
+            "pinyin": "Tā huì kāichē.",
+            "pt": "Sabe dirigir."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "力波早上学还是晚上学？",
+        "pinyin": "Lìbō zǎoshang xué háishi wǎnshang xué?",
+        "pt": "O Libo aprende de manhã ou à noite?",
+        "opcoes": [
+          {
+            "hanzi": "早上学。",
+            "pinyin": "Zǎoshang xué.",
+            "pt": "De manhã."
+          },
+          {
+            "hanzi": "晚上学。",
+            "pinyin": "Wǎnshang xué.",
+            "pt": "À noite."
+          }
+        ],
+        "certa": 1
+      }
+    ]
   }
 ]

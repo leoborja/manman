@@ -726,5 +726,47 @@
       { "quem": "outro", "card": "fr-pode" },
       { "quem": "voce", "card": "fr-por-que-oito", "dica": "pergunte por que a aula é às oito" }
     ]
+  },
+  {
+    "id": "dl-cap12-dor-de-cabeca",
+    "titulo": "Por que ainda está na cama?",
+    "deck": "estados",
+    "cena": "Você é o Ding Libo. São nove e quinze e o Ma Dawei, que sempre levanta às seis, continua na cama.",
+    "falas": [
+      { "quem": "voce", "card": "fr-todo-dia-as-seis", "dica": "estranhe que ele ainda esteja deitado" },
+      { "quem": "outro", "card": "fr-dor-de-cabeca" },
+      { "quem": "voce", "card": "fr-e-a-garganta", "dica": "pergunte da garganta" },
+      { "quem": "outro", "card": "fr-garganta-tambem" },
+      { "quem": "voce", "card": "fr-acho-devia-medico", "dica": "diga que ele devia ir ao hospital" },
+      { "quem": "outro", "card": "fr-estou-bem-nao-precisa" },
+      { "quem": "outro", "card": "fr-quero-dormir" },
+      { "quem": "voce", "card": "fr-se-nao-for", "dica": "avise que sem médico ele não vai poder ir à aula" },
+      { "quem": "outro", "card": "fr-ta-bom-vou" },
+      { "quem": "outro", "card": "fr-agora-ou-tarde" },
+      { "quem": "voce", "card": "fr-claro-agora", "dica": "diga que é agora, e que você vai junto" },
+      { "quem": "voce", "card": "fr-agasalhe-se", "dica": "lembre que está frio e ele precisa se agasalhar" }
+    ]
+  },
+  {
+    "id": "dl-cap12-no-medico",
+    "titulo": "Você está sentindo o quê?",
+    "deck": "estados",
+    "cena": "Você é o Ma Dawei, gripado, no hospital. O Ding Libo foi pegar a senha; agora é a vez do número oito.",
+    "falas": [
+      { "quem": "outro", "card": "fr-descanse-vou-registrar" },
+      { "quem": "outro", "card": "fr-numero-oito" },
+      { "quem": "voce", "card": "fr-sou-o-oito", "dica": "diga que o oito é você" },
+      { "quem": "outro", "card": "fr-sente-se-dawei" },
+      { "quem": "voce", "card": "fr-sim-sou-dawei", "dica": "confirme o seu nome" },
+      { "quem": "outro", "card": "fr-quantos-anos-voce-tem" },
+      { "quem": "voce", "card": "fr-tenho-22", "dica": "diga que tem 22 anos" },
+      { "quem": "outro", "card": "fr-onde-nao-esta-bem" },
+      { "quem": "voce", "card": "fr-corpo-todo", "dica": "conte da dor de cabeça e do mal-estar" },
+      { "quem": "outro", "card": "fr-e-gripe" },
+      { "quem": "outro", "card": "fr-beba-agua" },
+      { "quem": "outro", "card": "fr-chinesa-ou-ocidental" },
+      { "quem": "voce", "card": "fr-prefiro-chinesa", "dica": "escolha o remédio chinês" },
+      { "quem": "outro", "card": "fr-volte-segunda" }
+    ]
   }
 ]
