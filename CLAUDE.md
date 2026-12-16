@@ -165,6 +165,21 @@ faltando=[c['id'] for c in d if not all(c.get(k) for k in ('id','hanzi','pinyin'
 print('cartas com campo obrigatório vazio:', faltando or 'nenhuma')"
 ```
 
+**Todo 汉字 do deck precisa do bloco cinza** (a decomposição no verso da carta: sentido,
+radical em vermelho, peça de som em azul e o porquê). Ele mora em
+`Manman/Resources/ideogramas.json`, no repositório do app iOS, e chega aqui como
+`seed/ideogramas.json` pelo `tools/traz_do_ios.sh`. Caractere novo sem entrada não dá erro
+no app: o bloco simplesmente não aparece. Por isso, a cada capítulo, escreva a entrada dos
+caracteres novos e rode no iOS:
+
+```bash
+python3 Scripts/check_ideogramas.py ../caminho/do/web/seed/seed_cards.json   # falha se faltar algum
+python3 Scripts/build_radical_de.py /tmp/makemeahanzi-dictionary.txt
+```
+
+Evite glifo raro (fora do Hanzi.ttf, ou acima de U+FFFF) no texto da explicação: a fonte
+não o desenha.
+
 ### 2. Mandar pro banco
 
 ```bash

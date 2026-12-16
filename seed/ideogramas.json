@@ -5622,5 +5622,3862 @@
    }
   ],
   "explica": "Diante do altar (礻), uma pessoa de boca aberta (兄: um 口 em cima de um corpo) rezando: pedir pelos outros, desejar. 祝你生日快乐！"
+ },
+ "白": {
+  "sentido": "branco; claro",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "日",
+    "pt": "sol",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Um 日 com um traço em cima: o raio de luz da vela ou do sol nascendo. Daí o branco, a cor da luz."
+ },
+ "色": {
+  "sentido": "cor; aparência",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "⺈",
+    "pt": "pessoa de cima",
+    "papel": "forma"
+   },
+   {
+    "c": "巴",
+    "pt": "pessoa embaixo",
+    "papel": "forma"
+   }
+  ],
+  "explica": "No desenho antigo, uma pessoa sobre a outra. Virou a palavra para cor e aparência: 颜色, 红色."
+ },
+ "帮": {
+  "sentido": "ajudar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "邦",
+    "py": "bāng",
+    "pt": "país",
+    "papel": "som"
+   },
+   {
+    "c": "巾",
+    "pt": "pano, bandeira",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "O 巾 (pano, a bandeira) embaixo; o 邦 bāng em cima dá o som inteiro: bāng. Ajudar era estender o pano, apoiar."
+ },
+ "比": {
+  "sentido": "comparar; do que",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "匕",
+    "pt": "colher (uma pessoa)",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Duas pessoas 匕 lado a lado, uma do lado da outra: dá pra comparar. 他比我高 = ele é mais alto do que eu."
+ },
+ "别": {
+  "sentido": "não (faça); outro; separar",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "另",
+    "pt": "outro, separado",
+    "papel": "ideia"
+   },
+   {
+    "c": "刂",
+    "pt": "faca",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "A faca 刂 corta e deixa o 另 (outro) de lado: separar. 别 + verbo virou o “não faça”: 别说!"
+ },
+ "错": {
+  "sentido": "errado; erro",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "钅",
+    "pt": "metal",
+    "papel": "ideia"
+   },
+   {
+    "c": "昔",
+    "py": "xī",
+    "pt": "antigamente",
+    "papel": "som"
+   }
+  ],
+  "explica": "钅 (metal) dá o sentido: era uma pedra de polir metal. O 昔 xī dá o som, de longe: xī → cuò. Hoje é o errado: 不错 = nada mal."
+ },
+ "长": {
+  "sentido": "comprido (cháng); crescer (zhǎng)",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "长",
+    "pt": "o desenho inteiro",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Simplificação de 長: um velho de cabelo comprido com bengala. Daí comprido (cháng) e crescer, chefe (zhǎng)."
+ },
+ "次": {
+  "sentido": "vez; seguinte",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "冫",
+    "pt": "dois traços",
+    "papel": "forma"
+   },
+   {
+    "c": "欠",
+    "pt": "pessoa de boca aberta",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "欠 é alguém de boca aberta; os dois traços 冫 marcam “de novo, a segunda”. Daí vez: 第一次, 三次."
+ },
+ "从": {
+  "sentido": "de; a partir de; seguir",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "人",
+    "pt": "pessoa",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Duas pessoas 人, uma atrás da outra: seguir. Virou “a partir de”: 从北京来 = vem de Pequim."
+ },
+ "但": {
+  "sentido": "mas; só",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "亻",
+    "pt": "pessoa",
+    "papel": "ideia"
+   },
+   {
+    "c": "旦",
+    "py": "dàn",
+    "pt": "amanhecer",
+    "papel": "som"
+   }
+  ],
+  "explica": "亻 (pessoa) dá o sentido antigo (despido, só a pessoa); 旦 dàn dá o som inteiro: dàn. Hoje é o “mas”: 但是."
+ },
+ "地": {
+  "sentido": "terra; chão; lugar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "土",
+    "pt": "terra",
+    "papel": "ideia"
+   },
+   {
+    "c": "也",
+    "py": "yě",
+    "pt": "também",
+    "papel": "som"
+   }
+  ],
+  "explica": "土 (terra) dá o sentido; 也 yě era o som antigo. 地方 = lugar; 地铁 = metrô (o ferro debaixo da terra)."
+ },
+ "得": {
+  "sentido": "obter (dé); dever (děi); partícula (de)",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "彳",
+    "pt": "andar",
+    "papel": "ideia"
+   },
+   {
+    "c": "旦",
+    "pt": "a concha (hoje 旦)",
+    "papel": "forma"
+   },
+   {
+    "c": "寸",
+    "pt": "mão",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "彳 (andar) + uma mão 寸 pegando uma concha, que era dinheiro: sair e conseguir. 得了感冒 = pegou gripe."
+ },
+ "等": {
+  "sentido": "esperar; classe; etc.",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "⺮",
+    "pt": "bambu",
+    "papel": "ideia"
+   },
+   {
+    "c": "寺",
+    "pt": "repartição",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Tiras de bambu ⺮ (os documentos) arrumadas por grau numa repartição 寺: classe, igual. Esperar a vez veio daí: 等一下."
+ },
+ "铁": {
+  "sentido": "ferro",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "钅",
+    "pt": "metal",
+    "papel": "ideia"
+   },
+   {
+    "c": "失",
+    "py": "shī",
+    "pt": "perder",
+    "papel": "som"
+   }
+  ],
+  "explica": "钅 (metal) dá o sentido; 失 shī dá o som de longe: shī → tiě. 地铁 = metrô."
+ },
+ "懂": {
+  "sentido": "entender",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "忄",
+    "pt": "coração, mente",
+    "papel": "ideia"
+   },
+   {
+    "c": "董",
+    "py": "dǒng",
+    "pt": "dirigir",
+    "papel": "som"
+   }
+  ],
+  "explica": "忄 (coração, que pensa) dá o sentido; 董 dǒng dá o som inteiro: dǒng. 我懂了 = entendi."
+ },
+ "动": {
+  "sentido": "mexer; movimento",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "云",
+    "py": "yún",
+    "pt": "nuvem (som antigo)",
+    "papel": "som"
+   },
+   {
+    "c": "力",
+    "pt": "força",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "力 (força) dá o sentido: o que se move tem força. O 云 está no lugar do 重 zhòng da forma antiga, que dava o som. 运动 = esporte."
+ },
+ "告": {
+  "sentido": "contar; avisar",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "牛",
+    "pt": "boi",
+    "papel": "ideia"
+   },
+   {
+    "c": "口",
+    "pt": "boca",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Um boi 牛 sobre uma boca 口: anunciar alto, como um boi mugindo, ou o boi oferecido no altar com uma prece. 告诉 = contar."
+ },
+ "诉": {
+  "sentido": "contar; queixar-se",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "讠",
+    "pt": "fala",
+    "papel": "ideia"
+   },
+   {
+    "c": "斥",
+    "py": "chì",
+    "pt": "repreender",
+    "papel": "som"
+   }
+  ],
+  "explica": "讠 (fala) + 斥 (repreender): falar pra se queixar. O 斥 chì também dá o som, de longe: chì → sù. 告诉 = contar."
+ },
+ "跟": {
+  "sentido": "seguir; com; calcanhar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "足",
+    "pt": "pé",
+    "papel": "ideia"
+   },
+   {
+    "c": "艮",
+    "py": "gèn",
+    "pt": "parar",
+    "papel": "som"
+   }
+  ],
+  "explica": "足 (pé) dá o sentido: o calcanhar, o que vai atrás. 艮 gèn dá o som: gèn → gēn. 跟我来 = vem comigo."
+ },
+ "交": {
+  "sentido": "cruzar; entregar; trocar",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "六",
+    "pt": "cabeça e braços",
+    "papel": "forma"
+   },
+   {
+    "c": "乂",
+    "pt": "pernas cruzadas",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Uma pessoa de pernas cruzadas 乂: cruzar, trocar. 交朋友 = fazer amigos; 交钱 = pagar."
+ },
+ "过": {
+  "sentido": "passar; (já ter feito)",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "寸",
+    "pt": "mão (som antigo 咼)",
+    "papel": "ideia"
+   },
+   {
+    "c": "辶",
+    "pt": "andar",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "辶 (caminhar) dá o sentido: passar por. O 寸 substitui o 咼 guō da forma antiga 過, que dava o som. 过生日; 去过."
+ },
+ "黑": {
+  "sentido": "preto; escuro",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "灬",
+    "pt": "fogo",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Um rosto escurecido pela fuligem do fogo 灬 que sobe pela chaminé: preto. 黑板 = quadro-negro."
+ },
+ "红": {
+  "sentido": "vermelho",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "纟",
+    "pt": "seda, fio",
+    "papel": "ideia"
+   },
+   {
+    "c": "工",
+    "py": "gōng",
+    "pt": "trabalho",
+    "papel": "som"
+   }
+  ],
+  "explica": "纟 (seda) dá o sentido: a seda tingida de vermelho. 工 gōng dá o som: gōng → hóng. 红葡萄酒 = vinho tinto."
+ },
+ "花": {
+  "sentido": "flor; gastar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "艹",
+    "pt": "planta",
+    "papel": "ideia"
+   },
+   {
+    "c": "化",
+    "py": "huà",
+    "pt": "transformar",
+    "papel": "som"
+   }
+  ],
+  "explica": "艹 (planta) dá o sentido; 化 huà dá o som e a ideia de virar: a planta que se transforma em flor. 花钱 = gastar dinheiro."
+ },
+ "画": {
+  "sentido": "desenhar; pintura",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "一",
+    "pt": "a moldura",
+    "papel": "forma"
+   },
+   {
+    "c": "田",
+    "pt": "o quadro",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Um quadro 田 numa moldura: a pintura. A forma antiga 畫 tinha também a mão com o pincel."
+ },
+ "坏": {
+  "sentido": "ruim; estragado",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "土",
+    "pt": "terra",
+    "papel": "ideia"
+   },
+   {
+    "c": "不",
+    "py": "bù",
+    "pt": "não",
+    "papel": "som"
+   }
+  ],
+  "explica": "土 (terra) dá o sentido: o muro que desmorona. 不 bù dá o som de longe e reforça o “não presta”. 坏了 = quebrou."
+ },
+ "场": {
+  "sentido": "lugar aberto; campo; praça",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "土",
+    "pt": "terra",
+    "papel": "ideia"
+   },
+   {
+    "c": "勿",
+    "pt": "o resto do 昜",
+    "papel": "forma"
+   }
+  ],
+  "explica": "土 (terra) dá o sentido: terreno aberto. O lado direito é o 昜 yáng abreviado, que dava o som. 商场, 市场."
+ },
+ "票": {
+  "sentido": "bilhete; cédula",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "覀",
+    "pt": "chamas",
+    "papel": "ideia"
+   },
+   {
+    "c": "示",
+    "pt": "altar",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Chamas 覀 subindo de um altar 示: o papel queimado no altar. Virou o papelzinho: bilhete, ingresso. 车票, 门票."
+ },
+ "近": {
+  "sentido": "perto",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "辶",
+    "pt": "andar",
+    "papel": "ideia"
+   },
+   {
+    "c": "斤",
+    "py": "jīn",
+    "pt": "machado",
+    "papel": "som"
+   }
+  ],
+  "explica": "辶 (caminhar) dá o sentido: o caminho é curto. 斤 jīn dá o som: jīn → jìn. 远 é o contrário."
+ },
+ "就": {
+  "sentido": "já; logo; então",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "京",
+    "py": "jīng",
+    "pt": "capital",
+    "papel": "som"
+   },
+   {
+    "c": "尤",
+    "pt": "especial",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "京 (a capital, lugar alto) + 尤: ir até o lugar alto, aproximar-se. O 京 jīng dá o som de longe: jīng → jiù. 我就来 = já vou."
+ },
+ "始": {
+  "sentido": "começar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "女",
+    "pt": "mulher",
+    "papel": "ideia"
+   },
+   {
+    "c": "台",
+    "py": "tái",
+    "pt": "plataforma",
+    "papel": "som"
+   }
+  ],
+  "explica": "女 (mulher) dá o sentido: a mulher é o começo da vida. 台 dá o som (lido yí, perto de shǐ). 开始 = começar."
+ },
+ "考": {
+  "sentido": "fazer prova; examinar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "耂",
+    "pt": "velho",
+    "papel": "ideia"
+   },
+   {
+    "c": "丂",
+    "py": "kǎo",
+    "pt": "respirar",
+    "papel": "som"
+   }
+  ],
+  "explica": "耂 (velho, de cabelo comprido) dá o sentido antigo; 丂 kǎo dá o som inteiro: kǎo. Hoje é prova: 考试."
+ },
+ "试": {
+  "sentido": "tentar; prova",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "讠",
+    "pt": "fala",
+    "papel": "ideia"
+   },
+   {
+    "c": "式",
+    "py": "shì",
+    "pt": "modelo",
+    "papel": "som"
+   }
+  ],
+  "explica": "讠 (fala) dá o sentido: pôr à prova com perguntas. 式 shì dá o som inteiro: shì. 考试 = prova."
+ },
+ "裤": {
+  "sentido": "calça",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "衤",
+    "pt": "roupa",
+    "papel": "ideia"
+   },
+   {
+    "c": "库",
+    "py": "kù",
+    "pt": "depósito",
+    "papel": "som"
+   }
+  ],
+  "explica": "衤 (roupa) dá o sentido; 库 kù dá o som inteiro: kù. 裤子 = calça."
+ },
+ "篮": {
+  "sentido": "cesto",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "⺮",
+    "pt": "bambu",
+    "papel": "ideia"
+   },
+   {
+    "c": "监",
+    "py": "jiān",
+    "pt": "vigiar",
+    "papel": "som"
+   }
+  ],
+  "explica": "⺮ (bambu) dá o sentido: cesto de bambu trançado. 监 jiān dá o som: jiān → lán. 篮球 = basquete."
+ },
+ "离": {
+  "sentido": "longe de; separar",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "禸",
+    "pt": "o bicho",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Era o desenho de um bicho estranho em pé, com a cabeça 亠 em cima. Ficou o sentido emprestado: separar, distância. 离这儿远吗?"
+ },
+ "楼": {
+  "sentido": "prédio; andar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "木",
+    "pt": "madeira",
+    "papel": "ideia"
+   },
+   {
+    "c": "娄",
+    "py": "lóu",
+    "pt": "Lou",
+    "papel": "som"
+   }
+  ],
+  "explica": "木 (madeira) dá o sentido: as casas de andares eram de madeira. 娄 lóu dá o som inteiro: lóu. 留学生楼."
+ },
+ "旅": {
+  "sentido": "viajar; viagem",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "方",
+    "pt": "bandeira",
+    "papel": "ideia"
+   },
+   {
+    "c": "旅",
+    "pt": "pessoas sob a bandeira",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Pessoas andando juntas sob uma bandeira: uma tropa em marcha. Daí viajar: 旅行, 旅游."
+ },
+ "绿": {
+  "sentido": "verde",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "纟",
+    "pt": "seda",
+    "papel": "ideia"
+   },
+   {
+    "c": "录",
+    "py": "lù",
+    "pt": "registrar",
+    "papel": "som"
+   }
+  ],
+  "explica": "纟 (seda) dá o sentido: seda tingida de verde. 录 lù dá o som: lù → lǜ. 绿茶 = chá verde."
+ },
+ "每": {
+  "sentido": "cada",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "母",
+    "py": "mǔ",
+    "pt": "mãe",
+    "papel": "som"
+   }
+  ],
+  "explica": "Uma mulher 母 com um enfeite na cabeça. 母 mǔ dá o som: mǔ → měi. 每天 = todo dia."
+ },
+ "旁": {
+  "sentido": "lado",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "立",
+    "pt": "em pé",
+    "papel": "ideia"
+   },
+   {
+    "c": "方",
+    "py": "fāng",
+    "pt": "lado",
+    "papel": "som"
+   }
+  ],
+  "explica": "方 (lado) dá o sentido e o som: fāng → páng. 旁边 = ao lado."
+ },
+ "边": {
+  "sentido": "lado; beira",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "力",
+    "pt": "abreviação",
+    "papel": "forma"
+   },
+   {
+    "c": "辶",
+    "pt": "andar",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "辶 (caminhar) dá o sentido: andar até a beira. O 力 é a abreviação de uma peça complicada da forma antiga 邊. 左边, 旁边."
+ },
+ "跑": {
+  "sentido": "correr",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "足",
+    "pt": "pé",
+    "papel": "ideia"
+   },
+   {
+    "c": "包",
+    "py": "bāo",
+    "pt": "embrulhar",
+    "papel": "som"
+   }
+  ],
+  "explica": "足 (pé) dá o sentido; 包 bāo dá o som: bāo → pǎo. 跑步 = correr."
+ },
+ "步": {
+  "sentido": "passo",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "止",
+    "pt": "pé",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Dois pés 止, um na frente do outro: o passo. 散步 = passear; 跑步 = correr."
+ },
+ "晴": {
+  "sentido": "céu limpo; ensolarado",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "日",
+    "pt": "sol",
+    "papel": "ideia"
+   },
+   {
+    "c": "青",
+    "py": "qīng",
+    "pt": "azul-verde",
+    "papel": "som"
+   }
+  ],
+  "explica": "日 (sol) dá o sentido; 青 qīng dá o som e a cor do céu limpo: qīng → qíng. 天气晴."
+ },
+ "让": {
+  "sentido": "deixar; pedir que; ceder",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "讠",
+    "pt": "fala",
+    "papel": "ideia"
+   },
+   {
+    "c": "上",
+    "py": "shàng",
+    "pt": "em cima",
+    "papel": "som"
+   }
+  ],
+  "explica": "讠 (fala) dá o sentido: dizer pra alguém fazer. 上 shàng dá o som, de longe: shàng → ràng. 妈妈让我问你好."
+ },
+ "网": {
+  "sentido": "rede; internet",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "冂",
+    "pt": "a moldura",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Uma rede de pesca: a moldura 冂 com os fios cruzados por dentro. 上网 = entrar na internet."
+ },
+ "身": {
+  "sentido": "corpo",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "身",
+    "pt": "o desenho inteiro",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Uma pessoa de perfil com a barriga grande, grávida: o corpo. 身体 = corpo, saúde; 全身 = o corpo todo."
+ },
+ "体": {
+  "sentido": "corpo; forma",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "亻",
+    "pt": "pessoa",
+    "papel": "ideia"
+   },
+   {
+    "c": "本",
+    "pt": "raiz, base",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "亻 (pessoa) + 本 (a raiz, o que é básico): o que é a base da pessoa, o corpo. 身体 = saúde."
+ },
+ "事": {
+  "sentido": "coisa; assunto",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "亅",
+    "pt": "a haste",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Uma mão segurando uma haste com uma placa: o funcionário que cuida dos assuntos. Daí assunto, coisa: 事儿, 有事."
+ },
+ "情": {
+  "sentido": "sentimento",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "忄",
+    "pt": "coração",
+    "papel": "ideia"
+   },
+   {
+    "c": "青",
+    "py": "qīng",
+    "pt": "azul-verde",
+    "papel": "som"
+   }
+  ],
+  "explica": "忄 (coração) dá o sentido; 青 qīng dá o som: qīng → qíng. 事情 = coisa, assunto."
+ },
+ "表": {
+  "sentido": "relógio; mostrar; tabela",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "毛",
+    "pt": "pelo",
+    "papel": "ideia"
+   },
+   {
+    "c": "衣",
+    "pt": "roupa",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Pelo 毛 por fora da roupa 衣: o lado de fora, o que se mostra. Daí mostrar e, por empréstimo, relógio: 手表."
+ },
+ "舒": {
+  "sentido": "esticar; à vontade",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "舍",
+    "pt": "casa",
+    "papel": "ideia"
+   },
+   {
+    "c": "予",
+    "py": "yǔ",
+    "pt": "dar",
+    "papel": "som"
+   }
+  ],
+  "explica": "舍 (casa, abrigo) dá o sentido: estar à vontade em casa. 予 yǔ dá o som: yǔ → shū. 舒服 = confortável."
+ },
+ "送": {
+  "sentido": "dar de presente; levar; acompanhar",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "关",
+    "pt": "mãos oferecendo",
+    "papel": "ideia"
+   },
+   {
+    "c": "辶",
+    "pt": "andar",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "辶 (caminhar) + mãos erguendo algo: levar alguém ou alguma coisa até lá. 送你一件礼物 = te dou um presente."
+ },
+ "虽": {
+  "sentido": "embora",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "口",
+    "pt": "boca",
+    "papel": "ideia"
+   },
+   {
+    "c": "虫",
+    "pt": "inseto",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Era o nome de um inseto 虫, parecido com lagarto. Ficou emprestado pro “embora”: 虽然."
+ },
+ "疼": {
+  "sentido": "doer",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "疒",
+    "pt": "doença",
+    "papel": "ideia"
+   },
+   {
+    "c": "冬",
+    "py": "dōng",
+    "pt": "inverno",
+    "papel": "som"
+   }
+  ],
+  "explica": "疒 (a cama do doente) dá o sentido; 冬 dōng dá o som: dōng → téng. 头疼 = dor de cabeça."
+ },
+ "踢": {
+  "sentido": "chutar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "足",
+    "pt": "pé",
+    "papel": "ideia"
+   },
+   {
+    "c": "易",
+    "py": "yì",
+    "pt": "fácil",
+    "papel": "som"
+   }
+  ],
+  "explica": "足 (pé) dá o sentido; 易 dá o som de longe (como em 剔 tī): tī. 踢足球 = jogar futebol."
+ },
+ "题": {
+  "sentido": "questão; tema; título",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "是",
+    "py": "shì",
+    "pt": "ser",
+    "papel": "som"
+   },
+   {
+    "c": "页",
+    "pt": "cabeça",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "页 (cabeça) dá o sentido: a testa, o que vem na frente, o título. 是 shì dá o som de longe: shì → tí. 问题 = pergunta."
+ },
+ "跳": {
+  "sentido": "pular",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "足",
+    "pt": "pé",
+    "papel": "ideia"
+   },
+   {
+    "c": "兆",
+    "py": "zhào",
+    "pt": "presságio",
+    "papel": "som"
+   }
+  ],
+  "explica": "足 (pé) dá o sentido; 兆 dá o som (como em 桃 táo, 挑 tiāo): tiào. 跳舞 = dançar."
+ },
+ "舞": {
+  "sentido": "dançar",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "無",
+    "pt": "a pessoa com enfeites",
+    "papel": "forma"
+   },
+   {
+    "c": "舛",
+    "pt": "dois pés",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Em cima, uma pessoa balançando enfeites nas mãos; embaixo, dois pés 舛 em movimento: a dança. 跳舞."
+ },
+ "头": {
+  "sentido": "cabeça",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "⺀",
+    "pt": "dois pontos",
+    "papel": "forma"
+   },
+   {
+    "c": "大",
+    "pt": "a pessoa",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Simplificação de 頭: só ficou uma pessoa 大 com dois traços em cima marcando a cabeça. 头疼; 头发."
+ },
+ "完": {
+  "sentido": "terminar; inteiro",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "宀",
+    "pt": "teto",
+    "papel": "ideia"
+   },
+   {
+    "c": "元",
+    "py": "yuán",
+    "pt": "primeiro",
+    "papel": "som"
+   }
+  ],
+  "explica": "宀 (teto) dá o sentido: a casa completa, inteira. 元 yuán dá o som: yuán → wán. 做完了 = terminou."
+ },
+ "万": {
+  "sentido": "dez mil",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "一",
+    "pt": "um",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Era o desenho de um escorpião, emprestado para o número dez mil. Hoje é a forma simples de 萬."
+ },
+ "往": {
+  "sentido": "para; em direção a",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "彳",
+    "pt": "andar",
+    "papel": "ideia"
+   },
+   {
+    "c": "主",
+    "pt": "era 王",
+    "papel": "forma"
+   }
+  ],
+  "explica": "彳 (passo) dá o sentido: ir em direção a. O lado direito era 王 wáng, que dava o som: wáng → wǎng. 往前走."
+ },
+ "忘": {
+  "sentido": "esquecer",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "亡",
+    "py": "wáng",
+    "pt": "perder-se",
+    "papel": "som"
+   },
+   {
+    "c": "心",
+    "pt": "coração",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "心 (coração, a mente) + 亡 (sumir): o que sumiu da mente. 亡 wáng também dá o som: wáng → wàng."
+ },
+ "希": {
+  "sentido": "esperar; raro",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "乂",
+    "pt": "trama",
+    "papel": "forma"
+   },
+   {
+    "c": "布",
+    "pt": "pano",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Um pano 布 de trama 乂 rala: raro, escasso. Ficou o sentido de desejar o que é raro: 希望 = esperança."
+ },
+ "望": {
+  "sentido": "olhar ao longe; esperar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "亡",
+    "py": "wáng",
+    "pt": "perder",
+    "papel": "som"
+   },
+   {
+    "c": "月",
+    "pt": "lua",
+    "papel": "ideia"
+   },
+   {
+    "c": "王",
+    "pt": "pessoa em pé",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma pessoa em pé 王 olhando a lua 月 ao longe; 亡 wáng dá o som: wáng → wàng. 希望 = esperança."
+ },
+ "洗": {
+  "sentido": "lavar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "氵",
+    "pt": "água",
+    "papel": "ideia"
+   },
+   {
+    "c": "先",
+    "py": "xiān",
+    "pt": "antes",
+    "papel": "som"
+   }
+  ],
+  "explica": "氵 (água) dá o sentido; 先 xiān dá o som: xiān → xǐ. 洗衣服, 洗手."
+ },
+ "笑": {
+  "sentido": "rir; sorrir",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "⺮",
+    "pt": "bambu",
+    "papel": "ideia"
+   },
+   {
+    "c": "夭",
+    "pt": "pessoa dobrada",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma pessoa 夭 se dobrando de rir, com os traços do ⺮ em cima como olhos apertados. 笑话 = piada."
+ },
+ "颜": {
+  "sentido": "rosto; cor",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "彦",
+    "py": "yàn",
+    "pt": "homem talentoso",
+    "papel": "som"
+   },
+   {
+    "c": "页",
+    "pt": "cabeça",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "页 (cabeça) dá o sentido: o rosto. 彦 yàn dá o som: yàn → yán. 颜色 = cor."
+ },
+ "眼": {
+  "sentido": "olho",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "目",
+    "pt": "olho",
+    "papel": "ideia"
+   },
+   {
+    "c": "艮",
+    "py": "gèn",
+    "pt": "parar",
+    "papel": "som"
+   }
+  ],
+  "explica": "目 (olho) dá o sentido; 艮 dá o som de longe: gèn → yǎn. 眼睛 = olhos."
+ },
+ "睛": {
+  "sentido": "pupila; olho",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "目",
+    "pt": "olho",
+    "papel": "ideia"
+   },
+   {
+    "c": "青",
+    "py": "qīng",
+    "pt": "azul-verde",
+    "papel": "som"
+   }
+  ],
+  "explica": "目 (olho) dá o sentido; 青 qīng dá o som: qīng → jīng. 眼睛."
+ },
+ "药": {
+  "sentido": "remédio",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "艹",
+    "pt": "planta",
+    "papel": "ideia"
+   },
+   {
+    "c": "约",
+    "py": "yuē",
+    "pt": "combinar",
+    "papel": "som"
+   }
+  ],
+  "explica": "艹 (planta) dá o sentido: os remédios eram ervas. 约 yuē dá o som: yuē → yào. 中药 = remédio chinês."
+ },
+ "已": {
+  "sentido": "já",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "已",
+    "pt": "o desenho inteiro",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Parecido com 己 (eu) e 巳: aqui o traço de cima fecha só até a metade. Virou o “já”: 已经."
+ },
+ "因": {
+  "sentido": "causa; porque",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "囗",
+    "pt": "cercado",
+    "papel": "ideia"
+   },
+   {
+    "c": "大",
+    "pt": "pessoa",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma pessoa 大 deitada sobre uma esteira 囗: aquilo em que se apoia, a base. Daí causa: 因为 = porque."
+ },
+ "阴": {
+  "sentido": "nublado; sombra; yin",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "阝",
+    "pt": "morro",
+    "papel": "ideia"
+   },
+   {
+    "c": "月",
+    "pt": "lua",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "O lado do morro 阝 que só vê a lua 月: a sombra. É o contrário de 阳 (sol). 阴天 = dia nublado."
+ },
+ "右": {
+  "sentido": "direita",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "又",
+    "pt": "mão (o traço de cima)",
+    "papel": "forma"
+   },
+   {
+    "c": "口",
+    "pt": "boca",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma mão 又 com a boca 口 embaixo: a mão que leva a comida à boca, a direita. Compare 左, com 工."
+ },
+ "远": {
+  "sentido": "longe",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "元",
+    "py": "yuán",
+    "pt": "primeiro",
+    "papel": "som"
+   },
+   {
+    "c": "辶",
+    "pt": "andar",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "辶 (caminhar) dá o sentido: muito caminho. 元 yuán dá o som: yuán → yuǎn. 很远 = longe."
+ },
+ "运": {
+  "sentido": "transportar; mover; sorte",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "云",
+    "py": "yún",
+    "pt": "nuvem",
+    "papel": "som"
+   },
+   {
+    "c": "辶",
+    "pt": "andar",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "辶 (caminhar) dá o sentido: levar de um lugar a outro. 云 yún dá o som: yún → yùn. 运动 = esporte."
+ },
+ "着": {
+  "sentido": "partícula de duração (zhe)",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "羊",
+    "pt": "carneiro",
+    "papel": "ideia"
+   },
+   {
+    "c": "目",
+    "pt": "olho",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Variante de 著 (escrever, ficar visível), com 羊 e 目. Virou partícula: 看着 = olhando, 坐着 = sentado."
+ },
+ "正": {
+  "sentido": "certo; reto; justamente",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "一",
+    "pt": "a linha, o alvo",
+    "papel": "ideia"
+   },
+   {
+    "c": "止",
+    "pt": "pé",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Um pé 止 andando reto até a linha 一, o lugar certo. 正在 = justamente agora; 正好 = na medida."
+ },
+ "周": {
+  "sentido": "volta; semana",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "冂",
+    "pt": "cerca",
+    "papel": "ideia"
+   },
+   {
+    "c": "土",
+    "pt": "terra",
+    "papel": "forma"
+   },
+   {
+    "c": "口",
+    "pt": "poço",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Uma terra cercada por 冂, com campos e um poço 口 dentro: o que fica em volta. Daí volta, semana: 周末."
+ },
+ "准": {
+  "sentido": "preciso; permitir",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "冫",
+    "py": "bīng",
+    "pt": "gelo",
+    "papel": "som"
+   },
+   {
+    "c": "隹",
+    "pt": "pássaro",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Variante de 準 (nível d'água): o 冫 lembra a água parada; 隹 zhuī dá o som: zhuī → zhǔn. 准备 = preparar."
+ },
+ "备": {
+  "sentido": "preparar",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "夂",
+    "pt": "pé",
+    "papel": "ideia"
+   },
+   {
+    "c": "田",
+    "pt": "campo",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Um pé 夂 indo ao campo 田 deixar tudo pronto para a colheita. 准备 = preparar."
+ },
+ "自": {
+  "sentido": "eu mesmo; de",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "目",
+    "pt": "o nariz desenhado",
+    "papel": "forma"
+   }
+  ],
+  "explica": "O desenho de um nariz. Os chineses apontam o nariz pra dizer “eu”: daí si mesmo. 自己 = si mesmo."
+ },
+ "己": {
+  "sentido": "si mesmo",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "乚",
+    "pt": "a linha",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Uma linha enrolada no tear, o fio. Ficou emprestado pra “si mesmo”: 自己."
+ },
+ "走": {
+  "sentido": "andar; ir embora",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "土",
+    "pt": "pessoa correndo",
+    "papel": "forma"
+   },
+   {
+    "c": "止",
+    "pt": "pé",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Em cima, uma pessoa balançando os braços; embaixo, o pé 止: alguém andando a passos largos. 走路 = andar."
+ },
+ "足": {
+  "sentido": "pé; suficiente",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "口",
+    "pt": "a perna",
+    "papel": "forma"
+   }
+  ],
+  "explica": "O desenho de uma perna (o 口 é o joelho) com o pé embaixo. 足球 = futebol."
+ },
+ "最": {
+  "sentido": "o mais",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "日",
+    "pt": "chapéu (hoje 日)",
+    "papel": "ideia"
+   },
+   {
+    "c": "取",
+    "pt": "pegar",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Em cima era um capacete; embaixo, 取 (pegar). Pegar o que está no topo: o mais. 最好 = o melhor."
+ },
+ "左": {
+  "sentido": "esquerda",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "又",
+    "pt": "mão (o traço de cima)",
+    "papel": "forma"
+   },
+   {
+    "c": "工",
+    "pt": "ferramenta",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma mão segurando a ferramenta 工 (o esquadro): a mão que segura, a esquerda. Compare 右, com 口."
+ },
+ "吧": {
+  "sentido": "partícula de sugestão",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "口",
+    "pt": "boca",
+    "papel": "ideia"
+   },
+   {
+    "c": "巴",
+    "py": "bā",
+    "pt": "esperar",
+    "papel": "som"
+   }
+  ],
+  "explica": "口 (boca) marca palavra falada; 巴 bā dá o som: ba. 我们走吧 = vamos."
+ },
+ "病": {
+  "sentido": "doença",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "疒",
+    "pt": "doença",
+    "papel": "ideia"
+   },
+   {
+    "c": "丙",
+    "py": "bǐng",
+    "pt": "terceiro",
+    "papel": "som"
+   }
+  ],
+  "explica": "疒 (a cama do doente) dá o sentido; 丙 bǐng dá o som: bǐng → bìng. 看病 = ir ao médico."
+ },
+ "穿": {
+  "sentido": "vestir; atravessar",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "穴",
+    "pt": "buraco",
+    "papel": "ideia"
+   },
+   {
+    "c": "牙",
+    "pt": "dente",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Um dente 牙 furando 穴 (buraco): atravessar. Daí vestir, passar a roupa pelo corpo: 穿衣服."
+ },
+ "到": {
+  "sentido": "chegar; até",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "至",
+    "pt": "chegar",
+    "papel": "ideia"
+   },
+   {
+    "c": "刂",
+    "py": "dāo",
+    "pt": "faca (刀)",
+    "papel": "som"
+   }
+  ],
+  "explica": "至 (a flecha que cai no chão) dá o sentido: chegar. 刂 é a faca 刀 dāo, que dá o som: dāo → dào."
+ },
+ "房": {
+  "sentido": "casa; quarto",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "户",
+    "pt": "porta",
+    "papel": "ideia"
+   },
+   {
+    "c": "方",
+    "py": "fāng",
+    "pt": "quadrado",
+    "papel": "som"
+   }
+  ],
+  "explica": "户 (porta) dá o sentido; 方 fāng dá o som: fāng → fáng. 房子 = casa; 厨房 = cozinha."
+ },
+ "给": {
+  "sentido": "dar; para",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "纟",
+    "pt": "fio",
+    "papel": "ideia"
+   },
+   {
+    "c": "合",
+    "py": "hé",
+    "pt": "juntar",
+    "papel": "som"
+   }
+  ],
+  "explica": "纟 (fio) dá o sentido antigo: o fio que se junta, que basta. 合 dá o som de longe: hé → gěi. 给你 = pra você."
+ },
+ "玩": {
+  "sentido": "brincar; passear",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "王",
+    "pt": "jade",
+    "papel": "ideia"
+   },
+   {
+    "c": "元",
+    "py": "yuán",
+    "pt": "primeiro",
+    "papel": "som"
+   }
+  ],
+  "explica": "王 aqui é jade 玉: brincar com o jade na mão. 元 yuán dá o som: yuán → wán. 好玩儿 = divertido."
+ },
+ "鸡": {
+  "sentido": "galinha",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "又",
+    "pt": "no lugar de 奚",
+    "papel": "forma"
+   },
+   {
+    "c": "鸟",
+    "pt": "pássaro",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "鸟 (pássaro) dá o sentido. O 又 substitui o 奚 xī da forma antiga 雞, que dava o som: xī → jī."
+ },
+ "蛋": {
+  "sentido": "ovo",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "疋",
+    "pt": "o resto do 延",
+    "papel": "forma"
+   },
+   {
+    "c": "虫",
+    "pt": "bicho",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "虫 (bicho) dá o sentido: o que os bichos põem. Em cima, o 延 yán abreviado dava o som. 鸡蛋 = ovo."
+ },
+ "件": {
+  "sentido": "classificador de roupas e assuntos",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "亻",
+    "pt": "pessoa",
+    "papel": "ideia"
+   },
+   {
+    "c": "牛",
+    "pt": "boi",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma pessoa 亻 repartindo um boi 牛 em pedaços: cada peça. Daí o classificador: 一件衣服, 一件事."
+ },
+ "饺": {
+  "sentido": "pastel chinês (jiaozi)",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "饣",
+    "pt": "comida",
+    "papel": "ideia"
+   },
+   {
+    "c": "交",
+    "py": "jiāo",
+    "pt": "cruzar",
+    "papel": "som"
+   }
+  ],
+  "explica": "饣 (comida) dá o sentido; 交 jiāo dá o som: jiāo → jiǎo. 饺子."
+ },
+ "便": {
+  "sentido": "prático (biàn); barato (pián)",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "亻",
+    "pt": "pessoa",
+    "papel": "ideia"
+   },
+   {
+    "c": "更",
+    "pt": "mudar",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma pessoa 亻 que muda 更 o que atrapalha: fica cômodo. 方便 = prático; 便宜 = barato."
+ },
+ "宜": {
+  "sentido": "adequado",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "宀",
+    "pt": "teto",
+    "papel": "ideia"
+   },
+   {
+    "c": "且",
+    "pt": "oferenda",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma oferenda 且 posta dentro de casa 宀: o que é certo fazer. 便宜 = barato."
+ },
+ "千": {
+  "sentido": "mil",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "丿",
+    "pt": "pessoa",
+    "papel": "ideia"
+   },
+   {
+    "c": "十",
+    "pt": "dez",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma pessoa 人 com um traço marcando o número: mil. O 十 lembra a conta. 一千 = mil."
+ },
+ "它": {
+  "sentido": "ele, ela (coisa ou bicho)",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "宀",
+    "pt": "cabeça",
+    "papel": "forma"
+   },
+   {
+    "c": "匕",
+    "pt": "corpo",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Era o desenho de uma cobra. Virou o pronome pra bichos e coisas: 它. A cobra ficou com 虫: 蛇."
+ },
+ "休": {
+  "sentido": "descansar",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "亻",
+    "pt": "pessoa",
+    "papel": "ideia"
+   },
+   {
+    "c": "木",
+    "pt": "árvore",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma pessoa 亻 encostada numa árvore 木: descansar. 休息."
+ },
+ "息": {
+  "sentido": "respirar; descanso",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "自",
+    "pt": "nariz",
+    "papel": "ideia"
+   },
+   {
+    "c": "心",
+    "pt": "coração",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "O ar que sai do nariz 自 e vem do coração 心: respirar. 休息 = descansar, tomar fôlego."
+ },
+ "雪": {
+  "sentido": "neve",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "雨",
+    "pt": "chuva",
+    "papel": "ideia"
+   },
+   {
+    "c": "彐",
+    "pt": "mão (vassoura)",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Chuva 雨 que se pode varrer com a mão 彐: neve. 下雪 = nevar; 雪碧 = Sprite."
+ },
+ "元": {
+  "sentido": "yuan; primeiro",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "二",
+    "pt": "dois traços",
+    "papel": "ideia"
+   },
+   {
+    "c": "儿",
+    "pt": "pessoa",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma pessoa 儿 com dois traços marcando a cabeça: o topo, o primeiro. Daí 元旦 e a moeda: 一元."
+ },
+ "找": {
+  "sentido": "procurar; dar troco",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "扌",
+    "pt": "mão",
+    "papel": "ideia"
+   },
+   {
+    "c": "戈",
+    "pt": "lança",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma mão 扌 com uma lança 戈: sair à procura. 找人 = procurar alguém; 找钱 = dar troco."
+ },
+ "属": {
+  "sentido": "pertencer; signo",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "尸",
+    "pt": "corpo",
+    "papel": "ideia"
+   },
+   {
+    "c": "禹",
+    "py": "yǔ",
+    "pt": "Yu",
+    "papel": "som"
+   }
+  ],
+  "explica": "尸 (corpo, cauda) dá o sentido: o que vem ligado atrás. 禹 dá o som de longe: shǔ. 你属什么？ = qual seu signo?"
+ },
+ "聚": {
+  "sentido": "reunir",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "取",
+    "pt": "pegar",
+    "papel": "ideia"
+   },
+   {
+    "c": "乑",
+    "pt": "pessoas juntas",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Gente 乑 lado a lado embaixo, e 取 em cima (pegar, juntar): reunir. 聚会 = festa, encontro."
+ },
+ "贺": {
+  "sentido": "felicitar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "加",
+    "py": "jiā",
+    "pt": "somar",
+    "papel": "som"
+   },
+   {
+    "c": "贝",
+    "pt": "concha, dinheiro",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "贝 (concha, que era dinheiro) dá o sentido: dar presente. 加 (somar) também dá o som: jiā → hè. 祝贺 = parabéns."
+ },
+ "参": {
+  "sentido": "participar",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "厶",
+    "pt": "cabeça",
+    "papel": "forma"
+   },
+   {
+    "c": "彡",
+    "pt": "brilhos",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Era o desenho de três estrelas brilhando 彡 sobre alguém. Ficou emprestado: 参加 = participar."
+ },
+ "糕": {
+  "sentido": "bolo",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "米",
+    "pt": "arroz",
+    "papel": "ideia"
+   },
+   {
+    "c": "羔",
+    "py": "gāo",
+    "pt": "cordeiro",
+    "papel": "som"
+   }
+  ],
+  "explica": "米 (arroz) dá o sentido: bolos de farinha de arroz. 羔 gāo dá o som inteiro: gāo. 蛋糕 = bolo."
+ },
+ "瓶": {
+  "sentido": "garrafa",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "并",
+    "py": "bìng",
+    "pt": "juntos",
+    "papel": "som"
+   },
+   {
+    "c": "瓦",
+    "pt": "cerâmica",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "瓦 (cerâmica) dá o sentido: o jarro de barro. 并 dá o som: bìng → píng. 一瓶酒."
+ },
+ "烤": {
+  "sentido": "assar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "火",
+    "pt": "fogo",
+    "papel": "ideia"
+   },
+   {
+    "c": "考",
+    "py": "kǎo",
+    "pt": "prova",
+    "papel": "som"
+   }
+  ],
+  "explica": "火 (fogo) dá o sentido; 考 kǎo dá o som inteiro: kǎo. 烤鸭 = pato laqueado."
+ },
+ "鸭": {
+  "sentido": "pato",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "甲",
+    "py": "jiǎ",
+    "pt": "casco",
+    "papel": "som"
+   },
+   {
+    "c": "鸟",
+    "pt": "pássaro",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "鸟 (pássaro) dá o sentido; 甲 jiǎ dá o som: jiǎ → yā. 烤鸭."
+ },
+ "寿": {
+  "sentido": "longevidade; aniversário",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "丰",
+    "pt": "parte de cima",
+    "papel": "forma"
+   },
+   {
+    "c": "寸",
+    "pt": "mão",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Simplificação de 壽, parente de 老 (velho): vida longa. 寿面 = macarrão de aniversário."
+ },
+ "碧": {
+  "sentido": "verde-azulado; jade",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "珀",
+    "pt": "âmbar",
+    "papel": "ideia"
+   },
+   {
+    "c": "石",
+    "pt": "pedra",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma pedra 石 como as preciosas 珀: a pedra verde-azulada. 雪碧 = Sprite."
+ },
+ "海": {
+  "sentido": "mar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "氵",
+    "pt": "água",
+    "papel": "ideia"
+   },
+   {
+    "c": "每",
+    "py": "měi",
+    "pt": "cada",
+    "papel": "som"
+   }
+  ],
+  "explica": "氵 (água) dá o sentido; 每 měi dá o som: měi → hǎi. 上海 = Xangai (sobre o mar)."
+ },
+ "尼": {
+  "sentido": "monja; (som ni)",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "尸",
+    "pt": "corpo",
+    "papel": "ideia"
+   },
+   {
+    "c": "匕",
+    "pt": "pessoa",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma pessoa 匕 colada atrás de outra 尸: próximo. Hoje é usado pelo som ní em nomes estrangeiros."
+ },
+ "发": {
+  "sentido": "mandar; enviar; (fà) cabelo",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "又",
+    "pt": "mão",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Junta duas formas antigas: 發 (soltar a flecha) e 髮 (cabelo). 发烧 = ter febre; 头发 = cabelo."
+ },
+ "板": {
+  "sentido": "tábua; placa",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "木",
+    "pt": "madeira",
+    "papel": "ideia"
+   },
+   {
+    "c": "反",
+    "py": "fǎn",
+    "pt": "virar",
+    "papel": "som"
+   }
+  ],
+  "explica": "木 (madeira) dá o sentido; 反 fǎn dá o som: fǎn → bǎn. 黑板 = quadro-negro."
+ },
+ "农": {
+  "sentido": "agricultura",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "冖",
+    "pt": "parte de cima",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Simplificação de 農: o campo 田 lavrado com a enxada 辰. 农民 = agricultor."
+ },
+ "民": {
+  "sentido": "povo",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "巳",
+    "pt": "olho",
+    "papel": "forma"
+   },
+   {
+    "c": "戈",
+    "pt": "ponta",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Um olho furado por uma ponta: a marca dos escravos antigos. Ficou “o povo comum”: 人民, 农民."
+ },
+ "古": {
+  "sentido": "antigo",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "十",
+    "pt": "dez",
+    "papel": "ideia"
+   },
+   {
+    "c": "口",
+    "pt": "boca",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma história passada por dez 十 bocas 口: coisa antiga. Também dá o som em 姑 gū. 古波 = Gubo."
+ },
+ "节": {
+  "sentido": "festa; classificador de aula",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "艹",
+    "pt": "bambu (hoje 艹)",
+    "papel": "ideia"
+   },
+   {
+    "c": "卩",
+    "pt": "joelho",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Simplificação de 節: os nós do bambu. Daí segmento (一节课 = uma aula) e data marcada (圣诞节, 春节)."
+ },
+ "蛇": {
+  "sentido": "cobra",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "虫",
+    "pt": "bicho",
+    "papel": "ideia"
+   },
+   {
+    "c": "它",
+    "py": "tā",
+    "pt": "cobra antiga",
+    "papel": "som"
+   }
+  ],
+  "explica": "虫 (bicho) dá o sentido; 它 era o desenho da cobra e dá o som: tā → shé."
+ },
+ "煎": {
+  "sentido": "fritar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "前",
+    "py": "qián",
+    "pt": "frente",
+    "papel": "som"
+   },
+   {
+    "c": "灬",
+    "pt": "fogo",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "灬 (fogo) dá o sentido; 前 qián dá o som: qián → jiān. 煎饼 = panqueca chinesa."
+ },
+ "饼": {
+  "sentido": "bolo achatado; biscoito",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "饣",
+    "pt": "comida",
+    "papel": "ideia"
+   },
+   {
+    "c": "并",
+    "py": "bìng",
+    "pt": "juntos",
+    "papel": "som"
+   }
+  ],
+  "explica": "饣 (comida) dá o sentido; 并 bìng dá o som: bìng → bǐng. 煎饼, 月饼."
+ },
+ "企": {
+  "sentido": "na ponta dos pés; empresa",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "人",
+    "pt": "pessoa",
+    "papel": "ideia"
+   },
+   {
+    "c": "止",
+    "pt": "pé",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma pessoa 人 sobre o pé 止: na ponta dos pés, esperando. 企业家 = empresário."
+ },
+ "健": {
+  "sentido": "saudável",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "亻",
+    "pt": "pessoa",
+    "papel": "ideia"
+   },
+   {
+    "c": "建",
+    "py": "jiàn",
+    "pt": "construir",
+    "papel": "som"
+   }
+  ],
+  "explica": "亻 (pessoa) + 建 (construir): a pessoa forte. 建 jiàn dá o som inteiro. 健身房 = academia."
+ },
+ "食": {
+  "sentido": "comida; comer",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "人",
+    "pt": "a tampa",
+    "papel": "forma"
+   },
+   {
+    "c": "良",
+    "pt": "o pote",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Um pote de comida 良 com a tampa 人 em cima. 零食 = lanchinho."
+ },
+ "哎": {
+  "sentido": "ai!; ei!",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "口",
+    "pt": "boca",
+    "papel": "ideia"
+   },
+   {
+    "c": "艾",
+    "py": "ài",
+    "pt": "artemísia",
+    "papel": "som"
+   }
+  ],
+  "explica": "口 (boca) marca o som falado; 艾 ài dá o som: āi. 哎呀!"
+ },
+ "呀": {
+  "sentido": "ah! (partícula)",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "口",
+    "pt": "boca",
+    "papel": "ideia"
+   },
+   {
+    "c": "牙",
+    "py": "yá",
+    "pt": "dente",
+    "papel": "som"
+   }
+  ],
+  "explica": "口 (boca) marca o som falado; 牙 yá dá o som: ya. 哎呀!"
+ },
+ "园": {
+  "sentido": "jardim; parque",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "囗",
+    "pt": "cercado",
+    "papel": "ideia"
+   },
+   {
+    "c": "元",
+    "py": "yuán",
+    "pt": "primeiro",
+    "papel": "som"
+   }
+  ],
+  "explica": "囗 (cercado) dá o sentido; 元 yuán dá o som inteiro. 公园 = parque."
+ },
+ "排": {
+  "sentido": "fila; arrumar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "扌",
+    "pt": "mão",
+    "papel": "ideia"
+   },
+   {
+    "c": "非",
+    "py": "fēi",
+    "pt": "não",
+    "papel": "som"
+   }
+  ],
+  "explica": "扌 (mão) dá o sentido: pôr em ordem. 非 fēi dá o som: fēi → pái. 排球 = vôlei."
+ },
+ "较": {
+  "sentido": "comparar; relativamente",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "车",
+    "pt": "carro",
+    "papel": "ideia"
+   },
+   {
+    "c": "交",
+    "py": "jiāo",
+    "pt": "cruzar",
+    "papel": "som"
+   }
+  ],
+  "explica": "车 dá o sentido antigo (peça da carroça); 交 jiāo dá o som: jiāo → jiào. 比较 = comparar, bem."
+ },
+ "光": {
+  "sentido": "luz; brilho",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "⺌",
+    "pt": "fogo",
+    "papel": "ideia"
+   },
+   {
+    "c": "兀",
+    "pt": "pessoa",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Fogo ⺌ em cima de uma pessoa 兀: alguém carregando uma tocha. Luz. 光盘 = CD (disco de luz)."
+ },
+ "盘": {
+  "sentido": "prato; disco",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "舟",
+    "pt": "o resto do 般",
+    "papel": "forma"
+   },
+   {
+    "c": "皿",
+    "pt": "pote",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "皿 (pote) dá o sentido: travessa. Em cima, 舟 é o resto do 般 bān, que dá o som: bān → pán. 光盘 = CD."
+ },
+ "报": {
+  "sentido": "jornal; informar",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "扌",
+    "pt": "mão",
+    "papel": "ideia"
+   },
+   {
+    "c": "又",
+    "pt": "mão segurando o réu",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Uma mão 扌 com um réu ajoelhado preso pela outra mão: dar a sentença. Daí informar, anunciar: 报纸 = jornal."
+ },
+ "纸": {
+  "sentido": "papel",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "纟",
+    "pt": "fibra",
+    "papel": "ideia"
+   },
+   {
+    "c": "氏",
+    "py": "shì",
+    "pt": "clã",
+    "papel": "som"
+   }
+  ],
+  "explica": "纟 (fibra) dá o sentido: o papel era feito de fibras. 氏 shì dá o som: shì → zhǐ. 报纸."
+ },
+ "梁": {
+  "sentido": "viga; Liang (sobrenome)",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "木",
+    "pt": "madeira",
+    "papel": "ideia"
+   },
+   {
+    "c": "氵",
+    "pt": "rio",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Madeira 木 posta sobre um rio 氵: a ponte, a viga. Também sobrenome: 梁祝."
+ },
+ "傅": {
+  "sentido": "mestre; Fu",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "亻",
+    "pt": "pessoa",
+    "papel": "ideia"
+   },
+   {
+    "c": "尃",
+    "py": "fū",
+    "pt": "espalhar",
+    "papel": "som"
+   }
+  ],
+  "explica": "亻 (pessoa) + 尃 (espalhar, ensinar): quem ensina. 尃 fū dá o som: fū → fù. 师傅 = mestre, motorista."
+ },
+ "香": {
+  "sentido": "cheiroso",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "禾",
+    "pt": "cereal",
+    "papel": "ideia"
+   },
+   {
+    "c": "日",
+    "pt": "doce (era 甘)",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Cereal 禾 em cima e o 甘 (doce) embaixo, hoje 日: o cheiro bom do grão cozido. 香蕉 = banana."
+ },
+ "蕉": {
+  "sentido": "banana",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "艹",
+    "pt": "planta",
+    "papel": "ideia"
+   },
+   {
+    "c": "焦",
+    "py": "jiāo",
+    "pt": "queimado",
+    "papel": "som"
+   }
+  ],
+  "explica": "艹 (planta) dá o sentido; 焦 jiāo dá o som inteiro. 香蕉."
+ },
+ "容": {
+  "sentido": "conter; rosto",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "宀",
+    "pt": "teto",
+    "papel": "ideia"
+   },
+   {
+    "c": "谷",
+    "pt": "vale",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma casa 宀 com um vale 谷: espaço que cabe muita coisa. 容易 = fácil (tem espaço, cabe)."
+ },
+ "易": {
+  "sentido": "fácil; trocar",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "日",
+    "pt": "cabeça",
+    "papel": "forma"
+   },
+   {
+    "c": "勿",
+    "pt": "corpo e patas",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Era o desenho de um lagarto, que muda de cor: trocar. Daí fácil: 容易."
+ },
+ "斤": {
+  "sentido": "jin (meio quilo); machado",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "斤",
+    "pt": "o machado",
+    "papel": "forma"
+   }
+  ],
+  "explica": "O desenho de um machado. Virou medida de peso: 一斤 = meio quilo. Dá o som em 近 jìn."
+ },
+ "毛": {
+  "sentido": "pelo; 10 centavos",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "毛",
+    "pt": "o desenho inteiro",
+    "papel": "forma"
+   }
+  ],
+  "explica": "O desenho de uma pena ou pelo. Também é o 0,10 yuan na fala: 一毛."
+ },
+ "售": {
+  "sentido": "vender",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "隹",
+    "pt": "pássaro",
+    "papel": "ideia"
+   },
+   {
+    "c": "口",
+    "pt": "boca",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Um pássaro 隹 sobre a boca 口: o vendedor que fala sem parar, como passarinho. 售货员 = vendedor."
+ },
+ "货": {
+  "sentido": "mercadoria",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "化",
+    "py": "huà",
+    "pt": "transformar",
+    "papel": "som"
+   },
+   {
+    "c": "贝",
+    "pt": "dinheiro",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "贝 (concha, dinheiro) dá o sentido: o que vira dinheiro. 化 huà dá o som: huà → huò. 售货员."
+ },
+ "员": {
+  "sentido": "membro; funcionário",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "口",
+    "pt": "boca (borda)",
+    "papel": "ideia"
+   },
+   {
+    "c": "贝",
+    "pt": "concha",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Era a boca redonda 口 de um pote 贝: redondo. Ficou emprestado pra pessoa de um grupo: 售货员."
+ },
+ "支": {
+  "sentido": "galho; classificador de canetas",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "十",
+    "pt": "galho",
+    "papel": "ideia"
+   },
+   {
+    "c": "又",
+    "pt": "mão",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma mão 又 segurando um galho 十: apoiar. Também classificador de coisas compridas: 一支笔."
+ },
+ "份": {
+  "sentido": "porção; parte",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "亻",
+    "pt": "pessoa",
+    "papel": "ideia"
+   },
+   {
+    "c": "分",
+    "pt": "dividir",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "A parte 分 que cabe a cada pessoa 亻: porção. 一份 = uma porção."
+ },
+ "功": {
+  "sentido": "mérito; esforço",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "工",
+    "pt": "trabalho",
+    "papel": "ideia"
+   },
+   {
+    "c": "力",
+    "pt": "força",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Trabalho 工 com força 力: o resultado do esforço. 工 gōng também dá o som. 功夫 = kung fu."
+ },
+ "种": {
+  "sentido": "tipo; plantar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "禾",
+    "pt": "cereal",
+    "papel": "ideia"
+   },
+   {
+    "c": "中",
+    "py": "zhōng",
+    "pt": "meio",
+    "papel": "som"
+   }
+  ],
+  "explica": "禾 (cereal) dá o sentido: semente, plantar. 中 zhōng dá o som: zhōng → zhǒng. 这种 = este tipo."
+ },
+ "差": {
+  "sentido": "faltar; diferença; ruim",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "羊",
+    "pt": "carneiro",
+    "papel": "ideia"
+   },
+   {
+    "c": "工",
+    "pt": "trabalho",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Trabalho 工 feito por um carneiro 羊: malfeito, abaixo do esperado. 差五分八点 = faltam cinco pras oito."
+ },
+ "刻": {
+  "sentido": "quarto de hora; gravar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "亥",
+    "py": "hài",
+    "pt": "Hai",
+    "papel": "som"
+   },
+   {
+    "c": "刂",
+    "pt": "faca",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "刂 (faca) dá o sentido: gravar, marcar. 亥 dá o som: hài → kè. As marcas no relógio de água viraram o quarto de hora: 一刻."
+ },
+ "孙": {
+  "sentido": "neto",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "子",
+    "pt": "filho",
+    "papel": "ideia"
+   },
+   {
+    "c": "小",
+    "pt": "pequeno",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "O filho 子 do filho, o pequeno 小: neto. 孙女儿 = neta."
+ },
+ "拜": {
+  "sentido": "cumprimentar; reverenciar",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "手",
+    "pt": "mão",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Duas mãos 手 juntas, uma ao lado da outra: a reverência. 拜拜 = tchau (do inglês bye-bye)."
+ },
+ "应": {
+  "sentido": "dever; responder",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "广",
+    "pt": "teto",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Simplificação de 應, com 心 (coração) e um pássaro: responder ao chamado. 应该 = dever."
+ },
+ "该": {
+  "sentido": "dever",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "讠",
+    "pt": "fala",
+    "papel": "ideia"
+   },
+   {
+    "c": "亥",
+    "py": "hài",
+    "pt": "Hai",
+    "papel": "som"
+   }
+  ],
+  "explica": "讠 (fala) dá o sentido: o que se diz que é preciso. 亥 dá o som: hài → gāi. 应该."
+ },
+ "答": {
+  "sentido": "responder",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "⺮",
+    "pt": "bambu",
+    "papel": "ideia"
+   },
+   {
+    "c": "合",
+    "pt": "juntar, tampa",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "As tiras de bambu ⺮ (cartas) e 合 (a tampa que fecha a caixa): a resposta que encaixa na pergunta. 回答."
+ },
+ "礼": {
+  "sentido": "cerimônia; presente",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "礻",
+    "pt": "altar",
+    "papel": "ideia"
+   },
+   {
+    "c": "乚",
+    "py": "yǐ",
+    "pt": "era 乙",
+    "papel": "som"
+   }
+  ],
+  "explica": "礻 (altar) dá o sentido: o rito. Simplificação de 禮; o 乚 vem de 乙 yǐ. 礼物 = presente."
+ },
+ "吸": {
+  "sentido": "inspirar; puxar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "口",
+    "pt": "boca",
+    "papel": "ideia"
+   },
+   {
+    "c": "及",
+    "py": "jí",
+    "pt": "alcançar",
+    "papel": "som"
+   }
+  ],
+  "explica": "口 (boca) dá o sentido; 及 jí dá o som: jí → xī. 吸烟 = fumar."
+ },
+ "烟": {
+  "sentido": "fumaça; cigarro",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "火",
+    "pt": "fogo",
+    "papel": "ideia"
+   },
+   {
+    "c": "因",
+    "py": "yīn",
+    "pt": "causa",
+    "papel": "som"
+   }
+  ],
+  "explica": "火 (fogo) dá o sentido; 因 yīn dá o som: yīn → yān. 吸烟 = fumar."
+ },
+ "难": {
+  "sentido": "difícil",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "又",
+    "pt": "mão",
+    "papel": "ideia"
+   },
+   {
+    "c": "隹",
+    "pt": "pássaro",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma mão 又 tentando agarrar um pássaro 隹: difícil. O 又 substitui uma parte mais complicada de 難."
+ },
+ "拍": {
+  "sentido": "bater; fotografar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "扌",
+    "pt": "mão",
+    "papel": "ideia"
+   },
+   {
+    "c": "白",
+    "py": "bái",
+    "pt": "branco",
+    "papel": "som"
+   }
+  ],
+  "explica": "扌 (mão) dá o sentido: bater com a mão. 白 bái dá o som: bái → pāi. 拍照 = tirar foto."
+ },
+ "练": {
+  "sentido": "treinar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "纟",
+    "pt": "seda",
+    "papel": "ideia"
+   },
+   {
+    "c": "柬",
+    "py": "jiǎn",
+    "pt": "escolher",
+    "papel": "som"
+   }
+  ],
+  "explica": "纟 (seda) dá o sentido: lavar e alvejar a seda até ficar boa. 柬 jiǎn dá o som (simplificado em 东): jiǎn → liàn. 练习."
+ },
+ "全": {
+  "sentido": "todo; inteiro",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "入",
+    "pt": "entrar",
+    "papel": "ideia"
+   },
+   {
+    "c": "玉",
+    "pt": "jade",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Jade 玉 guardado 入, sem um arranhão: inteiro. 全身 = o corpo todo."
+ },
+ "锻": {
+  "sentido": "forjar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "钅",
+    "pt": "metal",
+    "papel": "ideia"
+   },
+   {
+    "c": "段",
+    "py": "duàn",
+    "pt": "trecho",
+    "papel": "som"
+   }
+  ],
+  "explica": "钅 (metal) dá o sentido; 段 duàn dá o som inteiro. 锻炼 = fazer exercício (forjar o corpo)."
+ },
+ "炼": {
+  "sentido": "refinar no fogo",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "火",
+    "pt": "fogo",
+    "papel": "ideia"
+   },
+   {
+    "c": "柬",
+    "py": "jiǎn",
+    "pt": "escolher",
+    "papel": "som"
+   }
+  ],
+  "explica": "火 (fogo) dá o sentido: refinar o metal. 柬 jiǎn dá o som (simplificado em 东): jiǎn → liàn. 锻炼."
+ },
+ "嗓": {
+  "sentido": "garganta",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "口",
+    "pt": "boca",
+    "papel": "ideia"
+   },
+   {
+    "c": "桑",
+    "py": "sāng",
+    "pt": "amoreira",
+    "papel": "som"
+   }
+  ],
+  "explica": "口 (boca) dá o sentido; 桑 sāng dá o som: sāng → sǎng. 嗓子 = garganta."
+ },
+ "挂": {
+  "sentido": "pendurar; registrar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "扌",
+    "pt": "mão",
+    "papel": "ideia"
+   },
+   {
+    "c": "圭",
+    "py": "guī",
+    "pt": "tabuleta",
+    "papel": "som"
+   }
+  ],
+  "explica": "扌 (mão) dá o sentido; 圭 guī dá o som: guī → guà. 挂号 = fazer a ficha no hospital."
+ },
+ "炎": {
+  "sentido": "chama; inflamação",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "火",
+    "pt": "fogo",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Um fogo 火 sobre outro: calor forte. Daí inflamação: 发炎."
+ },
+ "烧": {
+  "sentido": "queimar; febre",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "火",
+    "pt": "fogo",
+    "papel": "ideia"
+   },
+   {
+    "c": "尧",
+    "py": "yáo",
+    "pt": "Yao",
+    "papel": "som"
+   }
+  ],
+  "explica": "火 (fogo) dá o sentido; 尧 dá o som: yáo → shāo. 发烧 = ter febre."
+ },
+ "感": {
+  "sentido": "sentir",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "咸",
+    "py": "xián",
+    "pt": "todos",
+    "papel": "som"
+   },
+   {
+    "c": "心",
+    "pt": "coração",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "心 (coração) dá o sentido: o que toca o coração. 咸 xián dá o som: xián → gǎn. 感冒 = gripe."
+ },
+ "冒": {
+  "sentido": "cobrir; arriscar; soltar",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "日",
+    "pt": "chapéu",
+    "papel": "ideia"
+   },
+   {
+    "c": "目",
+    "pt": "olho",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Um chapéu 日 em cima do olho 目: cobrir a cabeça, avançar sem ver. 感冒 = gripe."
+ },
+ "愿": {
+  "sentido": "desejar; aceitar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "原",
+    "py": "yuán",
+    "pt": "origem",
+    "papel": "som"
+   },
+   {
+    "c": "心",
+    "pt": "coração",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "心 (coração) dá o sentido; 原 yuán dá o som: yuán → yuàn. 愿意 = aceitar, querer."
+ },
+ "验": {
+  "sentido": "examinar; testar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "马",
+    "pt": "cavalo",
+    "papel": "ideia"
+   },
+   {
+    "c": "佥",
+    "py": "qiān",
+    "pt": "todos",
+    "papel": "som"
+   }
+  ],
+  "explica": "马 (cavalo) dá o sentido antigo: examinar o cavalo. 佥 dá o som: qiān → yàn. 验血 = exame de sangue."
+ },
+ "血": {
+  "sentido": "sangue",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "丿",
+    "pt": "gota",
+    "papel": "ideia"
+   },
+   {
+    "c": "皿",
+    "pt": "pote",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma gota 丿 caindo num pote 皿: o sangue da oferenda. 验血."
+ },
+ "肚": {
+  "sentido": "barriga",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "⺼",
+    "pt": "carne, corpo",
+    "papel": "ideia"
+   },
+   {
+    "c": "土",
+    "py": "tǔ",
+    "pt": "terra",
+    "papel": "som"
+   }
+  ],
+  "explica": "⺼ (carne, corpo) dá o sentido; 土 tǔ dá o som: tǔ → dù. 肚子 = barriga."
+ },
+ "活": {
+  "sentido": "viver; vivo",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "氵",
+    "pt": "água",
+    "papel": "ideia"
+   },
+   {
+    "c": "舌",
+    "pt": "era outra peça",
+    "papel": "forma"
+   }
+  ],
+  "explica": "氵 (água) dá o sentido: a água correndo, viva. O lado direito era outra peça (lida guō), que ficou parecida com 舌. 生活."
+ },
+ "针": {
+  "sentido": "agulha; injeção",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "钅",
+    "pt": "metal",
+    "papel": "ideia"
+   },
+   {
+    "c": "十",
+    "pt": "agulha",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Metal 钅 com uma agulha 十: agulha. 打针 = tomar injeção."
+ },
+ "极": {
+  "sentido": "extremo; muito",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "木",
+    "pt": "madeira",
+    "papel": "ideia"
+   },
+   {
+    "c": "及",
+    "py": "jí",
+    "pt": "alcançar",
+    "papel": "som"
+   }
+  ],
+  "explica": "木 (madeira) dá o sentido: a viga mais alta. 及 jí dá o som inteiro. 太极拳."
+ },
+ "拳": {
+  "sentido": "punho",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "龹",
+    "pt": "o resto do 卷",
+    "papel": "forma"
+   },
+   {
+    "c": "手",
+    "pt": "mão",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "手 (mão) dá o sentido: a mão fechada. Em cima, o 卷 juǎn (enrolar) abreviado dá o som: juǎn → quán. 太极拳."
+ },
+ "假": {
+  "sentido": "falso; folga",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "亻",
+    "pt": "pessoa",
+    "papel": "ideia"
+   },
+   {
+    "c": "叚",
+    "py": "jiǎ",
+    "pt": "emprestar",
+    "papel": "som"
+   }
+  ],
+  "explica": "亻 (pessoa) + 叚 (emprestado): a pessoa falsa. 叚 jiǎ dá o som inteiro. 请假 = pedir folga."
+ },
+ "才": {
+  "sentido": "só então; talento",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "扌",
+    "pt": "o broto",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Um broto furando a terra: o talento que começa. Virou o “só então”: 他十点才来 = só chegou às dez."
+ },
+ "姑": {
+  "sentido": "tia; moça",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "女",
+    "pt": "mulher",
+    "papel": "ideia"
+   },
+   {
+    "c": "古",
+    "py": "gǔ",
+    "pt": "antigo",
+    "papel": "som"
+   }
+  ],
+  "explica": "女 (mulher) dá o sentido; 古 gǔ dá o som: gǔ → gū. 姑娘 = moça."
+ },
+ "娘": {
+  "sentido": "moça; mãe",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "女",
+    "pt": "mulher",
+    "papel": "ideia"
+   },
+   {
+    "c": "良",
+    "py": "liáng",
+    "pt": "bom",
+    "papel": "som"
+   }
+  ],
+  "explica": "女 (mulher) dá o sentido; 良 liáng dá o som: liáng → niáng. 姑娘."
+ },
+ "散": {
+  "sentido": "espalhar; solto",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "龷",
+    "pt": "fibras",
+    "papel": "forma"
+   },
+   {
+    "c": "攵",
+    "pt": "mão batendo",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma mão 攵 batendo e espalhando as fibras e a carne: soltar. 散步 = passear (dar passos soltos)."
+ },
+ "套": {
+  "sentido": "conjunto; capa",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "大",
+    "pt": "grande",
+    "papel": "ideia"
+   },
+   {
+    "c": "镸",
+    "pt": "comprido",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Grande 大 em cima, comprido 镸 embaixo: o pano longo que envolve. Daí conjunto: 一套房子."
+ },
+ "厨": {
+  "sentido": "cozinha",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "厂",
+    "pt": "abrigo",
+    "papel": "ideia"
+   },
+   {
+    "c": "豆",
+    "py": "dòu",
+    "pt": "feijão",
+    "papel": "som"
+   }
+  ],
+  "explica": "厂 (abrigo) dá o sentido: o cômodo. 豆 dá o som de longe, junto com 寸 (mão). 厨房 = cozinha."
+ },
+ "卧": {
+  "sentido": "deitar",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "臣",
+    "pt": "olho",
+    "papel": "ideia"
+   },
+   {
+    "c": "卜",
+    "pt": "pessoa",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Um olho 臣 fechado de alguém debruçado, e uma pessoa 卜: deitar. 卧室 = quarto."
+ },
+ "括": {
+  "sentido": "incluir",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "扌",
+    "pt": "mão",
+    "papel": "ideia"
+   },
+   {
+    "c": "舌",
+    "pt": "era outra peça",
+    "papel": "forma"
+   }
+  ],
+  "explica": "扌 (mão) dá o sentido: abraçar, juntar. O lado direito era outra peça (lida guā), que só ficou parecida com 舌. 包括."
+ },
+ "费": {
+  "sentido": "custo; gastar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "弗",
+    "py": "fú",
+    "pt": "não",
+    "papel": "som"
+   },
+   {
+    "c": "贝",
+    "pt": "dinheiro",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "贝 (dinheiro) dá o sentido; 弗 fú dá o som: fú → fèi. 水电费 = conta de água e luz."
+ },
+ "亲": {
+  "sentido": "parente; querido",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "立",
+    "pt": "em pé",
+    "papel": "ideia"
+   },
+   {
+    "c": "木",
+    "pt": "árvore",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Simplificação de 親, com 見 (ver): quem se vê de perto. 亲爱的 = querido."
+ },
+ "巧": {
+  "sentido": "hábil; coincidência",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "工",
+    "pt": "trabalho",
+    "papel": "ideia"
+   },
+   {
+    "c": "丂",
+    "py": "kǎo",
+    "pt": "respirar",
+    "papel": "som"
+   }
+  ],
+  "explica": "工 (trabalho) dá o sentido: hábil. 丂 kǎo dá o som: kǎo → qiǎo. 真巧! = que coincidência!"
+ },
+ "合": {
+  "sentido": "juntar; fechar",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "亼",
+    "pt": "a tampa",
+    "papel": "forma"
+   },
+   {
+    "c": "口",
+    "pt": "a boca do pote",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma tampa 亼 fechando a boca 口 de um pote: encaixar. 合适 = adequado."
+ },
+ "适": {
+  "sentido": "adequado",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "舌",
+    "pt": "era outra peça",
+    "papel": "forma"
+   },
+   {
+    "c": "辶",
+    "pt": "andar",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "辶 (caminhar) dá o sentido: ir até onde se quer. Simplificação de 適. 合适 = adequado; 舒适."
+ },
+ "信": {
+  "sentido": "carta; acreditar",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "亻",
+    "pt": "pessoa",
+    "papel": "ideia"
+   },
+   {
+    "c": "言",
+    "pt": "palavra",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma pessoa 亻 e a palavra 言 que ela dá: confiança. Daí carta, a palavra mandada: 写信."
+ },
+ "封": {
+  "sentido": "selar; classificador de cartas",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "圭",
+    "pt": "terra",
+    "papel": "ideia"
+   },
+   {
+    "c": "寸",
+    "pt": "mão",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma mão 寸 juntando terra 圭: fechar, selar. 一封信 = uma carta."
+ },
+ "燕": {
+  "sentido": "andorinha",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "灬",
+    "pt": "rabo",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "O desenho de uma andorinha: cabeça 廿, asas 北 dos lados e rabo 灬 embaixo. 小燕子."
+ },
+ "码": {
+  "sentido": "número; código",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "石",
+    "pt": "pedra",
+    "papel": "ideia"
+   },
+   {
+    "c": "马",
+    "py": "mǎ",
+    "pt": "cavalo",
+    "papel": "som"
+   }
+  ],
+  "explica": "石 (pedra) dá o sentido: as pedrinhas de contar. 马 mǎ dá o som inteiro. 号码 = número."
+ },
+ "刚": {
+  "sentido": "agora há pouco; firme",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "冈",
+    "py": "gāng",
+    "pt": "morro",
+    "papel": "som"
+   },
+   {
+    "c": "刂",
+    "pt": "faca",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "刂 (faca) dá o sentido: duro como lâmina. 冈 gāng dá o som inteiro. 刚才 = agora há pouco."
+ },
+ "邮": {
+  "sentido": "correio",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "由",
+    "py": "yóu",
+    "pt": "de, por",
+    "papel": "som"
+   },
+   {
+    "c": "阝",
+    "pt": "cidade",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "阝 (cidade, à direita) dá o sentido: o posto entre cidades. 由 yóu dá o som inteiro. 邮局 = correio."
+ },
+ "局": {
+  "sentido": "repartição",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "尺",
+    "pt": "régua",
+    "papel": "ideia"
+   },
+   {
+    "c": "口",
+    "pt": "boca",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma régua 尺 e uma boca 口: lugar onde se mede e se discute. Daí repartição: 邮局."
+ },
+ "寄": {
+  "sentido": "mandar pelo correio",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "宀",
+    "pt": "teto",
+    "papel": "ideia"
+   },
+   {
+    "c": "奇",
+    "py": "qí",
+    "pt": "estranho",
+    "papel": "som"
+   }
+  ],
+  "explica": "宀 (teto) dá o sentido: hospedar, deixar sob outro teto. 奇 qí dá o som: qí → jì. 寄信."
+ },
+ "扫": {
+  "sentido": "varrer",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "扌",
+    "pt": "mão",
+    "papel": "ideia"
+   },
+   {
+    "c": "彐",
+    "pt": "vassoura",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Uma mão 扌 com a vassoura 彐: varrer. 打扫 = limpar."
+ },
+ "脏": {
+  "sentido": "sujo",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "⺼",
+    "pt": "carne, corpo",
+    "papel": "ideia"
+   },
+   {
+    "c": "庄",
+    "py": "zhuāng",
+    "pt": "aldeia",
+    "papel": "som"
+   }
+  ],
+  "explica": "⺼ (corpo) dá o sentido antigo, os órgãos (zàng). 庄 dá o som. Por empréstimo é também sujo (zāng)."
+ },
+ "南": {
+  "sentido": "sul",
+  "tipo": "desenho",
+  "partes": [
+   {
+    "c": "十",
+    "pt": "parte de cima",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Era o desenho de um sino musical pendurado. Ficou emprestado pra direção sul: 南方."
+ },
+ "留": {
+  "sentido": "ficar; guardar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "卯",
+    "py": "mǎo",
+    "pt": "a parte de cima",
+    "papel": "som"
+   },
+   {
+    "c": "田",
+    "pt": "campo",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "田 (campo) dá o sentido: ficar na terra. 卯 dá o som de longe: liú. 留学生 = estudante estrangeiro."
+ },
+ "复": {
+  "sentido": "de novo; repetir",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "亻",
+    "pt": "pessoa",
+    "papel": "ideia"
+   },
+   {
+    "c": "日",
+    "pt": "o caminho",
+    "papel": "forma"
+   },
+   {
+    "c": "夂",
+    "pt": "pé",
+    "papel": "forma"
+   }
+  ],
+  "explica": "Um pé 夂 indo e voltando pelo mesmo caminho: repetir. 复习 = revisar."
+ },
+ "圣": {
+  "sentido": "santo",
+  "tipo": "outro",
+  "partes": [
+   {
+    "c": "又",
+    "pt": "mão",
+    "papel": "ideia"
+   },
+   {
+    "c": "土",
+    "pt": "terra",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Simplificação de 聖, com 耳 (ouvido) e 口 (boca): quem ouve e fala com sabedoria. 圣诞 = Natal."
+ },
+ "诞": {
+  "sentido": "nascimento",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "讠",
+    "pt": "fala",
+    "papel": "ideia"
+   },
+   {
+    "c": "延",
+    "py": "yán",
+    "pt": "estender",
+    "papel": "som"
+   }
+  ],
+  "explica": "讠 (fala) dá o sentido antigo: falar demais. 延 yán dá o som: yán → dàn. 圣诞 = Natal (nascimento do santo)."
+ },
+ "欧": {
+  "sentido": "Europa",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "区",
+    "py": "qū",
+    "pt": "área",
+    "papel": "som"
+   },
+   {
+    "c": "欠",
+    "pt": "boca aberta",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Usado pelo som: 欧洲 = Europa. 区 dá o som (era 區 ōu). O 欠 é alguém de boca aberta."
+ },
+ "洲": {
+  "sentido": "continente",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "氵",
+    "pt": "água",
+    "papel": "ideia"
+   },
+   {
+    "c": "州",
+    "py": "zhōu",
+    "pt": "região",
+    "papel": "som"
+   }
+  ],
+  "explica": "Uma terra 州 cercada de água 氵: ilha, continente. 州 zhōu dá o som inteiro. 欧洲."
+ },
+ "乱": {
+  "sentido": "bagunçado",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "舌",
+    "pt": "fios",
+    "papel": "ideia"
+   },
+   {
+    "c": "乚",
+    "pt": "mão",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Era um novelo de fios embaraçados com uma mão tentando desfazer: bagunça. 太乱了."
+ },
+ "整": {
+  "sentido": "inteiro; arrumar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "敕",
+    "pt": "ordenar",
+    "papel": "ideia"
+   },
+   {
+    "c": "正",
+    "py": "zhèng",
+    "pt": "certo",
+    "papel": "som"
+   }
+  ],
+  "explica": "敕 (pôr em ordem) + 正 (certo): deixar tudo arrumado. 正 zhèng dá o som: zhèng → zhěng. 整理."
+ },
+ "旦": {
+  "sentido": "amanhecer; dia",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "日",
+    "pt": "sol",
+    "papel": "ideia"
+   },
+   {
+    "c": "一",
+    "pt": "horizonte",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "O sol 日 nascendo sobre o horizonte 一: o amanhecer. 元旦 = primeiro dia do ano. Dá o som em 但 dàn."
+ },
+ "春": {
+  "sentido": "primavera",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "三",
+    "pt": "brotos",
+    "papel": "forma"
+   },
+   {
+    "c": "日",
+    "pt": "sol",
+    "papel": "ideia"
+   }
+  ],
+  "explica": "Brotos saindo da terra em cima e o sol 日 embaixo: a primavera. 春节 = Ano-Novo chinês."
+ },
+ "轻": {
+  "sentido": "leve; jovem",
+  "tipo": "ideia",
+  "partes": [
+   {
+    "c": "车",
+    "pt": "carro",
+    "papel": "ideia"
+   },
+   {
+    "c": "工",
+    "pt": "o resto do 巠",
+    "papel": "forma"
+   }
+  ],
+  "explica": "车 (carro) dá o sentido: o carro leve. O lado direito é o 巠 jīng simplificado, que dava o som: jīng → qīng. 年轻 = jovem."
+ },
+ "裹": {
+  "sentido": "embrulhar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "衣",
+    "pt": "roupa",
+    "papel": "ideia"
+   },
+   {
+    "c": "果",
+    "py": "guǒ",
+    "pt": "fruta",
+    "papel": "som"
+   }
+  ],
+  "explica": "衣 (roupa, pano) aberto em volta de 果: embrulhar. 果 guǒ dá o som inteiro. 包裹 = pacote."
+ },
+ "惊": {
+  "sentido": "assustar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "忄",
+    "pt": "coração",
+    "papel": "ideia"
+   },
+   {
+    "c": "京",
+    "py": "jīng",
+    "pt": "capital",
+    "papel": "som"
+   }
+  ],
+  "explica": "忄 (coração) dá o sentido: o coração que dispara. 京 jīng dá o som inteiro. 惊喜 = surpresa."
+ },
+ "接": {
+  "sentido": "receber; pegar",
+  "tipo": "som",
+  "partes": [
+   {
+    "c": "扌",
+    "pt": "mão",
+    "papel": "ideia"
+   },
+   {
+    "c": "妾",
+    "py": "qiè",
+    "pt": "concubina",
+    "papel": "som"
+   }
+  ],
+  "explica": "扌 (mão) dá o sentido: pegar com a mão. 妾 qiè dá o som: qiè → jiē. 接电话 = atender o telefone."
  }
 }
