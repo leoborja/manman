@@ -3916,5 +3916,359 @@
         "certa": 1
       }
     ]
+  },
+  {
+    "id": "h-linna-de-taxi",
+    "titulo": "林娜打的",
+    "pinyin": "Lín Nà dǎdī",
+    "pt": "A Lin Na pega um táxi",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10",
+      "cap11"
+    ],
+    "linhas": [
+      {
+        "hanzi": "星期天林娜到一个英国朋友家玩儿。",
+        "pinyin": "Xīngqītiān Lín Nà dào yí ge Yīngguó péngyou jiā wánr.",
+        "pt": "No domingo a Lin Na foi passar o dia na casa de uma amiga inglesa."
+      },
+      {
+        "hanzi": "星期一八点她有课，七点三刻她打的回学院上课。",
+        "pinyin": "Xīngqīyī bā diǎn tā yǒu kè, qī diǎn sān kè tā dǎdī huí xuéyuàn shàngkè.",
+        "pt": "Segunda ela tinha aula às oito; às sete e quarenta e cinco pegou um táxi pra voltar ao instituto."
+      },
+      {
+        "hanzi": "那个司机今年五十二岁，他有一个孙女儿，今年六岁。",
+        "pinyin": "Nàge sījī jīnnián wǔshí'èr suì, tā yǒu yí ge sūnnǚr, jīnnián liù suì.",
+        "pt": "O motorista tinha cinquenta e dois anos e uma neta de seis."
+      },
+      {
+        "hanzi": "他说林娜的汉语很好。",
+        "pinyin": "Tā shuō Lín Nà de Hànyǔ hěn hǎo.",
+        "pt": "Ele disse que o chinês da Lin Na era muito bom."
+      },
+      {
+        "hanzi": "林娜说：“哪里，我的汉语不太好。”",
+        "pinyin": "Lín Nà shuō: “Nǎli, wǒ de Hànyǔ bú tài hǎo.”",
+        "pt": "A Lin Na respondeu: “Imagina, meu chinês não é tão bom.”"
+      },
+      {
+        "hanzi": "司机也喜欢外语，现在跟他孙女儿学英语。",
+        "pinyin": "Sījī yě xǐhuan wàiyǔ, xiànzài gēn tā sūnnǚr xué Yīngyǔ.",
+        "pt": "O motorista também gosta de línguas, e agora aprende inglês com a neta."
+      },
+      {
+        "hanzi": "他们差五分八点到学院。",
+        "pinyin": "Tāmen chà wǔ fēn bā diǎn dào xuéyuàn.",
+        "pt": "Chegaram ao instituto às cinco pras oito."
+      },
+      {
+        "hanzi": "司机说：“OK！拜拜！”",
+        "pinyin": "Sījī shuō: “OK! Báibái!”",
+        "pt": "O motorista disse: “OK! Bye-bye!”"
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "林娜星期一几点有课？",
+        "pinyin": "Lín Nà xīngqīyī jǐ diǎn yǒu kè?",
+        "pt": "A que horas a Lin Na tem aula na segunda?",
+        "opcoes": [
+          {
+            "hanzi": "七点三刻。",
+            "pinyin": "Qī diǎn sān kè.",
+            "pt": "Às sete e quarenta e cinco."
+          },
+          {
+            "hanzi": "八点。",
+            "pinyin": "Bā diǎn.",
+            "pt": "Às oito."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "司机的孙女儿几岁？",
+        "pinyin": "Sījī de sūnnǚr jǐ suì?",
+        "pt": "Quantos anos tem a neta do motorista?",
+        "opcoes": [
+          {
+            "hanzi": "六岁。",
+            "pinyin": "Liù suì.",
+            "pt": "Seis."
+          },
+          {
+            "hanzi": "五十二岁。",
+            "pinyin": "Wǔshí'èr suì.",
+            "pt": "Cinquenta e dois."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "司机跟谁学英语？",
+        "pinyin": "Sījī gēn shéi xué Yīngyǔ?",
+        "pt": "Com quem o motorista aprende inglês?",
+        "opcoes": [
+          {
+            "hanzi": "跟林娜。",
+            "pinyin": "Gēn Lín Nà.",
+            "pt": "Com a Lin Na."
+          },
+          {
+            "hanzi": "跟他孙女儿。",
+            "pinyin": "Gēn tā sūnnǚr.",
+            "pt": "Com a neta."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "他们几点到学院？",
+        "pinyin": "Tāmen jǐ diǎn dào xuéyuàn?",
+        "pt": "A que horas chegam ao instituto?",
+        "opcoes": [
+          {
+            "hanzi": "差五分八点。",
+            "pinyin": "Chà wǔ fēn bā diǎn.",
+            "pt": "Às cinco pras oito."
+          },
+          {
+            "hanzi": "八点五分。",
+            "pinyin": "Bā diǎn wǔ fēn.",
+            "pt": "Às oito e cinco."
+          }
+        ],
+        "certa": 0
+      }
+    ]
+  },
+  {
+    "id": "h-dawei-nao-levantou",
+    "titulo": "马大为还没有起床",
+    "pinyin": "Mǎ Dàwéi hái méiyǒu qǐchuáng",
+    "pt": "O Ma Dawei ainda não levantou",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10",
+      "cap11"
+    ],
+    "linhas": [
+      {
+        "hanzi": "马大为星期天很忙。",
+        "pinyin": "Mǎ Dàwéi xīngqītiān hěn máng.",
+        "pt": "O Ma Dawei teve um domingo cheio."
+      },
+      {
+        "hanzi": "他上午去商场买东西，下午去朋友家玩儿，晚上很晚回学院。",
+        "pinyin": "Tā shàngwǔ qù shāngchǎng mǎi dōngxi, xiàwǔ qù péngyou jiā wánr, wǎnshang hěn wǎn huí xuéyuàn.",
+        "pt": "De manhã foi ao shopping, à tarde foi à casa de um amigo e voltou ao instituto bem tarde."
+      },
+      {
+        "hanzi": "他十二点写汉字，两点钟睡觉。",
+        "pinyin": "Tā shí'èr diǎn xiě Hànzì, liǎng diǎnzhōng shuìjiào.",
+        "pt": "À meia-noite escreveu caracteres e às duas foi dormir."
+      },
+      {
+        "hanzi": "星期一八点上课，他八点十分还没有起床。",
+        "pinyin": "Xīngqīyī bā diǎn shàngkè, tā bā diǎn shí fēn hái méiyǒu qǐchuáng.",
+        "pt": "Segunda a aula era às oito, e às oito e dez ele ainda não tinha levantado."
+      },
+      {
+        "hanzi": "陈老师很不高兴，她问丁力波：“马大为在哪儿？”",
+        "pinyin": "Chén lǎoshī hěn bù gāoxìng, tā wèn Dīng Lìbō: “Mǎ Dàwéi zài nǎr?”",
+        "pt": "A professora Chen não gostou nada e perguntou ao Ding Libo: “Cadê o Ma Dawei?”"
+      },
+      {
+        "hanzi": "丁力波说马大为现在还没有起床，他不能来上课。",
+        "pinyin": "Dīng Lìbō shuō Mǎ Dàwéi xiànzài hái méiyǒu qǐchuáng, tā bù néng lái shàngkè.",
+        "pt": "O Ding Libo disse que o Ma Dawei ainda não tinha levantado e não ia poder vir."
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "星期天马大为下午去哪儿？",
+        "pinyin": "Xīngqītiān Mǎ Dàwéi xiàwǔ qù nǎr?",
+        "pt": "Aonde o Ma Dawei foi no domingo à tarde?",
+        "opcoes": [
+          {
+            "hanzi": "去商场买东西。",
+            "pinyin": "Qù shāngchǎng mǎi dōngxi.",
+            "pt": "Ao shopping fazer compras."
+          },
+          {
+            "hanzi": "去朋友家玩儿。",
+            "pinyin": "Qù péngyou jiā wánr.",
+            "pt": "À casa de um amigo."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "他几点睡觉？",
+        "pinyin": "Tā jǐ diǎn shuìjiào?",
+        "pt": "A que horas ele foi dormir?",
+        "opcoes": [
+          {
+            "hanzi": "十二点。",
+            "pinyin": "Shí'èr diǎn.",
+            "pt": "À meia-noite."
+          },
+          {
+            "hanzi": "两点钟。",
+            "pinyin": "Liǎng diǎnzhōng.",
+            "pt": "Às duas."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "陈老师高兴不高兴？",
+        "pinyin": "Chén lǎoshī gāoxìng bu gāoxìng?",
+        "pt": "A professora Chen ficou contente?",
+        "opcoes": [
+          {
+            "hanzi": "很高兴。",
+            "pinyin": "Hěn gāoxìng.",
+            "pt": "Muito."
+          },
+          {
+            "hanzi": "很不高兴。",
+            "pinyin": "Hěn bù gāoxìng.",
+            "pt": "Nem um pouco."
+          }
+        ],
+        "certa": 1
+      }
+    ]
+  },
+  {
+    "id": "h-bilhete-do-libo",
+    "titulo": "一个便条",
+    "pinyin": "Yí ge biàntiáo",
+    "pt": "Um bilhete",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10",
+      "cap11"
+    ],
+    "linhas": [
+      {
+        "hanzi": "今天下午丁力波去找王小云，她不在。",
+        "pinyin": "Jīntiān xiàwǔ Dīng Lìbō qù zhǎo Wáng Xiǎoyún, tā bú zài.",
+        "pt": "Hoje à tarde o Ding Libo foi procurar a Wang Xiaoyun, e ela não estava."
+      },
+      {
+        "hanzi": "力波给她写一个便条：",
+        "pinyin": "Lìbō gěi tā xiě yí ge biàntiáo:",
+        "pt": "O Libo escreveu um bilhete pra ela:"
+      },
+      {
+        "hanzi": "“小云，你好！明天是林娜的生日，晚上七点半我们有一个聚会。”",
+        "pinyin": "“Xiǎoyún, nǐ hǎo! Míngtiān shì Lín Nà de shēngri, wǎnshang qī diǎn bàn wǒmen yǒu yí ge jùhuì.”",
+        "pt": "“Xiaoyun, oi! Amanhã é aniversário da Lin Na, e às sete e meia da noite a gente faz uma festa.”"
+      },
+      {
+        "hanzi": "“我们应该送她一个礼物。你能不能跟我去商场买礼物？”",
+        "pinyin": "“Wǒmen yīnggāi sòng tā yí ge lǐwù. Nǐ néng bu néng gēn wǒ qù shāngchǎng mǎi lǐwù?”",
+        "pt": "“A gente devia dar um presente pra ela. Você pode ir comigo ao shopping comprar?”"
+      },
+      {
+        "hanzi": "“我明天下午四点来找你，好吗？力波”",
+        "pinyin": "“Wǒ míngtiān xiàwǔ sì diǎn lái zhǎo nǐ, hǎo ma? Lìbō”",
+        "pt": "“Passo pra te buscar amanhã às quatro, pode ser? Libo”"
+      },
+      {
+        "hanzi": "晚上小云回家，看了便条。",
+        "pinyin": "Wǎnshang Xiǎoyún huí jiā, kàn le biàntiáo.",
+        "pt": "À noite a Xiaoyun voltou pra casa e leu o bilhete."
+      },
+      {
+        "hanzi": "她给力波打电话：“没问题！林娜喜欢音乐，我们可以送她一张光盘。”",
+        "pinyin": "Tā gěi Lìbō dǎ diànhuà: “Méi wèntí! Lín Nà xǐhuan yīnyuè, wǒmen kěyǐ sòng tā yì zhāng guāngpán.”",
+        "pt": "Ela ligou pro Libo: “Sem problema! A Lin Na gosta de música, a gente pode dar um CD.”"
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "明天是谁的生日？",
+        "pinyin": "Míngtiān shì shéi de shēngri?",
+        "pt": "Amanhã é aniversário de quem?",
+        "opcoes": [
+          {
+            "hanzi": "王小云的。",
+            "pinyin": "Wáng Xiǎoyún de.",
+            "pt": "Da Wang Xiaoyun."
+          },
+          {
+            "hanzi": "林娜的。",
+            "pinyin": "Lín Nà de.",
+            "pt": "Da Lin Na."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "聚会几点？",
+        "pinyin": "Jùhuì jǐ diǎn?",
+        "pt": "A que horas é a festa?",
+        "opcoes": [
+          {
+            "hanzi": "晚上七点半。",
+            "pinyin": "Wǎnshang qī diǎn bàn.",
+            "pt": "Às sete e meia da noite."
+          },
+          {
+            "hanzi": "下午四点。",
+            "pinyin": "Xiàwǔ sì diǎn.",
+            "pt": "Às quatro da tarde."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "他们要送林娜什么？",
+        "pinyin": "Tāmen yào sòng Lín Nà shénme?",
+        "pt": "O que vão dar pra Lin Na?",
+        "opcoes": [
+          {
+            "hanzi": "一本书。",
+            "pinyin": "Yì běn shū.",
+            "pt": "Um livro."
+          },
+          {
+            "hanzi": "一张光盘。",
+            "pinyin": "Yì zhāng guāngpán.",
+            "pt": "Um CD."
+          }
+        ],
+        "certa": 1
+      }
+    ]
   }
 ]

@@ -5423,5 +5423,586 @@
         "pt": "máo — pelo; dez centavos · 4 traços"
       }
     ]
+  },
+  {
+    "id": "c11-horas",
+    "capitulo": "cap11",
+    "ordem": 1,
+    "titulo": "Que horas são: 点, 刻, 分",
+    "resumo": "两点一刻, 两点半, 差五分三点.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "A hora é 点 (ou 点钟), o quarto de hora é 刻 e o minuto é 分. A ordem é sempre a da fala: hora, depois minutos."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Do jeito que se fala",
+        "linhas": [
+          {
+            "hanzi": "两点(钟)",
+            "pinyin": "liǎng diǎn (zhōng)",
+            "pt": "2:00 — o 钟 pode cair"
+          },
+          {
+            "hanzi": "两点(零)五分",
+            "pinyin": "liǎng diǎn (líng) wǔ fēn",
+            "pt": "2:05 — abaixo de dez, pode entrar o 零"
+          },
+          {
+            "hanzi": "两点十分",
+            "pinyin": "liǎng diǎn shí fēn",
+            "pt": "2:10"
+          },
+          {
+            "hanzi": "两点十二(分)",
+            "pinyin": "liǎng diǎn shí'èr (fēn)",
+            "pt": "2:12 — acima de dez, o 分 pode cair"
+          },
+          {
+            "hanzi": "两点一刻 · 两点十五",
+            "pinyin": "liǎng diǎn yí kè · liǎng diǎn shíwǔ",
+            "pt": "2:15"
+          },
+          {
+            "hanzi": "两点半 · 两点三十",
+            "pinyin": "liǎng diǎn bàn · liǎng diǎn sānshí",
+            "pt": "2:30"
+          },
+          {
+            "hanzi": "两点三刻 · 差一刻三点",
+            "pinyin": "liǎng diǎn sān kè · chà yí kè sān diǎn",
+            "pt": "2:45"
+          },
+          {
+            "hanzi": "差五分三点 · 两点五十五",
+            "pinyin": "chà wǔ fēn sān diǎn · liǎng diǎn wǔshíwǔ",
+            "pt": "2:55"
+          }
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "请问，现在几点？",
+        "pinyin": "Qǐngwèn, xiànzài jǐ diǎn?",
+        "pt": "Por favor, que horas são?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "现在差五分八点。",
+        "pinyin": "Xiànzài chà wǔ fēn bā diǎn.",
+        "pt": "Agora são cinco pras oito."
+      },
+      {
+        "tipo": "texto",
+        "pt": "差 + o que falta + a hora seguinte: é o “cinco pras oito” do português, com a mesma ordem."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Duas horas é 两点, nunca 二点. E 两刻 não se usa: meia hora é 半."
+      }
+    ]
+  },
+  {
+    "id": "c11-fenzhong",
+    "capitulo": "cap11",
+    "ordem": 2,
+    "titulo": "分 e 分钟: a hora e a duração",
+    "resumo": "八点五分 é um momento; 五分钟 é quanto dura.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "分 sozinho marca o minuto no relógio. 分钟 conta quanto tempo passa."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "现在八点五分。",
+        "pinyin": "Xiànzài bā diǎn wǔ fēn.",
+        "pt": "Agora são oito e cinco."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "您还有五分钟。",
+        "pinyin": "Nín hái yǒu wǔ fēnzhōng.",
+        "pt": "O senhor ainda tem cinco minutos."
+      },
+      {
+        "tipo": "texto",
+        "pt": "O mesmo vale pra 点 e 小时: 两点 é a hora (2:00), 两个小时 são duas horas de duração."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "我等你五分 está errado: a espera é duração, então 五分钟."
+      }
+    ]
+  },
+  {
+    "id": "c11-ordem-tempo",
+    "capitulo": "cap11",
+    "ordem": 3,
+    "titulo": "Do maior pro menor",
+    "resumo": "年 → 月 → 日 → 星期 → 上午/下午/晚上 → hora.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "O chinês diz a data e a hora começando pela unidade maior, ao contrário do português."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "年 + 月 + 日 + 星期 + 上午 / 下午 / 晚上 + 钟点",
+        "pt": "ano, mês, dia, dia da semana, período, hora"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "二〇一〇年十二月一日星期三晚上八点二十五",
+        "pinyin": "èr líng yī líng nián shí'èr yuè yī rì xīngqīsān wǎnshang bā diǎn èrshíwǔ",
+        "pt": "quarta-feira, 1º de dezembro de 2010, 20h25"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "明天晚上八点他们有一个聚会。",
+        "pinyin": "Míngtiān wǎnshang bā diǎn tāmen yǒu yí ge jùhuì.",
+        "pt": "Amanhã às oito da noite eles têm uma festa."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Tudo isso vem ANTES do verbo, antes ou depois do sujeito: 他昨天下午去朋友家玩儿 · 昨天下午他去朋友家玩儿."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Nunca no fim, como no português: 他去朋友家玩儿昨天 está errado."
+      }
+    ]
+  },
+  {
+    "id": "c11-hui-neng-keyi",
+    "capitulo": "cap11",
+    "ordem": 4,
+    "titulo": "会, 能, 可以: saber, conseguir, poder",
+    "resumo": "Os três viram “pode” em português, mas não são iguais.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "São verbos modais: ficam antes do verbo principal."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Qual usar",
+        "linhas": [
+          {
+            "hanzi": "会",
+            "pinyin": "huì",
+            "pt": "saber fazer, porque aprendeu: 会说汉语, 会游泳"
+          },
+          {
+            "hanzi": "能",
+            "pinyin": "néng",
+            "pt": "conseguir, ter condição agora: 今天不能游泳, 八点能到"
+          },
+          {
+            "hanzi": "可以",
+            "pinyin": "kěyǐ",
+            "pt": "ter permissão: 可以进来吗？ 这儿可以拍照吗？"
+          }
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我会游泳，可是今天不能游泳。",
+        "pinyin": "Wǒ huì yóuyǒng, kěshì jīntiān bù néng yóuyǒng.",
+        "pt": "Sei nadar, mas hoje não posso."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "你能教我吗？",
+        "pinyin": "Nǐ néng jiāo wǒ ma?",
+        "pt": "Você pode me ensinar?"
+      },
+      {
+        "tipo": "texto",
+        "pt": "会 também é verbo comum, com objeto direto: 他会英语 = ele sabe inglês. E 要 pode ser modal (querer) ou verbo (我要咖啡)."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "我会去 não quer dizer “eu sei ir”. Pra habilidade de agora, sem aprendizado, é 能."
+      }
+    ]
+  },
+  {
+    "id": "c11-bu-keyi",
+    "capitulo": "cap11",
+    "ordem": 5,
+    "titulo": "不能 e 不可以",
+    "resumo": "A negação do “pode” quase sempre é 不能.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Pra dizer que não pode, use 不能. 不可以 só serve pra proibir."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "这儿不可以吸烟。",
+        "pinyin": "Zhèr bù kěyǐ xīyān.",
+        "pt": "Aqui não pode fumar."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我明天不能上课。",
+        "pinyin": "Wǒ míngtiān bù néng shàngkè.",
+        "pt": "Amanhã não posso ir à aula."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Quem pergunta 你可以不可以……？ e ouve um não, ouve 不能: — 你可以不可以介绍一下你们系？— 我不能介绍我们系."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "我不可以介绍 soa como se alguém tivesse proibido. Pra “não consigo” é 不能."
+      }
+    ]
+  },
+  {
+    "id": "c11-opv-pergunta",
+    "capitulo": "cap11",
+    "ordem": 6,
+    "titulo": "会不会? 能不能? e a resposta curta",
+    "resumo": "O sim-não fica no modal, e o modal responde sozinho.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Com verbo modal, a pergunta sim-ou-não junta o modal afirmativo e o negativo. O verbo principal não se repete."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "会不会 / 能不能 / 可以不可以 + verbo",
+        "pt": "sabe? / consegue? / pode?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "您会不会说英语？",
+        "pinyin": "Nín huì bu huì shuō Yīngyǔ?",
+        "pt": "O senhor fala inglês?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我能不能问您一个问题？",
+        "pinyin": "Wǒ néng bu néng wèn nín yí ge wèntí?",
+        "pt": "Posso te fazer uma pergunta?"
+      },
+      {
+        "tipo": "texto",
+        "pt": "Pra responder rápido, basta o modal:"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "— 你会说汉语吗？— 不会。",
+        "pinyin": "— Nǐ huì shuō Hànyǔ ma? — Bú huì.",
+        "pt": "— Fala chinês? — Não."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "— 可以进来吗？— 可以。",
+        "pinyin": "— Kěyǐ jìnlai ma? — Kěyǐ.",
+        "pt": "— Posso entrar? — Pode."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "你会说不说汉语？ está errado: o A不A é do modal, 会不会说."
+      }
+    ]
+  },
+  {
+    "id": "c11-yinggai",
+    "capitulo": "cap11",
+    "ordem": 7,
+    "titulo": "应该: o que se deve fazer",
+    "resumo": "他应该来上课 = ele devia vir à aula.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "应该 também vem antes do verbo e diz o que é certo, o que se espera. A negação é 不应该."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他应该来上课。",
+        "pinyin": "Tā yīnggāi lái shàngkè.",
+        "pt": "Ele devia vir à aula."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "你不应该去那儿。",
+        "pinyin": "Nǐ bù yīnggāi qù nàr.",
+        "pt": "Você não devia ir lá."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我们应该买点儿苹果。",
+        "pinyin": "Wǒmen yīnggāi mǎi diǎnr píngguǒ.",
+        "pt": "A gente devia comprar umas maçãs."
+      },
+      {
+        "tipo": "texto",
+        "pt": "No falado aparece só 该: 该睡觉了 = já é hora de dormir."
+      }
+    ]
+  },
+  {
+    "id": "c11-liandong",
+    "capitulo": "cap11",
+    "ordem": 8,
+    "titulo": "Dois verbos: ir pra fazer",
+    "resumo": "去商场买东西: o segundo verbo é o motivo do primeiro.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Um sujeito pode ter dois verbos seguidos. Aqui o primeiro é ir ou voltar a um lugar, e o segundo diz pra quê. A ordem não muda."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "Sujeito + 去 / 来 / 回 + lugar + verbo (+ objeto)",
+        "pt": "vai / vem / volta a tal lugar pra fazer tal coisa"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我回学院上课。",
+        "pinyin": "Wǒ huí xuéyuàn shàngkè.",
+        "pt": "Volto pro instituto pra ter aula."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他下午去朋友家玩儿。",
+        "pinyin": "Tā xiàwǔ qù péngyou jiā wánr.",
+        "pt": "À tarde ele vai à casa de um amigo."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "你回学院做什么？",
+        "pinyin": "Nǐ huí xuéyuàn zuò shénme?",
+        "pt": "Volta pro instituto pra fazer o quê?"
+      },
+      {
+        "tipo": "texto",
+        "pt": "A negação e a pergunta ficam no primeiro verbo: 他不去朋友家玩儿 · 他去不去朋友家玩儿？"
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "O português usa “pra”; o chinês não põe nada entre os dois: 我去商场为买东西 está errado."
+      }
+    ]
+  },
+  {
+    "id": "c11-jiao-wen",
+    "capitulo": "cap11",
+    "ordem": 9,
+    "titulo": "教 e 问: dois objetos",
+    "resumo": "教 + pessoa + matéria; 问 + pessoa + pergunta.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Como 给, 送 e 找 do cap. 10, 教 e 问 também levam a pessoa e a coisa, nessa ordem."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "谁教您英语？",
+        "pinyin": "Shéi jiāo nín Yīngyǔ?",
+        "pt": "Quem ensina inglês ao senhor?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "哪个老师教你们中国文化？",
+        "pinyin": "Nǎge lǎoshī jiāo nǐmen Zhōngguó wénhuà?",
+        "pt": "Que professor ensina cultura chinesa a vocês?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他问我一个问题。",
+        "pinyin": "Tā wèn wǒ yí ge wèntí.",
+        "pt": "Ele me faz uma pergunta."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Sem 'a', sem 'para': 他教英语给我 está errado."
+      }
+    ]
+  },
+  {
+    "id": "c11-yidianr",
+    "capitulo": "cap11",
+    "ordem": 10,
+    "titulo": "一点儿: um pouco",
+    "resumo": "我会说一点儿汉语.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "一点儿 é um classificador de quantidade pequena, sem número exato. Vem antes do substantivo."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我会说一点儿汉语。",
+        "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+        "pt": "Falo um pouco de chinês."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Se o assunto já está claro, o substantivo cai: — 您会说汉语啊！— 我会说一点儿。"
+      },
+      {
+        "tipo": "texto",
+        "pt": "No meio da frase o 一 também pode cair: 吃点儿烤鸭, 喝点儿酒, 看点儿书."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Depois de adjetivo é “um pouco mais”: 晚一点儿 = um pouco mais tarde; 我的表快了一点儿 = adiantado um pouco."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "一点 sem 儿 é “uma hora”: 一点上课 = aula à uma."
+      }
+    ]
+  },
+  {
+    "id": "c11-modestia",
+    "capitulo": "cap11",
+    "ordem": 11,
+    "titulo": "哪里 e as idades",
+    "resumo": "Receber o elogio, e perguntar a idade certa.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Elogiado, o chinês não diz “obrigado”: minimiza. 哪里 (onde?) aqui quer dizer “que nada”."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "— 您的汉语很好。— 哪里，我的汉语不太好。",
+        "pinyin": "— Nín de Hànyǔ hěn hǎo. — Nǎli, wǒ de Hànyǔ bú tài hǎo.",
+        "pt": "— Seu chinês é ótimo. — Imagina, não é tão bom."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Também vale 是吗？: 是吗？我的汉语不太好。"
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Perguntar a idade",
+        "linhas": [
+          {
+            "hanzi": "你几岁？",
+            "pinyin": "Nǐ jǐ suì?",
+            "pt": "pra criança"
+          },
+          {
+            "hanzi": "你多大？",
+            "pinyin": "Nǐ duō dà?",
+            "pt": "pra quem tem a sua idade"
+          },
+          {
+            "hanzi": "您多大岁数？",
+            "pinyin": "Nín duō dà suìshu?",
+            "pt": "pra quem é mais velho, com respeito"
+          }
+        ]
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Perguntar 你几岁？ a um adulto soa como falar com criança."
+      }
+    ]
+  },
+  {
+    "id": "c11-hai",
+    "capitulo": "cap11",
+    "ordem": 12,
+    "titulo": "还: ainda",
+    "resumo": "您还有五分钟 · 他还没有起床.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "No cap. 8 o 还 acrescentava (还有谁？). Agora ele também diz que algo continua: ainda."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "晚上十一点他还工作。",
+        "pinyin": "Wǎnshang shíyī diǎn tā hái gōngzuò.",
+        "pt": "Às onze da noite ele ainda está trabalhando."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他现在还不能看中文报纸。",
+        "pinyin": "Tā xiànzài hái bù néng kàn Zhōngwén bàozhǐ.",
+        "pt": "Ele ainda não consegue ler jornal em chinês."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "还没有 + verbo",
+        "pt": "ainda não fez"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他还没有起床。",
+        "pinyin": "Tā hái méiyǒu qǐchuáng.",
+        "pt": "Ele ainda não levantou."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Pro que ainda não aconteceu é 还没有, não 还不: 他还不起床 é “ele não quer levantar”."
+      }
+    ]
+  },
+  {
+    "id": "c11-hanzi",
+    "capitulo": "cap11",
+    "ordem": 13,
+    "titulo": "Peças que envolvem",
+    "resumo": "国, 问, 应, 医, 可: uma parte por fora, outra por dentro.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Na estrutura de envolver, uma peça abraça a outra. Escreve-se primeiro a de fora, menos o fecho de baixo, que vem por último (国: o 口 de fora, o 玉 dentro, e só então a base)."
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "国 · 回",
+        "pt": "fechado nos quatro lados"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "用 · 问",
+        "pt": "aberto embaixo"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "应 · 属",
+        "pt": "por cima e pela esquerda"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "医",
+        "pt": "por cima, esquerda e embaixo"
+      },
+      {
+        "tipo": "padrao",
+        "hanzi": "可 · 司",
+        "pt": "por cima e pela direita"
+      },
+      {
+        "tipo": "texto",
+        "pt": "E o 睡 leva 目 (olho), não 日 (sol): dormir é coisa dos olhos. Já 昨 e 晚 levam 日, como as palavras de tempo."
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "差",
+        "pt": "chà — faltar · 9 traços (羊 inclinado + 工)"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "刻",
+        "pt": "kè — quarto de hora · 8 traços (亥 + 刂, a faca)"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "睡",
+        "pt": "shuì — dormir · 13 traços (目 + 垂)"
+      }
+    ]
   }
 ]

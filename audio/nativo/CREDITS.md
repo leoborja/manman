@@ -605,3 +605,17 @@ Os arquivos do Shtooka (Zh-…) são nomeados por pinyin, não por caractere —
 | 支 | zhī | [Zh-zhī.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C4%AB.ogg) | 之 | Xudong Yang | CC BY 2.0 |
 | 份 | fèn | [Zh-fèn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C3%A8n.ogg) | 份 | Yue Tan | CC BY-SA 3.0 us |
 | 种 | zhǒng | [Zh-zhǒng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C7%92ng.ogg) | 肿 | Yue Tan | CC BY 2.0 fr |
+| 差 | chà | [Zh-chà.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ch%C3%A0.ogg) | 差 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 刻 | kè | [Zh-kè.ogg](https://commons.wikimedia.org/wiki/File%3AZh-k%C3%A8.ogg) | 课 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 法语 | Fǎyǔ | [Zh-fǎyǔ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C7%8Ey%C7%94.ogg) | 法语 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 日语 | Rìyǔ | [Zh-rìyǔ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-r%C3%ACy%C7%94.ogg) | 日语 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 玩儿 | wánr | [Zh-wánr.ogg](https://commons.wikimedia.org/wiki/File%3AZh-w%C3%A1nr.ogg) | 玩儿 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 起 | qǐ | [Zh-qǐ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-q%C7%90.ogg) | 起 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 应该 | yīnggāi | [Zh-yīnggāi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C4%ABngg%C4%81i.ogg) | 应该 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 该 | gāi | [Zh-gāi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-g%C4%81i.ogg) | 该 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 回答 | huídá | [Zh-huídá.ogg](https://commons.wikimedia.org/wiki/File%3AZh-hu%C3%ADd%C3%A1.ogg) | 回答 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 礼物 | lǐwù | [Zh-lǐwù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-l%C7%90w%C3%B9.ogg) | 礼物 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 表 | biǎo | [Zh-biǎo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-bi%C7%8Eo.ogg) | 表 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 难 | nán | [Zh-nán.ogg](https://commons.wikimedia.org/wiki/File%3AZh-n%C3%A1n.ogg) | 难 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 便条 | biàntiáo | [Zh-biàntiáo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-bi%C3%A0nti%C3%A1o.ogg) | 便条 | Yue Tan | CC BY-SA 3.0 us |
+| 练习 | liànxí | [Zh-liànxí.ogg](https://commons.wikimedia.org/wiki/File%3AZh-li%C3%A0nx%C3%AD.ogg) | 练习 | Yue Tan | CC BY-SA 3.0 us |

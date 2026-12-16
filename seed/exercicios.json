@@ -17753,5 +17753,2360 @@
         "pt": "ir ao shopping com um amigo"
       }
     ]
+  },
+  {
+    "id": "c11-ordenar",
+    "capitulo": "cap11",
+    "ordem": 1,
+    "tipo": "ordenar",
+    "titulo": "Organize as frases",
+    "resumo": "As oito frases-chave da lição, e mais quatro do texto",
+    "origem": "Livro · p. 180 核心句 Key Sentences",
+    "itens": [
+      {
+        "pecas": [
+          "现在",
+          "请问",
+          "几",
+          "点"
+        ],
+        "respostas": [
+          "请问现在几点？"
+        ],
+        "pinyin": "Qǐngwèn, xiànzài jǐ diǎn?",
+        "pt": "Por favor, que horas são?"
+      },
+      {
+        "pecas": [
+          "汉语",
+          "我",
+          "说",
+          "一点儿",
+          "会"
+        ],
+        "respostas": [
+          "我会说一点儿汉语。"
+        ],
+        "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+        "pt": "Falo um pouco de chinês."
+      },
+      {
+        "pecas": [
+          "上课",
+          "几点",
+          "你们"
+        ],
+        "respostas": [
+          "你们几点上课？"
+        ],
+        "pinyin": "Nǐmen jǐ diǎn shàngkè?",
+        "pt": "A que horas vocês têm aula?"
+      },
+      {
+        "pecas": [
+          "差",
+          "八点",
+          "现在",
+          "五分"
+        ],
+        "respostas": [
+          "现在差五分八点。"
+        ],
+        "pinyin": "Xiànzài chà wǔ fēn bā diǎn.",
+        "pt": "Agora são cinco pras oito."
+      },
+      {
+        "pecas": [
+          "来",
+          "为什么",
+          "不能",
+          "他",
+          "上课"
+        ],
+        "respostas": [
+          "他为什么不能来上课？"
+        ],
+        "pinyin": "Tā wèi shénme bù néng lái shàngkè?",
+        "pt": "Por que ele não pode vir à aula?"
+      },
+      {
+        "pecas": [
+          "玩儿",
+          "他",
+          "下午",
+          "昨天",
+          "朋友家",
+          "去"
+        ],
+        "respostas": [
+          "他昨天下午去朋友家玩儿。",
+          "昨天下午他去朋友家玩儿。"
+        ],
+        "pinyin": "Tā zuótiān xiàwǔ qù péngyou jiā wánr.",
+        "pt": "Ontem à tarde ele foi à casa de um amigo."
+      },
+      {
+        "pecas": [
+          "应该",
+          "来",
+          "上课",
+          "他"
+        ],
+        "respostas": [
+          "他应该来上课。"
+        ],
+        "pinyin": "Tā yīnggāi lái shàngkè.",
+        "pt": "Ele devia vir à aula."
+      },
+      {
+        "pecas": [
+          "您",
+          "问",
+          "一个",
+          "我",
+          "问题",
+          "能不能"
+        ],
+        "respostas": [
+          "我能不能问您一个问题？"
+        ],
+        "pinyin": "Wǒ néng bu néng wèn nín yí ge wèntí?",
+        "pt": "Posso te fazer uma pergunta?"
+      },
+      {
+        "pecas": [
+          "还",
+          "您",
+          "有",
+          "五分钟"
+        ],
+        "respostas": [
+          "您还有五分钟。"
+        ],
+        "pinyin": "Nín hái yǒu wǔ fēnzhōng.",
+        "pt": "O senhor ainda tem cinco minutos."
+      },
+      {
+        "pecas": [
+          "谁",
+          "英语",
+          "您",
+          "教"
+        ],
+        "respostas": [
+          "谁教您英语？"
+        ],
+        "pinyin": "Shéi jiāo nín Yīngyǔ?",
+        "pt": "Quem ensina inglês ao senhor?"
+      },
+      {
+        "pecas": [
+          "现在",
+          "上课",
+          "回",
+          "我",
+          "学院"
+        ],
+        "respostas": [
+          "我现在回学院上课。",
+          "现在我回学院上课。"
+        ],
+        "pinyin": "Wǒ xiànzài huí xuéyuàn shàngkè.",
+        "pt": "Estou voltando pro instituto pra ter aula."
+      },
+      {
+        "pecas": [
+          "还",
+          "他",
+          "没有",
+          "起床"
+        ],
+        "respostas": [
+          "他还没有起床。"
+        ],
+        "pinyin": "Tā hái méiyǒu qǐchuáng.",
+        "pt": "Ele ainda não levantou."
+      }
+    ]
+  },
+  {
+    "id": "c11-relogio",
+    "capitulo": "cap11",
+    "ordem": 2,
+    "tipo": "responda",
+    "titulo": "Que horas são?",
+    "resumo": "Dez horários: 点, 刻, 半, 差 e 分钟",
+    "origem": "Livro · p. 185 语法 1 钟点 Telling time",
+    "itens": [
+      {
+        "texto": "8:30 — 现在几点？",
+        "opcoes": [
+          "八点半",
+          "八点三刻",
+          "半八点"
+        ],
+        "resposta": "八点半",
+        "pinyin": "Bā diǎn bàn.",
+        "pt": "O 半 vai depois do 点"
+      },
+      {
+        "texto": "2:00 — 现在几点？",
+        "opcoes": [
+          "两点",
+          "二点",
+          "两点分"
+        ],
+        "resposta": "两点",
+        "pinyin": "Liǎng diǎn.",
+        "pt": "Duas horas: 两点, nunca 二点"
+      },
+      {
+        "texto": "7:15 — 现在几点？",
+        "opcoes": [
+          "七点一刻",
+          "七点两刻",
+          "差一刻七点"
+        ],
+        "resposta": "七点一刻",
+        "pinyin": "Qī diǎn yí kè.",
+        "pt": "Um quarto de hora depois das sete"
+      },
+      {
+        "texto": "7:45 — 现在几点？",
+        "opcoes": [
+          "差一刻八点",
+          "差一刻七点",
+          "七点一刻"
+        ],
+        "resposta": "差一刻八点",
+        "pinyin": "Chà yí kè bā diǎn.",
+        "pt": "Falta um quarto pras oito (ou 七点三刻)"
+      },
+      {
+        "texto": "9:55 — 现在几点？",
+        "opcoes": [
+          "差五分十点",
+          "差五分九点",
+          "九点五分"
+        ],
+        "resposta": "差五分十点",
+        "pinyin": "Chà wǔ fēn shí diǎn.",
+        "pt": "Cinco pras dez"
+      },
+      {
+        "texto": "10:05 — 现在几点？",
+        "opcoes": [
+          "十点零五分",
+          "差五分十点",
+          "五点十分"
+        ],
+        "resposta": "十点零五分",
+        "pinyin": "Shí diǎn líng wǔ fēn.",
+        "pt": "Abaixo de dez minutos pode entrar o 零"
+      },
+      {
+        "texto": "12:30 — 现在几点？",
+        "opcoes": [
+          "十二点半",
+          "十二点三刻",
+          "两点半"
+        ],
+        "resposta": "十二点半",
+        "pinyin": "Shí'èr diǎn bàn.",
+        "pt": "Meio-dia e meia"
+      },
+      {
+        "texto": "3:28 — 现在几点？",
+        "opcoes": [
+          "三点二十八",
+          "三点二刻八",
+          "差二十八三点"
+        ],
+        "resposta": "三点二十八",
+        "pinyin": "Sān diǎn èrshíbā.",
+        "pt": "Acima de dez, o 分 pode cair"
+      },
+      {
+        "texto": "Faltam cinco minutos pra aula das oito. 现在几点？",
+        "opcoes": [
+          "七点五十五",
+          "八点五分",
+          "七点五分"
+        ],
+        "resposta": "七点五十五",
+        "pinyin": "Qī diǎn wǔshíwǔ.",
+        "pt": "Ou 差五分八点"
+      },
+      {
+        "texto": "A aula começa às 8:00 e você chega às 8:10. 你来晚了几分钟？",
+        "opcoes": [
+          "十分钟",
+          "十分",
+          "八分钟"
+        ],
+        "resposta": "十分钟",
+        "pinyin": "Shí fēnzhōng.",
+        "pt": "Duração: 分钟, não 分"
+      }
+    ]
+  },
+  {
+    "id": "c11-substituir-1",
+    "capitulo": "cap11",
+    "ordem": 3,
+    "tipo": "substituir",
+    "titulo": "Substitua 1",
+    "resumo": "A hora, o que faz a que horas, aonde vai e quem ensina: 16 trocas",
+    "origem": "Livro · p. 181 句型替换 Pattern drills (1)–(4)",
+    "glossario": [
+      {
+        "hanzi": "下课",
+        "pinyin": "xiàkè",
+        "pt": "acabar a aula"
+      },
+      {
+        "hanzi": "吃饭",
+        "pinyin": "chīfàn",
+        "pt": "comer, fazer a refeição"
+      },
+      {
+        "hanzi": "法语",
+        "pinyin": "Fǎyǔ",
+        "pt": "francês"
+      },
+      {
+        "hanzi": "德语",
+        "pinyin": "Déyǔ",
+        "pt": "alemão"
+      },
+      {
+        "hanzi": "俄语",
+        "pinyin": "Éyǔ",
+        "pt": "russo"
+      },
+      {
+        "hanzi": "日语",
+        "pinyin": "Rìyǔ",
+        "pt": "japonês"
+      },
+      {
+        "hanzi": "教授",
+        "pinyin": "jiàoshòu",
+        "pt": "professor universitário"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在几点？",
+            "pinyin": "Xiànzài jǐ diǎn?"
+          },
+          {
+            "quem": "B",
+            "texto": "现在{0}。",
+            "pinyin": "Xiànzài bā diǎn bàn."
+          }
+        ],
+        "modelo": [
+          "七点四十"
+        ],
+        "cartao": "八点半",
+        "respostas": [
+          "八点半"
+        ],
+        "distratores": [
+          "十点零八分",
+          "三点二十八"
+        ],
+        "pt": "8:30"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在几点？",
+            "pinyin": "Xiànzài jǐ diǎn?"
+          },
+          {
+            "quem": "B",
+            "texto": "现在{0}。",
+            "pinyin": "Xiànzài shí diǎn líng bā fēn."
+          }
+        ],
+        "modelo": [
+          "七点四十"
+        ],
+        "cartao": "十点零八分",
+        "respostas": [
+          "十点零八分"
+        ],
+        "distratores": [
+          "八点半",
+          "三点二十八"
+        ],
+        "pt": "10:08"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在几点？",
+            "pinyin": "Xiànzài jǐ diǎn?"
+          },
+          {
+            "quem": "B",
+            "texto": "现在{0}。",
+            "pinyin": "Xiànzài sān diǎn èrshíbā."
+          }
+        ],
+        "modelo": [
+          "七点四十"
+        ],
+        "cartao": "三点二十八",
+        "respostas": [
+          "三点二十八"
+        ],
+        "distratores": [
+          "八点半",
+          "十点零八分"
+        ],
+        "pt": "3:28"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在几点？",
+            "pinyin": "Xiànzài jǐ diǎn?"
+          },
+          {
+            "quem": "B",
+            "texto": "现在{0}。",
+            "pinyin": "Xiànzài chà liǎng fēn shí diǎn."
+          }
+        ],
+        "modelo": [
+          "七点四十"
+        ],
+        "cartao": "差两分十点",
+        "respostas": [
+          "差两分十点"
+        ],
+        "distratores": [
+          "八点半",
+          "十点零八分"
+        ],
+        "pt": "9:58"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在几点？",
+            "pinyin": "Xiànzài jǐ diǎn?"
+          },
+          {
+            "quem": "B",
+            "texto": "现在{0}。",
+            "pinyin": "Xiànzài shí'èr diǎn yí kè."
+          }
+        ],
+        "modelo": [
+          "七点四十"
+        ],
+        "cartao": "十二点一刻",
+        "respostas": [
+          "十二点一刻"
+        ],
+        "distratores": [
+          "八点半",
+          "十点零八分"
+        ],
+        "pt": "12:15"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在几点？",
+            "pinyin": "Xiànzài jǐ diǎn?"
+          },
+          {
+            "quem": "B",
+            "texto": "现在{0}。",
+            "pinyin": "Xiànzài chà yí kè liù diǎn."
+          }
+        ],
+        "modelo": [
+          "七点四十"
+        ],
+        "cartao": "差一刻六点",
+        "respostas": [
+          "差一刻六点"
+        ],
+        "distratores": [
+          "八点半",
+          "十点零八分"
+        ],
+        "pt": "5:45"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你几点{1}？",
+            "pinyin": "Nǐ jǐ diǎn xiàkè?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{0}{1}。",
+            "pinyin": "Wǒ shíyī diǎn wǔshí xiàkè."
+          }
+        ],
+        "modelo": [
+          "六点十分",
+          "起床"
+        ],
+        "cartao": "十一点五十 · 下课",
+        "respostas": [
+          "十一点五十",
+          "下课"
+        ],
+        "distratores": [
+          "十二点一刻",
+          "八点二十"
+        ],
+        "pt": "— A que horas acaba sua aula? — Às 11:50."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你几点{1}？",
+            "pinyin": "Nǐ jǐ diǎn chīfàn?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{0}{1}。",
+            "pinyin": "Wǒ shí'èr diǎn yí kè chīfàn."
+          }
+        ],
+        "modelo": [
+          "六点十分",
+          "起床"
+        ],
+        "cartao": "十二点一刻 · 吃饭",
+        "respostas": [
+          "十二点一刻",
+          "吃饭"
+        ],
+        "distratores": [
+          "十一点五十",
+          "八点二十"
+        ],
+        "pt": "— A que horas você almoça? — Às 12:15."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你几点{1}？",
+            "pinyin": "Nǐ jǐ diǎn xiě Hànzì?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{0}{1}。",
+            "pinyin": "Wǒ bā diǎn èrshí xiě Hànzì."
+          }
+        ],
+        "modelo": [
+          "六点十分",
+          "起床"
+        ],
+        "cartao": "八点二十 · 写汉字",
+        "respostas": [
+          "八点二十",
+          "写汉字"
+        ],
+        "distratores": [
+          "十一点五十",
+          "十二点一刻"
+        ],
+        "pt": "— A que horas você escreve caracteres? — Às 8:20."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你现在去哪儿？",
+            "pinyin": "Nǐ xiànzài qù nǎr?"
+          },
+          {
+            "quem": "B",
+            "texto": "我现在{0}。",
+            "pinyin": "Wǒ xiànzài qù shāngchǎng."
+          },
+          {
+            "quem": "A",
+            "texto": "你{0}做什么？",
+            "pinyin": "Nǐ qù shāngchǎng zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{0}{1}。",
+            "pinyin": "Wǒ qù shāngchǎng mǎi dōngxi."
+          }
+        ],
+        "modelo": [
+          "回学院",
+          "上课"
+        ],
+        "cartao": "去商场 · 买东西",
+        "respostas": [
+          "去商场",
+          "买东西"
+        ],
+        "distratores": [
+          "去朋友家",
+          "回家"
+        ],
+        "pt": "— Aonde vai? — Ao shopping. — Pra quê? — Fazer compras."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你现在去哪儿？",
+            "pinyin": "Nǐ xiànzài qù nǎr?"
+          },
+          {
+            "quem": "B",
+            "texto": "我现在{0}。",
+            "pinyin": "Wǒ xiànzài qù péngyou jiā."
+          },
+          {
+            "quem": "A",
+            "texto": "你{0}做什么？",
+            "pinyin": "Nǐ qù péngyou jiā zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{0}{1}。",
+            "pinyin": "Wǒ qù péngyou jiā wánr."
+          }
+        ],
+        "modelo": [
+          "回学院",
+          "上课"
+        ],
+        "cartao": "去朋友家 · 玩儿",
+        "respostas": [
+          "去朋友家",
+          "玩儿"
+        ],
+        "distratores": [
+          "去商场",
+          "回家"
+        ],
+        "pt": "— Aonde vai? — À casa de um amigo. — Pra quê? — Passar um tempo."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你现在去哪儿？",
+            "pinyin": "Nǐ xiànzài qù nǎr?"
+          },
+          {
+            "quem": "B",
+            "texto": "我现在{0}。",
+            "pinyin": "Wǒ xiànzài huí jiā."
+          },
+          {
+            "quem": "A",
+            "texto": "你{0}做什么？",
+            "pinyin": "Nǐ huí jiā zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{0}{1}。",
+            "pinyin": "Wǒ huí jiā kàn bàba, māma."
+          }
+        ],
+        "modelo": [
+          "回学院",
+          "上课"
+        ],
+        "cartao": "回家 · 看爸爸、妈妈",
+        "respostas": [
+          "回家",
+          "看爸爸、妈妈"
+        ],
+        "distratores": [
+          "去商场",
+          "去朋友家"
+        ],
+        "pt": "— Aonde vai? — Pra casa. — Pra quê? — Ver o pai e a mãe."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你今天下午有没有课？",
+            "pinyin": "Nǐ jīntiān xiàwǔ yǒu méiyǒu kè?"
+          },
+          {
+            "quem": "B",
+            "texto": "有课。",
+            "pinyin": "Yǒu kè."
+          },
+          {
+            "quem": "A",
+            "texto": "你有什么课？",
+            "pinyin": "Nǐ yǒu shénme kè?"
+          },
+          {
+            "quem": "B",
+            "texto": "我有{0}课。",
+            "pinyin": "Wǒ yǒu Fǎyǔ kè."
+          },
+          {
+            "quem": "A",
+            "texto": "谁教你们{0}？",
+            "pinyin": "Shéi jiāo nǐmen Fǎyǔ?"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}教我们{0}。",
+            "pinyin": "Wáng xiānsheng jiāo wǒmen Fǎyǔ."
+          }
+        ],
+        "modelo": [
+          "汉语",
+          "陈老师"
+        ],
+        "cartao": "法语 · 王先生",
+        "respostas": [
+          "法语",
+          "王先生"
+        ],
+        "distratores": [
+          "德语",
+          "俄语"
+        ],
+        "pt": "— Que aula? — De francês. — Quem ensina? — O senhor Wang."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你今天下午有没有课？",
+            "pinyin": "Nǐ jīntiān xiàwǔ yǒu méiyǒu kè?"
+          },
+          {
+            "quem": "B",
+            "texto": "有课。",
+            "pinyin": "Yǒu kè."
+          },
+          {
+            "quem": "A",
+            "texto": "你有什么课？",
+            "pinyin": "Nǐ yǒu shénme kè?"
+          },
+          {
+            "quem": "B",
+            "texto": "我有{0}课。",
+            "pinyin": "Wǒ yǒu Déyǔ kè."
+          },
+          {
+            "quem": "A",
+            "texto": "谁教你们{0}？",
+            "pinyin": "Shéi jiāo nǐmen Déyǔ?"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}教我们{0}。",
+            "pinyin": "Sòng lǎoshī jiāo wǒmen Déyǔ."
+          }
+        ],
+        "modelo": [
+          "汉语",
+          "陈老师"
+        ],
+        "cartao": "德语 · 宋老师",
+        "respostas": [
+          "德语",
+          "宋老师"
+        ],
+        "distratores": [
+          "法语",
+          "俄语"
+        ],
+        "pt": "— Que aula? — De alemão. — Quem ensina? — O professor Song."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你今天下午有没有课？",
+            "pinyin": "Nǐ jīntiān xiàwǔ yǒu méiyǒu kè?"
+          },
+          {
+            "quem": "B",
+            "texto": "有课。",
+            "pinyin": "Yǒu kè."
+          },
+          {
+            "quem": "A",
+            "texto": "你有什么课？",
+            "pinyin": "Nǐ yǒu shénme kè?"
+          },
+          {
+            "quem": "B",
+            "texto": "我有{0}课。",
+            "pinyin": "Wǒ yǒu Éyǔ kè."
+          },
+          {
+            "quem": "A",
+            "texto": "谁教你们{0}？",
+            "pinyin": "Shéi jiāo nǐmen Éyǔ?"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}教我们{0}。",
+            "pinyin": "Zhāng jiàoshòu jiāo wǒmen Éyǔ."
+          }
+        ],
+        "modelo": [
+          "汉语",
+          "陈老师"
+        ],
+        "cartao": "俄语 · 张教授",
+        "respostas": [
+          "俄语",
+          "张教授"
+        ],
+        "distratores": [
+          "法语",
+          "德语"
+        ],
+        "pt": "— Que aula? — De russo. — Quem ensina? — O professor Zhang."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你今天下午有没有课？",
+            "pinyin": "Nǐ jīntiān xiàwǔ yǒu méiyǒu kè?"
+          },
+          {
+            "quem": "B",
+            "texto": "有课。",
+            "pinyin": "Yǒu kè."
+          },
+          {
+            "quem": "A",
+            "texto": "你有什么课？",
+            "pinyin": "Nǐ yǒu shénme kè?"
+          },
+          {
+            "quem": "B",
+            "texto": "我有{0}课。",
+            "pinyin": "Wǒ yǒu Rìyǔ kè."
+          },
+          {
+            "quem": "A",
+            "texto": "谁教你们{0}？",
+            "pinyin": "Shéi jiāo nǐmen Rìyǔ?"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}教我们{0}。",
+            "pinyin": "Dīng xiǎojiě jiāo wǒmen Rìyǔ."
+          }
+        ],
+        "modelo": [
+          "汉语",
+          "陈老师"
+        ],
+        "cartao": "日语 · 丁小姐",
+        "respostas": [
+          "日语",
+          "丁小姐"
+        ],
+        "distratores": [
+          "法语",
+          "德语"
+        ],
+        "pt": "— Que aula? — De japonês. — Quem ensina? — A senhorita Ding."
+      }
+    ]
+  },
+  {
+    "id": "c11-substituir-2",
+    "capitulo": "cap11",
+    "ordem": 4,
+    "tipo": "substituir",
+    "titulo": "Substitua 2",
+    "resumo": "Sabe, consegue, pode e deve: 13 trocas",
+    "origem": "Livro · p. 182 句型替换 Pattern drills (5)–(8)",
+    "glossario": [
+      {
+        "hanzi": "开车",
+        "pinyin": "kāichē",
+        "pt": "dirigir"
+      },
+      {
+        "hanzi": "跳舞",
+        "pinyin": "tiàowǔ",
+        "pt": "dançar"
+      },
+      {
+        "hanzi": "唱歌",
+        "pinyin": "chànggē",
+        "pt": "cantar"
+      },
+      {
+        "hanzi": "回答",
+        "pinyin": "huídá",
+        "pt": "responder"
+      },
+      {
+        "hanzi": "车",
+        "pinyin": "chē",
+        "pt": "carro"
+      },
+      {
+        "hanzi": "寿面",
+        "pinyin": "shòumiàn",
+        "pt": "macarrão da longevidade"
+      },
+      {
+        "hanzi": "葡萄酒",
+        "pinyin": "pútaojiǔ",
+        "pt": "vinho"
+      },
+      {
+        "hanzi": "礼物",
+        "pinyin": "lǐwù",
+        "pt": "presente"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你会{0}吗？",
+            "pinyin": "Nǐ huì kāichē ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我会{0}。",
+            "pinyin": "Wǒ huì kāichē."
+          },
+          {
+            "quem": "A",
+            "texto": "你今天能{0}吗？",
+            "pinyin": "Nǐ jīntiān néng kāichē ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我今天不能{0}。",
+            "pinyin": "Wǒ jīntiān bù néng kāichē."
+          }
+        ],
+        "modelo": [
+          "游泳"
+        ],
+        "cartao": "开车",
+        "respostas": [
+          "开车"
+        ],
+        "distratores": [
+          "打球",
+          "跳舞"
+        ],
+        "pt": "— Sabe dirigir? — Sei. — Pode dirigir hoje? — Hoje não."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你会{0}吗？",
+            "pinyin": "Nǐ huì dǎ qiú ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我会{0}。",
+            "pinyin": "Wǒ huì dǎ qiú."
+          },
+          {
+            "quem": "A",
+            "texto": "你今天能{0}吗？",
+            "pinyin": "Nǐ jīntiān néng dǎ qiú ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我今天不能{0}。",
+            "pinyin": "Wǒ jīntiān bù néng dǎ qiú."
+          }
+        ],
+        "modelo": [
+          "游泳"
+        ],
+        "cartao": "打球",
+        "respostas": [
+          "打球"
+        ],
+        "distratores": [
+          "开车",
+          "跳舞"
+        ],
+        "pt": "— Sabe jogar bola? — Sei. — Pode jogar hoje? — Hoje não."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你会{0}吗？",
+            "pinyin": "Nǐ huì tiàowǔ ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我会{0}。",
+            "pinyin": "Wǒ huì tiàowǔ."
+          },
+          {
+            "quem": "A",
+            "texto": "你今天能{0}吗？",
+            "pinyin": "Nǐ jīntiān néng tiàowǔ ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我今天不能{0}。",
+            "pinyin": "Wǒ jīntiān bù néng tiàowǔ."
+          }
+        ],
+        "modelo": [
+          "游泳"
+        ],
+        "cartao": "跳舞",
+        "respostas": [
+          "跳舞"
+        ],
+        "distratores": [
+          "开车",
+          "打球"
+        ],
+        "pt": "— Sabe dançar? — Sei. — Pode dançar hoje? — Hoje não."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你会{0}吗？",
+            "pinyin": "Nǐ huì chànggē ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我会{0}。",
+            "pinyin": "Wǒ huì chànggē."
+          },
+          {
+            "quem": "A",
+            "texto": "你今天能{0}吗？",
+            "pinyin": "Nǐ jīntiān néng chànggē ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我今天不能{0}。",
+            "pinyin": "Wǒ jīntiān bù néng chànggē."
+          }
+        ],
+        "modelo": [
+          "游泳"
+        ],
+        "cartao": "唱歌",
+        "respostas": [
+          "唱歌"
+        ],
+        "distratores": [
+          "开车",
+          "打球"
+        ],
+        "pt": "— Sabe cantar? — Sei. — Pode cantar hoje? — Hoje não."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你能不能{0}{1}？",
+            "pinyin": "Nǐ néng bu néng kàn Zhōngguó lìshǐ shū?"
+          },
+          {
+            "quem": "B",
+            "texto": "我现在还不能{0}{1}。",
+            "pinyin": "Wǒ xiànzài hái bù néng kàn Zhōngguó lìshǐ shū."
+          },
+          {
+            "quem": "A",
+            "texto": "为什么？",
+            "pinyin": "Wèi shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我的汉语还不太好。",
+            "pinyin": "Wǒ de Hànyǔ hái bú tài hǎo."
+          }
+        ],
+        "modelo": [
+          "看",
+          "中文报"
+        ],
+        "cartao": "看 · 中国历史书",
+        "respostas": [
+          "看",
+          "中国历史书"
+        ],
+        "distratores": [
+          "教",
+          "回答"
+        ],
+        "pt": "— Consegue ler livro de história da China? — Ainda não."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你能不能{0}{1}？",
+            "pinyin": "Nǐ néng bu néng jiāo Hànyǔ?"
+          },
+          {
+            "quem": "B",
+            "texto": "我现在还不能{0}{1}。",
+            "pinyin": "Wǒ xiànzài hái bù néng jiāo Hànyǔ."
+          },
+          {
+            "quem": "A",
+            "texto": "为什么？",
+            "pinyin": "Wèi shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我的汉语还不太好。",
+            "pinyin": "Wǒ de Hànyǔ hái bú tài hǎo."
+          }
+        ],
+        "modelo": [
+          "看",
+          "中文报"
+        ],
+        "cartao": "教 · 汉语",
+        "respostas": [
+          "教",
+          "汉语"
+        ],
+        "distratores": [
+          "看",
+          "回答"
+        ],
+        "pt": "— Consegue ensinar chinês? — Ainda não."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你能不能{0}{1}？",
+            "pinyin": "Nǐ néng bu néng huídá tā de wèntí?"
+          },
+          {
+            "quem": "B",
+            "texto": "我现在还不能{0}{1}。",
+            "pinyin": "Wǒ xiànzài hái bù néng huídá tā de wèntí."
+          },
+          {
+            "quem": "A",
+            "texto": "为什么？",
+            "pinyin": "Wèi shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我的汉语还不太好。",
+            "pinyin": "Wǒ de Hànyǔ hái bú tài hǎo."
+          }
+        ],
+        "modelo": [
+          "看",
+          "中文报"
+        ],
+        "cartao": "回答 · 他的问题",
+        "respostas": [
+          "回答",
+          "他的问题"
+        ],
+        "distratores": [
+          "看",
+          "教"
+        ],
+        "pt": "— Consegue responder à pergunta dele? — Ainda não."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在可以{0}{1}吗？",
+            "pinyin": "Xiànzài kěyǐ shuō Yīngyǔ ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "可以。",
+            "pinyin": "Kěyǐ."
+          }
+        ],
+        "modelo": [
+          "问",
+          "问题"
+        ],
+        "cartao": "说 · 英语",
+        "respostas": [
+          "说",
+          "英语"
+        ],
+        "distratores": [
+          "看",
+          "坐"
+        ],
+        "pt": "— Já pode falar inglês? — Pode."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在可以{0}{1}吗？",
+            "pinyin": "Xiànzài kěyǐ kàn shū ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "可以。",
+            "pinyin": "Kěyǐ."
+          }
+        ],
+        "modelo": [
+          "问",
+          "问题"
+        ],
+        "cartao": "看 · 书",
+        "respostas": [
+          "看",
+          "书"
+        ],
+        "distratores": [
+          "说",
+          "坐"
+        ],
+        "pt": "— Já pode ler o livro? — Pode."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在可以{0}{1}吗？",
+            "pinyin": "Xiànzài kěyǐ zuò nǐ de chē ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "可以。",
+            "pinyin": "Kěyǐ."
+          }
+        ],
+        "modelo": [
+          "问",
+          "问题"
+        ],
+        "cartao": "坐 · 你的车",
+        "respostas": [
+          "坐",
+          "你的车"
+        ],
+        "distratores": [
+          "说",
+          "看"
+        ],
+        "pt": "— Já posso entrar no seu carro? — Pode."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "明天是不是林娜的生日？",
+            "pinyin": "Míngtiān shì bu shì Lín Nà de shēngri?"
+          },
+          {
+            "quem": "B",
+            "texto": "是她的生日。",
+            "pinyin": "Shì tā de shēngri."
+          },
+          {
+            "quem": "A",
+            "texto": "我们应该{0}点儿{1}。",
+            "pinyin": "Wǒmen yīnggāi chī diǎnr shòumiàn."
+          }
+        ],
+        "modelo": [
+          "买",
+          "苹果"
+        ],
+        "cartao": "吃 · 寿面",
+        "respostas": [
+          "吃",
+          "寿面"
+        ],
+        "distratores": [
+          "喝",
+          "送"
+        ],
+        "pt": "— A gente devia comer macarrão da longevidade."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "明天是不是林娜的生日？",
+            "pinyin": "Míngtiān shì bu shì Lín Nà de shēngri?"
+          },
+          {
+            "quem": "B",
+            "texto": "是她的生日。",
+            "pinyin": "Shì tā de shēngri."
+          },
+          {
+            "quem": "A",
+            "texto": "我们应该{0}点儿{1}。",
+            "pinyin": "Wǒmen yīnggāi hē diǎnr pútaojiǔ."
+          }
+        ],
+        "modelo": [
+          "买",
+          "苹果"
+        ],
+        "cartao": "喝 · 葡萄酒",
+        "respostas": [
+          "喝",
+          "葡萄酒"
+        ],
+        "distratores": [
+          "吃",
+          "送"
+        ],
+        "pt": "— A gente devia beber um pouco de vinho."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "明天是不是林娜的生日？",
+            "pinyin": "Míngtiān shì bu shì Lín Nà de shēngri?"
+          },
+          {
+            "quem": "B",
+            "texto": "是她的生日。",
+            "pinyin": "Shì tā de shēngri."
+          },
+          {
+            "quem": "A",
+            "texto": "我们应该{0}点儿{1}。",
+            "pinyin": "Wǒmen yīnggāi sòng diǎnr lǐwù."
+          }
+        ],
+        "modelo": [
+          "买",
+          "苹果"
+        ],
+        "cartao": "送 · 礼物",
+        "respostas": [
+          "送",
+          "礼物"
+        ],
+        "distratores": [
+          "吃",
+          "喝"
+        ],
+        "pt": "— A gente devia dar um presente."
+      }
+    ]
+  },
+  {
+    "id": "c11-perguntas",
+    "capitulo": "cap11",
+    "ordem": 5,
+    "tipo": "lacuna",
+    "titulo": "Pergunte",
+    "resumo": "Dez perguntas: 几点, 几月几号, 为什么, 做什么 e as idades",
+    "origem": "Livro · p. 182 根据画线部分提出问题",
+    "regras": {
+      "几点": "A hora, antes do verbo.",
+      "几月几号": "A data.",
+      "为什么": "O motivo, antes do verbo.",
+      "做什么": "O propósito do primeiro verbo.",
+      "几岁": "Idade de criança.",
+      "多大岁数": "Idade de quem é mais velho."
+    },
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "现在七点三十八分。"
+          },
+          {
+            "quem": "B",
+            "texto": "现在___？",
+            "pinyin": "Xiànzài jǐ diǎn?"
+          }
+        ],
+        "opcoes": [
+          "几点",
+          "多少",
+          "什么"
+        ],
+        "resposta": "几点",
+        "pt": "A hora se pergunta com 几点"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他五点一刻回家。"
+          },
+          {
+            "quem": "B",
+            "texto": "他___回家？",
+            "pinyin": "Tā jǐ diǎn huí jiā?"
+          }
+        ],
+        "opcoes": [
+          "几点",
+          "哪儿",
+          "怎么"
+        ],
+        "resposta": "几点",
+        "pt": "A hora vai antes do verbo, e a pergunta fica no mesmo lugar"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "二月二十二号是他的生日。"
+          },
+          {
+            "quem": "B",
+            "texto": "___是他的生日？",
+            "pinyin": "Jǐ yuè jǐ hào shì tā de shēngri?"
+          }
+        ],
+        "opcoes": [
+          "几月几号",
+          "几点",
+          "星期几"
+        ],
+        "resposta": "几月几号",
+        "pt": "Data: 几月几号"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "明天晚上八点他们有一个聚会。"
+          },
+          {
+            "quem": "B",
+            "texto": "明天晚上___他们有一个聚会？",
+            "pinyin": "Míngtiān wǎnshang jǐ diǎn tāmen yǒu yí ge jùhuì?"
+          }
+        ],
+        "opcoes": [
+          "几点",
+          "几个",
+          "什么"
+        ],
+        "resposta": "几点",
+        "pt": "A que horas é a festa?"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他今天不能来上课，他还没有起床。"
+          },
+          {
+            "quem": "B",
+            "texto": "他今天___不能来上课？",
+            "pinyin": "Tā jīntiān wèi shénme bù néng lái shàngkè?"
+          }
+        ],
+        "opcoes": [
+          "为什么",
+          "什么",
+          "怎么样"
+        ],
+        "resposta": "为什么",
+        "pt": "O motivo: 为什么, antes do verbo"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他孙女儿教他英语。"
+          },
+          {
+            "quem": "B",
+            "texto": "___教他英语？",
+            "pinyin": "Shéi jiāo tā Yīngyǔ?"
+          }
+        ],
+        "opcoes": [
+          "谁",
+          "什么",
+          "哪儿"
+        ],
+        "resposta": "谁",
+        "pt": "Quem ensina: 谁"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他孙女儿教他英语。"
+          },
+          {
+            "quem": "B",
+            "texto": "他孙女儿教他___？",
+            "pinyin": "Tā sūnnǚr jiāo tā shénme?"
+          }
+        ],
+        "opcoes": [
+          "什么",
+          "谁",
+          "几"
+        ],
+        "resposta": "什么",
+        "pt": "O que ela ensina: 什么"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我回学院上课。"
+          },
+          {
+            "quem": "B",
+            "texto": "你回学院___？",
+            "pinyin": "Nǐ huí xuéyuàn zuò shénme?"
+          }
+        ],
+        "opcoes": [
+          "做什么",
+          "什么",
+          "哪儿"
+        ],
+        "resposta": "做什么",
+        "pt": "O propósito: 做什么"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我爷爷今年七十六岁。"
+          },
+          {
+            "quem": "B",
+            "texto": "您爷爷今年___？",
+            "pinyin": "Nín yéye jīnnián duō dà suìshu?"
+          }
+        ],
+        "opcoes": [
+          "多大岁数",
+          "几岁",
+          "多少"
+        ],
+        "resposta": "多大岁数",
+        "pt": "Idade de um idoso: 多大岁数"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他的孙女儿今年六岁。"
+          },
+          {
+            "quem": "B",
+            "texto": "他的孙女儿今年___？",
+            "pinyin": "Tā de sūnnǚr jīnnián jǐ suì?"
+          }
+        ],
+        "opcoes": [
+          "几岁",
+          "多大岁数",
+          "几点"
+        ],
+        "resposta": "几岁",
+        "pt": "Idade de criança: 几岁"
+      }
+    ]
+  },
+  {
+    "id": "c11-conversa",
+    "capitulo": "cap11",
+    "ordem": 6,
+    "tipo": "lacuna",
+    "titulo": "Complete a conversa",
+    "resumo": "Dez diálogos: a hora, o convite, saber, conseguir e poder",
+    "origem": "Livro · pp. 182–183 会话练习",
+    "glossario": [
+      {
+        "hanzi": "表",
+        "pinyin": "biǎo",
+        "pt": "relógio"
+      },
+      {
+        "hanzi": "快",
+        "pinyin": "kuài",
+        "pt": "adiantado"
+      },
+      {
+        "hanzi": "体育馆",
+        "pinyin": "tǐyùguǎn",
+        "pt": "ginásio"
+      },
+      {
+        "hanzi": "练习",
+        "pinyin": "liànxí",
+        "pt": "praticar"
+      },
+      {
+        "hanzi": "选修",
+        "pinyin": "xuǎnxiū",
+        "pt": "cursar (matéria optativa)"
+      },
+      {
+        "hanzi": "哲学",
+        "pinyin": "zhéxué",
+        "pt": "filosofia"
+      },
+      {
+        "hanzi": "等",
+        "pinyin": "děng",
+        "pt": "esperar"
+      },
+      {
+        "hanzi": "吸烟",
+        "pinyin": "xīyān",
+        "pt": "fumar"
+      },
+      {
+        "hanzi": "难",
+        "pinyin": "nán",
+        "pt": "difícil"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "请问，您的表现在几点？",
+            "pinyin": "Qǐngwèn, nín de biǎo xiànzài jǐ diǎn?"
+          },
+          {
+            "quem": "B",
+            "texto": "___，我的表快了一点儿。",
+            "pinyin": "Bā diǎn èrshí, wǒ de biǎo kuài le yìdiǎnr."
+          },
+          {
+            "quem": "A",
+            "texto": "谢谢。",
+            "pinyin": "Xièxie."
+          }
+        ],
+        "opcoes": [
+          "八点二十",
+          "八点二十分钟",
+          "二十八点"
+        ],
+        "resposta": "八点二十",
+        "pt": "— Que horas são no seu relógio? — 8:20, mas está um pouco adiantado."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "今天晚上你有没有时间？",
+            "pinyin": "Jīntiān wǎnshang nǐ yǒu méiyǒu shíjiān?"
+          },
+          {
+            "quem": "B",
+            "texto": "我有时间。",
+            "pinyin": "Wǒ yǒu shíjiān."
+          },
+          {
+            "quem": "A",
+            "texto": "你来我家___，好吗？",
+            "pinyin": "Nǐ lái wǒ jiā wánr, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "好啊。几点去？",
+            "pinyin": "Hǎo a. Jǐ diǎn qù?"
+          }
+        ],
+        "opcoes": [
+          "玩儿",
+          "上课",
+          "起床"
+        ],
+        "resposta": "玩儿",
+        "pt": "— Vem passar um tempo lá em casa? — Claro. A que horas?"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "七点，怎么样？",
+            "pinyin": "Qī diǎn, zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "晚一点儿，___，好吗？",
+            "pinyin": "Wǎn yìdiǎnr, qī diǎn bàn, hǎo ma?"
+          },
+          {
+            "quem": "A",
+            "texto": "好。",
+            "pinyin": "Hǎo."
+          }
+        ],
+        "opcoes": [
+          "七点半",
+          "六点半",
+          "差一刻七点"
+        ],
+        "resposta": "七点半",
+        "pt": "Mais tarde que sete: sete e meia."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你会不会___？",
+            "pinyin": "Nǐ huì bu huì yóuyǒng?"
+          },
+          {
+            "quem": "B",
+            "texto": "我会一点儿。",
+            "pinyin": "Wǒ huì yìdiǎnr."
+          },
+          {
+            "quem": "A",
+            "texto": "你能教我吗？",
+            "pinyin": "Nǐ néng jiāo wǒ ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "没问题，有时间我们去体育馆练习。",
+            "pinyin": "Méi wèntí, yǒu shíjiān wǒmen qù tǐyùguǎn liànxí."
+          }
+        ],
+        "opcoes": [
+          "游泳",
+          "睡觉",
+          "起床"
+        ],
+        "resposta": "游泳",
+        "pt": "— Sabe nadar? — Um pouco. — Me ensina? — Sem problema, a gente treina no ginásio."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "这个汉字怎么写？",
+            "pinyin": "Zhège Hànzì zěnme xiě?"
+          },
+          {
+            "quem": "B",
+            "texto": "对不起，我也___。",
+            "pinyin": "Duìbuqǐ, wǒ yě bú huì xiě."
+          }
+        ],
+        "opcoes": [
+          "不会写",
+          "不能写",
+          "不可以写"
+        ],
+        "resposta": "不会写",
+        "pt": "Não saber escrever é falta de aprendizado: 不会"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你现在能不能选修中国哲学课？",
+            "pinyin": "Nǐ xiànzài néng bu néng xuǎnxiū Zhōngguó zhéxué kè?"
+          },
+          {
+            "quem": "B",
+            "texto": "我现在还___。",
+            "pinyin": "Wǒ xiànzài hái bù néng xuǎnxiū."
+          },
+          {
+            "quem": "A",
+            "texto": "为什么？",
+            "pinyin": "Wèi shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我的汉语还不太好。",
+            "pinyin": "Wǒ de Hànyǔ hái bú tài hǎo."
+          }
+        ],
+        "opcoes": [
+          "不能选修",
+          "不可以选修",
+          "没有选修"
+        ],
+        "resposta": "不能选修",
+        "pt": "Ainda não tem condição: 还不能"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "可以进来吗？",
+            "pinyin": "Kěyǐ jìnlai ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "对不起，请___一下。",
+            "pinyin": "Duìbuqǐ, qǐng děng yíxià."
+          }
+        ],
+        "opcoes": [
+          "等",
+          "进",
+          "看"
+        ],
+        "resposta": "等",
+        "pt": "— Posso entrar? — Desculpe, espere um pouco."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "可以吸烟吗？",
+            "pinyin": "Kěyǐ xīyān ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "对不起，这儿不可以___。",
+            "pinyin": "Duìbuqǐ, zhèr bù kěyǐ xīyān."
+          }
+        ],
+        "opcoes": [
+          "吸烟",
+          "拍照",
+          "上课"
+        ],
+        "resposta": "吸烟",
+        "pt": "Proibido: 不可以"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "老师，今天的课很难，我有问题，能不能问您？",
+            "pinyin": "Lǎoshī, jīntiān de kè hěn nán, wǒ yǒu wèntí, néng bu néng wèn nín?"
+          },
+          {
+            "quem": "B",
+            "texto": "___。明天下午我有时间，你四点来，好吗？",
+            "pinyin": "Kěyǐ. Míngtiān xiàwǔ wǒ yǒu shíjiān, nǐ sì diǎn lái, hǎo ma?"
+          },
+          {
+            "quem": "A",
+            "texto": "好，谢谢。",
+            "pinyin": "Hǎo, xièxie."
+          }
+        ],
+        "opcoes": [
+          "可以",
+          "不会",
+          "会"
+        ],
+        "resposta": "可以",
+        "pt": "A resposta curta é só o modal"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "您会说汉语啊！",
+            "pinyin": "Nín huì shuō Hànyǔ a!"
+          },
+          {
+            "quem": "B",
+            "texto": "___，我的汉语不太好。",
+            "pinyin": "Nǎli, wǒ de Hànyǔ bú tài hǎo."
+          }
+        ],
+        "opcoes": [
+          "哪里",
+          "哪儿",
+          "谢谢"
+        ],
+        "resposta": "哪里",
+        "pt": "Elogio se recebe com modéstia"
+      }
+    ]
+  },
+  {
+    "id": "c11-leitura",
+    "capitulo": "cap11",
+    "ordem": 7,
+    "tipo": "leitura",
+    "titulo": "Leitura: V ou F",
+    "resumo": "A Lin Na no táxi e o Ma Dawei que não levantou, em nove afirmações",
+    "origem": "Livro · p. 184 阅读与复述 Reading Comprehension",
+    "opcoes": [
+      "V",
+      "F"
+    ],
+    "leitura": {
+      "texto": "星期天林娜到一个英国朋友家玩儿。星期一八点她有课，七点三刻她打的回学院上课。那个司机今年五十二岁，他有一个孙女儿，今年六岁。他说林娜的汉语很好。他也喜欢外语，现在跟他孙女儿学英语。他们差五分八点到学院。\n马大为星期天很忙。他上午去商场买东西，下午去朋友家玩儿，晚上很晚回学院。他十二点写汉字，两点钟睡觉。星期一八点上课，他八点十分还没有起床。陈老师很不高兴，她问丁力波：“马大为在哪儿？”丁力波说马大为现在还没有起床，他不能来上课。"
+    },
+    "glossario": [
+      {
+        "hanzi": "英国",
+        "pinyin": "Yīngguó",
+        "pt": "Inglaterra"
+      },
+      {
+        "hanzi": "打的",
+        "pinyin": "dǎdī",
+        "pt": "pegar táxi"
+      },
+      {
+        "hanzi": "司机",
+        "pinyin": "sījī",
+        "pt": "motorista"
+      },
+      {
+        "hanzi": "孙女儿",
+        "pinyin": "sūnnǚr",
+        "pt": "neta"
+      },
+      {
+        "hanzi": "晚",
+        "pinyin": "wǎn",
+        "pt": "tarde"
+      },
+      {
+        "hanzi": "高兴",
+        "pinyin": "gāoxìng",
+        "pt": "contente"
+      }
+    ],
+    "itens": [
+      {
+        "afirmacao": "星期天林娜到一个英国朋友家玩儿。",
+        "resposta": "V",
+        "pinyin": "Xīngqītiān Lín Nà dào yí ge Yīngguó péngyou jiā wánr.",
+        "pt": "No domingo a Lin Na foi à casa de uma amiga inglesa.",
+        "por": "星期天林娜到一个英国朋友家玩儿。"
+      },
+      {
+        "afirmacao": "星期一林娜九点有课。",
+        "resposta": "F",
+        "pinyin": "Xīngqīyī Lín Nà jiǔ diǎn yǒu kè.",
+        "pt": "Segunda a Lin Na tem aula às nove.",
+        "por": "星期一八点她有课。"
+      },
+      {
+        "afirmacao": "那个司机今年五十二岁。",
+        "resposta": "V",
+        "pinyin": "Nàge sījī jīnnián wǔshí'èr suì.",
+        "pt": "O motorista tem 52 anos.",
+        "por": "那个司机今年五十二岁。"
+      },
+      {
+        "afirmacao": "司机跟林娜学英语。",
+        "resposta": "F",
+        "pinyin": "Sījī gēn Lín Nà xué Yīngyǔ.",
+        "pt": "O motorista aprende inglês com a Lin Na.",
+        "por": "现在跟他孙女儿学英语。"
+      },
+      {
+        "afirmacao": "他们八点五分到学院。",
+        "resposta": "F",
+        "pinyin": "Tāmen bā diǎn wǔ fēn dào xuéyuàn.",
+        "pt": "Chegam ao instituto às oito e cinco.",
+        "por": "他们差五分八点到学院。"
+      },
+      {
+        "afirmacao": "马大为星期天下午去朋友家玩儿。",
+        "resposta": "V",
+        "pinyin": "Mǎ Dàwéi xīngqītiān xiàwǔ qù péngyou jiā wánr.",
+        "pt": "No domingo à tarde o Ma Dawei foi à casa de um amigo.",
+        "por": "下午去朋友家玩儿。"
+      },
+      {
+        "afirmacao": "马大为十二点睡觉。",
+        "resposta": "F",
+        "pinyin": "Mǎ Dàwéi shí'èr diǎn shuìjiào.",
+        "pt": "O Ma Dawei dormiu à meia-noite.",
+        "por": "他十二点写汉字，两点钟睡觉。"
+      },
+      {
+        "afirmacao": "八点十分马大为还没有起床。",
+        "resposta": "V",
+        "pinyin": "Bā diǎn shí fēn Mǎ Dàwéi hái méiyǒu qǐchuáng.",
+        "pt": "Às 8:10 o Ma Dawei ainda não tinha levantado.",
+        "por": "他八点十分还没有起床。"
+      },
+      {
+        "afirmacao": "陈老师很高兴。",
+        "resposta": "F",
+        "pinyin": "Chén lǎoshī hěn gāoxìng.",
+        "pt": "A professora Chen ficou contente.",
+        "por": "陈老师很不高兴。"
+      }
+    ]
+  },
+  {
+    "id": "c11-corrigir",
+    "capitulo": "cap11",
+    "ordem": 8,
+    "tipo": "corrigir",
+    "titulo": "Corrija as frases",
+    "resumo": "Onze frases: a hora, 会 / 能 / 可以, a ordem e o 还没有",
+    "origem": "Livro · pp. 185–188 语法 Grammar",
+    "itens": [
+      {
+        "errada": "现在二点。",
+        "respostas": [
+          "现在两点。"
+        ],
+        "pinyin": "Xiànzài liǎng diǎn.",
+        "nota": "Duas horas é 两点."
+      },
+      {
+        "errada": "现在八点两刻。",
+        "respostas": [
+          "现在八点半。",
+          "现在八点三十。"
+        ],
+        "pinyin": "Xiànzài bā diǎn bàn.",
+        "nota": "两刻 não se usa: meia hora é 半."
+      },
+      {
+        "errada": "我等你十分。",
+        "respostas": [
+          "我等你十分钟。"
+        ],
+        "pinyin": "Wǒ děng nǐ shí fēnzhōng.",
+        "nota": "Duração é 分钟."
+      },
+      {
+        "errada": "他去朋友家玩儿昨天。",
+        "respostas": [
+          "他昨天去朋友家玩儿。",
+          "昨天他去朋友家玩儿。"
+        ],
+        "pinyin": "Tā zuótiān qù péngyou jiā wánr.",
+        "nota": "O tempo vem antes do verbo, nunca no fim."
+      },
+      {
+        "errada": "你会说不说汉语？",
+        "respostas": [
+          "你会不会说汉语？"
+        ],
+        "pinyin": "Nǐ huì bu huì shuō Hànyǔ?",
+        "nota": "O sim-ou-não fica no modal: 会不会说."
+      },
+      {
+        "errada": "我不可以介绍我们系。",
+        "respostas": [
+          "我不能介绍我们系。"
+        ],
+        "pinyin": "Wǒ bù néng jièshào wǒmen xì.",
+        "nota": "不可以 é proibição; 'não posso' é 不能."
+      },
+      {
+        "errada": "我今天不会游泳，我很忙。",
+        "respostas": [
+          "我今天不能游泳，我很忙。"
+        ],
+        "pinyin": "Wǒ jīntiān bù néng yóuyǒng, wǒ hěn máng.",
+        "nota": "Saber, ele sabe; hoje é que não dá: 不能."
+      },
+      {
+        "errada": "他教英语他孙女儿。",
+        "respostas": [
+          "他教他孙女儿英语。"
+        ],
+        "pinyin": "Tā jiāo tā sūnnǚr Yīngyǔ.",
+        "nota": "教 + pessoa + matéria."
+      },
+      {
+        "errada": "我说汉语一点儿。",
+        "respostas": [
+          "我会说一点儿汉语。",
+          "我说一点儿汉语。"
+        ],
+        "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+        "nota": "一点儿 vem antes do substantivo."
+      },
+      {
+        "errada": "他还不起床。",
+        "respostas": [
+          "他还没有起床。",
+          "他还没起床。"
+        ],
+        "pinyin": "Tā hái méiyǒu qǐchuáng.",
+        "nota": "O que ainda não aconteceu é 还没有."
+      },
+      {
+        "errada": "您几岁？",
+        "respostas": [
+          "您多大岁数？"
+        ],
+        "pinyin": "Nín duō dà suìshu?",
+        "nota": "A um idoso se pergunta 多大岁数."
+      }
+    ]
+  },
+  {
+    "id": "c11-ler-1",
+    "capitulo": "cap11",
+    "ordem": 9,
+    "tipo": "ler",
+    "titulo": "Leia: sabe, consegue, pode",
+    "resumo": "Dezoito locuções com 会, 能 e 可以",
+    "origem": "Livro · p. 180 熟读下列词组 (1)–(3)",
+    "itens": [
+      {
+        "texto": "会说汉语",
+        "pinyin": "huì shuō Hànyǔ",
+        "pt": "saber falar chinês"
+      },
+      {
+        "texto": "会说英语",
+        "pinyin": "huì shuō Yīngyǔ",
+        "pt": "saber falar inglês"
+      },
+      {
+        "texto": "会写汉字",
+        "pinyin": "huì xiě Hànzì",
+        "pt": "saber escrever caracteres"
+      },
+      {
+        "texto": "不会问问题",
+        "pinyin": "bú huì wèn wèntí",
+        "pt": "não saber fazer perguntas"
+      },
+      {
+        "texto": "不会学习",
+        "pinyin": "bú huì xuéxí",
+        "pt": "não saber estudar"
+      },
+      {
+        "texto": "不会工作",
+        "pinyin": "bú huì gōngzuò",
+        "pt": "não saber trabalhar"
+      },
+      {
+        "texto": "能来学院",
+        "pinyin": "néng lái xuéyuàn",
+        "pt": "poder vir ao instituto"
+      },
+      {
+        "texto": "能到商场",
+        "pinyin": "néng dào shāngchǎng",
+        "pt": "conseguir chegar ao shopping"
+      },
+      {
+        "texto": "能回家",
+        "pinyin": "néng huí jiā",
+        "pt": "poder voltar pra casa"
+      },
+      {
+        "texto": "不能看中文书",
+        "pinyin": "bù néng kàn Zhōngwén shū",
+        "pt": "não conseguir ler livro em chinês"
+      },
+      {
+        "texto": "不能上课",
+        "pinyin": "bù néng shàngkè",
+        "pt": "não poder ir à aula"
+      },
+      {
+        "texto": "不能喝酒",
+        "pinyin": "bù néng hē jiǔ",
+        "pt": "não poder beber"
+      },
+      {
+        "texto": "可以进来",
+        "pinyin": "kěyǐ jìnlai",
+        "pt": "poder entrar"
+      },
+      {
+        "texto": "可以坐",
+        "pinyin": "kěyǐ zuò",
+        "pt": "poder sentar"
+      },
+      {
+        "texto": "可以认识一下",
+        "pinyin": "kěyǐ rènshi yíxià",
+        "pt": "poder se conhecer"
+      },
+      {
+        "texto": "不可以看",
+        "pinyin": "bù kěyǐ kàn",
+        "pt": "não ter permissão pra ver"
+      },
+      {
+        "texto": "不可以说英语",
+        "pinyin": "bù kěyǐ shuō Yīngyǔ",
+        "pt": "não poder falar inglês"
+      },
+      {
+        "texto": "不可以问问题",
+        "pinyin": "bù kěyǐ wèn wèntí",
+        "pt": "não poder fazer perguntas"
+      }
+    ]
+  },
+  {
+    "id": "c11-ler-2",
+    "capitulo": "cap11",
+    "ordem": 10,
+    "tipo": "ler",
+    "titulo": "Leia: deve, ainda",
+    "resumo": "Quatorze locuções com 应该 e 还",
+    "origem": "Livro · p. 181 熟读下列词组 (4)–(5)",
+    "itens": [
+      {
+        "texto": "应该起床",
+        "pinyin": "yīnggāi qǐchuáng",
+        "pt": "dever levantar"
+      },
+      {
+        "texto": "应该睡觉",
+        "pinyin": "yīnggāi shuìjiào",
+        "pt": "dever dormir"
+      },
+      {
+        "texto": "应该工作",
+        "pinyin": "yīnggāi gōngzuò",
+        "pt": "dever trabalhar"
+      },
+      {
+        "texto": "应该玩儿",
+        "pinyin": "yīnggāi wánr",
+        "pt": "dever se divertir"
+      },
+      {
+        "texto": "不应该说",
+        "pinyin": "bù yīnggāi shuō",
+        "pt": "não dever dizer"
+      },
+      {
+        "texto": "不应该问",
+        "pinyin": "bù yīnggāi wèn",
+        "pt": "não dever perguntar"
+      },
+      {
+        "texto": "不应该喝酒",
+        "pinyin": "bù yīnggāi hē jiǔ",
+        "pt": "não dever beber"
+      },
+      {
+        "texto": "不应该来",
+        "pinyin": "bù yīnggāi lái",
+        "pt": "não dever vir"
+      },
+      {
+        "texto": "还没有起床",
+        "pinyin": "hái méiyǒu qǐchuáng",
+        "pt": "ainda não levantou"
+      },
+      {
+        "texto": "还没有睡觉",
+        "pinyin": "hái méiyǒu shuìjiào",
+        "pt": "ainda não dormiu"
+      },
+      {
+        "texto": "还没有写汉字",
+        "pinyin": "hái méiyǒu xiě Hànzì",
+        "pt": "ainda não escreveu os caracteres"
+      },
+      {
+        "texto": "还不会说汉语",
+        "pinyin": "hái bú huì shuō Hànyǔ",
+        "pt": "ainda não sabe falar chinês"
+      },
+      {
+        "texto": "还不能看中文书",
+        "pinyin": "hái bù néng kàn Zhōngwén shū",
+        "pt": "ainda não consegue ler livro em chinês"
+      },
+      {
+        "texto": "还不认识他",
+        "pinyin": "hái bú rènshi tā",
+        "pt": "ainda não o conhece"
+      }
+    ]
+  },
+  {
+    "id": "c11-ler-3",
+    "capitulo": "cap11",
+    "ordem": 11,
+    "tipo": "ler",
+    "titulo": "Leia: um pouco",
+    "resumo": "Seis locuções com 点儿",
+    "origem": "Livro · p. 181 熟读下列词组 (6)",
+    "itens": [
+      {
+        "texto": "说点儿英语",
+        "pinyin": "shuō diǎnr Yīngyǔ",
+        "pt": "falar um pouco de inglês"
+      },
+      {
+        "texto": "吃点儿蛋糕",
+        "pinyin": "chī diǎnr dàngāo",
+        "pt": "comer um pouco de bolo"
+      },
+      {
+        "texto": "喝点儿葡萄酒",
+        "pinyin": "hē diǎnr pútaojiǔ",
+        "pt": "beber um pouco de vinho"
+      },
+      {
+        "texto": "买点儿东西",
+        "pinyin": "mǎi diǎnr dōngxi",
+        "pt": "comprar umas coisinhas"
+      },
+      {
+        "texto": "看点儿书",
+        "pinyin": "kàn diǎnr shū",
+        "pt": "ler um pouco"
+      },
+      {
+        "texto": "有点儿时间",
+        "pinyin": "yǒu diǎnr shíjiān",
+        "pt": "ter um tempinho"
+      }
+    ]
   }
 ]

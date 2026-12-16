@@ -673,5 +673,58 @@
       { "quem": "outro", "card": "fr-troco-seis" },
       { "quem": "voce", "card": "fr-tchau", "dica": "despeça-se" }
     ]
+  },
+  {
+    "id": "dl-cap11-no-taxi",
+    "titulo": "Que horas são?",
+    "deck": "tempo",
+    "cena": "Você é a Lin Na, num táxi, a caminho da aula das oito. O motorista é bem falante.",
+    "falas": [
+      { "quem": "voce", "card": "fr-vou-ao-instituto", "dica": "diga ao motorista aonde vai" },
+      { "quem": "voce", "card": "fr-que-horas-sao", "dica": "pergunte que horas são" },
+      { "quem": "outro", "card": "fr-quinze-pras-oito" },
+      { "quem": "outro", "card": "fr-fala-chines-a" },
+      { "quem": "voce", "card": "fr-falo-um-pouco", "dica": "diga que fala um pouco de chinês" },
+      { "quem": "voce", "card": "fr-volto-pra-aula", "dica": "conte que é estudante e está voltando pra aula" },
+      { "quem": "outro", "card": "fr-que-horas-aula" },
+      { "quem": "voce", "card": "fr-aula-as-oito", "dica": "diga que a aula é às oito" },
+      { "quem": "voce", "card": "fr-chegamos-as-oito", "dica": "pergunte se dá pra chegar às oito" },
+      { "quem": "outro", "card": "fr-da-pra-chegar" },
+      { "quem": "outro", "card": "fr-seu-chines-bom" },
+      { "quem": "voce", "card": "fr-nali-modestia", "dica": "receba o elogio com modéstia" },
+      { "quem": "voce", "card": "fr-o-senhor-fala-ingles", "dica": "pergunte se ele fala inglês" },
+      { "quem": "outro", "card": "fr-nao-falo-ingles" },
+      { "quem": "outro", "card": "fr-estudo-ingles-em-casa" },
+      { "quem": "voce", "card": "fr-quem-ensina-ingles", "dica": "pergunte quem ensina inglês a ele" },
+      { "quem": "outro", "card": "fr-minha-neta" },
+      { "quem": "voce", "card": "fr-que-legal-quantos-anos", "dica": "ache legal e pergunte a idade da neta" },
+      { "quem": "outro", "card": "fr-velho-pra-ingles" },
+      { "quem": "voce", "card": "fr-idade-respeitosa", "dica": "pergunte a idade dele, com respeito" },
+      { "quem": "outro", "card": "fr-cinquenta-e-dois" },
+      { "quem": "outro", "card": "fr-chegamos-instituto" },
+      { "quem": "outro", "card": "fr-cinco-pras-oito" },
+      { "quem": "voce", "card": "fr-obrigado-o-dinheiro", "dica": "agradeça e entregue o dinheiro" },
+      { "quem": "outro", "card": "fr-troco-cinco-quatro" },
+      { "quem": "voce", "card": "fr-fala-ingles-sim", "dica": "repare: ele fala inglês!" },
+      { "quem": "outro", "card": "fr-tambem-um-pouco" },
+      { "quem": "voce", "card": "fr-baibai", "dica": "despeça-se do mesmo jeito" }
+    ]
+  },
+  {
+    "id": "dl-cap11-dawei-faltou",
+    "titulo": "Por que ele não veio?",
+    "deck": "escola",
+    "cena": "Você é o Ding Libo. A aula vai começar e o Ma Dawei não apareceu; a professora Chen quer saber dele.",
+    "falas": [
+      { "quem": "voce", "card": "fr-dawei-nao-vem", "dica": "avise a professora que o Dawei não vem hoje" },
+      { "quem": "outro", "card": "fr-por-que-nao-vem" },
+      { "quem": "voce", "card": "fr-ontem-domingo", "dica": "conte o que ele fez ontem, domingo" },
+      { "quem": "voce", "card": "fr-dormiu-duas", "dica": "conte a que horas ele voltou, escreveu e dormiu" },
+      { "quem": "voce", "card": "fr-ainda-nao-levantou", "dica": "diga que ele ainda não levantou" },
+      { "quem": "outro", "card": "fr-devia-vir" },
+      { "quem": "voce", "card": "fr-posso-perguntar-prof", "dica": "peça pra fazer uma pergunta" },
+      { "quem": "outro", "card": "fr-pode" },
+      { "quem": "voce", "card": "fr-por-que-oito", "dica": "pergunte por que a aula é às oito" }
+    ]
   }
 ]
