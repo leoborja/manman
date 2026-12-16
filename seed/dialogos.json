@@ -619,5 +619,59 @@
       { "quem": "voce", "card": "fr-desculpa-atraso", "dica": "peça desculpas pelo atraso" },
       { "quem": "outro", "card": "fr-tudo-bem" }
     ]
+  },
+  {
+    "id": "dl-cap10-no-shopping",
+    "titulo": "O que você compra aqui?",
+    "deck": "gostos",
+    "cena": "Você é o Ma Dawei, escolhendo CDs num shopping grande. A Wang Xiaoyun te vê e chega perto.",
+    "falas": [
+      { "quem": "outro", "card": "fr-dawei-compra-oque" },
+      { "quem": "voce", "card": "fr-compro-cd-musica", "dica": "diga que está comprando CDs de música" },
+      { "quem": "outro", "card": "fr-vem-sempre-aqui" },
+      { "quem": "voce", "card": "fr-nao-venho-muito", "dica": "diga que não vem muito aqui" },
+      { "quem": "voce", "card": "fr-domingo-com-linna", "dica": "conte que aos domingos costuma ir com a Lin Na a um shopping pequeno" },
+      { "quem": "outro", "card": "fr-que-musica-gosta" },
+      { "quem": "voce", "card": "fr-musica-chinesa", "dica": "diga que gosta de música chinesa" },
+      { "quem": "voce", "card": "fr-que-tal-este-cd", "dica": "mostre um CD e pergunte o que ela acha dele" },
+      { "quem": "outro", "card": "fr-cd-famoso" },
+      { "quem": "voce", "card": "fr-levo-este", "dica": "decida levar esse" },
+      { "quem": "voce", "card": "fr-tem-livro-jornal", "dica": "pergunte se ali tem livro e jornal" },
+      { "quem": "outro", "card": "fr-nao-tem-livro-jornal" },
+      { "quem": "voce", "card": "fr-e-caderno", "dica": "e caderno, tem?" },
+      { "quem": "outro", "card": "fr-compra-ali-venha" }
+    ]
+  },
+  {
+    "id": "dl-cap10-na-feira",
+    "titulo": "Quanto custa meio quilo?",
+    "deck": "comida",
+    "cena": "Você é o Ding Libo, numa barraca de frutas. Tem uma fruta ali que você não sabe dizer em chinês.",
+    "falas": [
+      { "quem": "outro", "card": "fr-senhor-o-que-deseja" },
+      { "quem": "voce", "card": "fr-mestre-o-que-e", "dica": "cumprimente o vendedor e pergunte o que é aquilo" },
+      { "quem": "outro", "card": "fr-nao-conhece" },
+      { "quem": "voce", "card": "fr-como-se-diz-isto", "dica": "desculpe-se: o que você quer saber é como se diz em chinês" },
+      { "quem": "outro", "card": "fr-estrangeiro-onde-trabalha" },
+      { "quem": "voce", "card": "fr-estudo-no-instituto", "dica": "diga que estuda no Instituto de Línguas" },
+      { "quem": "outro", "card": "fr-estuda-chines-shibushi" },
+      { "quem": "outro", "card": "fr-aprenda-comigo" },
+      { "quem": "outro", "card": "fr-isto-se-chama-banana" },
+      { "quem": "voce", "card": "fr-meio-quilo-maca", "dica": "pergunte quanto custa meio quilo de maçã" },
+      { "quem": "outro", "card": "fr-tres-e-vinte" },
+      { "quem": "voce", "card": "fr-suas-macas-caras", "dica": "reclame que está caro" },
+      { "quem": "outro", "card": "fr-nao-e-caro" },
+      { "quem": "outro", "card": "fr-preco-de-amigo" },
+      { "quem": "voce", "card": "fr-quanto-a-banana", "dica": "pergunte o preço da banana" },
+      { "quem": "outro", "card": "fr-dois-setenta-e-cinco" },
+      { "quem": "voce", "card": "fr-tres-jin-banana", "dica": "peça três jin de banana e dois de maçã" },
+      { "quem": "outro", "card": "fr-quatorze-ao-todo" },
+      { "quem": "outro", "card": "fr-dou-mais-uma-maca" },
+      { "quem": "outro", "card": "fr-mais-alguma-coisa" },
+      { "quem": "voce", "card": "fr-so-isso-obrigado", "dica": "recuse com educação" },
+      { "quem": "voce", "card": "fr-aqui-o-dinheiro", "dica": "entregue o dinheiro" },
+      { "quem": "outro", "card": "fr-troco-seis" },
+      { "quem": "voce", "card": "fr-tchau", "dica": "despeça-se" }
+    ]
   }
 ]

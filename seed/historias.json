@@ -3511,5 +3511,410 @@
         "certa": 1
       }
     ]
+  },
+  {
+    "id": "h-dawei-compra-cd",
+    "titulo": "马大为买光盘",
+    "pinyin": "Mǎ Dàwéi mǎi guāngpán",
+    "pt": "O Ma Dawei compra um CD",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10"
+    ],
+    "linhas": [
+      {
+        "hanzi": "马大为星期天常常跟林娜去小商场。",
+        "pinyin": "Mǎ Dàwéi xīngqītiān chángcháng gēn Lín Nà qù xiǎo shāngchǎng.",
+        "pt": "Aos domingos, o Ma Dawei costuma ir com a Lin Na a um shopping pequeno."
+      },
+      {
+        "hanzi": "今天他去一个大商场，商场里东西很多。",
+        "pinyin": "Jīntiān tā qù yí ge dà shāngchǎng, shāngchǎng li dōngxi hěn duō.",
+        "pt": "Hoje ele foi a um shopping grande, com muita coisa lá dentro."
+      },
+      {
+        "hanzi": "他在那儿买音乐光盘，王小云也在。",
+        "pinyin": "Tā zài nàr mǎi yīnyuè guāngpán, Wáng Xiǎoyún yě zài.",
+        "pt": "Ele comprou CDs de música lá, e a Wang Xiaoyun também estava."
+      },
+      {
+        "hanzi": "马大为喜欢中国音乐。",
+        "pinyin": "Mǎ Dàwéi xǐhuan Zhōngguó yīnyuè.",
+        "pt": "O Ma Dawei gosta de música chinesa."
+      },
+      {
+        "hanzi": "他问王小云什么音乐光盘好。",
+        "pinyin": "Tā wèn Wáng Xiǎoyún shénme yīnyuè guāngpán hǎo.",
+        "pt": "Ele perguntou à Wang Xiaoyun que CD de música era bom."
+      },
+      {
+        "hanzi": "王小云说《梁祝》很有名，外国朋友也喜欢。",
+        "pinyin": "Wáng Xiǎoyún shuō 《Liáng Zhù》 hěn yǒumíng, wàiguó péngyou yě xǐhuan.",
+        "pt": "A Wang Xiaoyun disse que o Liang Zhu é muito famoso, e os amigos estrangeiros também gostam."
+      },
+      {
+        "hanzi": "马大为很高兴，他说：“好，我买这张光盘。”",
+        "pinyin": "Mǎ Dàwéi hěn gāoxìng, tā shuō: “Hǎo, wǒ mǎi zhè zhāng guāngpán.”",
+        "pt": "O Ma Dawei ficou contente e disse: “Tá bom, levo este CD.”"
+      },
+      {
+        "hanzi": "马大为还要买书和报纸，这个商场不卖书，也不卖报纸。",
+        "pinyin": "Mǎ Dàwéi hái yào mǎi shū hé bàozhǐ, zhège shāngchǎng bú mài shū, yě bú mài bàozhǐ.",
+        "pt": "O Ma Dawei também queria comprar livro e jornal, mas esse shopping não vende livro nem jornal."
+      },
+      {
+        "hanzi": "他跟王小云去买本子。",
+        "pinyin": "Tā gēn Wáng Xiǎoyún qù mǎi běnzi.",
+        "pt": "Ele foi com a Wang Xiaoyun comprar caderno."
+      },
+      {
+        "hanzi": "马大为还常常去书店。",
+        "pinyin": "Mǎ Dàwéi hái chángcháng qù shūdiàn.",
+        "pt": "O Ma Dawei também vai muito à livraria."
+      },
+      {
+        "hanzi": "那个书店也很大，书很多。",
+        "pinyin": "Nàge shūdiàn yě hěn dà, shū hěn duō.",
+        "pt": "Aquela livraria também é grande, tem muitos livros."
+      },
+      {
+        "hanzi": "他在书店买书，也看书。中国的书不贵。",
+        "pinyin": "Tā zài shūdiàn mǎi shū, yě kàn shū. Zhōngguó de shū bú guì.",
+        "pt": "Na livraria ele compra livros, e também lê. Os livros chineses não são caros."
+      },
+      {
+        "hanzi": "下月二十号是他弟弟的生日。",
+        "pinyin": "Xià yuè èrshí hào shì tā dìdi de shēngri.",
+        "pt": "Dia 20 do mês que vem é o aniversário do irmão mais novo dele."
+      },
+      {
+        "hanzi": "他弟弟喜欢中国功夫，他要送弟弟一本《中国功夫》。",
+        "pinyin": "Tā dìdi xǐhuan Zhōngguó gōngfu, tā yào sòng dìdi yì běn 《Zhōngguó Gōngfu》.",
+        "pt": "O irmão gosta de kung fu chinês, e ele vai dar de presente um livro chamado Kung Fu Chinês."
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "马大为在大商场买什么？",
+        "pinyin": "Mǎ Dàwéi zài dà shāngchǎng mǎi shénme?",
+        "pt": "O que o Ma Dawei compra no shopping grande?",
+        "opcoes": [
+          {
+            "hanzi": "他买音乐光盘。",
+            "pinyin": "Tā mǎi yīnyuè guāngpán.",
+            "pt": "CDs de música."
+          },
+          {
+            "hanzi": "他买书和报纸。",
+            "pinyin": "Tā mǎi shū hé bàozhǐ.",
+            "pt": "Livro e jornal."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "这个商场卖不卖报纸？",
+        "pinyin": "Zhège shāngchǎng mài bu mài bàozhǐ?",
+        "pt": "Esse shopping vende jornal?",
+        "opcoes": [
+          {
+            "hanzi": "卖，报纸很多。",
+            "pinyin": "Mài, bàozhǐ hěn duō.",
+            "pt": "Vende, tem muitos."
+          },
+          {
+            "hanzi": "不卖书，也不卖报纸。",
+            "pinyin": "Bú mài shū, yě bú mài bàozhǐ.",
+            "pt": "Não vende livro nem jornal."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "马大为要送弟弟什么？",
+        "pinyin": "Mǎ Dàwéi yào sòng dìdi shénme?",
+        "pt": "O que o Ma Dawei vai dar ao irmão?",
+        "opcoes": [
+          {
+            "hanzi": "一张《梁祝》。",
+            "pinyin": "Yì zhāng 《Liáng Zhù》.",
+            "pt": "Um CD do Liang Zhu."
+          },
+          {
+            "hanzi": "一本《中国功夫》。",
+            "pinyin": "Yì běn 《Zhōngguó Gōngfu》.",
+            "pt": "Um livro, o Kung Fu Chinês."
+          }
+        ],
+        "certa": 1
+      }
+    ]
+  },
+  {
+    "id": "h-preco-de-amigo",
+    "titulo": "做个朋友",
+    "pinyin": "Zuò ge péngyou",
+    "pt": "Preço de amigo",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10"
+    ],
+    "linhas": [
+      {
+        "hanzi": "星期六上午，王小云跟妈妈去商场。",
+        "pinyin": "Xīngqīliù shàngwǔ, Wáng Xiǎoyún gēn māma qù shāngchǎng.",
+        "pt": "Sábado de manhã, a Wang Xiaoyun foi com a mãe ao mercado."
+      },
+      {
+        "quem": "王小云",
+        "hanzi": "师傅，这种葡萄多少钱一斤？",
+        "pinyin": "Shīfu, zhè zhǒng pútao duōshao qián yì jīn?",
+        "pt": "Mestre, quanto custa o meio quilo desta uva?"
+      },
+      {
+        "quem": "师傅",
+        "hanzi": "六块五一斤。您要多少？",
+        "pinyin": "Liù kuài wǔ yì jīn. Nín yào duōshao?",
+        "pt": "Seis e cinquenta o meio quilo. Quanto vai querer?"
+      },
+      {
+        "quem": "王小云",
+        "hanzi": "太贵了！五块钱一斤，好吗？",
+        "pinyin": "Tài guì le! Wǔ kuài qián yì jīn, hǎo ma?",
+        "pt": "Caro demais! Cinco o meio quilo, pode ser?"
+      },
+      {
+        "quem": "师傅",
+        "hanzi": "好，做个朋友，五块一斤。",
+        "pinyin": "Hǎo, zuò ge péngyou, wǔ kuài yì jīn.",
+        "pt": "Tá bom, pra fazer amizade, cinco o meio quilo."
+      },
+      {
+        "quem": "王小云",
+        "hanzi": "我要两斤葡萄，还要三斤香蕉。",
+        "pinyin": "Wǒ yào liǎng jīn pútao, hái yào sān jīn xiāngjiāo.",
+        "pt": "Quero dois jin de uva, e também três de banana."
+      },
+      {
+        "quem": "师傅",
+        "hanzi": "香蕉两块五一斤。一共十七块五。",
+        "pinyin": "Xiāngjiāo liǎng kuài wǔ yì jīn. Yígòng shíqī kuài wǔ.",
+        "pt": "A banana é dois e cinquenta o meio quilo. Ao todo, dezessete e cinquenta."
+      },
+      {
+        "quem": "王小云",
+        "hanzi": "给您二十块钱。",
+        "pinyin": "Gěi nín èrshí kuài qián.",
+        "pt": "Aqui estão vinte."
+      },
+      {
+        "quem": "师傅",
+        "hanzi": "我找您两块五。再送您一个苹果。",
+        "pinyin": "Wǒ zhǎo nín liǎng kuài wǔ. Zài sòng nín yí ge píngguǒ.",
+        "pt": "Seu troco é dois e cinquenta. E ainda te dou uma maçã."
+      },
+      {
+        "quem": "王小云",
+        "hanzi": "谢谢师傅！再见！",
+        "pinyin": "Xièxie shīfu! Zàijiàn!",
+        "pt": "Obrigada, mestre! Tchau!"
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "王小云买几斤葡萄？",
+        "pinyin": "Wáng Xiǎoyún mǎi jǐ jīn pútao?",
+        "pt": "Quantos jin de uva a Wang Xiaoyun compra?",
+        "opcoes": [
+          {
+            "hanzi": "她买两斤葡萄。",
+            "pinyin": "Tā mǎi liǎng jīn pútao.",
+            "pt": "Dois jin."
+          },
+          {
+            "hanzi": "她买三斤葡萄。",
+            "pinyin": "Tā mǎi sān jīn pútao.",
+            "pt": "Três jin."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "师傅找她多少钱？",
+        "pinyin": "Shīfu zhǎo tā duōshao qián?",
+        "pt": "Quanto o vendedor dá de troco?",
+        "opcoes": [
+          {
+            "hanzi": "五块。",
+            "pinyin": "Wǔ kuài.",
+            "pt": "Cinco."
+          },
+          {
+            "hanzi": "两块五。",
+            "pinyin": "Liǎng kuài wǔ.",
+            "pt": "Dois e cinquenta."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "师傅送她什么？",
+        "pinyin": "Shīfu sòng tā shénme?",
+        "pt": "O que o vendedor dá de presente?",
+        "opcoes": [
+          {
+            "hanzi": "一个苹果。",
+            "pinyin": "Yí ge píngguǒ.",
+            "pt": "Uma maçã."
+          },
+          {
+            "hanzi": "一斤香蕉。",
+            "pinyin": "Yì jīn xiāngjiāo.",
+            "pt": "Meio quilo de banana."
+          }
+        ],
+        "certa": 0
+      }
+    ]
+  },
+  {
+    "id": "h-presente-do-libo",
+    "titulo": "跟我来！",
+    "pinyin": "Gēn wǒ lái!",
+    "pt": "Vem comigo!",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10"
+    ],
+    "linhas": [
+      {
+        "quem": "林娜",
+        "hanzi": "宋华，你去哪儿？",
+        "pinyin": "Sòng Huá, nǐ qù nǎr?",
+        "pt": "Song Hua, aonde você vai?"
+      },
+      {
+        "quem": "宋华",
+        "hanzi": "我去书店。下星期三是力波的生日，我要送他一本书。",
+        "pinyin": "Wǒ qù shūdiàn. Xià xīngqīsān shì Lìbō de shēngri, wǒ yào sòng tā yì běn shū.",
+        "pt": "Vou à livraria. Quarta que vem é o aniversário do Libo, quero dar um livro pra ele."
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "你常常去哪个书店？",
+        "pinyin": "Nǐ chángcháng qù nǎge shūdiàn?",
+        "pt": "A que livraria você costuma ir?"
+      },
+      {
+        "quem": "宋华",
+        "hanzi": "我常常去学院那儿的书店，那儿的书很多，也不贵。",
+        "pinyin": "Wǒ chángcháng qù xuéyuàn nàr de shūdiàn, nàr de shū hěn duō, yě bú guì.",
+        "pt": "Costumo ir à livraria lá do instituto: tem muitos livros, e não são caros."
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "力波喜欢什么书？",
+        "pinyin": "Lìbō xǐhuan shénme shū?",
+        "pt": "De que livro o Libo gosta?"
+      },
+      {
+        "quem": "宋华",
+        "hanzi": "他喜欢中国历史，也喜欢中国功夫。",
+        "pinyin": "Tā xǐhuan Zhōngguó lìshǐ, yě xǐhuan Zhōngguó gōngfu.",
+        "pt": "Ele gosta de história da China, e também de kung fu."
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "我跟你去，好吗？我也要买一份英文报纸。",
+        "pinyin": "Wǒ gēn nǐ qù, hǎo ma? Wǒ yě yào mǎi yí fèn Yīngwén bàozhǐ.",
+        "pt": "Vou com você, pode ser? Também quero comprar um jornal em inglês."
+      },
+      {
+        "quem": "宋华",
+        "hanzi": "好啊，跟我来！",
+        "pinyin": "Hǎo a, gēn wǒ lái!",
+        "pt": "Claro, vem comigo!"
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "宋华去哪儿？",
+        "pinyin": "Sòng Huá qù nǎr?",
+        "pt": "Aonde o Song Hua vai?",
+        "opcoes": [
+          {
+            "hanzi": "他去商场。",
+            "pinyin": "Tā qù shāngchǎng.",
+            "pt": "Ao shopping."
+          },
+          {
+            "hanzi": "他去书店。",
+            "pinyin": "Tā qù shūdiàn.",
+            "pt": "À livraria."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "力波喜欢什么？",
+        "pinyin": "Lìbō xǐhuan shénme?",
+        "pt": "Do que o Libo gosta?",
+        "opcoes": [
+          {
+            "hanzi": "中国历史和中国功夫。",
+            "pinyin": "Zhōngguó lìshǐ hé Zhōngguó gōngfu.",
+            "pt": "História da China e kung fu."
+          },
+          {
+            "hanzi": "中国音乐。",
+            "pinyin": "Zhōngguó yīnyuè.",
+            "pt": "Música chinesa."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "林娜要买什么？",
+        "pinyin": "Lín Nà yào mǎi shénme?",
+        "pt": "O que a Lin Na quer comprar?",
+        "opcoes": [
+          {
+            "hanzi": "一本英文书。",
+            "pinyin": "Yì běn Yīngwén shū.",
+            "pt": "Um livro em inglês."
+          },
+          {
+            "hanzi": "一份英文报纸。",
+            "pinyin": "Yí fèn Yīngwén bàozhǐ.",
+            "pt": "Um jornal em inglês."
+          }
+        ],
+        "certa": 1
+      }
+    ]
   }
 ]

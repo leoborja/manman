@@ -590,3 +590,18 @@ Os arquivos do Shtooka (Zh-…) são nomeados por pinyin, não por caractere —
 | 吃饭 | chī fàn | [Zh-chīfàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ch%C4%ABf%C3%A0n.ogg) | ? | Sjors Provoost | CC BY-SA 3.0 |
 | 节 | jié | [Zh-jié.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C3%A9.ogg) | 节 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 蛇 | shé | [Zh-shé.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C3%A9.ogg) | 蛇 | Yue Tan | CC BY-SA 3.0 us |
+| 公园 | gōngyuán | [Zh-gōngyuán.ogg](https://commons.wikimedia.org/wiki/File%3AZh-g%C5%8Dngyu%C3%A1n.ogg) | 公园 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 排球 | páiqiú | [Zh-páiqiú.ogg](https://commons.wikimedia.org/wiki/File%3AZh-p%C3%A1iqi%C3%BA.ogg) | 排球 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 网球 | wǎngqiú | [Zh-wǎngqiú.oga](https://commons.wikimedia.org/wiki/File%3AZh-w%C7%8Engqi%C3%BA.oga) | 网球 | Yue Tan | CC BY-SA 3.0 us |
+| 比较 | bǐjiào | [Zh-bǐjiào.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C7%90ji%C3%A0o.ogg) | 比较 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 在 | zài | [Zh-zài.ogg](https://commons.wikimedia.org/wiki/File%3AZh-z%C3%A0i.ogg) | 再 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 有名 | yǒumíng | [Zh-yǒumíng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C7%92um%C3%ADng.ogg) | 有名 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 师傅 | shīfu | [Zh-shīfu.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C4%ABfu.ogg) | 师傅 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 香蕉 | xiāngjiāo | [Zh-xiāngjiāo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-xi%C4%81ngji%C4%81o.ogg) | 香蕉 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 容易 | róngyì | [Zh-róngyì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-r%C3%B3ngy%C3%AC.ogg) | 容易 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 斤 | jīn | [Zh-jīn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-j%C4%ABn.ogg) | 斤 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 毛 | máo | [Zh-máo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-m%C3%A1o.ogg) | 毛 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 分 | fēn | [Zh-fēn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C4%93n.ogg) | 分 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 支 | zhī | [Zh-zhī.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C4%AB.ogg) | 之 | Xudong Yang | CC BY 2.0 |
+| 份 | fèn | [Zh-fèn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C3%A8n.ogg) | 份 | Yue Tan | CC BY-SA 3.0 us |
+| 种 | zhǒng | [Zh-zhǒng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C7%92ng.ogg) | 肿 | Yue Tan | CC BY 2.0 fr |
