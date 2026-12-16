@@ -26,7 +26,8 @@ const NOMES_CAP = {
   4: ['认识你很高兴', 'Prazer em conhecer você'], 5: ['餐厅在哪儿', 'Onde fica o restaurante?'],
   6: ['我们去游泳，好吗', 'Vamos nadar?'], 7: ['你认识不认识他', 'Você conhece ele?'],
   8: ['你们家有几口人', 'Quantas pessoas tem na sua família?'], 9: ['他今年二十岁', 'Ele faz vinte anos este ano'],
-  10: ['我在这儿买光盘', 'Estou comprando um CD aqui'], 11: ['我会说一点儿汉语', 'Falo um pouco de chinês']
+  10: ['我在这儿买光盘', 'Estou comprando um CD aqui'], 11: ['我会说一点儿汉语', 'Falo um pouco de chinês'],
+  12: ['我全身不舒服', 'Não estou nada bem']
 };
 // por usuário: id → { u, feito: {quando, total, acertos}, parado: {proximo, acertos, quando} }
 // — o formato da chave `exercicios` da tabela estado, a mesma do iPhone (js/estado.js)
