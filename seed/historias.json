@@ -4637,5 +4637,354 @@
         "certa": 1
       }
     ]
+  },
+  {
+    "id": "h-dawei-namorada",
+    "titulo": "大为的女朋友",
+    "pinyin": "Dàwéi de nǚpéngyou",
+    "pt": "A namorada do Dawei",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10",
+      "cap11",
+      "cap12",
+      "cap13"
+    ],
+    "linhas": [
+      {
+        "hanzi": "马大为得了感冒，他去了医院，吃了很多中药。",
+        "pinyin": "Mǎ Dàwéi dé le gǎnmào, tā qù le yīyuàn, chī le hěn duō zhōngyào.",
+        "pt": "O Ma Dawei pegou gripe, foi ao hospital e tomou muito remédio chinês."
+      },
+      {
+        "hanzi": "现在他好了。",
+        "pinyin": "Xiànzài tā hǎo le.",
+        "pt": "Agora ele está bem."
+      },
+      {
+        "hanzi": "他认识了一个漂亮的姑娘，她叫小燕子。",
+        "pinyin": "Tā rènshi le yí ge piàoliang de gūniang, tā jiào Xiǎoyànzi.",
+        "pt": "Ele conheceu uma moça bonita, chamada Xiaoyanzi."
+      },
+      {
+        "hanzi": "小燕子愿意做他女朋友。",
+        "pinyin": "Xiǎoyànzi yuànyì zuò tā nǚpéngyou.",
+        "pt": "A Xiaoyanzi aceitou ser namorada dele."
+      },
+      {
+        "hanzi": "他们常常一起散步，一起看电影，一起喝咖啡。",
+        "pinyin": "Tāmen chángcháng yìqǐ sànbù, yìqǐ kàn diànyǐng, yìqǐ hē kāfēi.",
+        "pt": "Eles sempre passeiam, veem filme e tomam café juntos."
+      },
+      {
+        "hanzi": "宋华说：“祝贺你！这是好事啊。”",
+        "pinyin": "Sòng Huá shuō: “Zhùhè nǐ! Zhè shì hǎo shì a.”",
+        "pt": "O Song Hua disse: “Parabéns! Que coisa boa.”"
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "马大为认识了谁？",
+        "pinyin": "Mǎ Dàwéi rènshi le shéi?",
+        "pt": "Quem o Ma Dawei conheceu?",
+        "opcoes": [
+          {
+            "hanzi": "一个漂亮的姑娘。",
+            "pinyin": "Yí ge piàoliang de gūniang.",
+            "pt": "Uma moça bonita."
+          },
+          {
+            "hanzi": "一个医生。",
+            "pinyin": "Yí ge yīshēng.",
+            "pt": "Um médico."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "他们常常一起做什么？",
+        "pinyin": "Tāmen chángcháng yìqǐ zuò shénme?",
+        "pt": "O que eles sempre fazem juntos?",
+        "opcoes": [
+          {
+            "hanzi": "一起上课。",
+            "pinyin": "Yìqǐ shàngkè.",
+            "pt": "Assistem aula juntos."
+          },
+          {
+            "hanzi": "一起散步，看电影。",
+            "pinyin": "Yìqǐ sànbù, kàn diànyǐng.",
+            "pt": "Passeiam e veem filme."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "马大为现在身体怎么样？",
+        "pinyin": "Mǎ Dàwéi xiànzài shēntǐ zěnmeyàng?",
+        "pt": "Como está a saúde do Ma Dawei agora?",
+        "opcoes": [
+          {
+            "hanzi": "他好了。",
+            "pinyin": "Tā hǎo le.",
+            "pt": "Está bem."
+          },
+          {
+            "hanzi": "他还发烧。",
+            "pinyin": "Tā hái fāshāo.",
+            "pt": "Ainda tem febre."
+          }
+        ],
+        "certa": 0
+      }
+    ]
+  },
+  {
+    "id": "h-apartamento",
+    "titulo": "找房子",
+    "pinyin": "Zhǎo fángzi",
+    "pt": "Procurando apartamento",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10",
+      "cap11",
+      "cap12",
+      "cap13"
+    ],
+    "linhas": [
+      {
+        "hanzi": "大为的宿舍太小，也不方便。",
+        "pinyin": "Dàwéi de sùshè tài xiǎo, yě bù fāngbiàn.",
+        "pt": "O quarto do Dawei é pequeno demais e nada prático."
+      },
+      {
+        "hanzi": "他想租一套有厨房和厕所的房子。",
+        "pinyin": "Tā xiǎng zū yí tào yǒu chúfáng hé cèsuǒ de fángzi.",
+        "pt": "Ele quer alugar um apartamento com cozinha e banheiro."
+      },
+      {
+        "hanzi": "星期六宋华跟他一起去了家美租房公司。",
+        "pinyin": "Xīngqīliù Sòng Huá gēn tā yìqǐ qù le Jiāměi Zū Fáng Gōngsī.",
+        "pt": "No sábado o Song Hua foi com ele à Imobiliária Jiamei."
+      },
+      {
+        "hanzi": "他们看了一套房子，有一间卧室和一间客厅。",
+        "pinyin": "Tāmen kàn le yí tào fángzi, yǒu yì jiān wòshì hé yì jiān kètīng.",
+        "pt": "Viram um apartamento com um quarto e uma sala."
+      },
+      {
+        "hanzi": "房子很好，可是房租有点儿贵。",
+        "pinyin": "Fángzi hěn hǎo, kěshì fángzū yǒudiǎnr guì.",
+        "pt": "O apartamento era bom, mas o aluguel meio caro."
+      },
+      {
+        "hanzi": "宋华给陆雨平打了一个电话。",
+        "pinyin": "Sòng Huá gěi Lù Yǔpíng dǎ le yí ge diànhuà.",
+        "pt": "O Song Hua ligou pro Lu Yuping."
+      },
+      {
+        "hanzi": "真巧，公司的经理是陆雨平的朋友。",
+        "pinyin": "Zhēn qiǎo, gōngsī de jīnglǐ shì Lù Yǔpíng de péngyou.",
+        "pt": "Que coincidência: o gerente era amigo do Lu Yuping."
+      },
+      {
+        "hanzi": "陆雨平请经理帮助他们。",
+        "pinyin": "Lù Yǔpíng qǐng jīnglǐ bāngzhù tāmen.",
+        "pt": "O Lu Yuping pediu ao gerente que ajudasse os dois."
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "大为想租什么样的房子？",
+        "pinyin": "Dàwéi xiǎng zū shénmeyàng de fángzi?",
+        "pt": "Que tipo de apartamento o Dawei quer?",
+        "opcoes": [
+          {
+            "hanzi": "有厨房和厕所的房子。",
+            "pinyin": "Yǒu chúfáng hé cèsuǒ de fángzi.",
+            "pt": "Com cozinha e banheiro."
+          },
+          {
+            "hanzi": "很大很贵的房子。",
+            "pinyin": "Hěn dà hěn guì de fángzi.",
+            "pt": "Grande e caro."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "那套房子怎么样？",
+        "pinyin": "Nà tào fángzi zěnmeyàng?",
+        "pt": "Como era o apartamento?",
+        "opcoes": [
+          {
+            "hanzi": "房子不好。",
+            "pinyin": "Fángzi bù hǎo.",
+            "pt": "Ruim."
+          },
+          {
+            "hanzi": "很好，可是有点儿贵。",
+            "pinyin": "Hěn hǎo, kěshì yǒudiǎnr guì.",
+            "pt": "Bom, mas meio caro."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "经理是谁的朋友？",
+        "pinyin": "Jīnglǐ shì shéi de péngyou?",
+        "pt": "O gerente é amigo de quem?",
+        "opcoes": [
+          {
+            "hanzi": "宋华的朋友。",
+            "pinyin": "Sòng Huá de péngyou.",
+            "pt": "Do Song Hua."
+          },
+          {
+            "hanzi": "陆雨平的朋友。",
+            "pinyin": "Lù Yǔpíng de péngyou.",
+            "pt": "Do Lu Yuping."
+          }
+        ],
+        "certa": 1
+      }
+    ]
+  },
+  {
+    "id": "h-convite-jantar",
+    "titulo": "请你吃饭",
+    "pinyin": "Qǐng nǐ chīfàn",
+    "pt": "Te convido pra jantar",
+    "escopo": [
+      "cap1",
+      "cap2",
+      "cap3",
+      "cap4",
+      "cap5",
+      "cap6",
+      "cap7",
+      "cap8",
+      "cap9",
+      "cap10",
+      "cap11",
+      "cap12",
+      "cap13"
+    ],
+    "linhas": [
+      {
+        "quem": "林娜",
+        "hanzi": "“喂，哪一位啊？”",
+        "pinyin": "“Wéi, nǎ yí wèi a?”",
+        "pt": "“Alô, quem fala?”"
+      },
+      {
+        "quem": "丁力波",
+        "hanzi": "“我是丁力波。林娜，星期天你有时间吗？”",
+        "pinyin": "“Wǒ shì Dīng Lìbō. Lín Nà, xīngqītiān nǐ yǒu shíjiān ma?”",
+        "pt": "“É o Ding Libo. Lin Na, você tem tempo no domingo?”"
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "“有时间。有什么事儿？”",
+        "pinyin": "“Yǒu shíjiān. Yǒu shénme shìr?”",
+        "pt": "“Tenho. O que foi?”"
+      },
+      {
+        "quem": "丁力波",
+        "hanzi": "“我想请你和小云吃饭。”",
+        "pinyin": "“Wǒ xiǎng qǐng nǐ hé Xiǎoyún chīfàn.”",
+        "pt": "“Quero convidar você e a Xiaoyun pra jantar.”"
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "“太好了！小云会来吗？”",
+        "pinyin": "“Tài hǎo le! Xiǎoyún huì lái ma?”",
+        "pt": "“Que ótimo! Será que a Xiaoyun vem?”"
+      },
+      {
+        "quem": "丁力波",
+        "hanzi": "“她可能有点儿忙，我给她打个电话。”",
+        "pinyin": "“Tā kěnéng yǒudiǎnr máng, wǒ gěi tā dǎ ge diànhuà.”",
+        "pt": "“Talvez esteja meio ocupada, vou ligar pra ela.”"
+      },
+      {
+        "quem": "林娜",
+        "hanzi": "“好，你让她给我回电话。”",
+        "pinyin": "“Hǎo, nǐ ràng tā gěi wǒ huí diànhuà.”",
+        "pt": "“Tá, pede pra ela me retornar.”"
+      }
+    ],
+    "perguntas": [
+      {
+        "hanzi": "丁力波请谁吃饭？",
+        "pinyin": "Dīng Lìbō qǐng shéi chīfàn?",
+        "pt": "Quem o Ding Libo convida pra jantar?",
+        "opcoes": [
+          {
+            "hanzi": "林娜和小云。",
+            "pinyin": "Lín Nà hé Xiǎoyún.",
+            "pt": "A Lin Na e a Xiaoyun."
+          },
+          {
+            "hanzi": "宋华和大为。",
+            "pinyin": "Sòng Huá hé Dàwéi.",
+            "pt": "O Song Hua e o Dawei."
+          }
+        ],
+        "certa": 0
+      },
+      {
+        "hanzi": "他们什么时候吃饭？",
+        "pinyin": "Tāmen shénme shíhou chīfàn?",
+        "pt": "Quando eles vão jantar?",
+        "opcoes": [
+          {
+            "hanzi": "星期六。",
+            "pinyin": "Xīngqīliù.",
+            "pt": "Sábado."
+          },
+          {
+            "hanzi": "星期天。",
+            "pinyin": "Xīngqītiān.",
+            "pt": "Domingo."
+          }
+        ],
+        "certa": 1
+      },
+      {
+        "hanzi": "小云会不会来？",
+        "pinyin": "Xiǎoyún huì bu huì lái?",
+        "pt": "A Xiaoyun vem?",
+        "opcoes": [
+          {
+            "hanzi": "她不会来。",
+            "pinyin": "Tā bú huì lái.",
+            "pt": "Não vem."
+          },
+          {
+            "hanzi": "她可能有点儿忙，力波要给她打电话。",
+            "pinyin": "Tā kěnéng yǒudiǎnr máng, Lìbō yào gěi tā dǎ diànhuà.",
+            "pt": "Talvez esteja ocupada; o Libo vai ligar."
+          }
+        ],
+        "certa": 1
+      }
+    ]
   }
 ]

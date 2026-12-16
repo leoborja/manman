@@ -632,3 +632,21 @@ Os arquivos do Shtooka (Zh-…) são nomeados por pinyin, não por caractere —
 | 肚子 | dùzi | [Zh-dùzi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C3%B9zi.ogg) | 肚子 | Yue Tan | CC BY-SA 3.0 us |
 | 生活 | shēnghuó | [Zh-shēnghuó.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C4%93nghu%C3%B3.ogg) | 生活 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 才 | cái | [Zh-cái.ogg](https://commons.wikimedia.org/wiki/File%3AZh-c%C3%A1i.ogg) | 才 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 姑娘 | gūniang | [Zh-gūniang.ogg](https://commons.wikimedia.org/wiki/File%3AZh-g%C5%ABniang.ogg) | 姑娘 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 听说 | tīngshuō | [Zh-tīngshuō.ogg](https://commons.wikimedia.org/wiki/File%3AZh-t%C4%ABngshu%C5%8D.ogg) | 听说 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 得 | dé | [Zh-dé.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C3%A9.ogg) | 得 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 散步 | sànbù | [Zh-sànbù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-s%C3%A0nb%C3%B9.ogg) | 散步 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 步 | bù | [Zh-bù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C3%B9.ogg) | 不 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 电 | diàn | [Zh-diàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-di%C3%A0n.ogg) | 电 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 可是 | kěshì | [Zh-kěshì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-k%C4%9Bsh%C3%AC.ogg) | 可是 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 套 | tào | [Zh-tào.ogg](https://commons.wikimedia.org/wiki/File%3AZh-t%C3%A0o.ogg) | 套 | Yue Tan | CC BY-SA 3.0 us |
+| 厨房 | chúfáng | [Zh-chúfáng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ch%C3%BAf%C3%A1ng.ogg) | 厨房 | Yue Tan | CC BY-SA 3.0 us |
+| 办 | bàn | [Zh-bàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C3%A0n.ogg) | 半 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 帮助 | bāngzhù | [Zh-bāngzhù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C4%81ngzh%C3%B9.ogg) | 帮助 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 卧室 | wòshì | [Zh-wòshì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-w%C3%B2sh%C3%AC.ogg) | 卧室 | Yue Tan | CC BY-SA 3.0 us |
+| 包括 | bāokuò | [Zh-bāokuò.oga](https://commons.wikimedia.org/wiki/File%3AZh-b%C4%81oku%C3%B2.oga) | 包括 | Yue Tan | CC BY-SA 3.0 us |
+| 方便 | fāngbiàn | [Zh-fāngbiàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C4%81ngbi%C3%A0n.ogg) | 方便 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 合适 | héshì | [Zh-héshì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-h%C3%A9sh%C3%AC.ogg) | 合适 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 信 | xìn | [Zh-xìn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-x%C3%ACn.ogg) | 信 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 封 | fēng | [Zh-fēng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C4%93ng.ogg) | 封 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 白 | bái | [Zh-bái.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C3%A1i.ogg) | 白 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |

@@ -6593,5 +6593,472 @@
         "pt": "yuàn — desejar · 14 traços (厂 + 白 + 小 + 心)"
       }
     ]
+  },
+  {
+    "id": "c13-le-concluido",
+    "capitulo": "cap13",
+    "ordem": 1,
+    "titulo": "了: a ação aconteceu",
+    "resumo": "我们看了一套房子 · 大为得了感冒.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "了 logo depois do verbo diz que a ação se realizou. O objeto quase sempre vem com número + classificador, um adjetivo ou um pronome antes dele."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Sujeito · verbo + 了 · (quantos / qual / como) + objeto",
+        "linhas": [
+          {
+            "hanzi": "我们 · 看了 · 一套房子。",
+            "pinyin": "Wǒmen kàn le yí tào fángzi.",
+            "pt": "Vimos um apartamento."
+          },
+          {
+            "hanzi": "王小云 · 买了 · 两瓶酒。",
+            "pinyin": "Wáng Xiǎoyún mǎi le liǎng píng jiǔ.",
+            "pt": "A Wang Xiaoyun comprou duas garrafas."
+          },
+          {
+            "hanzi": "马大为 · 认识了 · 一个漂亮的姑娘。",
+            "pinyin": "Mǎ Dàwéi rènshi le yí ge piàoliang de gūniang.",
+            "pt": "O Ma Dawei conheceu uma moça bonita."
+          },
+          {
+            "hanzi": "大为 · 吃了 · 很多中药。",
+            "pinyin": "Dàwéi chī le hěn duō zhōngyào.",
+            "pt": "O Dawei tomou muito remédio chinês."
+          },
+          {
+            "hanzi": "我 · 介绍了 · 那位教授。",
+            "pinyin": "Wǒ jièshào le nà wèi jiàoshòu.",
+            "pt": "Apresentei aquele professor."
+          },
+          {
+            "hanzi": "她朋友 · 租了 · 她的房子。",
+            "pinyin": "Tā péngyou zū le tā de fángzi.",
+            "pt": "A amiga alugou o apartamento dela."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "pt": "Se o objeto vem sozinho (他买了苹果), a frase fica no ar: precisa de mais alguma coisa. 我去了医院，也吃了很多中药."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "了 não é o passado: diz que a ação se completou. 明天下午我买了本子去吃饭 = amanhã, depois de comprar os cadernos, vou jantar."
+      }
+    ]
+  },
+  {
+    "id": "c13-le-negacao",
+    "capitulo": "cap13",
+    "ordem": 2,
+    "titulo": "没有 + verbo: não aconteceu",
+    "resumo": "我们没有找经理 · 你们看没看房子？",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Pra negar uma ação que não aconteceu: 没 ou 没有 antes do verbo, e o 了 some."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我们没有找经理。",
+        "pinyin": "Wǒmen méiyǒu zhǎo jīnglǐ.",
+        "pt": "Não falamos com o gerente."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他没买酒。",
+        "pinyin": "Tā méi mǎi jiǔ.",
+        "pt": "Ele não comprou bebida."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Duas perguntas de sim ou não",
+        "linhas": [
+          {
+            "hanzi": "V + 没 + V (+ O)",
+            "pinyin": "kàn méi kàn",
+            "pt": "你们看没看房子？ · 你们找没找经理？"
+          },
+          {
+            "hanzi": "V + 了 (+ O) + 没有",
+            "pinyin": "kàn le … méiyǒu",
+            "pt": "你们看了房子没有？ · 你们找了经理没有？"
+          }
+        ]
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Nunca 不 aqui: 我不看了房子 está errado. É 我没有看房子. E 没有 tira o 了: 我没有看了 também está errado."
+      }
+    ]
+  },
+  {
+    "id": "c13-le-sem",
+    "capitulo": "cap13",
+    "ordem": 3,
+    "titulo": "Quando o 了 não entra",
+    "resumo": "过去他常常来看我 · 去年我在美术学院学习.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Nem tudo que passou leva 了. Se a ação era um costume, ou se a frase só conta o passado sem destacar que terminou, fica sem 了."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "过去他常常来看我，现在他不常来看我。",
+        "pinyin": "Guòqù tā chángcháng lái kàn wǒ, xiànzài tā bù cháng lái kàn wǒ.",
+        "pt": "Antes ele vinha sempre me ver; agora não vem tanto."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "去年我在美术学院学习美术。",
+        "pinyin": "Qùnián wǒ zài měishù xuéyuàn xuéxí měishù.",
+        "pt": "Ano passado eu estudava belas-artes na escola de artes."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Com 常常 e 每天 não vai 了: 他常常来了 está errado."
+      }
+    ]
+  },
+  {
+    "id": "c13-jianyu",
+    "capitulo": "cap13",
+    "ordem": 4,
+    "titulo": "请 e 让: fazer alguém fazer",
+    "resumo": "我让他来帮助我们 · 晚上我们请你吃饭.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Na frase de pivô, o objeto do primeiro verbo é o sujeito do segundo: eu peço → ele → ajuda. O primeiro verbo é de pedir ou mandar: 请 ou 让."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Sujeito · 请/让 · pessoa · o que ela faz",
+        "linhas": [
+          {
+            "hanzi": "宋华 · 让 · 陆雨平 · 来帮助他们。",
+            "pinyin": "Sòng Huá ràng Lù Yǔpíng lái bāngzhù tāmen.",
+            "pt": "O Song Hua pede pro Lu Yuping vir ajudar."
+          },
+          {
+            "hanzi": "陆雨平 · 请 · 经理 · 帮助马大为。",
+            "pinyin": "Lù Yǔpíng qǐng jīnglǐ bāngzhù Mǎ Dàwéi.",
+            "pt": "O Lu Yuping pede ao gerente que ajude o Dawei."
+          },
+          {
+            "hanzi": "妈妈 · 不让 · 她 · 喝咖啡。",
+            "pinyin": "Māma bú ràng tā hē kāfēi.",
+            "pt": "A mãe não deixa ela tomar café."
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "pt": "请 é mais educado e também quer dizer convidar: 晚上我们请你和你朋友吃饭 = convidamos (e pagamos). 让 é mais direto: pedir, mandar, deixar."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "O 不 vai antes do 让: 妈妈不让她喝, nunca 妈妈让她不喝 com o mesmo sentido."
+      }
+    ]
+  },
+  {
+    "id": "c13-keneng-hui",
+    "capitulo": "cap13",
+    "ordem": 5,
+    "titulo": "可能 e 会: pode ser",
+    "resumo": "他可能去上海 · 他会来吗？",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "可能 diz que algo talvez aconteça. 会, além de saber fazer (cap. 11), também diz que algo vai acontecer, com mais certeza."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "今年八月他可能去上海。",
+        "pinyin": "Jīnnián bā yuè tā kěnéng qù Shànghǎi.",
+        "pt": "Em agosto ele talvez vá a Xangai."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "现在八点，他不可能睡觉。",
+        "pinyin": "Xiànzài bā diǎn, tā bù kěnéng shuìjiào.",
+        "pt": "São oito horas, ele não pode estar dormindo."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "明天他会不会来上课？",
+        "pinyin": "Míngtiān tā huì bu huì lái shàngkè?",
+        "pt": "Será que amanhã ele vem à aula?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "他得了感冒，明天不会来上课。",
+        "pinyin": "Tā dé le gǎnmào, míngtiān bú huì lái shàngkè.",
+        "pt": "Ele pegou gripe, amanhã não vem."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "会 tem dois sentidos",
+        "linhas": [
+          {
+            "hanzi": "我会打太极拳。",
+            "pinyin": "Wǒ huì dǎ tàijíquán.",
+            "pt": "sei (habilidade)"
+          },
+          {
+            "hanzi": "他会来。",
+            "pinyin": "Tā huì lái.",
+            "pt": "ele vem, sim (possibilidade)"
+          }
+        ]
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "A resposta curta repete o modal: — 他会来吗？— 会。 / 不会。"
+      }
+    ]
+  },
+  {
+    "id": "c13-de-oracao",
+    "capitulo": "cap13",
+    "ordem": 6,
+    "titulo": "的 depois do verbo: a casa que tem cozinha",
+    "resumo": "有厨房的房子 · 今天来的人.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Pra descrever um substantivo com uma ação, a ação vem antes e o 的 liga: em português seria “que…”."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Ação + 的 + substantivo",
+        "linhas": [
+          {
+            "hanzi": "有厨房的房子",
+            "pinyin": "yǒu chúfáng de fángzi",
+            "pt": "a casa que tem cozinha"
+          },
+          {
+            "hanzi": "给她的蛋糕",
+            "pinyin": "gěi tā de dàngāo",
+            "pt": "o bolo pra ela"
+          },
+          {
+            "hanzi": "今天来的人",
+            "pinyin": "jīntiān lái de rén",
+            "pt": "as pessoas que vieram hoje"
+          },
+          {
+            "hanzi": "我住的宿舍",
+            "pinyin": "wǒ zhù de sùshè",
+            "pt": "o quarto onde eu moro"
+          }
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我想租一套有厨房和厕所的房子。",
+        "pinyin": "Wǒ xiǎng zū yí tào yǒu chúfáng hé cèsuǒ de fángzi.",
+        "pt": "Quero alugar um apartamento com cozinha e banheiro."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "Aqui o 的 não pode faltar: 有厨房房子 está errado."
+      }
+    ]
+  },
+  {
+    "id": "c13-lugar",
+    "capitulo": "cap13",
+    "ordem": 7,
+    "titulo": "很多 e 来我这儿",
+    "resumo": "很多中药 · 来我这儿 · 你想租房子？",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "多 e 少 não descrevem o substantivo sozinhos: precisam do 很 antes. E depois de 很多, o 的 é opcional."
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "我吃了很多中药。",
+        "pinyin": "Wǒ chī le hěn duō zhōngyào.",
+        "pt": "Tomei muito remédio chinês."
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "多中药 e 多学生 estão errados: é 很多中药, 很多学生."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Depois de 来, 去, 到, 在 vem um lugar. Se vier uma pessoa, junta-se 这儿 ou 那儿: a casa dela."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Pessoa vira lugar",
+        "linhas": [
+          {
+            "hanzi": "来我这儿",
+            "pinyin": "lái wǒ zhèr",
+            "pt": "vir à minha casa"
+          },
+          {
+            "hanzi": "去力波那儿",
+            "pinyin": "qù Lìbō nàr",
+            "pt": "ir à casa do Libo"
+          },
+          {
+            "hanzi": "在老师这儿",
+            "pinyin": "zài lǎoshī zhèr",
+            "pt": "estar com o professor"
+          }
+        ]
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "来我 e 在老师 sozinhos estão errados. E 常 e 常常 são a mesma coisa."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Uma frase afirmativa vira pergunta só com a entonação, sem 吗: 你想租房子？"
+      }
+    ]
+  },
+  {
+    "id": "c13-telefone",
+    "capitulo": "cap13",
+    "ordem": 8,
+    "titulo": "Ao telefone e pedindo opinião",
+    "resumo": "喂，哪一位啊？ · 你说，我应该怎么办？",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "喂 é o alô do telefone, e também serve pra chamar alguém: ei!"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "喂，是丁力波吗？",
+        "pinyin": "Wéi, shì Dīng Lìbō ma?",
+        "pt": "Alô, é o Ding Libo?"
+      },
+      {
+        "tipo": "exemplo",
+        "hanzi": "喂，我是马大为，请问您找谁？",
+        "pinyin": "Wéi, wǒ shì Mǎ Dàwéi, qǐngwèn nín zhǎo shéi?",
+        "pt": "Alô, aqui é o Ma Dawei, com quem quer falar?"
+      },
+      {
+        "tipo": "texto",
+        "pt": "位 é o classificador educado pra pessoa, no lugar do 个: 这位先生, 二十位老师, 两位教授. 哪一位？ = quem é o senhor?"
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Frases úteis",
+        "linhas": [
+          {
+            "hanzi": "你说，我应该怎么办？",
+            "pinyin": "Nǐ shuō, wǒ yīnggāi zěnme bàn?",
+            "pt": "o que você acha que eu faço? (你说 ou 你看)"
+          },
+          {
+            "hanzi": "你们找了经理没有？",
+            "pinyin": "Nǐmen zhǎo le jīnglǐ méiyǒu?",
+            "pt": "falaram com o gerente? (找 = procurar pra falar)"
+          },
+          {
+            "hanzi": "我们请你吃饭。",
+            "pinyin": "Wǒmen qǐng nǐ chīfàn.",
+            "pt": "a gente te convida pra comer"
+          }
+        ]
+      },
+      {
+        "tipo": "cuidado",
+        "pt": "请…吃饭 é convite: quem 请 paga a conta."
+      }
+    ]
+  },
+  {
+    "id": "c13-hanzi",
+    "capitulo": "cap13",
+    "ordem": 9,
+    "titulo": "Procurar pelo radical",
+    "resumo": "O dicionário de radicais, e 饣 e o 竹 em cima.",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "pt": "Muitos dicionários são organizados pelo radical: a parte comum que dá a categoria do sentido. 好, 她, 妈, 姐, 妹, 姓 ficam no 女 (à esquerda); 意, 思, 想, 您, 愿 ficam no 心 (embaixo)."
+      },
+      {
+        "tipo": "texto",
+        "pt": "Os radicais vêm em ordem de número de traços. Ache o radical, conte os traços que sobram e procure no grupo. 锻 fica no 钅, no grupo de 9 traços."
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Caracteres básicos",
+        "linhas": [
+          {
+            "hanzi": "古 · 良 · 斥",
+            "pinyin": "gǔ · liáng · chì",
+            "pt": "antigo · bom · repreender"
+          },
+          {
+            "hanzi": "事 · 步 · 电",
+            "pinyin": "shì · bù · diàn",
+            "pt": "assunto · passo (dois pés) · eletricidade (um raio)"
+          },
+          {
+            "hanzi": "户 · 方 · 豆",
+            "pinyin": "hù · fāng · dòu",
+            "pt": "porta · quadrado · feijão (uma taça de pé alto)"
+          },
+          {
+            "hanzi": "办 · 竹 · 反",
+            "pinyin": "bàn · zhú · fǎn",
+            "pt": "fazer · bambu (duas folhas) · ao contrário"
+          }
+        ]
+      },
+      {
+        "tipo": "tabela",
+        "pt": "Radicais novos",
+        "linhas": [
+          {
+            "hanzi": "饣",
+            "pinyin": "shízìpángr",
+            "pt": "a comida, à esquerda: 饭"
+          },
+          {
+            "hanzi": "竹 em cima",
+            "pinyin": "zhúzìtóur",
+            "pt": "o bambu achatado, com pontos no lugar dos traços retos: 等"
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "pt": "E eles voltam: 古 e 良 dão o som de 姑 e 娘; 斥 está em 听 e 诉; 户 + 方 = 房; 豆 está em 厨; 反 em 饭. 话 = 讠 + 舌: falar vem da língua."
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "房",
+        "pt": "fáng — casa · 8 traços (户 + 方)"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "租",
+        "pt": "zū — alugar · 10 traços (禾 + 且)"
+      },
+      {
+        "tipo": "tracos",
+        "hanzi": "等",
+        "pt": "děng — esperar · 12 traços (竹 + 土 + 寸)"
+      }
+    ]
   }
 ]

@@ -768,5 +768,50 @@
       { "quem": "voce", "card": "fr-prefiro-chinesa", "dica": "escolha o remédio chinês" },
       { "quem": "outro", "card": "fr-volte-segunda" }
     ]
+  },
+  {
+    "id": "dl-cap13-uma-moca",
+    "titulo": "Quero te contar uma coisa",
+    "deck": "familia",
+    "cena": "Você é o Song Hua. O Ma Dawei acabou de sarar da gripe e tem uma novidade.",
+    "falas": [
+      { "quem": "voce", "card": "fr-soube-gripe", "dica": "pergunte como ele está depois da gripe" },
+      { "quem": "outro", "card": "fr-fui-ao-hospital-remedio" },
+      { "quem": "outro", "card": "fr-cabeca-ainda-doi" },
+      { "quem": "voce", "card": "fr-descanse-mais", "dica": "diga que ele devia descansar mais" },
+      { "quem": "outro", "card": "fr-quero-te-contar" },
+      { "quem": "voce", "card": "fr-o-que-foi", "dica": "pergunte o que foi" },
+      { "quem": "outro", "card": "fr-conheci-moca" },
+      { "quem": "outro", "card": "fr-quer-ser-namorada" },
+      { "quem": "voce", "card": "fr-parabens-coisa-boa", "dica": "dê os parabéns" },
+      { "quem": "outro", "card": "fr-bom-mas-quarto-pequeno" },
+      { "quem": "outro", "card": "fr-quero-achar-casa" },
+      { "quem": "voce", "card": "fr-quer-alugar", "dica": "confirme se ele quer alugar" },
+      { "quem": "outro", "card": "fr-alugar-com-cozinha" },
+      { "quem": "outro", "card": "fr-aluguel-nao-caro" },
+      { "quem": "voce", "card": "fr-sabado-imobiliaria", "dica": "ofereça ir junto à imobiliária no sábado" },
+      { "quem": "outro", "card": "fr-que-otimo" }
+    ]
+  },
+  {
+    "id": "dl-cap13-imobiliaria",
+    "titulo": "Alô, quem fala?",
+    "deck": "lugares",
+    "cena": "Você é o Song Hua, na Imobiliária Jiamei com o Dawei. Você liga pro Lu Yuping pedir ajuda.",
+    "falas": [
+      { "quem": "outro", "card": "fr-alo-quem-fala" },
+      { "quem": "voce", "card": "fr-estamos-na-jiamei", "dica": "diga quem é e onde está" },
+      { "quem": "outro", "card": "fr-por-que-ai" },
+      { "quem": "voce", "card": "fr-dawei-quer-alugar", "dica": "explique que o Dawei quer alugar" },
+      { "quem": "outro", "card": "fr-viram-ou-nao" },
+      { "quem": "voce", "card": "fr-quarto-e-sala", "dica": "conte do apartamento e do aluguel" },
+      { "quem": "outro", "card": "fr-falaram-gerente" },
+      { "quem": "voce", "card": "fr-nao-falamos-gerente", "dica": "diga que não falaram com o gerente" },
+      { "quem": "outro", "card": "fr-gerente-e-amigo" },
+      { "quem": "outro", "card": "fr-falo-com-ele" },
+      { "quem": "outro", "card": "fr-talvez-sem-problema" },
+      { "quem": "voce", "card": "fr-convidamos-jantar", "dica": "convide ele e o amigo pra jantar" },
+      { "quem": "outro", "card": "fr-me-esperem" }
+    ]
   }
 ]

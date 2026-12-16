@@ -22130,5 +22130,2123 @@
         "pt": "não precisa de troco"
       }
     ]
+  },
+  {
+    "id": "c13-ordenar",
+    "capitulo": "cap13",
+    "ordem": 1,
+    "tipo": "ordenar",
+    "titulo": "Organize as frases",
+    "resumo": "As nove frases-chave da lição, e mais três do texto",
+    "origem": "Livro · p. 220 核心句 Key Sentences",
+    "itens": [
+      {
+        "pecas": [
+          "来",
+          "她",
+          "我",
+          "不能",
+          "这儿",
+          "常"
+        ],
+        "respostas": [
+          "她不能常来我这儿。"
+        ],
+        "pinyin": "Tā bù néng cháng lái wǒ zhèr.",
+        "pt": "Ela não pode vir sempre aqui."
+      },
+      {
+        "pecas": [
+          "一套",
+          "房子",
+          "我",
+          "有",
+          "厨房和厕所",
+          "想",
+          "的",
+          "租"
+        ],
+        "respostas": [
+          "我想租一套有厨房和厕所的房子。"
+        ],
+        "pinyin": "Wǒ xiǎng zū yí tào yǒu chúfáng hé cèsuǒ de fángzi.",
+        "pt": "Quero alugar um apartamento com cozinha e banheiro."
+      },
+      {
+        "pecas": [
+          "陆雨平",
+          "来",
+          "他",
+          "帮助",
+          "我们",
+          "给",
+          "打个电话",
+          "我",
+          "让"
+        ],
+        "respostas": [
+          "我给陆雨平打个电话，让他来帮助我们。"
+        ],
+        "pinyin": "Wǒ gěi Lù Yǔpíng dǎ ge diànhuà, ràng tā lái bāngzhù wǒmen.",
+        "pt": "Vou ligar pro Lu Yuping e pedir que venha ajudar."
+      },
+      {
+        "pecas": [
+          "吗",
+          "来",
+          "会",
+          "他"
+        ],
+        "respostas": [
+          "他会来吗？"
+        ],
+        "pinyin": "Tā huì lái ma?",
+        "pt": "Será que ele vem?"
+      },
+      {
+        "pecas": [
+          "你们",
+          "没",
+          "房子",
+          "看",
+          "看"
+        ],
+        "respostas": [
+          "你们看没看房子？"
+        ],
+        "pinyin": "Nǐmen kàn méi kàn fángzi?",
+        "pt": "Vocês viram o apartamento?"
+      },
+      {
+        "pecas": [
+          "我们",
+          "房子",
+          "了",
+          "一套",
+          "看"
+        ],
+        "respostas": [
+          "我们看了一套房子。"
+        ],
+        "pinyin": "Wǒmen kàn le yí tào fángzi.",
+        "pt": "Vimos um apartamento."
+      },
+      {
+        "pecas": [
+          "你们",
+          "找",
+          "没有",
+          "经理",
+          "了"
+        ],
+        "respostas": [
+          "你们找了经理没有？"
+        ],
+        "pinyin": "Nǐmen zhǎo le jīnglǐ méiyǒu?",
+        "pt": "Vocês falaram com o gerente?"
+      },
+      {
+        "pecas": [
+          "经理",
+          "找",
+          "没有",
+          "我们"
+        ],
+        "respostas": [
+          "我们没有找经理。"
+        ],
+        "pinyin": "Wǒmen méiyǒu zhǎo jīnglǐ.",
+        "pt": "Não falamos com o gerente."
+      },
+      {
+        "pecas": [
+          "晚上",
+          "请",
+          "和你朋友",
+          "我们",
+          "你",
+          "吃饭"
+        ],
+        "respostas": [
+          "晚上我们请你和你朋友吃饭。",
+          "我们晚上请你和你朋友吃饭。"
+        ],
+        "pinyin": "Wǎnshang wǒmen qǐng nǐ hé nǐ péngyou chīfàn.",
+        "pt": "À noite convidamos você e seu amigo pra jantar."
+      },
+      {
+        "pecas": [
+          "姑娘",
+          "一个",
+          "我",
+          "了",
+          "认识",
+          "漂亮的"
+        ],
+        "respostas": [
+          "我认识了一个漂亮的姑娘。"
+        ],
+        "pinyin": "Wǒ rènshi le yí ge piàoliang de gūniang.",
+        "pt": "Conheci uma moça bonita."
+      },
+      {
+        "pecas": [
+          "我",
+          "你",
+          "想",
+          "事儿",
+          "告诉",
+          "一件"
+        ],
+        "respostas": [
+          "我想告诉你一件事儿。"
+        ],
+        "pinyin": "Wǒ xiǎng gàosu nǐ yí jiàn shìr.",
+        "pt": "Quero te contar uma coisa."
+      },
+      {
+        "pecas": [
+          "怎么",
+          "你说",
+          "我",
+          "办",
+          "应该"
+        ],
+        "respostas": [
+          "你说，我应该怎么办？"
+        ],
+        "pinyin": "Nǐ shuō, wǒ yīnggāi zěnme bàn?",
+        "pt": "O que você acha que eu faço?"
+      }
+    ]
+  },
+  {
+    "id": "c13-escolha",
+    "capitulo": "cap13",
+    "ordem": 2,
+    "tipo": "responda",
+    "titulo": "了, 没有, 请 ou 让?",
+    "resumo": "Catorze escolhas: 了, 没有, 可能, 会, 请, 让, 的 e os classificadores",
+    "origem": "Livro · pp. 216–228 注释 e 语法",
+    "itens": [
+      {
+        "texto": "Já aconteceu: 我们看___一套房子。",
+        "opcoes": [
+          "了",
+          "没",
+          "的"
+        ],
+        "resposta": "了",
+        "pinyin": "Wǒmen kàn le yí tào fángzi.",
+        "pt": "Ação realizada: verbo + 了"
+      },
+      {
+        "texto": "Não aconteceu: 我们___找经理。",
+        "opcoes": [
+          "没有",
+          "不",
+          "没有了"
+        ],
+        "resposta": "没有",
+        "pinyin": "Wǒmen méiyǒu zhǎo jīnglǐ.",
+        "pt": "Negação do que não aconteceu: 没有, sem 了"
+      },
+      {
+        "texto": "Viram ou não? 你们看___看房子？",
+        "opcoes": [
+          "没",
+          "不",
+          "了"
+        ],
+        "resposta": "没",
+        "pinyin": "Nǐmen kàn méi kàn fángzi?",
+        "pt": "V + 没 + V"
+      },
+      {
+        "texto": "A outra forma: 你们找了经理___？",
+        "opcoes": [
+          "没有",
+          "吗没有",
+          "不"
+        ],
+        "resposta": "没有",
+        "pinyin": "Nǐmen zhǎo le jīnglǐ méiyǒu?",
+        "pt": "V + 了 + O + 没有"
+      },
+      {
+        "texto": "Talvez: 今年八月他___去上海。",
+        "opcoes": [
+          "可能",
+          "会",
+          "能"
+        ],
+        "resposta": "可能",
+        "pinyin": "Jīnnián bā yuè tā kěnéng qù Shànghǎi.",
+        "pt": "Possibilidade incerta: 可能"
+      },
+      {
+        "texto": "Ele vem, sim: — 他会来吗？— 他___来。",
+        "opcoes": [
+          "会",
+          "能",
+          "可以"
+        ],
+        "resposta": "会",
+        "pinyin": "Tā huì lái.",
+        "pt": "会 também diz o que vai acontecer"
+      },
+      {
+        "texto": "Convite: 晚上我们___你吃饭。",
+        "opcoes": [
+          "请",
+          "让",
+          "给"
+        ],
+        "resposta": "请",
+        "pinyin": "Wǎnshang wǒmen qǐng nǐ chīfàn.",
+        "pt": "Convidar pra comer: 请"
+      },
+      {
+        "texto": "Pedir pra fazer: 我给他打个电话，___他来帮助我们。",
+        "opcoes": [
+          "让",
+          "给",
+          "跟"
+        ],
+        "resposta": "让",
+        "pinyin": "Ràng tā lái bāngzhù wǒmen.",
+        "pt": "让 + pessoa + verbo"
+      },
+      {
+        "texto": "A casa que tem cozinha: 有厨房___房子",
+        "opcoes": [
+          "的",
+          "了",
+          "个"
+        ],
+        "resposta": "的",
+        "pinyin": "yǒu chúfáng de fángzi",
+        "pt": "A ação descreve o substantivo com 的"
+      },
+      {
+        "texto": "Muito remédio: 我吃了___中药。",
+        "opcoes": [
+          "很多",
+          "多",
+          "很"
+        ],
+        "resposta": "很多",
+        "pinyin": "Wǒ chī le hěn duō zhōngyào.",
+        "pt": "多 sozinho não descreve: 很多"
+      },
+      {
+        "texto": "Vir à minha casa: 她不能常来___。",
+        "opcoes": [
+          "我这儿",
+          "我",
+          "这儿我"
+        ],
+        "resposta": "我这儿",
+        "pinyin": "Tā bù néng cháng lái wǒ zhèr.",
+        "pt": "Pessoa vira lugar com 这儿"
+      },
+      {
+        "texto": "Educado: 喂，哪一___啊？",
+        "opcoes": [
+          "位",
+          "个",
+          "件"
+        ],
+        "resposta": "位",
+        "pinyin": "Wéi, nǎ yí wèi a?",
+        "pt": "位 é o classificador educado pra pessoa"
+      },
+      {
+        "texto": "Um apartamento: 我想找一___房子。",
+        "opcoes": [
+          "套",
+          "件",
+          "位"
+        ],
+        "resposta": "套",
+        "pinyin": "Wǒ xiǎng zhǎo yí tào fángzi.",
+        "pt": "套 pro imóvel inteiro"
+      },
+      {
+        "texto": "Uma coisa a contar: 我想告诉你一___事儿。",
+        "opcoes": [
+          "件",
+          "套",
+          "间"
+        ],
+        "resposta": "件",
+        "pinyin": "Wǒ xiǎng gàosu nǐ yí jiàn shìr.",
+        "pt": "一件事儿"
+      }
+    ]
+  },
+  {
+    "id": "c13-substituir-1",
+    "capitulo": "cap13",
+    "ordem": 3,
+    "tipo": "substituir",
+    "titulo": "Substitua 1",
+    "resumo": "O que aconteceu, e se aconteceu: 11 trocas",
+    "origem": "Livro · p. 221 句型替换 Pattern drills (1)–(3)",
+    "glossario": [
+      {
+        "hanzi": "有意思",
+        "pinyin": "yǒu yìsi",
+        "pt": "interessante"
+      },
+      {
+        "hanzi": "聚会",
+        "pinyin": "jùhuì",
+        "pt": "festa"
+      },
+      {
+        "hanzi": "斤",
+        "pinyin": "jīn",
+        "pt": "meio quilo"
+      },
+      {
+        "hanzi": "瓶",
+        "pinyin": "píng",
+        "pt": "garrafa"
+      },
+      {
+        "hanzi": "葡萄酒",
+        "pinyin": "pútaojiǔ",
+        "pt": "vinho"
+      },
+      {
+        "hanzi": "光盘",
+        "pinyin": "guāngpán",
+        "pt": "CD"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我想告诉你一件事儿。",
+            "pinyin": "Wǒ xiǎng gàosu nǐ yí jiàn shìr."
+          },
+          {
+            "quem": "B",
+            "texto": "什么事儿？",
+            "pinyin": "Shénme shìr?"
+          },
+          {
+            "quem": "A",
+            "texto": "我{0}了{1}。",
+            "pinyin": "Wǒ kàn le yí ge yǒu yìsi de diànyǐng."
+          },
+          {
+            "quem": "B",
+            "texto": "好啊。",
+            "pinyin": "Hǎo a."
+          }
+        ],
+        "modelo": [
+          "认识",
+          "一个姑娘"
+        ],
+        "cartao": "看 · 一个有意思的电影",
+        "respostas": [
+          "看",
+          "一个有意思的电影"
+        ],
+        "distratores": [
+          "买",
+          "参加"
+        ],
+        "pt": "Vi um filme interessante."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我想告诉你一件事儿。",
+            "pinyin": "Wǒ xiǎng gàosu nǐ yí jiàn shìr."
+          },
+          {
+            "quem": "B",
+            "texto": "什么事儿？",
+            "pinyin": "Shénme shìr?"
+          },
+          {
+            "quem": "A",
+            "texto": "我{0}了{1}。",
+            "pinyin": "Wǒ mǎi le yí jiàn piàoliang de yīfu."
+          },
+          {
+            "quem": "B",
+            "texto": "好啊。",
+            "pinyin": "Hǎo a."
+          }
+        ],
+        "modelo": [
+          "认识",
+          "一个姑娘"
+        ],
+        "cartao": "买 · 一件漂亮的衣服",
+        "respostas": [
+          "买",
+          "一件漂亮的衣服"
+        ],
+        "distratores": [
+          "看",
+          "参加"
+        ],
+        "pt": "Comprei uma roupa bonita."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我想告诉你一件事儿。",
+            "pinyin": "Wǒ xiǎng gàosu nǐ yí jiàn shìr."
+          },
+          {
+            "quem": "B",
+            "texto": "什么事儿？",
+            "pinyin": "Shénme shìr?"
+          },
+          {
+            "quem": "A",
+            "texto": "我{0}了{1}。",
+            "pinyin": "Wǒ cānjiā le yí ge jùhuì."
+          },
+          {
+            "quem": "B",
+            "texto": "好啊。",
+            "pinyin": "Hǎo a."
+          }
+        ],
+        "modelo": [
+          "认识",
+          "一个姑娘"
+        ],
+        "cartao": "参加 · 一个聚会",
+        "respostas": [
+          "参加",
+          "一个聚会"
+        ],
+        "distratores": [
+          "看",
+          "买"
+        ],
+        "pt": "Fui a uma festa."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我想告诉你一件事儿。",
+            "pinyin": "Wǒ xiǎng gàosu nǐ yí jiàn shìr."
+          },
+          {
+            "quem": "B",
+            "texto": "什么事儿？",
+            "pinyin": "Shénme shìr?"
+          },
+          {
+            "quem": "A",
+            "texto": "我{0}了{1}。",
+            "pinyin": "Wǒ zū le yí tào fángzi."
+          },
+          {
+            "quem": "B",
+            "texto": "好啊。",
+            "pinyin": "Hǎo a."
+          }
+        ],
+        "modelo": [
+          "认识",
+          "一个姑娘"
+        ],
+        "cartao": "租 · 一套房子",
+        "respostas": [
+          "租",
+          "一套房子"
+        ],
+        "distratores": [
+          "看",
+          "买"
+        ],
+        "pt": "Aluguei um apartamento."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他们{0}没{0}{1}？",
+            "pinyin": "Tāmen mǎi méi mǎi píngguǒ?"
+          },
+          {
+            "quem": "B",
+            "texto": "他们{0}了{2}{1}。",
+            "pinyin": "Tāmen mǎi le wǔ jīn píngguǒ."
+          },
+          {
+            "quem": "A",
+            "texto": "你呢？",
+            "pinyin": "Nǐ ne?"
+          },
+          {
+            "quem": "B",
+            "texto": "我没有{0}。",
+            "pinyin": "Wǒ méiyǒu mǎi."
+          }
+        ],
+        "modelo": [
+          "看",
+          "房子",
+          "一套"
+        ],
+        "cartao": "买 · 苹果 · 五斤",
+        "respostas": [
+          "买",
+          "苹果",
+          "五斤"
+        ],
+        "distratores": [
+          "吃",
+          "喝"
+        ],
+        "pt": "— Compraram maçã? — Cinco jin. — E você? — Não comprei."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他们{0}没{0}{1}？",
+            "pinyin": "Tāmen chī méi chī dàngāo?"
+          },
+          {
+            "quem": "B",
+            "texto": "他们{0}了{2}{1}。",
+            "pinyin": "Tāmen chī le hěn duō dàngāo."
+          },
+          {
+            "quem": "A",
+            "texto": "你呢？",
+            "pinyin": "Nǐ ne?"
+          },
+          {
+            "quem": "B",
+            "texto": "我没有{0}。",
+            "pinyin": "Wǒ méiyǒu chī."
+          }
+        ],
+        "modelo": [
+          "看",
+          "房子",
+          "一套"
+        ],
+        "cartao": "吃 · 蛋糕 · 很多",
+        "respostas": [
+          "吃",
+          "蛋糕",
+          "很多"
+        ],
+        "distratores": [
+          "买",
+          "喝"
+        ],
+        "pt": "— Comeram bolo? — Muito. — E você? — Não comi."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "他们{0}没{0}{1}？",
+            "pinyin": "Tāmen hē méi hē pútaojiǔ?"
+          },
+          {
+            "quem": "B",
+            "texto": "他们{0}了{2}{1}。",
+            "pinyin": "Tāmen hē le yì píng pútaojiǔ."
+          },
+          {
+            "quem": "A",
+            "texto": "你呢？",
+            "pinyin": "Nǐ ne?"
+          },
+          {
+            "quem": "B",
+            "texto": "我没有{0}。",
+            "pinyin": "Wǒ méiyǒu hē."
+          }
+        ],
+        "modelo": [
+          "看",
+          "房子",
+          "一套"
+        ],
+        "cartao": "喝 · 葡萄酒 · 一瓶",
+        "respostas": [
+          "喝",
+          "葡萄酒",
+          "一瓶"
+        ],
+        "distratores": [
+          "买",
+          "吃"
+        ],
+        "pt": "— Beberam vinho? — Uma garrafa. — E você? — Não bebi."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你{0}了{1}没有？",
+            "pinyin": "Nǐ chī le shēngrì dàngāo méiyǒu?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{0}了{1}。",
+            "pinyin": "Wǒ chī le shēngrì dàngāo."
+          },
+          {
+            "quem": "A",
+            "texto": "{1}怎么样？",
+            "pinyin": "shēngrì dàngāo zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}很好。",
+            "pinyin": "shēngrì dàngāo hěn hǎo."
+          }
+        ],
+        "modelo": [
+          "去",
+          "租房公司"
+        ],
+        "cartao": "吃 · 生日蛋糕",
+        "respostas": [
+          "吃",
+          "生日蛋糕"
+        ],
+        "distratores": [
+          "买",
+          "听"
+        ],
+        "pt": "— Comeu o bolo de aniversário? — Comi. — Como estava? — Ótimo."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你{0}了{1}没有？",
+            "pinyin": "Nǐ mǎi le nà běn Zhōngwén shū méiyǒu?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{0}了{1}。",
+            "pinyin": "Wǒ mǎi le nà běn Zhōngwén shū."
+          },
+          {
+            "quem": "A",
+            "texto": "{1}怎么样？",
+            "pinyin": "nà běn Zhōngwén shū zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}很好。",
+            "pinyin": "nà běn Zhōngwén shū hěn hǎo."
+          }
+        ],
+        "modelo": [
+          "去",
+          "租房公司"
+        ],
+        "cartao": "买 · 那本中文书",
+        "respostas": [
+          "买",
+          "那本中文书"
+        ],
+        "distratores": [
+          "吃",
+          "听"
+        ],
+        "pt": "— Comprou aquele livro em chinês? — Comprei. — Como é? — Muito bom."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你{0}了{1}没有？",
+            "pinyin": "Nǐ tīng le nà zhāng guāngpán méiyǒu?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{0}了{1}。",
+            "pinyin": "Wǒ tīng le nà zhāng guāngpán."
+          },
+          {
+            "quem": "A",
+            "texto": "{1}怎么样？",
+            "pinyin": "nà zhāng guāngpán zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}很好。",
+            "pinyin": "nà zhāng guāngpán hěn hǎo."
+          }
+        ],
+        "modelo": [
+          "去",
+          "租房公司"
+        ],
+        "cartao": "听 · 那张光盘",
+        "respostas": [
+          "听",
+          "那张光盘"
+        ],
+        "distratores": [
+          "吃",
+          "买"
+        ],
+        "pt": "— Ouviu aquele CD? — Ouvi. — Como é? — Muito bom."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你{0}了{1}没有？",
+            "pinyin": "Nǐ zū le nà tào fángzi méiyǒu?"
+          },
+          {
+            "quem": "B",
+            "texto": "我{0}了{1}。",
+            "pinyin": "Wǒ zū le nà tào fángzi."
+          },
+          {
+            "quem": "A",
+            "texto": "{1}怎么样？",
+            "pinyin": "nà tào fángzi zěnmeyàng?"
+          },
+          {
+            "quem": "B",
+            "texto": "{1}很好。",
+            "pinyin": "nà tào fángzi hěn hǎo."
+          }
+        ],
+        "modelo": [
+          "去",
+          "租房公司"
+        ],
+        "cartao": "租 · 那套房子",
+        "respostas": [
+          "租",
+          "那套房子"
+        ],
+        "distratores": [
+          "吃",
+          "买"
+        ],
+        "pt": "— Alugou aquele apartamento? — Aluguei. — Como é? — Muito bom."
+      }
+    ]
+  },
+  {
+    "id": "c13-substituir-2",
+    "capitulo": "cap13",
+    "ordem": 4,
+    "tipo": "substituir",
+    "titulo": "Substitua 2",
+    "resumo": "Pedir, convidar e atender o telefone: 12 trocas",
+    "origem": "Livro · p. 222 句型替换 Pattern drills (4)–(6)",
+    "glossario": [
+      {
+        "hanzi": "教授",
+        "pinyin": "jiàoshòu",
+        "pt": "professor titular"
+      },
+      {
+        "hanzi": "文化",
+        "pinyin": "wénhua",
+        "pt": "cultura"
+      },
+      {
+        "hanzi": "汉语系",
+        "pinyin": "Hànyǔ xì",
+        "pt": "departamento de chinês"
+      },
+      {
+        "hanzi": "祝贺",
+        "pinyin": "zhùhè",
+        "pt": "parabenizar"
+      },
+      {
+        "hanzi": "看病",
+        "pinyin": "kànbìng",
+        "pt": "consultar"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你给大为打个电话，好吗？",
+            "pinyin": "Nǐ gěi Dàwéi dǎ ge diànhuà, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "什么事儿？",
+            "pinyin": "Shénme shìr?"
+          },
+          {
+            "quem": "A",
+            "texto": "让他{0}{1}。",
+            "pinyin": "Ràng tā lái wǒ zhèr."
+          },
+          {
+            "quem": "B",
+            "texto": "没问题。",
+            "pinyin": "Méi wèntí."
+          }
+        ],
+        "modelo": [
+          "去",
+          "租房公司"
+        ],
+        "cartao": "来 · 我这儿",
+        "respostas": [
+          "来",
+          "我这儿"
+        ],
+        "distratores": [
+          "找",
+          "等"
+        ],
+        "pt": "Pede pra ele vir aqui."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你给大为打个电话，好吗？",
+            "pinyin": "Nǐ gěi Dàwéi dǎ ge diànhuà, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "什么事儿？",
+            "pinyin": "Shénme shìr?"
+          },
+          {
+            "quem": "A",
+            "texto": "让他{0}{1}。",
+            "pinyin": "Ràng tā zhǎo Zhāng jiàoshòu."
+          },
+          {
+            "quem": "B",
+            "texto": "没问题。",
+            "pinyin": "Méi wèntí."
+          }
+        ],
+        "modelo": [
+          "去",
+          "租房公司"
+        ],
+        "cartao": "找 · 张教授",
+        "respostas": [
+          "找",
+          "张教授"
+        ],
+        "distratores": [
+          "来",
+          "等"
+        ],
+        "pt": "Pede pra ele procurar o professor Zhang."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你给大为打个电话，好吗？",
+            "pinyin": "Nǐ gěi Dàwéi dǎ ge diànhuà, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "什么事儿？",
+            "pinyin": "Shénme shìr?"
+          },
+          {
+            "quem": "A",
+            "texto": "让他{0}{1}。",
+            "pinyin": "Ràng tā děng tā nǚpéngyou."
+          },
+          {
+            "quem": "B",
+            "texto": "没问题。",
+            "pinyin": "Méi wèntí."
+          }
+        ],
+        "modelo": [
+          "去",
+          "租房公司"
+        ],
+        "cartao": "等 · 他女朋友",
+        "respostas": [
+          "等",
+          "他女朋友"
+        ],
+        "distratores": [
+          "来",
+          "找"
+        ],
+        "pt": "Pede pra ele esperar a namorada."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你给大为打个电话，好吗？",
+            "pinyin": "Nǐ gěi Dàwéi dǎ ge diànhuà, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "什么事儿？",
+            "pinyin": "Shénme shìr?"
+          },
+          {
+            "quem": "A",
+            "texto": "让他{0}{1}。",
+            "pinyin": "Ràng tā qù lǎoshī nàr."
+          },
+          {
+            "quem": "B",
+            "texto": "没问题。",
+            "pinyin": "Méi wèntí."
+          }
+        ],
+        "modelo": [
+          "去",
+          "租房公司"
+        ],
+        "cartao": "去 · 老师那儿",
+        "respostas": [
+          "去",
+          "老师那儿"
+        ],
+        "distratores": [
+          "来",
+          "找"
+        ],
+        "pt": "Pede pra ele ir falar com o professor."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你请他做什么？",
+            "pinyin": "Nǐ qǐng tā zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我请他{0}。",
+            "pinyin": "Wǒ qǐng tā kàn diànyǐng."
+          },
+          {
+            "quem": "A",
+            "texto": "他会{1}吗？",
+            "pinyin": "Tā huì qù ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "他会{1}。",
+            "pinyin": "Tā huì qù."
+          }
+        ],
+        "modelo": [
+          "吃饭",
+          "来"
+        ],
+        "cartao": "看电影 · 去",
+        "respostas": [
+          "看电影",
+          "去"
+        ],
+        "distratores": [
+          "散步",
+          "喝咖啡"
+        ],
+        "pt": "— Pra que você convidou ele? — Pra ver um filme. — Ele vai? — Vai."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你请他做什么？",
+            "pinyin": "Nǐ qǐng tā zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我请他{0}。",
+            "pinyin": "Wǒ qǐng tā sànbù."
+          },
+          {
+            "quem": "A",
+            "texto": "他会{1}吗？",
+            "pinyin": "Tā huì lái ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "他会{1}。",
+            "pinyin": "Tā huì lái."
+          }
+        ],
+        "modelo": [
+          "吃饭",
+          "来"
+        ],
+        "cartao": "散步 · 来",
+        "respostas": [
+          "散步",
+          "来"
+        ],
+        "distratores": [
+          "看电影",
+          "喝咖啡"
+        ],
+        "pt": "— Pra quê? — Pra passear. — Ele vem? — Vem."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你请他做什么？",
+            "pinyin": "Nǐ qǐng tā zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我请他{0}。",
+            "pinyin": "Wǒ qǐng tā hē kāfēi."
+          },
+          {
+            "quem": "A",
+            "texto": "他会{1}吗？",
+            "pinyin": "Tā huì qù ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "他会{1}。",
+            "pinyin": "Tā huì qù."
+          }
+        ],
+        "modelo": [
+          "吃饭",
+          "来"
+        ],
+        "cartao": "喝咖啡 · 去",
+        "respostas": [
+          "喝咖啡",
+          "去"
+        ],
+        "distratores": [
+          "看电影",
+          "散步"
+        ],
+        "pt": "— Pra quê? — Pra tomar um café. — Ele vai? — Vai."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "你请他做什么？",
+            "pinyin": "Nǐ qǐng tā zuò shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "我请他{0}。",
+            "pinyin": "Wǒ qǐng tā jièshào Zhōngguó wénhuà."
+          },
+          {
+            "quem": "A",
+            "texto": "他会{1}吗？",
+            "pinyin": "Tā huì lái ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "他会{1}。",
+            "pinyin": "Tā huì lái."
+          }
+        ],
+        "modelo": [
+          "吃饭",
+          "来"
+        ],
+        "cartao": "介绍中国文化 · 来",
+        "respostas": [
+          "介绍中国文化",
+          "来"
+        ],
+        "distratores": [
+          "看电影",
+          "散步"
+        ],
+        "pt": "— Pra quê? — Pra apresentar a cultura chinesa. — Ele vem? — Vem."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "喂，哪一位啊？",
+            "pinyin": "Wéi, nǎ yí wèi a?"
+          },
+          {
+            "quem": "B",
+            "texto": "我是{0}。我现在在{1}。",
+            "pinyin": "Wǒ shì Dīng Lìbō. Wǒ xiànzài zài yīyuàn."
+          },
+          {
+            "quem": "A",
+            "texto": "你怎么在那儿？",
+            "pinyin": "Nǐ zěnme zài nàr?"
+          },
+          {
+            "quem": "B",
+            "texto": "我要{2}。",
+            "pinyin": "Wǒ yào kànbìng."
+          }
+        ],
+        "modelo": [
+          "马大为",
+          "租房公司",
+          "租房子"
+        ],
+        "cartao": "丁力波 · 医院 · 看病",
+        "respostas": [
+          "丁力波",
+          "医院",
+          "看病"
+        ],
+        "distratores": [
+          "宋华",
+          "陆雨平"
+        ],
+        "pt": "O Ding Libo está no hospital: vai se consultar."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "喂，哪一位啊？",
+            "pinyin": "Wéi, nǎ yí wèi a?"
+          },
+          {
+            "quem": "B",
+            "texto": "我是{0}。我现在在{1}。",
+            "pinyin": "Wǒ shì Sòng Huá. Wǒ xiànzài zài Hànyǔ xì."
+          },
+          {
+            "quem": "A",
+            "texto": "你怎么在那儿？",
+            "pinyin": "Nǐ zěnme zài nàr?"
+          },
+          {
+            "quem": "B",
+            "texto": "我要{2}。",
+            "pinyin": "Wǒ yào zhǎo Chén lǎoshī."
+          }
+        ],
+        "modelo": [
+          "马大为",
+          "租房公司",
+          "租房子"
+        ],
+        "cartao": "宋华 · 汉语系 · 找陈老师",
+        "respostas": [
+          "宋华",
+          "汉语系",
+          "找陈老师"
+        ],
+        "distratores": [
+          "丁力波",
+          "陆雨平"
+        ],
+        "pt": "O Song Hua está no departamento de chinês: procura a professora Chen."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "喂，哪一位啊？",
+            "pinyin": "Wéi, nǎ yí wèi a?"
+          },
+          {
+            "quem": "B",
+            "texto": "我是{0}。我现在在{1}。",
+            "pinyin": "Wǒ shì Lù Yǔpíng. Wǒ xiànzài zài Sòng Huá jiā."
+          },
+          {
+            "quem": "A",
+            "texto": "你怎么在那儿？",
+            "pinyin": "Nǐ zěnme zài nàr?"
+          },
+          {
+            "quem": "B",
+            "texto": "我要{2}。",
+            "pinyin": "Wǒ yào zhùhè tā de shēngrì."
+          }
+        ],
+        "modelo": [
+          "马大为",
+          "租房公司",
+          "租房子"
+        ],
+        "cartao": "陆雨平 · 宋华家 · 祝贺他的生日",
+        "respostas": [
+          "陆雨平",
+          "宋华家",
+          "祝贺他的生日"
+        ],
+        "distratores": [
+          "丁力波",
+          "宋华"
+        ],
+        "pt": "O Lu Yuping está na casa do Song Hua: vai dar os parabéns."
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "喂，哪一位啊？",
+            "pinyin": "Wéi, nǎ yí wèi a?"
+          },
+          {
+            "quem": "B",
+            "texto": "我是{0}。我现在在{1}。",
+            "pinyin": "Wǒ shì Wáng Xiǎoyún. Wǒ xiànzài zài Dīng Lìbō sùshè."
+          },
+          {
+            "quem": "A",
+            "texto": "你怎么在那儿？",
+            "pinyin": "Nǐ zěnme zài nàr?"
+          },
+          {
+            "quem": "B",
+            "texto": "我要{2}。",
+            "pinyin": "Wǒ yào bāngzhù tā xué Hànyǔ."
+          }
+        ],
+        "modelo": [
+          "马大为",
+          "租房公司",
+          "租房子"
+        ],
+        "cartao": "王小云 · 丁力波宿舍 · 帮助他学汉语",
+        "respostas": [
+          "王小云",
+          "丁力波宿舍",
+          "帮助他学汉语"
+        ],
+        "distratores": [
+          "丁力波",
+          "宋华"
+        ],
+        "pt": "A Wang Xiaoyun está no quarto do Ding Libo: ajuda ele com o chinês."
+      }
+    ]
+  },
+  {
+    "id": "c13-conversa",
+    "capitulo": "cap13",
+    "ordem": 5,
+    "tipo": "lacuna",
+    "titulo": "Complete a conversa",
+    "resumo": "Onze diálogos: alugar, pedir conselho, telefonar e convidar",
+    "origem": "Livro · pp. 223–225 会话练习",
+    "glossario": [
+      {
+        "hanzi": "包括",
+        "pinyin": "bāokuò",
+        "pt": "incluir"
+      },
+      {
+        "hanzi": "水电费",
+        "pinyin": "shuǐdiànfèi",
+        "pt": "água e luz"
+      },
+      {
+        "hanzi": "号码",
+        "pinyin": "hàomǎ",
+        "pt": "número"
+      },
+      {
+        "hanzi": "元",
+        "pinyin": "yuán",
+        "pt": "yuan"
+      },
+      {
+        "hanzi": "白",
+        "pinyin": "Bái",
+        "pt": "Bai (sobrenome)"
+      }
+    ],
+    "itens": [
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我想租一间房子。",
+            "pinyin": "Wǒ xiǎng zū yì jiān fángzi."
+          },
+          {
+            "quem": "B",
+            "texto": "你的宿舍不好吗？",
+            "pinyin": "Nǐ de sùshè bù hǎo ma?"
+          },
+          {
+            "quem": "A",
+            "texto": "我的宿舍太小，想___一套房子。",
+            "pinyin": "Wǒ de sùshè tài xiǎo, xiǎng zū yí tào fángzi."
+          },
+          {
+            "quem": "B",
+            "texto": "好，我跟你一起去租房公司。",
+            "pinyin": "Hǎo, wǒ gēn nǐ yìqǐ qù zū fáng gōngsī."
+          }
+        ],
+        "opcoes": [
+          "租",
+          "找钱",
+          "买"
+        ],
+        "resposta": "租",
+        "pt": "Alugar: 租"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "您想租房子吗？",
+            "pinyin": "Nín xiǎng zū fángzi ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "是，我想租一套有厨房、厕所___房子。",
+            "pinyin": "Shì, wǒ xiǎng zū yí tào yǒu chúfáng, cèsuǒ de fángzi."
+          }
+        ],
+        "opcoes": [
+          "的",
+          "了",
+          "和"
+        ],
+        "resposta": "的",
+        "pt": "A ação descreve a casa: 的"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "我们家美租房公司有___好房子。",
+            "pinyin": "Wǒmen Jiāměi Zū Fáng Gōngsī yǒu hěn duō hǎo fángzi."
+          },
+          {
+            "quem": "B",
+            "texto": "房租贵不贵？",
+            "pinyin": "Fángzū guì bu guì?"
+          },
+          {
+            "quem": "A",
+            "texto": "不贵，每月两千元。",
+            "pinyin": "Bú guì, měi yuè liǎngqiān yuán."
+          }
+        ],
+        "opcoes": [
+          "很多",
+          "多",
+          "很少的"
+        ],
+        "resposta": "很多",
+        "pt": "Antes do substantivo, 很多"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "B",
+            "texto": "包括水电费吗？",
+            "pinyin": "Bāokuò shuǐdiànfèi ma?"
+          },
+          {
+            "quem": "A",
+            "texto": "不包括。",
+            "pinyin": "Bù bāokuò."
+          },
+          {
+            "quem": "B",
+            "texto": "可以看一下吗？",
+            "pinyin": "Kěyǐ kàn yíxià ma?"
+          },
+          {
+            "quem": "A",
+            "texto": "___可以。",
+            "pinyin": "Dāngrán kěyǐ."
+          }
+        ],
+        "opcoes": [
+          "当然",
+          "可能",
+          "还是"
+        ],
+        "resposta": "当然",
+        "pt": "Claro que pode: 当然"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "明天是我姐姐的生日。你说，我应该给她买___？",
+            "pinyin": "Míngtiān shì wǒ jiějie de shēngrì. Nǐ shuō, wǒ yīnggāi gěi tā mǎi shénme?"
+          },
+          {
+            "quem": "B",
+            "texto": "你可以买一件衣服。",
+            "pinyin": "Nǐ kěyǐ mǎi yí jiàn yīfu."
+          }
+        ],
+        "opcoes": [
+          "什么",
+          "怎么",
+          "哪儿"
+        ],
+        "resposta": "什么",
+        "pt": "Pedir sugestão: comprar o quê?"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "星期日是我女朋友的生日，可是宋华让我参加一个聚会。你说，我应该___？",
+            "pinyin": "Xīngqīrì shì wǒ nǚpéngyou de shēngrì, kěshì Sòng Huá ràng wǒ cānjiā yí ge jùhuì. Nǐ shuō, wǒ yīnggāi zěnme bàn?"
+          },
+          {
+            "quem": "B",
+            "texto": "你应该跟女朋友一起去。",
+            "pinyin": "Nǐ yīnggāi gēn nǚpéngyou yìqǐ qù."
+          }
+        ],
+        "opcoes": [
+          "怎么办",
+          "怎么样",
+          "什么"
+        ],
+        "resposta": "怎么办",
+        "pt": "O que fazer? 怎么办"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "喂，哪一___啊？",
+            "pinyin": "Wéi, nǎ yí wèi a?"
+          },
+          {
+            "quem": "B",
+            "texto": "我是马大为。",
+            "pinyin": "Wǒ shì Mǎ Dàwéi."
+          },
+          {
+            "quem": "A",
+            "texto": "是你啊。你怎么样？有什么事儿？",
+            "pinyin": "Shì nǐ a. Nǐ zěnmeyàng? Yǒu shénme shìr?"
+          }
+        ],
+        "opcoes": [
+          "位",
+          "个",
+          "件"
+        ],
+        "resposta": "位",
+        "pt": "Educado ao telefone: 哪一位"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "喂，你好，请问您找谁？",
+            "pinyin": "Wéi, nǐ hǎo, qǐngwèn nín zhǎo shéi?"
+          },
+          {
+            "quem": "B",
+            "texto": "我找丁力波，我是他朋友。",
+            "pinyin": "Wǒ zhǎo Dīng Lìbō, wǒ shì tā péngyou."
+          },
+          {
+            "quem": "A",
+            "texto": "好，请___一下。",
+            "pinyin": "Hǎo, qǐng děng yíxià."
+          }
+        ],
+        "opcoes": [
+          "等",
+          "找",
+          "让"
+        ],
+        "resposta": "等",
+        "pt": "Um momento: 请等一下"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "喂，是403号宿舍吗？",
+            "pinyin": "Wéi, shì sì líng sān hào sùshè ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "是啊，您找谁？",
+            "pinyin": "Shì a, nín zhǎo shéi?"
+          },
+          {
+            "quem": "A",
+            "texto": "王小云在吗？",
+            "pinyin": "Wáng Xiǎoyún zài ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "她不在。",
+            "pinyin": "Tā bú zài."
+          },
+          {
+            "quem": "A",
+            "texto": "请问，她家的电话___是多少？",
+            "pinyin": "Qǐngwèn, tā jiā de diànhuà hàomǎ shì duōshao?"
+          }
+        ],
+        "opcoes": [
+          "号码",
+          "房子",
+          "事儿"
+        ],
+        "resposta": "号码",
+        "pt": "Número de telefone: 电话号码"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "星期天你有时间吗？",
+            "pinyin": "Xīngqītiān nǐ yǒu shíjiān ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "我有时间。",
+            "pinyin": "Wǒ yǒu shíjiān."
+          },
+          {
+            "quem": "A",
+            "texto": "我想___你吃饭。",
+            "pinyin": "Wǒ xiǎng qǐng nǐ chīfàn."
+          }
+        ],
+        "opcoes": [
+          "请",
+          "让",
+          "给"
+        ],
+        "resposta": "请",
+        "pt": "Convite: 请…吃饭"
+      },
+      {
+        "linhas": [
+          {
+            "quem": "A",
+            "texto": "白小姐，晚上我请你看电影，好吗？",
+            "pinyin": "Bái xiǎojiě, wǎnshang wǒ qǐng nǐ kàn diànyǐng, hǎo ma?"
+          },
+          {
+            "quem": "B",
+            "texto": "对不起，我晚上有点儿忙。",
+            "pinyin": "Duìbuqǐ, wǒ wǎnshang yǒudiǎnr máng."
+          },
+          {
+            "quem": "A",
+            "texto": "你___有时间？",
+            "pinyin": "Nǐ shénme shíhou yǒu shíjiān?"
+          }
+        ],
+        "opcoes": [
+          "什么时候",
+          "什么",
+          "怎么"
+        ],
+        "resposta": "什么时候",
+        "pt": "Quando: 什么时候"
+      }
+    ]
+  },
+  {
+    "id": "c13-leitura",
+    "capitulo": "cap13",
+    "ordem": 6,
+    "tipo": "leitura",
+    "titulo": "Leitura: V ou F",
+    "resumo": "A carta do Ma Dawei pra Xiaoyanzi, em oito afirmações",
+    "origem": "Livro · p. 225 阅读与复述 Reading Comprehension",
+    "opcoes": [
+      "V",
+      "F"
+    ],
+    "leitura": {
+      "texto": "亲爱的小燕子：\n你好吗？我很想你。\n星期三我得了感冒，头疼，嗓子有点儿发炎，还有点儿发烧。可是现在我好了。\n我想跟你说一件事儿。小燕子，我很喜欢你。我想让你常常来看我，跟我一起听音乐，喝咖啡。可是我住的宿舍太小，也不方便。我想租一套房子，有厨房，有厕所。我请宋华帮助我找房子。\n星期六我和宋华一起去了家美租房公司，我们看了一套房子，房子很好，很大，有厨房、厕所。宋华给陆雨平打了一个电话，问他我们应该怎么办。真巧，家美租房公司的经理是陆雨平的朋友。"
+    },
+    "glossario": [
+      {
+        "hanzi": "亲爱",
+        "pinyin": "qīn'ài",
+        "pt": "querido"
+      },
+      {
+        "hanzi": "想",
+        "pinyin": "xiǎng",
+        "pt": "sentir falta"
+      },
+      {
+        "hanzi": "方便",
+        "pinyin": "fāngbiàn",
+        "pt": "prático"
+      },
+      {
+        "hanzi": "巧",
+        "pinyin": "qiǎo",
+        "pt": "coincidência"
+      },
+      {
+        "hanzi": "小燕子",
+        "pinyin": "Xiǎoyànzi",
+        "pt": "Xiaoyanzi"
+      }
+    ],
+    "itens": [
+      {
+        "afirmacao": "马大为星期三得了感冒。",
+        "resposta": "V",
+        "pinyin": "Mǎ Dàwéi xīngqīsān dé le gǎnmào.",
+        "pt": "O Ma Dawei pegou gripe na quarta.",
+        "por": "星期三我得了感冒"
+      },
+      {
+        "afirmacao": "马大为现在还发烧。",
+        "resposta": "F",
+        "pinyin": "Mǎ Dàwéi xiànzài hái fāshāo.",
+        "pt": "O Ma Dawei ainda está com febre.",
+        "por": "可是现在我好了。"
+      },
+      {
+        "afirmacao": "马大为很喜欢小燕子。",
+        "resposta": "V",
+        "pinyin": "Mǎ Dàwéi hěn xǐhuan Xiǎoyànzi.",
+        "pt": "O Ma Dawei gosta muito da Xiaoyanzi.",
+        "por": "小燕子，我很喜欢你。"
+      },
+      {
+        "afirmacao": "马大为的宿舍很大，很方便。",
+        "resposta": "F",
+        "pinyin": "Mǎ Dàwéi de sùshè hěn dà, hěn fāngbiàn.",
+        "pt": "O quarto do Ma Dawei é grande e prático.",
+        "por": "可是我住的宿舍太小，也不方便。"
+      },
+      {
+        "afirmacao": "马大为想租一套有厨房和厕所的房子。",
+        "resposta": "V",
+        "pinyin": "Mǎ Dàwéi xiǎng zū yí tào yǒu chúfáng hé cèsuǒ de fángzi.",
+        "pt": "O Ma Dawei quer alugar um apartamento com cozinha e banheiro.",
+        "por": "我想租一套房子，有厨房，有厕所。"
+      },
+      {
+        "afirmacao": "星期天他们去了租房公司。",
+        "resposta": "F",
+        "pinyin": "Xīngqītiān tāmen qù le zū fáng gōngsī.",
+        "pt": "Eles foram à imobiliária no domingo.",
+        "por": "星期六我和宋华一起去了家美租房公司"
+      },
+      {
+        "afirmacao": "宋华给陆雨平打了一个电话。",
+        "resposta": "V",
+        "pinyin": "Sòng Huá gěi Lù Yǔpíng dǎ le yí ge diànhuà.",
+        "pt": "O Song Hua ligou pro Lu Yuping.",
+        "por": "宋华给陆雨平打了一个电话"
+      },
+      {
+        "afirmacao": "租房公司的经理是宋华的朋友。",
+        "resposta": "F",
+        "pinyin": "Zū fáng gōngsī de jīnglǐ shì Sòng Huá de péngyou.",
+        "pt": "O gerente da imobiliária é amigo do Song Hua.",
+        "por": "家美租房公司的经理是陆雨平的朋友。"
+      }
+    ]
+  },
+  {
+    "id": "c13-corrigir",
+    "capitulo": "cap13",
+    "ordem": 7,
+    "tipo": "corrigir",
+    "titulo": "Corrija as frases",
+    "resumo": "Onze frases: 了 e 没有, 很多, 这儿, 的, 位, 套 e 让",
+    "origem": "Livro · pp. 216–228 注释 e 语法",
+    "itens": [
+      {
+        "errada": "我们不看了房子。",
+        "respostas": [
+          "我们没有看房子。",
+          "我们没看房子。"
+        ],
+        "pinyin": "Wǒmen méiyǒu kàn fángzi.",
+        "nota": "O que não aconteceu: 没有, sem 了."
+      },
+      {
+        "errada": "我们没有找了经理。",
+        "respostas": [
+          "我们没有找经理。",
+          "我们没找经理。"
+        ],
+        "pinyin": "Wǒmen méiyǒu zhǎo jīnglǐ.",
+        "nota": "Com 没有, o 了 some."
+      },
+      {
+        "errada": "你们看不看了房子？",
+        "respostas": [
+          "你们看没看房子？",
+          "你们看了房子没有？"
+        ],
+        "pinyin": "Nǐmen kàn méi kàn fángzi?",
+        "nota": "No passado: V + 没 + V."
+      },
+      {
+        "errada": "我吃了多中药。",
+        "respostas": [
+          "我吃了很多中药。"
+        ],
+        "pinyin": "Wǒ chī le hěn duō zhōngyào.",
+        "nota": "多 sozinho não vai antes do substantivo: 很多."
+      },
+      {
+        "errada": "她不能常来我。",
+        "respostas": [
+          "她不能常来我这儿。"
+        ],
+        "pinyin": "Tā bù néng cháng lái wǒ zhèr.",
+        "nota": "Depois de 来, um lugar: 我这儿."
+      },
+      {
+        "errada": "我想租一套有厨房房子。",
+        "respostas": [
+          "我想租一套有厨房的房子。"
+        ],
+        "pinyin": "Wǒ xiǎng zū yí tào yǒu chúfáng de fángzi.",
+        "nota": "A ação que descreve pede 的."
+      },
+      {
+        "errada": "过去他常常来了看我。",
+        "respostas": [
+          "过去他常常来看我。"
+        ],
+        "pinyin": "Guòqù tā chángcháng lái kàn wǒ.",
+        "nota": "Costume no passado não leva 了."
+      },
+      {
+        "errada": "喂，哪一个啊？",
+        "respostas": [
+          "喂，哪一位啊？"
+        ],
+        "pinyin": "Wéi, nǎ yí wèi a?",
+        "nota": "Ao telefone, o educado é 位."
+      },
+      {
+        "errada": "我想找一件房子。",
+        "respostas": [
+          "我想找一套房子。"
+        ],
+        "pinyin": "Wǒ xiǎng zhǎo yí tào fángzi.",
+        "nota": "Apartamento: 一套房子."
+      },
+      {
+        "errada": "妈妈让她不喝咖啡。",
+        "respostas": [
+          "妈妈不让她喝咖啡。"
+        ],
+        "pinyin": "Māma bú ràng tā hē kāfēi.",
+        "nota": "O 不 vai antes do 让."
+      },
+      {
+        "errada": "他得了感冒，明天不可以来上课。",
+        "respostas": [
+          "他得了感冒，明天不会来上课。",
+          "他得了感冒，明天不能来上课。"
+        ],
+        "pinyin": "Tā dé le gǎnmào, míngtiān bú huì lái shàngkè.",
+        "nota": "Possibilidade: 不会 (ou 不能, não consegue). 不可以 é proibição."
+      }
+    ]
+  },
+  {
+    "id": "c13-ler-1",
+    "capitulo": "cap13",
+    "ordem": 8,
+    "tipo": "ler",
+    "titulo": "Leia: aconteceu ou não",
+    "resumo": "Vinte e seis locuções com 了, V没V e 这儿 / 那儿",
+    "origem": "Livro · p. 221 熟读下列词组 (1)–(3)",
+    "itens": [
+      {
+        "texto": "看了一套房子",
+        "pinyin": "kàn le yí tào fángzi",
+        "pt": "viu um apartamento"
+      },
+      {
+        "texto": "认识了一位教授",
+        "pinyin": "rènshi le yí wèi jiàoshòu",
+        "pt": "conheceu um professor"
+      },
+      {
+        "texto": "买了两斤香蕉",
+        "pinyin": "mǎi le liǎng jīn xiāngjiāo",
+        "pt": "comprou dois jin de banana"
+      },
+      {
+        "texto": "找了两块钱",
+        "pinyin": "zhǎo le liǎng kuài qián",
+        "pt": "deu dois yuan de troco"
+      },
+      {
+        "texto": "说了一件事",
+        "pinyin": "shuō le yí jiàn shì",
+        "pt": "contou uma coisa"
+      },
+      {
+        "texto": "送了一张光盘",
+        "pinyin": "sòng le yì zhāng guāngpán",
+        "pt": "deu um CD de presente"
+      },
+      {
+        "texto": "参加了一个聚会",
+        "pinyin": "cānjiā le yí ge jùhuì",
+        "pt": "foi a uma festa"
+      },
+      {
+        "texto": "喝了红葡萄酒",
+        "pinyin": "hē le hóng pútaojiǔ",
+        "pt": "bebeu vinho tinto"
+      },
+      {
+        "texto": "找没找",
+        "pinyin": "zhǎo méi zhǎo",
+        "pt": "procurou ou não"
+      },
+      {
+        "texto": "租没租",
+        "pinyin": "zū méi zū",
+        "pt": "alugou ou não"
+      },
+      {
+        "texto": "等没等",
+        "pinyin": "děng méi děng",
+        "pt": "esperou ou não"
+      },
+      {
+        "texto": "买没买",
+        "pinyin": "mǎi méi mǎi",
+        "pt": "comprou ou não"
+      },
+      {
+        "texto": "看没看",
+        "pinyin": "kàn méi kàn",
+        "pt": "viu ou não"
+      },
+      {
+        "texto": "问没问",
+        "pinyin": "wèn méi wèn",
+        "pt": "perguntou ou não"
+      },
+      {
+        "texto": "来没来",
+        "pinyin": "lái méi lái",
+        "pt": "veio ou não"
+      },
+      {
+        "texto": "上课没上课",
+        "pinyin": "shàngkè méi shàngkè",
+        "pt": "teve aula ou não"
+      },
+      {
+        "texto": "休息没休息",
+        "pinyin": "xiūxi méi xiūxi",
+        "pt": "descansou ou não"
+      },
+      {
+        "texto": "起床没起床",
+        "pinyin": "qǐchuáng méi qǐchuáng",
+        "pt": "levantou ou não"
+      },
+      {
+        "texto": "锻炼没锻炼",
+        "pinyin": "duànliàn méi duànliàn",
+        "pt": "se exercitou ou não"
+      },
+      {
+        "texto": "帮助没帮助",
+        "pinyin": "bāngzhù méi bāngzhù",
+        "pt": "ajudou ou não"
+      },
+      {
+        "texto": "这儿",
+        "pinyin": "zhèr",
+        "pt": "aqui"
+      },
+      {
+        "texto": "他那儿",
+        "pinyin": "tā nàr",
+        "pt": "lá onde ele está"
+      },
+      {
+        "texto": "老师那儿",
+        "pinyin": "lǎoshī nàr",
+        "pt": "com o professor"
+      },
+      {
+        "texto": "我朋友那儿",
+        "pinyin": "wǒ péngyou nàr",
+        "pt": "na casa do meu amigo"
+      },
+      {
+        "texto": "我哥哥这儿",
+        "pinyin": "wǒ gēge zhèr",
+        "pt": "aqui com meu irmão"
+      },
+      {
+        "texto": "王经理那儿",
+        "pinyin": "Wáng jīnglǐ nàr",
+        "pt": "com o gerente Wang"
+      }
+    ]
+  },
+  {
+    "id": "c13-ler-2",
+    "capitulo": "cap13",
+    "ordem": 9,
+    "tipo": "ler",
+    "titulo": "Leia: talvez, classificadores e pedidos",
+    "resumo": "Vinte e duas locuções com 可能, 件, 间, 位, 让 e 请",
+    "origem": "Livro · p. 221 熟读下列词组 (4)–(6)",
+    "itens": [
+      {
+        "texto": "可能来",
+        "pinyin": "kěnéng lái",
+        "pt": "talvez venha"
+      },
+      {
+        "texto": "可能去",
+        "pinyin": "kěnéng qù",
+        "pt": "talvez vá"
+      },
+      {
+        "texto": "可能做",
+        "pinyin": "kěnéng zuò",
+        "pt": "talvez faça"
+      },
+      {
+        "texto": "不可能等",
+        "pinyin": "bù kěnéng děng",
+        "pt": "não deve esperar"
+      },
+      {
+        "texto": "不可能租",
+        "pinyin": "bù kěnéng zū",
+        "pt": "não deve alugar"
+      },
+      {
+        "texto": "可能不可能得",
+        "pinyin": "kěnéng bu kěnéng dé",
+        "pt": "será que pega?"
+      },
+      {
+        "texto": "一件事儿",
+        "pinyin": "yí jiàn shìr",
+        "pt": "uma coisa"
+      },
+      {
+        "texto": "一件工作",
+        "pinyin": "yí jiàn gōngzuò",
+        "pt": "um trabalho"
+      },
+      {
+        "texto": "这件衣服",
+        "pinyin": "zhè jiàn yīfu",
+        "pt": "esta roupa"
+      },
+      {
+        "texto": "那间厨房",
+        "pinyin": "nà jiān chúfáng",
+        "pt": "aquela cozinha"
+      },
+      {
+        "texto": "这间宿舍",
+        "pinyin": "zhè jiān sùshè",
+        "pt": "este quarto"
+      },
+      {
+        "texto": "这位小姐",
+        "pinyin": "zhè wèi xiǎojiě",
+        "pt": "esta moça"
+      },
+      {
+        "texto": "那位医生",
+        "pinyin": "nà wèi yīshēng",
+        "pt": "aquele médico"
+      },
+      {
+        "texto": "一位朋友",
+        "pinyin": "yí wèi péngyou",
+        "pt": "um amigo"
+      },
+      {
+        "texto": "一位经理",
+        "pinyin": "yí wèi jīnglǐ",
+        "pt": "um gerente"
+      },
+      {
+        "texto": "一位记者",
+        "pinyin": "yí wèi jìzhě",
+        "pt": "um repórter"
+      },
+      {
+        "texto": "让他帮助你",
+        "pinyin": "ràng tā bāngzhù nǐ",
+        "pt": "pedir que ele te ajude"
+      },
+      {
+        "texto": "让他去那儿",
+        "pinyin": "ràng tā qù nàr",
+        "pt": "mandar ele ir lá"
+      },
+      {
+        "texto": "让他写汉字",
+        "pinyin": "ràng tā xiě Hànzì",
+        "pt": "fazer ele escrever caracteres"
+      },
+      {
+        "texto": "请他们吃饭",
+        "pinyin": "qǐng tāmen chīfàn",
+        "pt": "convidá-los pra comer"
+      },
+      {
+        "texto": "请小姐喝咖啡",
+        "pinyin": "qǐng xiǎojiě hē kāfēi",
+        "pt": "convidar a moça pra um café"
+      },
+      {
+        "texto": "请我朋友教我",
+        "pinyin": "qǐng wǒ péngyou jiāo wǒ",
+        "pt": "pedir ao meu amigo que me ensine"
+      }
+    ]
   }
 ]
