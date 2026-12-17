@@ -434,13 +434,10 @@ function renderTabela() {
   renderBarra();
   const linhas = ordenar(filtradas());
   S.visiveis = linhas;
-  // Os sentidos vão logo embaixo da principal (e no grupo dela), não soltos. Sentido cuja
-  // principal ficou de fora do filtro aparece sozinho, com a etiqueta.
-  const naLista = new Set(linhas.map(c => c.id)), filhos = new Map();
-  linhas.forEach(c => { const p = principalDe(c); if (p && naLista.has(p)) { if (!filhos.has(p)) filhos.set(p, []); filhos.get(p).push(c); } });
-  const blocos = linhas.filter(c => !(principalDe(c) && naLista.has(principalDe(c))))
-    .map(c => [c].concat((filhos.get(c.id) || []).sort((a, b) => ordemFonte(a.fonte) - ordemFonte(b.fonte))));
-  const bloco = b => b.map((c, i) => linha(c, cols, i > 0)).join('');
+  // Cada sentido fica no próprio capítulo, como linha normal: a coluna Sentidos já
+  // avisa que há outro, e a gaveta mostra todos.
+  const blocos = linhas.map(c => [c]);
+  const bloco = b => linha(b[0], cols);
   const cols = colunasVisiveis();
   const span = cols.length + (S.admin ? 1 : 0);
   // cabeçalho
@@ -476,15 +473,11 @@ function renderTabela() {
   } else h = blocos.map(bloco).join('');
   $('tbody').innerHTML = h;
 }
-function linha(c, cols, sub) {
-  const on = S.sel.has(c.id), p = principalDe(c), pc = p && S.porId[p];
-  // sentido embaixo da principal: a seta; solto (principal fora do filtro): a etiqueta
-  const marca = sub ? '<span class="sub-seta" title="Outro sentido de ' + esc(pc ? pc.hanzi + ' · ' + pc.pt : '') + '">↳</span>'
-    : p ? ' <span class="bd bd-n" title="Sentido de ' + esc(pc ? pc.hanzi + ' · ' + pc.pt : p) + '">sentido</span>' : '';
-  return '<tr class="l' + (on ? ' sel-on' : '') + (sub ? ' sub' : '') + '" data-act="abrir" data-id="' + esc(c.id) + '">' +
+function linha(c, cols) {
+  const on = S.sel.has(c.id);
+  return '<tr class="l' + (on ? ' sel-on' : '') + '" data-act="abrir" data-id="' + esc(c.id) + '">' +
     (S.admin ? '<td class="chk" data-act="sel"><input type="checkbox" data-act="sel" data-id="' + esc(c.id) + '"' + (on ? ' checked' : '') + '></td>' : '') +
-    cols.map((k, i) => '<td' + (k.align === 'right' ? ' style="text-align:right"' : '') + '>' +
-      (i === 0 && sub ? marca : '') + k.render(c) + (i === 0 && !sub ? marca : '') + '</td>').join('') + '</tr>';
+    cols.map(k => '<td' + (k.align === 'right' ? ' style="text-align:right"' : '') + '>' + k.render(c) + '</td>').join('') + '</tr>';
 }
 
 // ── render: histórico ────────────────────────────────────────
@@ -748,7 +741,7 @@ function comoFunciona() {
       item('Mudar várias de uma vez', 'Marque as caixinhas à esquerda e use “Mudar livro / capítulo” ou “Mudar tema” na faixa da contagem.'),
       item('Nova carta', 'Cria a carta no banco. O id sai do pinyin e não muda depois: é a chave do progresso de quem estuda e do arquivo de áudio.'),
       item('Tirar do app', 'A carta some para todo mundo, mas não é apagada: o progresso e o registro ficam, e “Voltar pro app” desfaz.'),
-      item('Sentidos', 'Um 汉字 com mais de um sentido (在: estar, cap. 5; em, cap. 10) é uma carta por sentido. Na edição da carta, “+ sentido” cria o extra, “Juntar” liga uma carta de mesmo 汉字 que já existe, e “Separar” desfaz. Na lista, os sentidos aparecem logo embaixo da carta principal.'),
+      item('Sentidos', 'Um 汉字 com mais de um sentido (在: estar, cap. 5; em, cap. 10) é uma carta por sentido. Na edição da carta, “+ sentido” cria o extra, “Juntar” liga uma carta de mesmo 汉字 que já existe, e “Separar” desfaz. Na lista, cada sentido fica no seu capítulo, e a coluna Sentidos mostra quantos a palavra tem.'),
       item('Livros', 'O cadastro dos livros do curso: nome, sigla e ordem. Livro novo aparece no seletor de livro do app assim que tiver carta num capítulo dele.'),
       item('Histórico', 'Cada mudança feita aqui, com quem, quando, o antes e o depois.')
     ])) +
