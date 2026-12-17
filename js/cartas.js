@@ -17,7 +17,7 @@ function cartasBase() { return cards.filter(c => ehFrase(c) === (cartasTipo === 
 function cartasFiltradas() {
   return cartasBase().filter(c =>
     (!cartasTemas.length || cartasTemas.includes(c.deck)) &&
-    (!cartasOrigens.length || cartasOrigens.includes(origemDe(c))) &&
+    naOrigem(c, cartasOrigens) &&
     noNivelHSK(c, cartasHSK));
 }
 function filtroLigado() { return cartasTemas.length > 0 || cartasOrigens.length > 0 || cartasHSK.length > 0; }
@@ -288,6 +288,10 @@ function abreCartaGaveta(id) {
     ['Data da aula', dataAula],
     ['Na rotação', foraDaRotacao(c) ? (bloq ? 'Não — ' + esc(bloq) + ' está desligada' : 'Não') : 'Sim']]));
   if (c.nota) h += secaoGaveta('Nota', '', '<div class="gtexto">' + esc(c.nota) + '</div>');
+  // os sentidos: na lista de cartas todos aparecem (é o deck, não uma sessão), cada um com o capítulo
+  if (c.sentidos && c.sentidos.length) h += secaoGaveta('Sentidos', c.sentidos.length + 1, camposGaveta(
+    [c].concat(c.sentidos).map((s, i) => ['Sentido ' + (i + 1) + ' · ' + origemLabel(origemDe(s)),
+      esc(s.pt) + (s.pinyin !== c.pinyin ? ' (' + esc(s.pinyin) + ')' : '')])));
   const ideias = ideogramasDaCarta(c);
   if (ideias.length) h += secaoGaveta('De que é feito cada 汉字', ideias.length, '<div class="ideias">' + htmlIdeogramas(c) + '</div>');
   corpo.innerHTML = h;

@@ -208,7 +208,7 @@ async function pushFav() {
 function favoritasDaSessao() {
   return deckAtual().filter(c => isFav(c.id) && !foraDaRotacao(c) &&
     (!settings.decks.length || settings.decks.includes(c.deck)) &&
-    (!settings.origens.length || settings.origens.includes(origemDe(c))) &&
+    naOrigem(c, settings.origens) &&
     noNivelHSK(c, settings.hsk));
 }
 
@@ -312,21 +312,21 @@ async function loadCards() {
       const prazo = cached && cached.length ? setTimeout(() => ctrl.abort(), 4000) : null;
       const todas = await sbTodas('cards?select=*&deleted=eq.false&order=created_at.asc,id.asc', { signal: ctrl.signal });
       clearTimeout(prazo);
-      cards = todas;
-      save(K.cards, cards);
+      cards = separaSentidos(todas);
+      save(K.cards, todas);   // cru: a separação é refeita a cada carga
       dataSource = 'supabase';
       cartasEm = Date.now();
       return;
     } catch (e) {
-      if (cached && cached.length) { cards = cached; dataSource = 'cache'; return; }
+      if (cached && cached.length) { cards = separaSentidos(cached); dataSource = 'cache'; return; }
     }
   } else if (cached && cached.length) {
-    cards = cached; dataSource = 'cache-noconfig'; return;
+    cards = separaSentidos(cached); dataSource = 'cache-noconfig'; return;
   }
   try {
     const r = await fetch('./seed/seed_cards.json');
     // o banco já entrega sem as tiradas (deleted=eq.false); o JSON cru precisa do mesmo corte
-    cards = (await r.json()).filter(c => !c.deleted);
+    cards = separaSentidos((await r.json()).filter(c => !c.deleted));
     dataSource = 'seed';
   } catch (e) {
     cards = []; dataSource = 'vazio';

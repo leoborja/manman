@@ -149,7 +149,7 @@ function cartasDaPauta(p) {
     // capítulo OU tema: "Cap. 2 + Comida" é tudo do 2 e toda a Comida. Sem nada marcado
     // e com a ⭐, são todas as favoritas.
     const o = new Set(p.origens || []), t = new Set(p.temas || []);
-    const doRecorte = (!o.size && !t.size) ? base : base.filter(c => o.has(origemDe(c)) || t.has(c.deck));
+    const doRecorte = (!o.size && !t.size) ? base : base.filter(c => origensDaCarta(c).some(x => o.has(x)) || t.has(c.deck));
     lista = doRecorte.filter(vence).sort(porDue)
       .concat(shuffle(doRecorte.filter(c => !srs[c.id])))
       .concat(shuffle(doRecorte.filter(c => srs[c.id] && !vence(c))));
