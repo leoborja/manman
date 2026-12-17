@@ -116,11 +116,11 @@ function hskLabel(n) { return 'HSK ' + n; }
 // Os capítulos primeiro, pelo número (o cap10 depois do cap9, não do cap1); depois as de
 // fora do livro na ordem de ORIGEM_FIM; o que ninguém previu; e 'fora' por último.
 function ordemOrigem(o) {
-  const m = /^cap(\d+)$/.exec(o);
-  if (m) return +m[1];
-  if (o === 'fora') return 3000;
+  const c = capDe(o);
+  if (c) return livroInfo(c.livro).ordem * 1000 + c.n;   // livro a livro, capítulo a capítulo
+  if (o === 'fora') return 300000;
   const i = ORIGEM_FIM.indexOf(o);
-  return i < 0 ? 2000 : 1000 + i;
+  return i < 0 ? 200000 : 100000 + i;
 }
 // Origens presentes na base. A base é parâmetro porque a tela de Estudar só quer as do
 // tipo escolhido (origem que só tem palavra não pode virar opção de frase), e a aba
@@ -131,8 +131,9 @@ function opcoesOrigem(base) {
 }
 function origemLabel(o) {
   if (o === 'todas') return 'Todas';
-  const m = /^cap(\d+)$/.exec(o);
-  if (m) return 'Cap. ' + m[1];
+  const c = capDe(o);
+  // com um livro só, "Cap. 3"; com dois, cada capítulo diz de qual livro é
+  if (c) return (livrosNoDeck().length > 1 ? livroInfo(c.livro).sigla + ' · ' : '') + 'Cap. ' + c.n;
   return ORIGEM_LABELS[o] || (o.charAt(0).toUpperCase() + o.slice(1));
 }
 // o filtro, mais as ⭐ favoritas que ele deixou de fora

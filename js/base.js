@@ -62,6 +62,35 @@ const ORIGEM_LABELS = { caractere: 'Caractere', 'extra-aula': 'Extras da aula',
 // ele sai daqui e vai pro capítulo. Por isso fica logo depois dos capítulos, e não junto
 // das outras três — elas dizem DE ONDE a carta veio, esta diz que ela ainda não tem lugar.
 const ORIGEM_FIM = ['caractere', 'extra-aula', 'hsk1', 'hsk2', 'hsk3', 'duolingo', 'treino']; // depois dos capítulos, nesta ordem
+// Mais de um livro. O Livro 1 (o de sempre) é `cap3`, sem prefixo — é o que as cartas, a
+// teoria, as folhas, as histórias e o iPhone já usam, e nada disso precisa mudar. Livro
+// novo leva o id na frente: `npcr2-cap3`. A lista dos livros (nome e sigla) mora na
+// tabela `livros` do banco, que o backoffice edita; esta é a cópia de quando o banco não
+// responde (ou ainda não tem a tabela). Ver "Livros" no CLAUDE.md.
+const LIVRO_PADRAO = 'npcr1';
+const K_LIVROS = 'manman.livros.v1';
+const LIVROS_BASE = [{ id: LIVRO_PADRAO, nome: 'New Practical Chinese Reader 1', sigla: 'Livro 1', ordem: 1 }];
+let livros = load(K_LIVROS, null) || LIVROS_BASE;
+// 'cap3' → { livro: 'npcr1', n: 3 }; 'npcr2-cap3' → { livro: 'npcr2', n: 3 }; o resto → null
+function capDe(fonte) {
+  const m = /^(?:([a-z0-9]+)-)?cap(\d+)$/.exec(fonte || '');
+  return m ? { livro: m[1] || LIVRO_PADRAO, n: +m[2] } : null;
+}
+function fonteDoCap(livro, n) { return (livro === LIVRO_PADRAO ? '' : livro + '-') + 'cap' + n; }
+function livroInfo(id) {
+  return livros.find(l => l.id === id) || { id, nome: id, sigla: id.toUpperCase(), ordem: 99 };
+}
+// Os livros que têm capítulo no deck, na ordem. Com um só (hoje), nenhuma tela fala em
+// livro: o rótulo continua "Cap. 3" e o seletor do Curso não aparece.
+let livrosNoDeckMemo = null;
+function livrosNoDeck() {
+  const chave = (typeof cards !== 'undefined' ? cards.length : 0) + '|' + livros.length;
+  if (livrosNoDeckMemo && livrosNoDeckMemo.chave === chave) return livrosNoDeckMemo.lista;
+  const ids = new Set((typeof cards !== 'undefined' ? cards : []).map(c => capDe(c.fonte)).filter(Boolean).map(c => c.livro));
+  const lista = [...ids].map(livroInfo).sort((a, b) => a.ordem - b.ordem || a.id.localeCompare(b.id));
+  livrosNoDeckMemo = { chave, lista };
+  return lista;
+}
 // Uma frase É uma carta: mesmos campos, mesmo SRS, mesma sincronização, mesma meta de
 // 30. O que separa as duas é a FILA — o app nunca mistura, porque frase chega em bloco
 // (uma aula inteira de uma vez) e afogaria a sessão de vocabulário em cartas novas.

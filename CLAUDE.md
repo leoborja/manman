@@ -74,6 +74,15 @@ de uma linha, que o git não sabe mesclar. Os scripts têm uma trava (`tools/syn
 que barra justamente isso; se ela reclamar, a resposta é o `git pull --rebase`, nunca
 `MANMAN_SKIP_SYNC=1`.
 
+Depois do pull, traga o que foi mexido no backoffice (ver "Backoffice" mais abaixo):
+
+```bash
+source ~/.config/manman.env && python3 tools/puxa_cartas.py
+```
+
+Se ele trouxe alguma coisa, commite isso sozinho antes de começar o seu trabalho — o diff
+é o que o professor mudou, e merece um commit com nome próprio.
+
 ### 1. Editar `seed/seed_cards.json`
 
 É a **fonte de verdade** do deck. O banco é a cópia — editar pelo painel do Supabase é
@@ -140,6 +149,10 @@ Regras que importam:
   aparece na seção 汉字 (土, 可, 匕…) continua onde estava: lá o livro ensina a
   escrever, não uma palavra nova. Por isso o chip fica logo
   depois dos capítulos, antes de "Extras da aula". Na dúvida sobre de onde veio, pergunte ao Leo em vez de chutar.
+  **Outro livro:** o Livro 1 (*NPCR 1*) é `"cap3"`, sem prefixo. Livro novo leva o id dele
+  na frente: `"npcr2-cap3"`. O livro precisa existir na tabela `livros` (aba Livros do
+  backoffice, `supabase/livros.sql`), que dá o nome e a sigla que o app mostra; teoria,
+  folhas e o `escopo` das histórias usam o mesmo `npcr2-cap3`.
 - **`data_aula`** é o dia da aula em que a palavra entrou (`"2026-09-10"`). Fica como
   registro — não é mais filtro. Palavra que não veio de aula não leva.
 - **`nota`** é opcional e aparece no verso.
@@ -190,6 +203,10 @@ Sobe as cartas novas e atualiza as que mudaram (upsert por `id`). O caminho do `
 o de cada máquina: `~/.config/manman.env` é a convenção deste repositório (é o que os
 scripts citam quando a chave falta), mas quem já tem as variáveis em outro arquivo usa o
 seu — o que não pode é o arquivo morar dentro de `manman/`.
+
+Se ele parar com 🛑 "editada(s) no backoffice", é porque o banco tem edição que o JSON
+ainda não trouxe — subir assim desfaria essa edição. Rode o `tools/puxa_cartas.py`,
+confira o diff e rode o seed de novo.
 
 ### 3. Caractere novo? Fonte e traçados
 
@@ -368,6 +385,37 @@ Num trabalho de conteúdo os arquivos gerados **vão junto no commit** — os MP
 estar publicados no Pages, senão o `audio_url` que o passo 4 gravou no banco aponta pra
 404 no celular de todo mundo. (Ao contrário do trabalho de funcionalidade, onde arquivo
 gerado nunca entra no commit.)
+
+## Backoffice (`admin.html`)
+
+https://leoborja.github.io/manman/admin.html — a lista de todas as cartas do banco, com
+filtro, agrupar por capítulo/livro/tema e colunas, e a edição de cada uma (livro e
+capítulo, 汉字, pinyin, português, tema, nota). É por onde o professor parceiro reorganiza o
+deck sem mexer no git. Entra com a conta do app; **só grava quem está na tabela `admins`**
+do banco (o RLS barra o resto, a página só mostra "Só leitura").
+
+- **Grava direto no banco.** Quem abrir o app com internet já recebe. Cada mudança fica em
+  `cards_historico` (quem, quando, antes e depois) e aparece na aba Histórico.
+- **O JSON vem depois.** A carta editada ganha `editado_em`; o `tools/puxa_cartas.py`
+  reescreve no `seed_cards.json` só as linhas dessas cartas (e põe no fim as criadas lá),
+  levando o `editado_em` junto. O `seed.py` compara esse campo e **se recusa a subir** o
+  JSON enquanto o banco tiver edição mais nova — é o que impede o seed de desfazer o
+  trabalho do professor.
+- **Não escreva `editado_em` à mão.** Ele só serve de marca para essa comparação.
+- **O que o backoffice não faz:** fonte e traçados de 汉字 novo (passo 3) e áudio (passos
+  4 e 5). O editor avisa quando um caractere não está na fonte, e oferece desligar a
+  gravação quando o 汉字 ou o pinyin mudam (a gravação antiga não bate mais).
+- **Tirar do app** é `deleted = true`, como no JSON. Ninguém apaga carta pelo backoffice.
+
+Ligar o backoffice no banco é uma vez só: `supabase/fase3_backoffice.sql` no SQL Editor.
+Dar acesso a alguém (que já tenha conta no app), também no SQL Editor — e-mail nunca no
+repositório, que é público:
+
+```sql
+insert into admins (user_id, nome)
+select id, 'Nome' from auth.users where email = '<e-mail>'
+on conflict (user_id) do nothing returning *;
+```
 
 ## Nunca
 

@@ -227,7 +227,7 @@ function linhaDaProva(cap) {
 // fez fica embaixo com um travessão.
 let provasTurma = {};   // user → cap → tentativas
 function guardaProvaDaTurma(row) {
-  const m = /^prova:(cap\d+)$/.exec(row.card_id || ''); // os simulados do HSK também moram aqui; não são capítulo
+  const m = /^prova:((?:[a-z0-9]+-)?cap\d+)$/.exec(row.card_id || ''); // os simulados do HSK também moram aqui; não são capítulo
   if (!m || !row.user_name || row.user_name === 'convidado') return;
   const h = historicoDeProva(m[1], row.hab);
   if (h.length) (provasTurma[row.user_name] = provasTurma[row.user_name] || {})[m[1]] = h;
@@ -235,11 +235,11 @@ function guardaProvaDaTurma(row) {
 function renderProvasTurma() {
   const el = $('comp-provas');
   if (!el) return;
-  const caps = [...new Set(Object.values(provasTurma).flatMap(p => Object.keys(p)))].sort((a, b) => numCap(a) - numCap(b));
+  const caps = [...new Set(Object.values(provasTurma).flatMap(p => Object.keys(p)))].sort((a, b) => ordemOrigem(a) - ordemOrigem(b));
   if (!caps.length) { el.innerHTML = '<p class="vazio">Ninguém fez prova ainda. Ela fica no Curso, em cada capítulo.</p>'; return; }
   const gente = Object.keys(USERS).filter(u => u !== 'convidado');
   el.innerHTML = caps.map(cap => {
-    const nome = NOMES_CAP[numCap(cap)];
+    const nome = nomeDoCap(cap);
     const linhas = gente.map(u => [u, (provasTurma[u] || {})[cap] || []]).sort((a, b) => {
       const x = a[1][a[1].length - 1], y = b[1][b[1].length - 1];
       return x && y ? y.nota - x.nota : x ? -1 : y ? 1 : 0;

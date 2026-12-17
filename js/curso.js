@@ -31,6 +31,7 @@ const NOMES_CAP = {
 // — o formato da chave `exercicios` da tabela estado, a mesma do iPhone (js/estado.js)
 const K_EX = 'manman.ex.v2';
 const K_CURSO_CAP = 'manman.curso.cap';       // o capítulo aberto na faixa (do aparelho)
+const K_CURSO_LIVRO = 'manman.curso.livro';   // o livro da trilha, quando houver mais de um
 
 // ── o contrato de um tipo de folha ──────────────────────────
 // EX_TIPOS[tipo] = { icone: '🧩', montar(el, item, ex, api) }
@@ -59,13 +60,24 @@ async function loadExercicios() {
 function exerciciosDoCap(cap) {
   return exerciciosDB.filter(e => e.capitulo === cap && EX_TIPOS[e.tipo]).sort((a, b) => a.ordem - b.ordem);
 }
-function numCap(cap) { const m = /^cap(\d+)$/.exec(cap || ''); return m ? +m[1] : null; }
-// Só capítulos: os extras e o Duolingo não são fase de livro nenhum.
+function numCap(cap) { const c = capDe(cap); return c ? c.n : null; }
+// O nome da lição só existe para o Livro 1 (NOMES_CAP); livro novo mostra "Cap. N".
+function nomeDoCap(cap) { const c = capDe(cap); return c && c.livro === LIVRO_PADRAO ? NOMES_CAP[c.n] : null; }
+// O livro da trilha: o escolhido no seletor, se ainda tiver capítulo no deck; senão o
+// último da ordem que tem — livro novo entra quando a turma chega nele.
+function livroDoCurso() {
+  const ls = livrosNoDeck();
+  const salvo = localStorage.getItem(K_CURSO_LIVRO);
+  if (ls.some(l => l.id === salvo)) return salvo;
+  return ls.length ? ls[ls.length - 1].id : LIVRO_PADRAO;
+}
+// Só capítulos, e só do livro da trilha: os extras e o Duolingo não são fase de livro nenhum.
 function capitulosDoCurso() {
   const s = new Set(cards.map(c => c.fonte).filter(Boolean));
   teoriaDB.forEach(t => s.add(t.capitulo));
   exerciciosDB.forEach(e => s.add(e.capitulo));
-  return [...s].filter(c => numCap(c) !== null).sort((a, b) => numCap(a) - numCap(b));
+  const livro = livroDoCurso();
+  return [...s].filter(c => { const k = capDe(c); return k && k.livro === livro; }).sort((a, b) => numCap(a) - numCap(b));
 }
 // As cartas que contam pro círculo: sem as desligadas (não caem em rodada nenhuma, e com
 // elas o círculo nunca fecharia).
@@ -137,17 +149,23 @@ function renderCurso() {
   const caps = capitulosDoCurso();
   const cap = capituloAtual();
   if (!cap) { box.innerHTML = '<p class="vazio">Nenhum capítulo no deck ainda.</p>'; $('curso-faixa').innerHTML = ''; return; }
-  $('curso-faixa').innerHTML = caps.map(c => {
+  // Com mais de um livro, a faixa começa pelo seletor (o mesmo papel do menu "Livro 1"
+  // do iPhone). Com um só ele não aparece: escolher entre uma opção é ruído.
+  const ls = livrosNoDeck();
+  const seletor = ls.length > 1 ? '<select class="capchip livrosel" id="curso-livro" aria-label="Livro">' +
+    ls.map(l => '<option value="' + esc(l.id) + '"' + (l.id === livroDoCurso() ? ' selected' : '') + '>' + esc(l.sigla) + '</option>').join('') + '</select>' : '';
+  $('curso-faixa').innerHTML = seletor + caps.map(c => {
     const p = pecasDoCap(c);
     const f = p.total ? p.feitas / p.total : 0;
     // o chip diz o capítulo por extenso; o quanto ele já fechou é o filete embaixo
     return '<button class="capchip' + (c === cap ? ' active' : '') + (f >= 1 ? ' feito' : '') + '" data-cap="' + c + '" style="--f:' + Math.round(f * 100) + '%">' +
       (f >= 1 ? '✓ ' : '') + 'Cap. ' + numCap(c) + '</button>';
   }).join('');
-  $('curso-faixa').querySelectorAll('.capchip').forEach(b => b.onclick = () => {
+  if ($('curso-livro')) $('curso-livro').onchange = e => { localStorage.setItem(K_CURSO_LIVRO, e.target.value); renderCurso(); };
+  $('curso-faixa').querySelectorAll('button.capchip').forEach(b => b.onclick = () => {
     localStorage.setItem(K_CURSO_CAP, b.dataset.cap); renderCurso();
   });
-  const nome = NOMES_CAP[numCap(cap)];
+  const nome = nomeDoCap(cap);
   const lidas = load(uk(K_TEORIA_LIDA), {}), feitos = exFeitos(), parados = exParados();
   // Cada parte do capítulo num cartão seu, como as seções do Hoje: teoria, as cartas, as
   // folhas do professor e a prova. O título diz o quanto aquela parte já fechou.
@@ -338,6 +356,9 @@ exEstilo(`
 .capchip.feito{color:var(--ok);}
 .capchip.feito::after{background:var(--ok);}
 .capchip.active{border:2px solid var(--add);padding:0 11px;color:var(--txt);}
+.livrosel{color:var(--txt);padding-right:28px;appearance:none;-webkit-appearance:none;
+  background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='2.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 10px center;}
+.livrosel::after{display:none;}
 .capcard{display:flex;flex-direction:column;gap:2px;padding:18px;border-radius:var(--radius);background:var(--surface2);border:1px solid var(--line);}
 .capcard small{color:var(--mut);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.4px;}
 .capcard b{font-size:30px;font-weight:500;}
