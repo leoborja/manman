@@ -294,7 +294,7 @@ const SONS_CAP_MAX = 5;
 function sonsAteCap() {
   const v = parseInt(localStorage.getItem('manman.sons.ateCap') || '-1', 10);
   if (v >= 0) return v;
-  const caps = cards.map(c => /^cap(\d+)$/.exec(c.fonte || '')).filter(Boolean).map(m => +m[1]);
+  const caps = cards.map(c => capDe(c.fonte)).filter(c => c && c.livro === LIVRO_PADRAO).map(c => c.n);
   return Math.min(caps.length ? Math.max(...caps) : SONS_CAP_MAX, SONS_CAP_MAX);
 }
 function silabaDe(ini, fin) { return sonsDB.silabas.find(s => s.inicial === ini && s.final === fin); }

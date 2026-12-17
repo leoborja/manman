@@ -442,7 +442,7 @@ async function init() {
   renderModeUI();
   const peloEmail = await trataLinkDoEmail(); // abriu pelo link de "esqueci a senha"?
   await garanteToken(); // a sessão de ontem pode ter vencido: renova antes da primeira leitura
-  await Promise.all([loadCards(), loadStrokes(), loadDialogos(), loadConteudoIOS(), loadExercicios(), loadHSK(), loadSimulados()]);
+  await Promise.all([loadLivros(), loadCards(), loadStrokes(), loadDialogos(), loadConteudoIOS(), loadExercicios(), loadHSK(), loadSimulados()]);
   if (dataSource === 'seed' || dataSource === 'cache-noconfig') showBanner('info', 'Rodando com o deck local — Supabase ainda não configurado.');
   else if (dataSource === 'cache') showBanner('info', '📴 Sem conexão — usando as cartas salvas neste aparelho.');
   else if (dataSource === 'vazio') showBanner('error', 'Não consegui carregar nenhuma carta. Verifique a conexão e recarregue.');

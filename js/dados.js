@@ -288,6 +288,18 @@ async function sbTodas(consulta, opcoes) {
     if (pag.length < SB_PAGINA) return out;
   }
 }
+// A lista de livros (nome e sigla), da tabela `livros`. Sem rede ou sem a tabela, fica a
+// cópia salva — ou o Livro 1 do base.js. Nunca segura a abertura do app.
+async function loadLivros() {
+  if (!sbConfigured()) return;
+  try {
+    const ctrl = new AbortController();
+    const prazo = setTimeout(() => ctrl.abort(), 4000);
+    const l = await sbTodas('livros?select=id,nome,sigla,ordem&order=ordem.asc,id.asc', { signal: ctrl.signal });
+    clearTimeout(prazo);
+    if (l.length) { livros = l; save(K_LIVROS, l); }
+  } catch (e) { /* fica a cópia */ }
+}
 async function loadCards() {
   const cached = load(K.cards, null);
   if (sbConfigured()) {

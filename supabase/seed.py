@@ -9,6 +9,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools'))
 from sync_guard import exigir_atualizado  # noqa: E402
 import json
+import urllib.error
 import urllib.request
 
 exigir_atualizado()
@@ -43,6 +44,33 @@ def com_tags(c):
     if c.get("tipo") == "frase" and "frase" not in tags:
         tags.append("frase")
     return tags
+
+
+# O backoffice (admin.html) grava direto no banco e marca a carta com editado_em. Subir
+# um JSON que ainda não trouxe essa edição desfaria o trabalho do professor sem aviso —
+# o upsert sobrescreve tudo. Então: banco com edição que o JSON não tem, nada sobe.
+# Banco sem a coluna (fase 3 não rodou) responde 400 e a trava não se aplica.
+def trava_backoffice():
+    por_id = {c["id"]: c.get("editado_em") for c in cards}
+    req = urllib.request.Request(
+        URL + "/rest/v1/cards?select=id,hanzi,editado_em&editado_em=not.is.null&limit=10000",
+        headers={"apikey": KEY, "Authorization": "Bearer " + KEY})
+    try:
+        with urllib.request.urlopen(req) as r:
+            banco = json.load(r)
+    except urllib.error.HTTPError as e:
+        if e.code == 400:
+            return
+        raise
+    atras = [b for b in banco if por_id.get(b["id"]) != b["editado_em"]]
+    if atras:
+        lista = ", ".join(f"{b['id']} {b['hanzi']}" for b in atras[:10]) + (" …" if len(atras) > 10 else "")
+        sys.exit(f"🛑 {len(atras)} carta(s) editada(s) no backoffice que o seed_cards.json ainda não tem: {lista}\n"
+                 "   Rode antes: source ~/.config/manman.env && python3 tools/puxa_cartas.py\n"
+                 "   (e confira o diff — é o que o professor mudou).")
+
+
+trava_backoffice()
 
 cards = [dict({k: c.get(k, PADRAO.get(k)) for k in KEYS}, tags=com_tags(c)) for c in cards]
 
