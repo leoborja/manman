@@ -71,16 +71,23 @@ function faixasErro() {
     .map(n => ({ n, qtd: cardsComErro(n).filter(c => !foraDaRotacao(c)).length }))
     .filter(f => f.qtd);
 }
-// O português do verso. Carta com mais de um sentido liberado vira a lista "Sentido 1 ·
-// Cap. 5 / Sentido 2 · Cap. 10", com o pinyin quando ele muda (得 de / dé) e a nota do
-// sentido extra; com um só, é o pt de sempre.
-function htmlSentidos(card) {
+// O português e a nota do verso. Carta com mais de um sentido liberado vira um bloco por
+// sentido, cada um com o rótulo (Sentido 1 · Cap. 5), o significado, o pinyin quando ele
+// muda (得 de / dé) e a nota DELE — a nota da carta é a do Sentido 1. Com um sentido só, é
+// o pt e a nota de sempre; se a carta ainda tem sentido pra frente (no capítulo que a
+// pessoa não marcou), um aviso diz que ele existe e onde vem.
+function versoSentidos(card) {
   const lib = sentidosLiberados(card, settings.origens);
-  if (!lib.length) return esc(card.pt);
-  return [card].concat(lib).map((s, i) =>
+  if (!lib.length) {
+    const depois = (card.sentidos || []).filter(s => !lib.includes(s));
+    const aviso = depois.length ? '<div class="sentido-aviso">🔜 Este 汉字 tem ' + (depois.length > 1 ? depois.length + ' outros sentidos' : 'outro sentido') +
+      ', que vem ' + (depois.length > 1 ? 'nos ' : 'no ') + esc(depois.map(s => origemLabel(origemDe(s))).join(', ')) + '.</div>' : '';
+    return { pt: esc(card.pt), nota: esc(card.nota || '') + aviso };
+  }
+  return { nota: '', pt: [card].concat(lib).map((s, i) =>
     '<div class="sentido"><small>Sentido ' + (i + 1) + ' · ' + esc(origemLabel(origemDe(s))) +
     (i && s.pinyin !== card.pinyin ? ' · ' + pinyinColored(s.pinyin) : '') + '</small>' +
-    '<span>' + esc(s.pt) + '</span>' + (i && s.nota ? '<em>' + esc(s.nota) + '</em>' : '') + '</div>').join('');
+    '<span>' + esc(s.pt) + '</span>' + (s.nota ? '<em>' + esc(s.nota) + '</em>' : '') + '</div>').join('') };
 }
 // A origem de uma carta. Sem `fonte` ela cai em 'fora', pra aparecer num chip em vez de
 // sumir do filtro sem ninguém saber por quê.
@@ -428,8 +435,9 @@ function showCard(card) {
   renderBackHanzi(card, relampago);
   $('back-pinyin').innerHTML = pinyinColored(card.pinyin);
   $('back-lit').innerHTML = htmlLiteral(card);
-  $('back-pt').innerHTML = htmlSentidos(card);
-  $('back-nota').textContent = card.nota || '';
+  const verso = versoSentidos(card);
+  $('back-pt').innerHTML = verso.pt;
+  $('back-nota').innerHTML = verso.nota;
   // 🧩 de que é feito cada 汉字: no celular fecha a cada carta nova e abre pelo ⓘ ao
   // lado do 🔊; no computador tem espaço, então já vem aberto no verso e o ⓘ some
   mostraIdeias(card);

@@ -225,7 +225,10 @@ background:var(--surface2);font-size:18px;cursor:pointer;line-height:1;align-sel
 .pt-back{font-size:21px;font-weight:700;}
 .pt-back .sentido{display:flex;flex-direction:column;gap:1px;margin:6px 0;}
 .pt-back .sentido small{font-size:11px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.4px;}
-.pt-back .sentido em{font-size:13px;font-weight:400;font-style:normal;color:var(--mut);}
+.pt-back .sentido{margin:0;padding:10px 0;}
+.pt-back .sentido + .sentido{border-top:1px solid var(--line);}
+.pt-back .sentido em{font-size:13.5px;font-weight:400;font-style:normal;color:var(--mut);line-height:1.45;max-width:420px;margin:4px auto 0;}
+.sentido-aviso{margin:10px auto 0;padding:7px 12px;border-radius:10px;background:var(--surface2);border:1px dashed var(--line);font-size:12.5px;color:var(--mut);max-width:420px;}
 .nota{color:var(--mut);font-size:13.5px;line-height:1.45;max-width:420px;}
 .strokes{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;color:var(--txt);cursor:pointer;}
 .strokes svg{display:block;}
