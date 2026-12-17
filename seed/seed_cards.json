@@ -2658,5 +2658,6 @@
   {"id":"zhi-so","hanzi":"只","pinyin":"zhǐ","pt":"só / apenas","deck":"uteis","fonte":"hsk3","nota":"我只有一个 = só tenho um. Mesmo 汉字 do classificador 只 zhī, com outro tom","tags":["sentido-de:zhi-classificador"]},
   {"id":"zhang-crescer","hanzi":"长","pinyin":"zhǎng","pt":"crescer / chefe","deck":"verbos","fonte":"hsk3","nota":"长大 = crescer, 校长 = diretor. Lido cháng é comprido","tags":["sentido-de:chang-longo"]},
   {"id":"di-terra","hanzi":"地","pinyin":"dì","pt":"terra / chão","deck":"natureza","fonte":"hsk3","nota":"地上 = no chão, 地图 = mapa. Lido de é a partícula que faz advérbio","tags":["sentido-de:de-adverbio"]},
-  {"id":"dei-precisar","hanzi":"得","pinyin":"děi","pt":"ter que / precisar","deck":"verbos","fonte":"hsk3","nota":"我得走了 = tenho que ir. Coloquial. Lido de é a partícula de grau, lido dé é obter","tags":["sentido-de:de-grau"]}
+  {"id":"dei-precisar","hanzi":"得","pinyin":"děi","pt":"ter que / precisar","deck":"verbos","fonte":"hsk3","nota":"我得走了 = tenho que ir. Coloquial. Lido de é a partícula de grau, lido dé é obter","tags":["sentido-de:de-grau"]},
+  {"id":"dian-ponto","hanzi":"点","pinyin":"diǎn","pt":"ponto / um pouco / pedir (no restaurante)","deck":"uteis","fonte":"hsk2","nota":"点菜 = pedir a comida, 一点儿 = um pouco, 三点五 = 3,5. Com número de hora é o 点 de \"em ponto\"","tags":["sentido-de:dian-hora"]}
 ]
