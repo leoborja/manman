@@ -310,14 +310,35 @@ function renderContaNoPerfil() {
     h = '<div class="pf-conta"><span class="profileini">' + esc((c.nome || '?')[0].toUpperCase()) + '</span>' +
       '<span class="info"><b>' + esc(c.nome || '') + '</b><small>@' + esc(c.handle || '') + (c.email ? ' · ' + esc(c.email) : '') + '</small></span></div>';
     if (settings.user === c.userId) h += '<button class="modeopt" id="pf-legado"><span class="zhx">↺</span><span class="info"><b>Já usava o Mànmàn?</b><small>com o código que recebeu, o progresso de antes volta</small></span></button>';
+    if (adminDe(c.userId)) h += '<a class="modeopt" id="pf-admin" href="admin.html" style="text-decoration:none;color:inherit"><span class="zhx">⚙︎</span><span class="info"><b>Backoffice</b><small>editar cartas, capítulos e livros</small></span><span class="caret">▸</span></a>';
     h += '<button class="modeopt" id="pf-sair"><span class="zhx">⎋</span><span class="info"><b>Sair da conta</b><small>o que você estudou aqui fica guardado neste navegador</small></span></button>';
   } else {
     h = '<button class="modeopt" id="pf-entrar"><span class="zhx">→</span><span class="info"><b>Entrar ou criar conta</b><small>sem conta, o progresso fica só neste navegador e você não aparece na Turma</small></span></button>';
   }
   $('pf-conta').innerHTML = h;
   if ($('pf-sair')) $('pf-sair').onclick = sairDaConta;
+  if (c && sessaoAuth) confereAdmin(c.userId);
   if ($('pf-entrar')) $('pf-entrar').onclick = () => { $('perfilsheet').classList.remove('show'); mostraLogin(); };
   if ($('pf-legado')) $('pf-legado').onclick = () => { $('perfilsheet').classList.remove('show'); perfilNovo = null; cadastro = 'legado'; mostraLogin(); };
+}
+// O link do Backoffice só aparece pra quem é admin (tabela admins, ver
+// supabase/fase3_backoffice.sql). A resposta fica guardada pra folha abrir já com ele, e é
+// conferida de novo a cada abertura. Esconder o link é só conforto: quem manda é o RLS.
+const K_ADMIN = 'manman.admin.v1';
+function adminDe(userId) { try { return JSON.parse(localStorage.getItem(K_ADMIN) || '{}')[userId] === true; } catch (e) { return false; } }
+let conferindoAdmin = false;
+async function confereAdmin(userId) {
+  if (conferindoAdmin) return;
+  conferindoAdmin = true;
+  try {
+    const r = await fetch(HW_CONFIG.SUPABASE_URL + '/rest/v1/rpc/sou_admin', { method: 'POST', headers: Object.assign(sbHeaders(), { 'Content-Type': 'application/json' }), body: '{}' });
+    if (!r.ok) return;            // sem rede ou sem a função: fica o que estava guardado
+    const sim = (await r.json()) === true;
+    if (sim === adminDe(userId)) return;
+    const m = (() => { try { return JSON.parse(localStorage.getItem(K_ADMIN) || '{}'); } catch (e) { return {}; } })();
+    m[userId] = sim; localStorage.setItem(K_ADMIN, JSON.stringify(m));
+    if (settings.conta && settings.conta.userId === userId && $('perfilsheet').classList.contains('show')) renderContaNoPerfil();
+  } catch (e) { /* offline */ } finally { conferindoAdmin = false; }
 }
 // Na Turma, o nome de quem aparece: os quatro de antes pelo nome de sempre; conta nova
 // pelo nome do perfil (que só quem está logado consegue ler).
