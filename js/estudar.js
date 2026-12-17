@@ -71,23 +71,59 @@ function faixasErro() {
     .map(n => ({ n, qtd: cardsComErro(n).filter(c => !foraDaRotacao(c)).length }))
     .filter(f => f.qtd);
 }
-// O português e a nota do verso. Carta com mais de um sentido liberado vira um bloco por
-// sentido, cada um com o rótulo (Sentido 1 · Cap. 5), o significado, o pinyin quando ele
-// muda (得 de / dé) e a nota DELE — a nota da carta é a do Sentido 1. Com um sentido só, é
-// o pt e a nota de sempre; se a carta ainda tem sentido pra frente (no capítulo que a
-// pessoa não marcou), um aviso diz que ele existe e onde vem.
+// O português e a nota do verso. Carta com sentidos extras mostra UM sentido por vez, com
+// bolinhas embaixo pra ir pros lados — pode haver N, e um em cima do outro não cabe. Abre
+// no sentido do capítulo que a pessoa está estudando (filtrou o Cap. 10 → o "em" do 在).
+// Sentido de capítulo ainda não liberado vira um cadeado no lugar da bolinha: dá pra saber
+// que existe e onde vem, sem entregar o que é. Cada sentido traz o rótulo (Sentido 2 ·
+// Cap. 10), o pinyin quando ele muda (得 de / dé), o significado e a nota DELE — a nota da
+// carta é a do Sentido 1. Carta de um sentido só: o pt e a nota de sempre.
 function versoSentidos(card) {
+  if (!(card.sentidos || []).length) return { pt: esc(card.pt), nota: esc(card.nota || '') };
   const lib = sentidosLiberados(card, settings.origens);
-  if (!lib.length) {
-    const depois = (card.sentidos || []).filter(s => !lib.includes(s));
-    const aviso = depois.length ? '<div class="sentido-aviso">🔜 Este 汉字 tem ' + (depois.length > 1 ? depois.length + ' outros sentidos' : 'outro sentido') +
-      ', que vem ' + (depois.length > 1 ? 'nos ' : 'no ') + esc(depois.map(s => origemLabel(origemDe(s))).join(', ')) + '.</div>' : '';
-    return { pt: esc(card.pt), nota: esc(card.nota || '') + aviso };
-  }
-  return { nota: '', pt: [card].concat(lib).map((s, i) =>
-    '<div class="sentido"><small>Sentido ' + (i + 1) + ' · ' + esc(origemLabel(origemDe(s))) +
-    (i && s.pinyin !== card.pinyin ? ' · ' + pinyinColored(s.pinyin) : '') + '</small>' +
-    '<span>' + esc(s.pt) + '</span>' + (s.nota ? '<em>' + esc(s.nota) + '</em>' : '') + '</div>').join('') };
+  const todos = [card].concat(card.sentidos);
+  const aberto = s => s === card || lib.includes(s);
+  // o sentido de partida: o do capítulo mais adiantado entre os marcados; sem filtro, o 1
+  let ini = 0;
+  todos.forEach((s, i) => { if (aberto(s) && settings.origens.includes(origemDe(s))) ini = i; });
+  const slide = (s, i) => '<div class="sentido" data-i="' + i + '"' + (i === ini ? '' : ' hidden') + '><small>Sentido ' + (i + 1) + ' · ' +
+    esc(origemLabel(origemDe(s))) + (i && s.pinyin !== card.pinyin ? ' · ' + pinyinColored(s.pinyin) : '') + '</small>' +
+    '<span>' + esc(s.pt) + '</span>' + (s.nota ? '<em>' + esc(s.nota) + '</em>' : '') + '</div>';
+  const pontos = todos.map((s, i) => aberto(s)
+    ? '<button type="button" class="sent-pt' + (i === ini ? ' on' : '') + '" data-i="' + i + '" aria-label="Sentido ' + (i + 1) + '"></button>'
+    : '<span class="sent-cad" title="Sentido ' + (i + 1) + ': vem no ' + esc(origemLabel(origemDe(s))) + '">🔒</span>').join('');
+  return { nota: '', pt: '<div class="sentidos" id="sentidos">' + todos.map((s, i) => aberto(s) ? slide(s, i) : '').join('') +
+    '<div class="sent-pontos">' + pontos + '</div></div>' };
+}
+// As bolinhas e o arrastar pro lado trocam o sentido sem virar a carta
+function ligaSentidos() {
+  const box = $('sentidos');
+  if (!box) return;
+  const abertos = [...box.querySelectorAll('.sentido')].map(el => +el.dataset.i);
+  const vai = i => {
+    box.querySelectorAll('.sentido').forEach(el => { el.hidden = +el.dataset.i !== i; });
+    box.querySelectorAll('.sent-pt').forEach(b => b.classList.toggle('on', +b.dataset.i === i));
+  };
+  const atual = () => +box.querySelector('.sentido:not([hidden])').dataset.i;
+  const passo = d => { const k = abertos.indexOf(atual()) + d; if (k >= 0 && k < abertos.length) vai(abertos[k]); };
+  box.querySelectorAll('.sent-pt').forEach(b => b.onclick = e => { e.stopPropagation(); vai(+b.dataset.i); });
+  // A faixa das bolinhas inteira engole o toque: errar a bolinha por um pixel não pode
+  // desvirar a carta (o onclick do #fcard é o tapCard).
+  box.querySelector('.sent-pontos').onclick = e => e.stopPropagation();
+  // Arrastar pro lado (dedo ou mouse) troca o sentido. O soltar de um arrasto ainda gera
+  // um click, que chegaria ao tapCard e viraria a carta. Se o dedo saiu da caixa, esse
+  // click cai num ancestral dela, então quem o engole é o document, na captura, uma vez.
+  box.onpointerdown = e => {
+    const x0 = e.clientX;
+    window.addEventListener('pointerup', ev => {
+      const dx = ev.clientX - x0;
+      if (Math.abs(dx) < 30) return;
+      passo(dx < 0 ? 1 : -1);
+      const engole = c => { c.stopPropagation(); c.preventDefault(); };
+      document.addEventListener('click', engole, { capture: true, once: true });
+      setTimeout(() => document.removeEventListener('click', engole, { capture: true }), 400);
+    }, { once: true });
+  };
 }
 // A origem de uma carta. Sem `fonte` ela cai em 'fora', pra aparecer num chip em vez de
 // sumir do filtro sem ninguém saber por quê.
@@ -438,6 +474,7 @@ function showCard(card) {
   const verso = versoSentidos(card);
   $('back-pt').innerHTML = verso.pt;
   $('back-nota').innerHTML = verso.nota;
+  ligaSentidos();
   // 🧩 de que é feito cada 汉字: no celular fecha a cada carta nova e abre pelo ⓘ ao
   // lado do 🔊; no computador tem espaço, então já vem aberto no verso e o ⓘ some
   mostraIdeias(card);
