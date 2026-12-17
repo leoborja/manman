@@ -206,6 +206,17 @@ dl.campos dd { margin: 0; min-width: 0; word-break: break-word; }
 .lista-hist { margin: -12px; font-size: 12px; }
 .lista-hist > div { padding: 8px 12px; border-top: 1px solid hsl(var(--menu-border-300)); }
 .lista-hist > div:first-child { border-top: 0; }
+.sub-seta { color: hsl(var(--menu-text-400)); margin: 0 6px 0 4px; }
+tbody tr.l.sub td { padding-top: 5px; padding-bottom: 5px; }
+.sentidos { margin-top: 20px; }
+.sent-l { display: flex; align-items: center; gap: 8px; min-height: 24px; }
+.sent-n { flex-shrink: 0; width: 18px; height: 18px; border-radius: 9px; background: hsl(var(--menu-bg-300)); color: hsl(var(--menu-text-300));
+  font-size: 10px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; }
+.sent-tx { flex: 1; min-width: 0; }
+.sent-l .link { flex-shrink: 0; }
+.link-r { color: #B91C1C; }
+.sent-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; font-size: 12px; }
+.sent-novo { margin-top: 12px; border-radius: 8px; border: 1px dashed hsl(var(--menu-border-300)); padding: 12px; }
 .diff { margin-top: 4px; display: grid; grid-template-columns: 90px 1fr; gap: 2px 8px; }
 .diff del { color: #B91C1C; text-decoration: line-through; } .diff ins { color: #15803D; text-decoration: none; }
 @media (prefers-color-scheme: dark) { .diff del { color: #F87171; } .diff ins { color: #4ADE80; } }

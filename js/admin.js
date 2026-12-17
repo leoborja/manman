@@ -188,6 +188,25 @@ const DECK_LABELS = { saudacoes: 'Saudações', numeros: 'Números', pronomes: '
   interrogativos: 'Interrogativos', lugares: 'Lugares', classificadores: 'Classificadores' };
 const nomeDeck = d => d ? (DECK_LABELS[d] || d.charAt(0).toUpperCase() + d.slice(1)) : '—';
 const ehFrase = c => (c.tags || []).includes('frase');
+// Sentidos. Um 汉字 com mais de um sentido, ensinados em capítulos diferentes (在 "estar"
+// no cap. 5, "em" no cap. 10), é uma carta por sentido. A principal é a do sentido mais
+// antigo e fica como sempre foi; cada sentido extra é outra linha de `cards`, com o mesmo
+// 汉字, o próprio pt, pinyin e capítulo, e a tag `sentido-de:<id da principal>`. Formato
+// combinado com o iPhone e com a parte do aluno: não mudar.
+const SENTIDO = 'sentido-de:';
+const principalDe = c => { const t = (c.tags || []).find(x => x.startsWith(SENTIDO)); return t ? t.slice(SENTIDO.length) : null; };
+const sentidosDe = id => S.cards.filter(c => principalDe(c) === id && !c.deleted)
+  .sort((a, b) => ordemFonte(a.fonte) - ordemFonte(b.fonte) || cmp(a.id, b.id));
+const raizDe = c => { const p = principalDe(c); return p && S.porId[p] ? S.porId[p] : c; };
+const tagsSemSentido = c => (c.tags || []).filter(t => !t.startsWith(SENTIDO));
+// O id do sentido novo: o pinyin sem tom + a primeira palavra do português (zai-em)
+function idDeSentido(pinyin, pt) {
+  const base = slug(pinyin).replace(/-/g, '');
+  const w = slug(pt).split('-').filter(x => x.length > 1 && !['o', 'a', 'os', 'as', 'de', 'do', 'da', 'um', 'uma', 'e'].includes(x))[0] || 'sentido';
+  let id = base + '-' + w, n = 2;
+  while (S.porId[id]) id = base + '-' + w + '-' + n++;
+  return id;
+}
 const nomeTipo = c => ehFrase(c) ? 'Frase' : 'Palavra';
 function nomeAudio(c) {
   if (!c.audio_url) return 'Voz do aparelho';
@@ -399,6 +418,13 @@ function renderTabela() {
   renderBarra();
   const linhas = ordenar(filtradas());
   S.visiveis = linhas;
+  // Os sentidos vão logo embaixo da principal (e no grupo dela), não soltos. Sentido cuja
+  // principal ficou de fora do filtro aparece sozinho, com a etiqueta.
+  const naLista = new Set(linhas.map(c => c.id)), filhos = new Map();
+  linhas.forEach(c => { const p = principalDe(c); if (p && naLista.has(p)) { if (!filhos.has(p)) filhos.set(p, []); filhos.get(p).push(c); } });
+  const blocos = linhas.filter(c => !(principalDe(c) && naLista.has(principalDe(c))))
+    .map(c => [c].concat((filhos.get(c.id) || []).sort((a, b) => ordemFonte(a.fonte) - ordemFonte(b.fonte))));
+  const bloco = b => b.map((c, i) => linha(c, cols, i > 0)).join('');
   const cols = colunasVisiveis();
   const span = cols.length + (S.admin ? 1 : 0);
   // cabeçalho
@@ -423,33 +449,40 @@ function renderTabela() {
   else if (!linhas.length) h = '<tr><td class="vazio" colspan="' + span + '">Nenhuma carta com esses filtros.</td></tr>';
   else if (prefs.grupo && COL[prefs.grupo]) {
     const g = COL[prefs.grupo], grupos = new Map();
-    linhas.forEach(c => { const k = g.grupo(c) || '—'; if (!grupos.has(k)) grupos.set(k, []); grupos.get(k).push(c); });
-    const chaves = [...grupos.keys()].sort((a, b) => g.ordemGrupo ? g.ordemGrupo(grupos.get(a)[0]) - g.ordemGrupo(grupos.get(b)[0]) : cmp(a, b));
+    blocos.forEach(b => { const k = g.grupo(b[0]) || '—'; if (!grupos.has(k)) grupos.set(k, []); grupos.get(k).push(b); });
+    const chaves = [...grupos.keys()].sort((a, b) => g.ordemGrupo ? g.ordemGrupo(grupos.get(a)[0][0]) - g.ordemGrupo(grupos.get(b)[0][0]) : cmp(a, b));
     chaves.forEach(k => {
       const fechado = S.fechados.has(prefs.grupo + ':' + k), itens = grupos.get(k);
       h += '<tr class="grp" data-act="grp" data-k="' + esc(prefs.grupo + ':' + k) + '"><td colspan="' + span + '"><span class="g-in">' +
-        ic(fechado ? 'dir' : 'baixo') + esc(k) + '<span class="g-n">(' + fmtN(itens.length) + ')</span></span></td></tr>';
-      if (!fechado) h += itens.map(c => linha(c, cols)).join('');
+        ic(fechado ? 'dir' : 'baixo') + esc(k) + '<span class="g-n">(' + fmtN(itens.reduce((n, b) => n + b.length, 0)) + ')</span></span></td></tr>';
+      if (!fechado) h += itens.map(bloco).join('');
     });
-  } else h = linhas.map(c => linha(c, cols)).join('');
+  } else h = blocos.map(bloco).join('');
   $('tbody').innerHTML = h;
 }
-function linha(c, cols) {
-  const on = S.sel.has(c.id);
-  return '<tr class="l' + (on ? ' sel-on' : '') + '" data-act="abrir" data-id="' + esc(c.id) + '">' +
+function linha(c, cols, sub) {
+  const on = S.sel.has(c.id), p = principalDe(c), pc = p && S.porId[p];
+  // sentido embaixo da principal: a seta; solto (principal fora do filtro): a etiqueta
+  const marca = sub ? '<span class="sub-seta" title="Outro sentido de ' + esc(pc ? pc.hanzi + ' · ' + pc.pt : '') + '">↳</span>'
+    : p ? ' <span class="bd bd-n" title="Sentido de ' + esc(pc ? pc.hanzi + ' · ' + pc.pt : p) + '">sentido</span>' : '';
+  return '<tr class="l' + (on ? ' sel-on' : '') + (sub ? ' sub' : '') + '" data-act="abrir" data-id="' + esc(c.id) + '">' +
     (S.admin ? '<td class="chk" data-act="sel"><input type="checkbox" data-act="sel" data-id="' + esc(c.id) + '"' + (on ? ' checked' : '') + '></td>' : '') +
-    cols.map(k => '<td' + (k.align === 'right' ? ' style="text-align:right"' : '') + '>' + k.render(c) + '</td>').join('') + '</tr>';
+    cols.map((k, i) => '<td' + (k.align === 'right' ? ' style="text-align:right"' : '') + '>' +
+      (i === 0 && sub ? marca : '') + k.render(c) + (i === 0 && !sub ? marca : '') + '</td>').join('') + '</tr>';
 }
 
 // ── render: histórico ────────────────────────────────────────
 const CAMPOS_DIFF = [['hanzi', '汉字'], ['pinyin', 'Pinyin'], ['pt', 'Português'], ['fonte', 'Capítulo'], ['deck', 'Tema'], ['nota', 'Nota'],
-  ['data_aula', 'Data da aula'], ['tags', 'Tipo'], ['deleted', 'Situação'], ['audio_url', 'Áudio']];
+  ['data_aula', 'Data da aula'], ['tags', 'Tipo / sentido'], ['deleted', 'Situação'], ['audio_url', 'Áudio']];
 function mostraCampo(k, v) {
   if (k === 'audio_url') return v ? 'com áudio' : 'sem áudio';
   if (v == null || v === '') return '—';
   if (k === 'fonte') return nomeFonte(v);
   if (k === 'deck') return nomeDeck(v);
-  if (k === 'tags') return (v || []).includes('frase') ? 'Frase' : 'Palavra';
+  if (k === 'tags') {
+    const p = (v || []).find(t => t.startsWith(SENTIDO)), pc = p && S.porId[p.slice(SENTIDO.length)];
+    return ((v || []).includes('frase') ? 'Frase' : 'Palavra') + (p ? ' · sentido de ' + (pc ? pc.hanzi + ' ' + pc.pt : p.slice(SENTIDO.length)) : '');
+  }
   if (k === 'deleted') return v ? 'Fora do app' : 'No app';
   if (k === 'data_aula') return dataCurta(v);
   return String(v);
@@ -659,6 +692,7 @@ async function abreCarta(id) {
         ic('som').replace('<svg', '<svg width="14" height="14"') + 'Ouvir</button>' : '') + '</div></div>' +
     secao('Dados', '<div class="cartao">' + campos(dados) + '</div>') +
     (c.nota ? secao('Nota', '<p style="margin:0;font-size:14px;line-height:1.5">' + esc(c.nota) + '</p>') : '') +
+    secaoSentidosGaveta(c) +
     (temHist ? secao('Histórico', '<div class="cartao" id="g-hist"><span class="t400">Carregando…</span></div>') : '');
   gaveta(esc(c.hanzi) + ' <span class="t300" style="font-weight:400">· ' + esc(c.pinyin) + '</span>', acoes, etq, corpo);
   if (temHist) {
@@ -670,6 +704,19 @@ async function abreCarta(id) {
         '<span class="t400">Nenhuma mudança pelo backoffice. Antes dele, o que vale é o histórico do git do seed_cards.json.</span>';
     } catch (e) { if ($('g-hist')) $('g-hist').innerHTML = '<span class="erro-txt">' + esc(e.message) + '</span>'; }
   }
+}
+
+function linhaSentido(x, n, extra) {
+  return '<div class="sent-l"><span class="sent-n num">' + n + '</span><span class="sent-tx"><b>' + esc(x.pt) + '</b> <span class="t300">' + esc(x.pinyin) +
+    ' · ' + esc(nomeFonte(x.fonte)) + '</span></span>' + (extra || '') + '</div>';
+}
+function secaoSentidosGaveta(c) {
+  const raiz = raizDe(c), extras = sentidosDe(raiz.id);
+  if (!extras.length && raiz === c) return '';
+  const todos = [raiz].concat(extras);
+  return secao('Sentidos', '<div class="cartao"><div class="lista-hist">' + todos.map((x, i) =>
+    '<div' + (x.id === c.id ? '' : ' data-act="abrir" data-id="' + esc(x.id) + '" style="cursor:pointer"') + '>' +
+    linhaSentido(x, i + 1, x.id === c.id ? '<span class="bd bd-n">esta</span>' : '') + '</div>').join('') + '</div></div>', plural(todos.length, 'sentido', 'sentidos'));
 }
 
 function comoFunciona() {
@@ -684,6 +731,7 @@ function comoFunciona() {
       item('Mudar várias de uma vez', 'Marque as caixinhas à esquerda e use “Mudar livro / capítulo” ou “Mudar tema” na faixa da contagem.'),
       item('Nova carta', 'Cria a carta no banco. O id sai do pinyin e não muda depois: é a chave do progresso de quem estuda e do arquivo de áudio.'),
       item('Tirar do app', 'A carta some para todo mundo, mas não é apagada: o progresso e o registro ficam, e “Voltar pro app” desfaz.'),
+      item('Sentidos', 'Um 汉字 com mais de um sentido (在: estar, cap. 5; em, cap. 10) é uma carta por sentido. Na edição da carta, “+ sentido” cria o extra, “Juntar” liga uma carta de mesmo 汉字 que já existe, e “Separar” desfaz. Na lista, os sentidos aparecem logo embaixo da carta principal.'),
       item('Livros', 'O cadastro dos livros do curso: nome, sigla e ordem. Livro novo aparece no seletor de livro do app assim que tiver carta num capítulo dele.'),
       item('Histórico', 'Cada mudança feita aqui, com quem, quando, o antes e o depois.')
     ])) +
@@ -753,7 +801,7 @@ function abreEditor(id) {
         '<span class="ajuda">Só registro. Vazio se não veio de aula.</span></div>' +
       '<div class="campo largo"><label for="f-nota">Nota <span class="t400" style="font-weight:400">— aparece no verso da carta</span></label><textarea class="inp" id="f-nota" rows="3">' + esc(c && c.nota ? c.nota : '') + '</textarea></div>' +
       '<div class="campo largo" id="avisos"></div>' +
-    '</form>' +
+    '</form>' + (c && !ehFrase(c) ? '<section class="sentidos" id="sentidos"></section>' : '') +
     '<div class="dlg-rodape"><button class="btn btn-ghost" data-act="cancelar">Cancelar</button><button class="btn btn-default" id="salvar">' + (c ? 'Salvar' : 'Criar carta') + '</button></div>');
 
   let tipo = tipo0, idMexido = !!c;
@@ -767,10 +815,23 @@ function abreEditor(id) {
     v('deck-novo').classList.toggle('oculto', v('deck').value !== '__novo');
     v('hanzi').classList.toggle('frase', tipo === 'frase');
     d.querySelector('#aj-pinyin').classList.toggle('oculto', tipo !== 'frase');
-    if (!idMexido) v('id').value = sugereId(tipo, v('pinyin').value, v('pt').value);
     // avisos: o que esta mudança faz além do óbvio
     const av = [];
     const hz = v('hanzi').value.trim(), py = v('pinyin').value.trim();
+    // carta nova com um 汉字 que o deck já tem: talvez seja outro sentido da mesma palavra
+    const ja = !c && tipo === 'palavra' && hz ? S.cards.find(x => x.hanzi === hz && !x.deleted && !ehFrase(x)) : null;
+    const raiz = ja ? raizDe(ja) : null;
+    const comoSentido = d.querySelector('#f-sentido') ? d.querySelector('#f-sentido').checked : false;
+    if (raiz) {
+      const n = sentidosDe(raiz.id).length + 1;
+      av.push('<label class="aviso aviso-b check"><input type="checkbox" id="f-sentido"' + (comoSentido ? ' checked' : '') + '><span><b>' +
+        '<span class="hz">' + esc(hz) + '</span> já existe:</b> ' + esc(raiz.pinyin) + ' · ' + esc(raiz.pt) + ' (' + esc(nomeFonte(raiz.fonte)) + ')' +
+        (n > 1 ? ', com ' + plural(n, 'sentido', 'sentidos') : '') + '. Se esta é outra acepção da mesma palavra, marque para criar como <b>novo sentido</b> dela ' +
+        '(carta própria, ligada à principal).</span></label>');
+    }
+    d.dataset.sentidoDe = raiz && comoSentido ? raiz.id : '';
+    if (!idMexido) v('id').value = raiz && comoSentido ? idDeSentido(v('pinyin').value, v('pt').value) : sugereId(tipo, v('pinyin').value, v('pt').value);
+    if (raiz && comoSentido && !v('deck').value) v('deck').value = raiz.deck;
     if (S.strokes) {
       const falta = [...new Set(hz.match(HANZI_RE) || [])].filter(ch => !S.strokes.has(ch));
       if (falta.length) av.push('<div class="aviso aviso-a"><b class="hz">' + esc(falta.join(' ')) + '</b> ainda não ' + (falta.length > 1 ? 'estão' : 'está') +
@@ -785,8 +846,10 @@ function abreEditor(id) {
     const mudo = d.querySelector('#f-mudo'), marcado = mudo ? mudo.checked : true;
     caixa.innerHTML = av.join('<div style="height:8px"></div>');
     if (d.querySelector('#f-mudo')) d.querySelector('#f-mudo').checked = marcado;
+    if (d.querySelector('#f-sentido')) d.querySelector('#f-sentido').onchange = atualiza;
     caixa.classList.toggle('oculto', !av.length);
   };
+  if (c && !ehFrase(c)) renderSentidosEditor(d, c);
   d.querySelectorAll('#f-tipo button').forEach(b => b.onclick = () => {
     tipo = b.dataset.t; d.querySelectorAll('#f-tipo button').forEach(x => x.classList.toggle('on', x === b)); atualiza();
   });
@@ -820,7 +883,8 @@ function abreEditor(id) {
       if (S.porId[novoId]) return erro('id', 'Já existe uma carta com o id “' + novoId + '”. Desempate com um sufixo em português (ex.: ' + novoId + '-livro).');
       if (tipo === 'frase' && !novoId.startsWith('fr-')) return erro('id', 'Id de frase começa com fr-.');
     }
-    const tags = (c ? (c.tags || []).filter(t => t !== 'frase') : []).concat(tipo === 'frase' ? ['frase'] : []);
+    const tags = (c ? (c.tags || []).filter(t => t !== 'frase') : []).concat(tipo === 'frase' ? ['frase'] : [])
+      .concat(!c && d.dataset.sentidoDe ? [SENTIDO + d.dataset.sentidoDe] : []);
     const linhaNova = {
       hanzi, pinyin, pt, deck, tags,
       fonte: ehLivro(livro) ? fonteDoCap(livro, cap) : (livro || null),
@@ -853,6 +917,87 @@ function abreEditor(id) {
     }
   };
 }
+// A seção Sentidos da edição. Ao contrário do formulário de cima, cada ação aqui grava na
+// hora (é outra carta que muda, não esta).
+function renderSentidosEditor(d, c) {
+  const box = d.querySelector('#sentidos');
+  if (!box) return;
+  c = S.porId[c.id];
+  const p = principalDe(c), pc = p && S.porId[p];
+  const tit = (extra) => '<div class="sec-tit"><h3>Sentidos</h3><span>' + (extra || 'grava na hora') + '</span></div>';
+  if (p) {   // esta carta É um sentido extra
+    box.innerHTML = tit() + '<div class="cartao"><div class="lista-hist">' +
+      [pc].concat(sentidosDe(p)).filter(Boolean).map((x, i) => '<div>' + linhaSentido(x, i + 1, x.id === c.id ? '<span class="bd bd-n">esta</span>'
+        : i === 0 ? '<span class="bd bd-b">principal</span><button class="link" data-s="abrir" data-id="' + esc(x.id) + '">Editar</button>' : '') + '</div>').join('') +
+      '</div></div><div class="sent-acoes"><button class="btn btn-sec btn-sm" data-s="separar" data-id="' + esc(c.id) + '">Separar desta palavra</button>' +
+      '<span class="t400">Vira uma carta solta, sem ligação com ' + esc(pc ? pc.hanzi + ' · ' + pc.pt : p) + '.</span></div>';
+  } else {
+    const extras = sentidosDe(c.id);
+    // juntar: outra carta de mesmo 汉字 que ainda não é sentido de ninguém nem tem sentidos
+    const cand = S.cards.filter(x => x.hanzi === c.hanzi && x.id !== c.id && !x.deleted && !ehFrase(x) && !principalDe(x) && !sentidosDe(x.id).length);
+    const o = origemDe(c.fonte), livro0 = ehLivro(o.livro) ? o.livro : (S.livros[S.livros.length - 1] || LIVROS_BASE[0]).id;
+    box.innerHTML = tit(plural(extras.length + 1, 'sentido', 'sentidos') + ' · grava na hora') + '<div class="cartao"><div class="lista-hist">' +
+      '<div>' + linhaSentido(c, 1, '<span class="bd bd-n">esta carta</span>') + '</div>' +
+      extras.map((x, i) => '<div>' + linhaSentido(x, i + 2,
+        '<button class="link" data-s="abrir" data-id="' + esc(x.id) + '">Editar</button>' +
+        '<button class="link" data-s="separar" data-id="' + esc(x.id) + '">Separar</button>' +
+        '<button class="link link-r" data-s="remover" data-id="' + esc(x.id) + '">Remover</button>') + '</div>').join('') +
+      '</div></div>' +
+      '<div class="sent-novo oculto" id="s-novo"><div class="form">' +
+        '<div class="campo largo"><label for="s-pt">Significado (português)</label><input class="inp" id="s-pt" placeholder="ex.: em (lugar onde se faz algo)"></div>' +
+        '<div class="campo"><label for="s-pinyin">Pinyin</label><input class="inp" id="s-pinyin" value="' + esc(c.pinyin) + '"><span class="ajuda">Mude se a leitura muda (得 de / dé).</span></div>' +
+        '<div class="campo"><label for="s-cap">Capítulo</label><div style="display:flex;gap:6px"><select class="inp" id="s-livro" style="flex:1">' +
+          S.livros.map(l => '<option value="' + esc(l.id) + '"' + (l.id === livro0 ? ' selected' : '') + '>' + esc(l.sigla) + '</option>').join('') + '</select>' +
+          '<input class="inp num" type="number" min="1" max="99" id="s-cap" style="width:72px" value="' + ultimoCapDe(livro0) + '"></div></div>' +
+      '</div><div class="sent-acoes"><button class="btn btn-default btn-sm" data-s="criar">Adicionar sentido</button><button class="btn btn-ghost btn-sm" data-s="fechar-novo">Cancelar</button></div></div>' +
+      '<div class="sent-acoes" id="s-botoes"><button class="btn btn-sec btn-sm" data-s="novo">' + ic('mais') + 'sentido</button>' +
+      (cand.length ? '<select class="inp" id="s-juntar" style="width:auto;height:32px;max-width:320px">' + cand.map(x => '<option value="' + esc(x.id) + '">' +
+        esc(x.hanzi + ' · ' + x.pinyin + ' · ' + x.pt + ' (' + nomeFonte(x.fonte) + ')') + '</option>').join('') + '</select>' +
+        '<button class="btn btn-sec btn-sm" data-s="juntar">Juntar como sentido</button>' : '') + '</div>';
+  }
+  const grava = async (id, corpo, msg) => {
+    try {
+      const r = await sb('cards?id=eq.' + encodeURIComponent(id), { method: 'PATCH', body: corpo, prefer: 'return=representation' });
+      if (!r || !r.length) throw new Error('O banco não gravou.');
+      aplicaLinhas(r); toast(msg); renderSentidosEditor(d, c);
+    } catch (e) { toast(e.message, 'erro'); }
+  };
+  box.querySelectorAll('[data-s]').forEach(b => b.onclick = async e => {
+    e.preventDefault();
+    const a = b.dataset.s, x = b.dataset.id && S.porId[b.dataset.id];
+    if (a === 'abrir') abreEditor(x.id);
+    else if (a === 'separar') grava(x.id, { tags: tagsSemSentido(x) }, 'Sentido separado: virou carta solta');
+    else if (a === 'remover') {
+      if (b.dataset.conf !== '1') { b.dataset.conf = '1'; b.textContent = 'Confirmar remoção'; return; }
+      grava(x.id, { deleted: true }, 'Sentido tirado do app');
+    } else if (a === 'juntar') { /* tratado abaixo */
+    } else if (a === 'novo') { box.querySelector('#s-novo').classList.remove('oculto'); box.querySelector('#s-botoes').classList.add('oculto'); box.querySelector('#s-pt').focus(); }
+    else if (a === 'fechar-novo') renderSentidosEditor(d, c);
+    else if (a === 'criar') {
+      const pt = box.querySelector('#s-pt').value.trim(), pinyin = box.querySelector('#s-pinyin').value.trim().replace(/\s+/g, ' ');
+      const livro = box.querySelector('#s-livro').value, cap = parseInt(box.querySelector('#s-cap').value, 10);
+      if (!pt) return toast('Falta o significado.', 'erro');
+      if (!pinyin) return toast('Falta o pinyin.', 'erro');
+      if (!(cap >= 1)) return toast('Falta o capítulo.', 'erro');
+      b.disabled = true; b.textContent = 'Salvando…';
+      try {
+        const r = await sb('cards', { method: 'POST', prefer: 'return=representation', body: {
+          id: idDeSentido(pinyin, pt), hanzi: c.hanzi, pinyin, pt, deck: c.deck, tags: [SENTIDO + c.id],
+          fonte: fonteDoCap(livro, cap), nota: null, data_aula: null, deleted: false,
+          created_by: (S.nomes[sessao.userId] || 'backoffice').toLowerCase() } });
+        if (!r || !r.length) throw new Error('O banco não gravou.');
+        aplicaLinhas(r); toast('Sentido adicionado'); renderSentidosEditor(d, c);
+      } catch (err) { b.disabled = false; b.textContent = 'Adicionar sentido'; toast(err.message, 'erro'); }
+    }
+  });
+  const bj = box.querySelector('[data-s=juntar]');
+  if (bj) bj.onclick = e => {
+    e.preventDefault();
+    const x = S.porId[box.querySelector('#s-juntar').value];
+    if (x) grava(x.id, { tags: tagsSemSentido(x).concat([SENTIDO + c.id]) }, 'Carta juntada como sentido de ' + c.hanzi);
+  };
+}
+
 // o que o banco devolveu entra na lista sem buscar tudo de novo
 function aplicaLinhas(rs) {
   rs.forEach(n => {
