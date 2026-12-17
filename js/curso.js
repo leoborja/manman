@@ -244,6 +244,8 @@ function estudarCapitulo(cap, tipo) {
 // resposta grava de onde a folha continua, e o item que estava na tela sem resposta
 // recomeça limpo — meia montagem não é resposta.
 let folhaIdx = 0, folhaAcertos = 0, folhaResp = null, folhaFim = false;
+// A folha aberta pela 🎲 revisão do Hoje (js/revisao.js) volta pra lá ao fechar.
+let folhaVoltaPro = null;
 function abreFolha(ex) {
   if (!ex) return;
   cursoFolha = ex;
@@ -259,6 +261,9 @@ function abreFolha(ex) {
 function fechaFolha() {
   cursoFolha = null;
   if (somTocando) somTocando.pause();
+  const volta = folhaVoltaPro;
+  folhaVoltaPro = null;
+  if (volta) { switchView(volta); window.scrollTo(0, 0); return; }
   renderCurso();
 }
 function paraFolha(valor) { mudaFolha(cursoFolha.id, e => { e.parado = valor || null; }); }
@@ -291,7 +296,7 @@ function renderFolha() {
     const r = folhaAcertos / Math.max(1, n);
     h += '<div class="exfim ' + (folhaAcertos === n ? 'ok' : r >= 0.5 ? 'meio' : 'erro') + '"><b>' + folhaAcertos + ' de ' + n + '</b>' +
       '<span>certos de primeira</span>' + (ex.origem ? '<small>' + esc(ex.origem) + '</small>' : '') + '</div>' +
-      '<div class="exbotoes"><button class="exprox" id="folha-volta">Voltar ao curso</button>' +
+      '<div class="exbotoes"><button class="exprox" id="folha-volta">' + (folhaVoltaPro === 'hoje' ? 'Voltar ao Hoje' : 'Voltar ao curso') + '</button>' +
       '<button class="typeskip" id="folha-refaz">↺ Refazer</button></div>';
     box.innerHTML = h;
     $('folha-sair').onclick = fechaFolha;

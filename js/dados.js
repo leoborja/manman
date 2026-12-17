@@ -245,6 +245,7 @@ function renderUserPill() {
 // estudando e o tema
 function renderPerfilSheet() {
   renderContaNoPerfil();
+  $('pf-revisao-resumo').textContent = resumoDaRevisao();
   applyTheme();
 }
 async function selectUser(u) {
