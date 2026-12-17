@@ -199,6 +199,17 @@ const sentidosDe = id => S.cards.filter(c => principalDe(c) === id && !c.deleted
   .sort((a, b) => ordemFonte(a.fonte) - ordemFonte(b.fonte) || cmp(a.id, b.id));
 const raizDe = c => { const p = principalDe(c); return p && S.porId[p] ? S.porId[p] : c; };
 const tagsSemSentido = c => (c.tags || []).filter(t => !t.startsWith(SENTIDO));
+// Quantos sentidos tem a palavra de cada carta (a principal e os extras contam o mesmo).
+// Contado uma vez por carga e refeito quando uma carta muda: a tabela pergunta isso por linha.
+let cacheSentidos = null;
+function nSentidos(c) {
+  if (!cacheSentidos) {
+    cacheSentidos = new Map();
+    S.cards.forEach(x => { const p = principalDe(x); if (p && !x.deleted && S.porId[p]) cacheSentidos.set(p, (cacheSentidos.get(p) || 1) + 1); });
+  }
+  if (ehFrase(c)) return 0;
+  return cacheSentidos.get(raizDe(c).id) || 1;
+}
 // O id do sentido novo: o pinyin sem tom + a primeira palavra do português (zai-em)
 function idDeSentido(pinyin, pt) {
   const base = slug(pinyin).replace(/-/g, '');
@@ -220,7 +231,7 @@ const nomeQuem = uid => uid ? (S.nomes[uid] || 'alguém') : 'script';
 const S = {
   admin: false, cards: [], porId: {}, livros: LIVROS_BASE, semLivros: false, strokes: null, nomes: {}, hist: null, histCarta: {},
   aba: 'cartas', carregando: true,
-  f: { busca: '', tipo: '', livro: [], fonte: [], deck: [], situacao: 'app' },
+  f: { busca: '', tipo: '', sentidos: '', livro: [], fonte: [], deck: [], situacao: 'app' },
   fh: { busca: '', quem: [] },
   fechados: new Set(), sel: new Set(), aberta: null
 };
@@ -240,6 +251,9 @@ const COLUNAS = [
     ordemGrupo: c => ordemFonte(c.fonte), labelGrupo: 'Capítulo / origem',
     render: c => { const o = origemDe(c.fonte); return o.cap != null ? '<span class="num">' + o.cap + '</span>' : '<span class="t400">—</span>'; } },
   { key: 'deck', label: 'Tema', valor: c => nomeDeck(c.deck), grupo: c => nomeDeck(c.deck), render: c => esc(nomeDeck(c.deck)) },
+  { key: 'sentidos', label: 'Sentidos', align: 'right', valor: nSentidos,
+    grupo: c => nSentidos(c) > 1 ? nSentidos(c) + ' sentidos' : nSentidos(c) === 1 ? 'Um sentido' : 'Frases', ordemGrupo: c => -nSentidos(c),
+    render: c => nSentidos(c) > 1 ? '<span class="num">' + nSentidos(c) + '</span>' : '<span class="t400">' + (nSentidos(c) ? '1' : '—') + '</span>' },
   { key: 'nota', label: 'Nota', valor: c => c.nota || '', render: c => c.nota ? '<div class="c-nota" title="' + esc(c.nota) + '">' + esc(c.nota) + '</div>' : '<span class="t400">—</span>' },
   { key: 'data_aula', label: 'Data da aula', oculta: true, valor: c => c.data_aula || '', render: c => '<span class="num">' + dataCurta(c.data_aula) + '</span>' },
   { key: 'audio', label: 'Áudio', oculta: true, valor: nomeAudio, grupo: nomeAudio, render: c => esc(nomeAudio(c)) },
@@ -282,7 +296,7 @@ async function carregar() {
     S.livros = S.semLivros ? LIVROS_BASE : livros;
     S.admin = ehAdmin === true;
     S.semFase3 = ehAdmin === null;
-    S.cards = cards;
+    S.cards = cards; cacheSentidos = null;
     S.porId = Object.fromEntries(cards.map(c => [c.id, c]));
     if (S.admin) {
       const nomes = await sb('rpc/admins_nomes', { method: 'POST', body: {} }).catch(() => []);
@@ -316,6 +330,7 @@ function filtradas() {
   return S.cards.filter(c =>
     (f.situacao === 'todas' || (f.situacao === 'fora' ? c.deleted : f.situacao === 'editadas' ? !!c.editado_em : !c.deleted)) &&
     (!f.tipo || (f.tipo === 'frase') === ehFrase(c)) &&
+    (!f.sentidos || (f.sentidos === 'varios' ? nSentidos(c) > 1 : nSentidos(c) === 1)) &&
     (!f.livro.length || f.livro.includes(origemDe(c.fonte).livro)) &&
     (!f.fonte.length || f.fonte.includes(c.fonte || '')) &&
     (!f.deck.length || f.deck.includes(c.deck)) &&
@@ -324,6 +339,7 @@ function filtradas() {
 }
 const SELECTS = {
   tipo: { label: 'Tipo', opcoes: [{ id: 'palavra', nome: 'Palavras' }, { id: 'frase', nome: 'Frases' }] },
+  sentidos: { label: 'Sentidos', opcoes: [{ id: 'varios', nome: 'Mais de um sentido' }, { id: 'um', nome: 'Um sentido só' }] },
   situacao: { label: 'Situação', sempre: true, opcoes: [{ id: 'app', nome: 'No app' }, { id: 'fora', nome: 'Fora do app' },
     { id: 'editadas', nome: 'Editadas no backoffice' }, { id: 'todas', nome: 'Todas' }] }
 };
@@ -395,7 +411,7 @@ function renderCartas() {
 
 function renderBarra() {
   $('busca-w').classList.toggle('cheio', !!S.f.busca);
-  $('fbtns').innerHTML = botaoMulti('livro') + botaoMulti('fonte') + botaoMulti('deck') + botaoSelect('tipo') + botaoSelect('situacao');
+  $('fbtns').innerHTML = botaoMulti('livro') + botaoMulti('fonte') + botaoMulti('deck') + botaoSelect('tipo') + botaoSelect('sentidos') + botaoSelect('situacao');
   const [bg, bc] = document.querySelectorAll('.dir .bq');
   bg.classList.toggle('ativo', !!prefs.grupo);
   bc.classList.toggle('ativo', COLUNAS.some(c => prefs.vis[c.key] === false));
@@ -691,7 +707,7 @@ async function abreCarta(id) {
       (c.audio_url ? '<button class="link" data-act="ouvir" data-id="' + esc(id) + '" style="margin-top:8px;display:inline-flex;align-items:center;gap:4px">' +
         ic('som').replace('<svg', '<svg width="14" height="14"') + 'Ouvir</button>' : '') + '</div></div>' +
     secao('Dados', '<div class="cartao">' + campos(dados) + '</div>') +
-    (c.nota ? secao('Nota', '<p style="margin:0;font-size:14px;line-height:1.5">' + esc(c.nota) + '</p>') : '') +
+    (c.nota && nSentidos(c) < 2 ? secao('Nota', '<p style="margin:0;font-size:14px;line-height:1.5">' + esc(c.nota) + '</p>') : '') +
     secaoSentidosGaveta(c) +
     (temHist ? secao('Histórico', '<div class="cartao" id="g-hist"><span class="t400">Carregando…</span></div>') : '');
   gaveta(esc(c.hanzi) + ' <span class="t300" style="font-weight:400">· ' + esc(c.pinyin) + '</span>', acoes, etq, corpo);
@@ -716,7 +732,8 @@ function secaoSentidosGaveta(c) {
   const todos = [raiz].concat(extras);
   return secao('Sentidos', '<div class="cartao"><div class="lista-hist">' + todos.map((x, i) =>
     '<div' + (x.id === c.id ? '' : ' data-act="abrir" data-id="' + esc(x.id) + '" style="cursor:pointer"') + '>' +
-    linhaSentido(x, i + 1, x.id === c.id ? '<span class="bd bd-n">esta</span>' : '') + '</div>').join('') + '</div></div>', plural(todos.length, 'sentido', 'sentidos'));
+    linhaSentido(x, i + 1, x.id === c.id ? '<span class="bd bd-n">esta</span>' : '') +
+    '<div class="sent-nota' + (x.nota ? '' : ' t400') + '">' + (x.nota ? esc(x.nota) : 'Sem nota.') + '</div></div>').join('') + '</div></div>', plural(todos.length, 'sentido', 'sentidos'));
 }
 
 function comoFunciona() {
@@ -1005,7 +1022,7 @@ function aplicaLinhas(rs) {
     else { S.cards.push(n); S.porId[n.id] = n; }
     delete S.histCarta[n.id];
   });
-  S.hist = null;
+  S.hist = null; cacheSentidos = null;
   if (S.aba === 'cartas') renderTabela();
 }
 
