@@ -126,6 +126,7 @@ Os arquivos do Shtooka (Zh-…) são nomeados por pinyin, não por caractere —
 | 文 | wén | [LL-Q727694 (cmn)-Shangkuanlc-文.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q727694_%28cmn%29-Shangkuanlc-%E6%96%87.wav) | 文 | Speaker: Shangkuanlc Recorder: Shangkuanlc | CC BY-SA 4.0 |
 | 上 | shàng | [Zh-shàng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C3%A0ng.ogg) | 上 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 有 | yǒu | [Zh-yǒu.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C7%92u.ogg) | 有 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 上课 | shàng kè | [Zh-shàngkè.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C3%A0ngk%C3%A8.ogg) | 上课 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 中文 | Zhōngwén | [Zh-zhōngwén.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C5%8Dngw%C3%A9n.ogg) | 中文 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 英文 | Yīngwén | [LL-Q9192 (cmn)-Luilui6666-英文.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q9192_%28cmn%29-Luilui6666-%E8%8B%B1%E6%96%87.wav) | 英文 | Speaker: Luilui6666 Recorder: Luilui6666 | CC BY-SA 4.0 |
 | 英语 | Yīngyǔ | [Zh-yīngyǔ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C4%ABngy%C7%94.ogg) | 英语 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
@@ -587,6 +588,7 @@ Os arquivos do Shtooka (Zh-…) são nomeados por pinyin, não por caractere —
 | 鸭 | yā | [Zh-yā.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C4%81.ogg) | 呀 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 上海 | Shànghǎi | [Zh-上海.ogg](https://commons.wikimedia.org/wiki/File%3AZh-%E4%B8%8A%E6%B5%B7.ogg) | ? | Justinrleung | CC BY-SA 3.0 |
 | 尼 | ní | [Zh-ní.ogg](https://commons.wikimedia.org/wiki/File%3AZh-n%C3%AD.ogg) | 泥 | Yue Tan | CC BY-SA 3.0 us |
+| 黑板 | hēibǎn | [Zh-hēibǎn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-h%C4%93ib%C7%8En.ogg) | 黑板 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 吃饭 | chī fàn | [Zh-chīfàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ch%C4%ABf%C3%A0n.ogg) | ? | Sjors Provoost | CC BY-SA 3.0 |
 | 节 | jié | [Zh-jié.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C3%A9.ogg) | 节 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 蛇 | shé | [Zh-shé.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C3%A9.ogg) | 蛇 | Yue Tan | CC BY-SA 3.0 us |
@@ -672,3 +674,234 @@ Os arquivos do Shtooka (Zh-…) são nomeados por pinyin, não por caractere —
 | 日记 | rìjì | [Zh-rìjì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-r%C3%ACj%C3%AC.ogg) | 日记 | Yue Tan | CC BY-SA 3.0 us |
 | 年轻 | niánqīng | [Zh-niánqīng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ni%C3%A1nq%C4%ABng.ogg) | 年轻 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
 | 包裹 | bāoguǒ | [Zh-bāoguǒ.oga](https://commons.wikimedia.org/wiki/File%3AZh-b%C4%81ogu%C7%92.oga) | 包裹 | Yue Tan | CC BY-SA 3.0 us |
+| 矮 | ǎi | [Zh-ǎi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-%C7%8Ei.ogg) | 矮 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 爱人 | àiren | [Zh-àiren.ogg](https://commons.wikimedia.org/wiki/File%3AZh-%C3%A0iren.ogg) | 爱人 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 安静 | ānjìng | [Zh-ānjìng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-%C4%81nj%C3%ACng.ogg) | 安静 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 把 | bǎ | [Zh-bǎ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C7%8E.ogg) | 把 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 搬 | bān | [Zh-bān.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C4%81n.ogg) | 班 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 办法 | bànfǎ | [Zh-bànfǎ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C3%A0nf%C7%8E.ogg) | 办法 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 半天 | bàntiān | [Zh-bàntiān.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C3%A0nti%C4%81n.ogg) | 半天 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 饱 | bǎo | [Zh-bǎo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C7%8Eo.ogg) | 饱 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 北 | běi | [Zh-běi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C4%9Bi.ogg) | 北 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 被 | bèi | [Zh-bèi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C3%A8i.ogg) | 被 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 比赛 | bǐsài | [Zh-bǐsài.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C7%90s%C3%A0i.ogg) | 比赛 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 必须 | bìxū | [Zh-bìxū.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C3%ACx%C5%AB.ogg) | 必须 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 变 | biàn | [Zh-biàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-bi%C3%A0n.ogg) | 遍 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 变成 | biànchéng | [Zh-biànchéng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-bi%C3%A0nch%C3%A9ng.ogg) | 变成 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 变化 | biànhuà | [Zh-biànhuà.ogg](https://commons.wikimedia.org/wiki/File%3AZh-bi%C3%A0nhu%C3%A0.ogg) | 变化 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 表演 | biǎoyǎn | [Zh-biǎoyǎn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-bi%C7%8Eoy%C7%8En.ogg) | 表演 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 别的 | biéde | [Zh-biéde.ogg](https://commons.wikimedia.org/wiki/File%3AZh-bi%C3%A9de.ogg) | 别的 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 别人 | biérén | [Zh-biérén.oga](https://commons.wikimedia.org/wiki/File%3AZh-bi%C3%A9r%C3%A9n.oga) | 别人 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 不但 | búdàn | [Zh-búdàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C3%BAd%C3%A0n.ogg) | 不但 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 不久 | bùjiǔ | [Zh-bùjiǔ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C3%B9ji%C7%94.ogg) | 不久 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 不同 | bùtóng | [Zh-bùtóng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-b%C3%B9t%C3%B3ng.ogg) | 不同 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 草 | cǎo | [Zh-cǎo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-c%C7%8Eo.ogg) | 草 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 查 | chá | [Zh-chá.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ch%C3%A1.ogg) | 茶 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 尝 | cháng | [Zh-cháng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ch%C3%A1ng.ogg) | 常 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 成绩 | chéngjì | [Zh-chéngjì.oga](https://commons.wikimedia.org/wiki/File%3AZh-ch%C3%A9ngj%C3%AC.oga) | 成绩 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 城市 | chéngshì | [Zh-chéngshì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ch%C3%A9ngsh%C3%AC.ogg) | 城市 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 迟到 | chídào | [Zh-chídào.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ch%C3%ADd%C3%A0o.ogg) | 迟到 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 出发 | chūfā | [Zh-chūfā.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ch%C5%ABf%C4%81.ogg) | 出发 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 船 | chuán | [Zh-chuán.ogg](https://commons.wikimedia.org/wiki/File%3AZh-chu%C3%A1n.ogg) | 船 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 春天 | chūntiān | [Zh-chūntiān.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ch%C5%ABnti%C4%81n.ogg) | 春天 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 打算 | dǎsuàn | [Zh-dǎsuàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C7%8Esu%C3%A0n.ogg) | 打算 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 大概 | dàgài | [Zh-dàgài.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C3%A0g%C3%A0i.ogg) | 大概 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 带 | dài | [Zh-dài.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C3%A0i.ogg) | 带 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 到处 | dàochù | [Zh-dàochù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C3%A0och%C3%B9.ogg) | 到处 | Yue Tan | CC BY-SA 3.0 us |
+| 得到 | dédào | [Zh-dédào.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C3%A9d%C3%A0o.ogg) | 得到 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 灯 | dēng | [Zh-dēng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C4%93ng.ogg) | 灯 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 地方 | dìfang | [Zh-dìfang.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C3%ACfang.ogg) | 地方 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 地图 | dìtú | [Zh-dìtú.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C3%ACt%C3%BA.ogg) | 地图 | Yue Tan | CC BY-SA 3.0 us |
+| 丢 | diū | [Zh-diū.ogg](https://commons.wikimedia.org/wiki/File%3AZh-di%C5%AB.ogg) | 丢 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 东 | dōng | [Zh-dōng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C5%8Dng.ogg) | 东 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 冬天 | dōngtiān | [Zh-dōngtiān.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C5%8Dngti%C4%81n.ogg) | 冬天 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 动物 | dòngwù | [Zh-dòngwù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C3%B2ngw%C3%B9.ogg) | 动物 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 短 | duǎn | [Zh-duǎn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-du%C7%8En.ogg) | 短 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 段 | duàn | [Zh-duàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-du%C3%A0n.ogg) | 段 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 对话 | duìhuà | [Zh-duìhuà.ogg](https://commons.wikimedia.org/wiki/File%3AZh-du%C3%AChu%C3%A0.ogg) | 对话 | Yue Tan | CC BY-SA 3.0 us |
+| 而且 | érqiě | [Zh-érqiě.ogg](https://commons.wikimedia.org/wiki/File%3AZh-%C3%A9rqi%C4%9B.ogg) | 而且 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 发 | fā | [Zh-fā.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C4%81.ogg) | 发 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 发生 | fāshēng | [Zh-fāshēng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C4%81sh%C4%93ng.ogg) | 发生 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 发现 | fāxiàn | [Zh-fāxiàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C4%81xi%C3%A0n.ogg) | 发现 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 发展 | fāzhǎn | [Zh-fāzhǎn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C4%81zh%C7%8En.ogg) | 发展 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 方法 | fāngfǎ | [Zh-fāngfǎ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C4%81ngf%C7%8E.ogg) | 方法 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 方向 | fāngxiàng | [Zh-fāngxiàng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C4%81ngxi%C3%A0ng.ogg) | 方向 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 放 | fàng | [Zh-fàng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C3%A0ng.ogg) | 放 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 放假 | fàngjià | [Zh-fàngjià.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C3%A0ngji%C3%A0.ogg) | 放假 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 风 | fēng | [Zh-fēng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C4%93ng.ogg) | 封 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 服务 | fúwù | [Zh-fúwù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C3%BAw%C3%B9.ogg) | 服务 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 附近 | fùjìn | [Zh-fùjìn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-f%C3%B9j%C3%ACn.ogg) | 附近 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 干净 | gānjìng | [Zh-gānjìng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-g%C4%81nj%C3%ACng.ogg) | 干净 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 感到 | gǎndào | [Zh-gǎndào.ogg](https://commons.wikimedia.org/wiki/File%3AZh-g%C7%8End%C3%A0o.ogg) | 感到 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 干 | gàn | [Zh-gàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-g%C3%A0n.ogg) | 干 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 刚 | gāng | [Zh-gāng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-g%C4%81ng.ogg) | 刚 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 更 | gèng | [Zh-gèng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-g%C3%A8ng.ogg) | 更 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 公斤 | gōngjīn | [Zh-gōngjīn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-g%C5%8Dngj%C4%ABn.ogg) | 公斤 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 故事 | gùshi | [Zh-gùshi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-g%C3%B9shi.ogg) | 故事 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 刮 | guā | [Zh-guā.ogg](https://commons.wikimedia.org/wiki/File%3AZh-gu%C4%81.ogg) | 刮 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 关 | guān | [Zh-guān.ogg](https://commons.wikimedia.org/wiki/File%3AZh-gu%C4%81n.ogg) | 关 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 关心 | guānxīn | [Zh-guānxīn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-gu%C4%81nx%C4%ABn.ogg) | 关心 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 海 | hǎi | [Zh-hǎi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-h%C7%8Ei.ogg) | 海 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 害怕 | hàipà | [Zh-hàipà.ogg](https://commons.wikimedia.org/wiki/File%3AZh-h%C3%A0ip%C3%A0.ogg) | 害怕 | Yue Tan | CC BY-SA 3.0 us |
+| 好像 | hǎoxiàng | [Zh-hǎoxiàng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-h%C7%8Eoxi%C3%A0ng.ogg) | 好像 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 河 | hé | [Zh-hé.ogg](https://commons.wikimedia.org/wiki/File%3AZh-h%C3%A9.ogg) | 和 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 后来 | hòulái | [Zh-hòulái.ogg](https://commons.wikimedia.org/wiki/File%3AZh-h%C3%B2ul%C3%A1i.ogg) | 后来 | Yue Tan | CC BY-SA 3.0 us |
+| 护照 | hùzhào | [Zh-hùzhào.ogg](https://commons.wikimedia.org/wiki/File%3AZh-h%C3%B9zh%C3%A0o.ogg) | 护照 | Yue Tan | CC BY-SA 3.0 us |
+| 欢迎 | huānyíng | [Zh-huānyíng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-hu%C4%81ny%C3%ADng.ogg) | 欢迎 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 环境 | huánjìng | [Zh-huánjìng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-hu%C3%A1nj%C3%ACng.ogg) | 环境 | Yue Tan | CC BY-SA 3.0 us |
+| 换 | huàn | [Zh-huàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-hu%C3%A0n.ogg) | 还 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 会议 | huìyì | [Zh-huìyì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-hu%C3%ACy%C3%AC.ogg) | 会议 | Yue Tan | CC BY-SA 3.0 us |
+| 或 | huò | [Zh-huò.ogg](https://commons.wikimedia.org/wiki/File%3AZh-hu%C3%B2.ogg) | ? | Sjors Provoost | CC BY-SA 3.0 |
+| 或者 | huòzhě | [Zh-huòzhě.ogg](https://commons.wikimedia.org/wiki/File%3AZh-hu%C3%B2zh%C4%9B.ogg) | 或者 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 机会 | jīhuì | [Zh-jīhuì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-j%C4%ABhu%C3%AC.ogg) | 机会 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 鸡 | jī | [Zh-jī.ogg](https://commons.wikimedia.org/wiki/File%3AZh-j%C4%AB.ogg) | 鸡 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 极 | jí | [Zh-jí.ogg](https://commons.wikimedia.org/wiki/File%3AZh-j%C3%AD.ogg) | 急 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 急 | jí | [Zh-jí.ogg](https://commons.wikimedia.org/wiki/File%3AZh-j%C3%AD.ogg) | 急 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 记 | jì | [Zh-jì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-j%C3%AC.ogg) | 记 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 季 | jì | [Zh-jì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-j%C3%AC.ogg) | 记 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 季节 | jìjié | [Zh-jìjié.ogg](https://commons.wikimedia.org/wiki/File%3AZh-j%C3%ACji%C3%A9.ogg) | 季节 | Yue Tan | CC BY-SA 3.0 us |
+| 坚持 | jiānchí | [Zh-jiānchí.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C4%81nch%C3%AD.ogg) | 坚持 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 检查 | jiǎnchá | [Zh-jiǎnchá.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C7%8Ench%C3%A1.ogg) | 检查 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 简单 | jiǎndān | [Zh-jiǎndān.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C7%8End%C4%81n.ogg) | 简单 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 见面 | jiànmiàn | [Zh-jiànmiàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C3%A0nmi%C3%A0n.ogg) | 见面 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 健康 | jiànkāng | [Zh-jiànkāng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C3%A0nk%C4%81ng.ogg) | 健康 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 讲 | jiǎng | [Zh-jiǎng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C7%8Eng.ogg) | 讲 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 角 | jiǎo | [Zh-jiǎo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C7%8Eo.ogg) | 脚 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 脚 | jiǎo | [Zh-jiǎo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C7%8Eo.ogg) | 脚 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 接 | jiē | [Zh-jiē.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C4%93.ogg) | 接 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 街 | jiē | [Zh-jiē.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C4%93.ogg) | 接 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 节目 | jiémù | [Zh-jiémù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C3%A9m%C3%B9.ogg) | 节目 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 节日 | jiérì | [Zh-jiérì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C3%A9r%C3%AC.ogg) | 节日 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 结束 | jiéshù | [Zh-jiéshù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C3%A9sh%C3%B9.ogg) | 结束 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 解决 | jiějué | [Zh-jiějué.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C4%9Bju%C3%A9.ogg) | 解决 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 借 | jiè | [Zh-jiè.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C3%A8.ogg) | 借 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 经过 | jīngguò | [Zh-jīngguò.ogg](https://commons.wikimedia.org/wiki/File%3AZh-j%C4%ABnggu%C3%B2.ogg) | 经过 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 久 | jiǔ | [Zh-jiǔ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C7%94.ogg) | 久 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 旧 | jiù | [Zh-jiù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ji%C3%B9.ogg) | 旧 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 句 | jù | [Zh-jù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-j%C3%B9.ogg) | 句 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 句子 | jùzi | [Zh-jùzi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-j%C3%B9zi.ogg) | 句子 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 决定 | juédìng | [Zh-juédìng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ju%C3%A9d%C3%ACng.ogg) | 决定 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 课本 | kèběn | [Zh-kèběn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-k%C3%A8b%C4%9Bn.ogg) | 课本 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 哭 | kū | [Zh-kū.ogg](https://commons.wikimedia.org/wiki/File%3AZh-k%C5%AB.ogg) | 哭 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 筷子 | kuàizi | [Zh-kuàizi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ku%C3%A0izi.ogg) | 筷子 | Yue Tan | CC BY-SA 3.0 us |
+| 来自 | láizì | [Zh-láizì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-l%C3%A1iz%C3%AC.ogg) | 来自 | Yue Tan | CC BY-SA 3.0 us |
+| 蓝 | lán | [Zh-lán.ogg](https://commons.wikimedia.org/wiki/File%3AZh-l%C3%A1n.ogg) | 蓝 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 离开 | líkāi | [Zh-líkāi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-l%C3%ADk%C4%81i.ogg) | 离开 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 脸 | liǎn | [Zh-liǎn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-li%C7%8En.ogg) | 脸 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 凉快 | liángkuai | [Zh-liángkuai.ogg](https://commons.wikimedia.org/wiki/File%3AZh-li%C3%A1ngkuai.ogg) | 凉快 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 聊 | liáo | [Zh-liáo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-li%C3%A1o.ogg) | 聊 | Yue Tan | CC BY-SA 3.0 us |
+| 了解 | liǎojiě | [Zh-liǎojiě.ogg](https://commons.wikimedia.org/wiki/File%3AZh-li%C7%8Eoji%C4%9B.ogg) | 了解 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 留学 | liúxué | [Zh-liúxué.ogg](https://commons.wikimedia.org/wiki/File%3AZh-li%C3%BAxu%C3%A9.ogg) | 留学 | Yue Tan | CC BY-SA 3.0 us |
+| 马上 | mǎshàng | [Zh-mǎshàng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-m%C7%8Esh%C3%A0ng.ogg) | 马上 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 满意 | mǎnyì | [Zh-mǎnyì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-m%C7%8Eny%C3%AC.ogg) | 满意 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 南 | nán | [Zh-nán.ogg](https://commons.wikimedia.org/wiki/File%3AZh-n%C3%A1n.ogg) | 难 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 难过 | nánguò | [Zh-nánguò.ogg](https://commons.wikimedia.org/wiki/File%3AZh-n%C3%A1ngu%C3%B2.ogg) | 难过 | Yue Tan | CC BY-SA 3.0 us |
+| 难看 | nánkàn | [Zh-nánkàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-n%C3%A1nk%C3%A0n.ogg) | 难看 | Yue Tan | CC BY-SA 3.0 us |
+| 年级 | niánjí | [Zh-niánjí.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ni%C3%A1nj%C3%AD.ogg) | 年级 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 努力 | nǔlì | [Zh-nǔlì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-n%C7%94l%C3%AC.ogg) | 努力 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 爬 | pá | [Zh-pá.ogg](https://commons.wikimedia.org/wiki/File%3AZh-p%C3%A1.ogg) | 爬 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 怕 | pà | [Zh-pà.ogg](https://commons.wikimedia.org/wiki/File%3AZh-p%C3%A0.ogg) | 怕 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 盘子 | pánzi | [Zh-pánzi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-p%C3%A1nzi.ogg) | 盘子 | Yue Tan | CC BY-SA 3.0 us |
+| 胖 | pàng | [Zh-pàng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-p%C3%A0ng.ogg) | 胖 | Yue Tan | CC BY-SA 3.0 us |
+| 平时 | píngshí | [Zh-píngshí.ogg](https://commons.wikimedia.org/wiki/File%3AZh-p%C3%ADngsh%C3%AD.ogg) | 平时 | Yue Tan | CC BY-SA 3.0 us |
+| 瓶子 | píngzi | [Zh-píngzi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-p%C3%ADngzi.ogg) | 瓶子 | Yue Tan | CC BY-SA 3.0 us |
+| 其实 | qíshí | [Zh-qíshí.ogg](https://commons.wikimedia.org/wiki/File%3AZh-q%C3%ADsh%C3%AD.ogg) | 其实 | Yue Tan | CC BY-SA 3.0 us |
+| 奇怪 | qíguài | [Zh-qíguài.ogg](https://commons.wikimedia.org/wiki/File%3AZh-q%C3%ADgu%C3%A0i.ogg) | 奇怪 | Yue Tan | CC BY-SA 3.0 us |
+| 骑 | qí | [Zh-qí.ogg](https://commons.wikimedia.org/wiki/File%3AZh-q%C3%AD.ogg) | 骑 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 汽车 | qìchē | [Zh-qìchē.ogg](https://commons.wikimedia.org/wiki/File%3AZh-q%C3%ACch%C4%93.ogg) | 汽车 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 铅笔 | qiānbǐ | [Zh-qiānbǐ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-qi%C4%81nb%C7%90.ogg) | 铅笔 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 清楚 | qīngchu | [Zh-qīngchu.ogg](https://commons.wikimedia.org/wiki/File%3AZh-q%C4%ABngchu.ogg) | 清楚 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 请假 | qǐngjià | [Zh-qǐngjià.ogg](https://commons.wikimedia.org/wiki/File%3AZh-q%C7%90ngji%C3%A0.ogg) | 请假 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 秋天 | qiūtiān | [Zh-qiūtiān.ogg](https://commons.wikimedia.org/wiki/File%3AZh-qi%C5%ABti%C4%81n.ogg) | 秋天 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 裙子 | qúnzi | [Zh-qúnzi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-q%C3%BAnzi.ogg) | 裙子 | Yue Tan | CC BY-SA 3.0 us |
+| 然后 | ránhòu | [Zh-ránhòu.ogg](https://commons.wikimedia.org/wiki/File%3AZh-r%C3%A1nh%C3%B2u.ogg) | 然后 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 热情 | rèqíng | [Zh-rèqíng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-r%C3%A8q%C3%ADng.ogg) | 热情 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 认为 | rènwéi | [Zh-rènwéi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-r%C3%A8nw%C3%A9i.ogg) | 认为 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 认真 | rènzhēn | [Zh-rènzhēn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-r%C3%A8nzh%C4%93n.ogg) | 认真 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 如果 | rúguǒ | [Zh-rúguǒ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-r%C3%BAgu%C7%92.ogg) | ? | Sjors Provoost | CC BY-SA 3.0 |
+| 山 | shān | [Zh-shān.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C4%81n.ogg) | 山 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 勺子 | sháozi | [Zh-sháozi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C3%A1ozi.ogg) | 勺子 | Yue Tan | CC BY-SA 3.0 us |
+| 声 | shēng | [Zh-shēng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C4%93ng.ogg) | 声 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 声音 | shēngyīn | [Zh-shēngyīn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C4%93ngy%C4%ABn.ogg) | 声音 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 世界 | shìjiè | [Zh-shìjiè.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C3%ACji%C3%A8.ogg) | 世界 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 市 | shì | [Zh-shì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C3%AC.ogg) | 试 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 试 | shì | [Zh-shì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C3%AC.ogg) | 试 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 室 | shì | [Zh-shì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C3%AC.ogg) | 试 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 收 | shōu | [Zh-shōu.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C5%8Du.ogg) | 收 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 受 | shòu | [Zh-shòu.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C3%B2u.ogg) | 瘦 or 寿 | Yue Tan | CC BY-SA 3.0 us |
+| 瘦 | shòu | [Zh-shòu.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C3%B2u.ogg) | 瘦 or 寿 | Yue Tan | CC BY-SA 3.0 us |
+| 树 | shù | [Zh-shù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-sh%C3%B9.ogg) | 树 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 刷 | shuā | [Zh-shuā.oga](https://commons.wikimedia.org/wiki/File%3AZh-shu%C4%81.oga) | 刷 | Yue Tan | CC BY-SA 3.0 us |
+| 双 | shuāng | [Zh-shuāng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-shu%C4%81ng.ogg) | 双 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 水平 | shuǐpíng | [Zh-shuǐpíng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-shu%C7%90p%C3%ADng.ogg) | 水平 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 太阳 | tàiyáng | [Zh-tàiyáng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-t%C3%A0iy%C3%A1ng.ogg) | 太阳 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 特别 | tèbié | [Zh-tèbié.ogg](https://commons.wikimedia.org/wiki/File%3AZh-t%C3%A8bi%C3%A9.ogg) | 特别 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 提高 | tígāo | [Zh-tígāo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-t%C3%ADg%C4%81o.ogg) | 提高 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 体育 | tǐyù | [Zh-tǐyù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-t%C7%90y%C3%B9.ogg) | 体育 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 甜 | tián | [Zh-tián.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ti%C3%A1n.ogg) | 甜 | Yue Tan | CC BY-SA 3.0 us |
+| 跳 | tiào | [Zh-tiào.ogg](https://commons.wikimedia.org/wiki/File%3AZh-ti%C3%A0o.ogg) | 跳 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 挺 | tǐng | [Zh-tǐng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-t%C7%90ng.ogg) | 挺 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 同事 | tóngshì | [Zh-tóngshì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-t%C3%B3ngsh%C3%AC.ogg) | 同事 | Yue Tan | CC BY-SA 3.0 us |
+| 同意 | tóngyì | [Zh-tóngyì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-t%C3%B3ngy%C3%AC.ogg) | 同意 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 突然 | tūrán | [Zh-tūrán.ogg](https://commons.wikimedia.org/wiki/File%3AZh-t%C5%ABr%C3%A1n.ogg) | 突然 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 图书馆 | túshūguǎn | [Zh-túshūguǎn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-t%C3%BAsh%C5%ABgu%C7%8En.ogg) | 图书馆 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 腿 | tuǐ | [Zh-tuǐ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-tu%C7%90.ogg) | 腿 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 完成 | wánchéng | [Zh-wánchéng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-w%C3%A1nch%C3%A9ng.ogg) | 完成 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 晚会 | wǎnhuì | [Zh-wǎnhuì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-w%C7%8Enhu%C3%AC.ogg) | 晚会 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 碗 | wǎn | [Zh-wǎn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-w%C7%8En.ogg) | 晚 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 忘记 | wàngjì | [Zh-wàngjì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-w%C3%A0ngj%C3%AC.ogg) | 忘记 | Yue Tan | CC BY-SA 3.0 us |
+| 为了 | wèile | [Zh-wèile.ogg](https://commons.wikimedia.org/wiki/File%3AZh-w%C3%A8ile.ogg) | 为了 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 屋子 | wūzi | [Zh-wūzi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-w%C5%ABzi.ogg) | 屋子 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 习惯 | xíguàn | [Zh-xíguàn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-x%C3%ADgu%C3%A0n.ogg) | 习惯 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 洗澡 | xǐzǎo | [Zh-xǐzǎo.ogg](https://commons.wikimedia.org/wiki/File%3AZh-x%C7%90z%C7%8Eo.ogg) | 洗澡 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 夏天 | xiàtiān | [Zh-xiàtiān.ogg](https://commons.wikimedia.org/wiki/File%3AZh-xi%C3%A0ti%C4%81n.ogg) | 夏天 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 相信 | xiāngxìn | [Zh-xiāngxìn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-xi%C4%81ngx%C3%ACn.ogg) | 相信 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 向 | xiàng | [Zh-xiàng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-xi%C3%A0ng.ogg) | 向 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 像 | xiàng | [Zh-xiàng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-xi%C3%A0ng.ogg) | 向 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 鞋 | xié | [Zh-xié.ogg](https://commons.wikimedia.org/wiki/File%3AZh-xi%C3%A9.ogg) | 鞋 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 新年 | xīnnián | [Zh-xīnnián.ogg](https://commons.wikimedia.org/wiki/File%3AZh-x%C4%ABnni%C3%A1n.ogg) | 新年 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 新闻 | xīnwén | [Zh-xīnwén.ogg](https://commons.wikimedia.org/wiki/File%3AZh-x%C4%ABnw%C3%A9n.ogg) | 新闻 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 兴趣 | xìngqù | [Zh-xìngqù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-x%C3%ACngq%C3%B9.ogg) | 兴趣 | Yue Tan | CC BY-SA 3.0 us |
+| 需要 | xūyào | [Zh-xūyào.ogg](https://commons.wikimedia.org/wiki/File%3AZh-x%C5%ABy%C3%A0o.ogg) | 需要 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 选 | xuǎn | [Zh-xuǎn.oga](https://commons.wikimedia.org/wiki/File%3AZh-xu%C7%8En.oga) | 选 | Yue Tan | CC BY-SA 3.0 us |
+| 羊 | yáng | [Zh-yáng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C3%A1ng.ogg) | 羊 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 养 | yǎng | [Zh-yǎng.oga](https://commons.wikimedia.org/wiki/File%3AZh-y%C7%8Eng.oga) | 氧 | Yue Tan | CC BY-SA 3.0 us |
+| 要求 | yāoqiú | [Zh-yāoqiú.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C4%81oqi%C3%BA.ogg) | 要求 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 一般 | yìbān | [Zh-yìbān.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C3%ACb%C4%81n.ogg) | 一般 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 一定 | yídìng | [Zh-yídìng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C3%ADd%C3%ACng.ogg) | 一定 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 一块儿 | yíkuàir | [Zh-yíkuàir.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C3%ADku%C3%A0ir.ogg) | 一块儿 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 一样 | yíyàng | [Zh-yíyàng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C3%ADy%C3%A0ng.ogg) | 一样 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 一直 | yìzhí | [Zh-yìzhí.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C3%ACzh%C3%AD.ogg) | 一直 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 以后 | yǐhòu | [Zh-yǐhòu.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C7%90h%C3%B2u.ogg) | 以后 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 以前 | yǐqián | [Zh-yǐqián.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C7%90qi%C3%A1n.ogg) | 以前 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 以为 | yǐwéi | [Zh-yǐwéi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C7%90w%C3%A9i.ogg) | 以为 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 影响 | yǐngxiǎng | [Zh-yǐngxiǎng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C7%90ngxi%C7%8Eng.ogg) | 影响 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 游戏 | yóuxì | [Zh-yóuxì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C3%B3ux%C3%AC.ogg) | 游戏 | Yue Tan | CC BY-SA 3.0 us |
+| 遇到 | yùdào | [Zh-yùdào.ogg](https://commons.wikimedia.org/wiki/File%3AZh-y%C3%B9d%C3%A0o.ogg) | 遇到 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 园 | yuán | [Zh-yuán.ogg](https://commons.wikimedia.org/wiki/File%3AZh-yu%C3%A1n.ogg) | 元 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 员 | yuán | [Zh-yuán.ogg](https://commons.wikimedia.org/wiki/File%3AZh-yu%C3%A1n.ogg) | 元 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 月亮 | yuèliang | [Zh-yuèliang.ogg](https://commons.wikimedia.org/wiki/File%3AZh-yu%C3%A8liang.ogg) | 月亮 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 越 | yuè | [Zh-yuè.ogg](https://commons.wikimedia.org/wiki/File%3AZh-yu%C3%A8.ogg) | 月 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 咱们 | zánmen | [Zh-zánmen.ogg](https://commons.wikimedia.org/wiki/File%3AZh-z%C3%A1nmen.ogg) | 咱们 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 怎样 | zěnyàng | [Zh-zěnyàng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-z%C4%9Bny%C3%A0ng.ogg) | 怎样 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 着急 | zháojí | [Zh-zháojí.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C3%A1oj%C3%AD.ogg) | 着急 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 照 | zhào | [Zh-zhào.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C3%A0o.ogg) | 罩 | Yue Tan | CC BY-SA 3.0 us |
+| 照顾 | zhàogù | [Zh-zhàogù.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C3%A0og%C3%B9.ogg) | 照顾 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 照相 | zhàoxiàng | [Zh-zhàoxiàng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C3%A0oxi%C3%A0ng.ogg) | 照相 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 纸 | zhǐ | [Zh-zhǐ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C7%90.ogg) | 纸 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 中间 | zhōngjiān | [Zh-zhōngjiān.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C5%8Dngji%C4%81n.ogg) | 中间 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 重要 | zhòngyào | [Zh-zhòngyào.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C3%B2ngy%C3%A0o.ogg) | 重要 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 主要 | zhǔyào | [Zh-zhǔyào.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C7%94y%C3%A0o.ogg) | 主要 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 注意 | zhùyì | [Zh-zhùyì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C3%B9y%C3%AC.ogg) | 注意 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 自行车 | zìxíngchē | [Zh-zìxíngchē.ogg](https://commons.wikimedia.org/wiki/File%3AZh-z%C3%ACx%C3%ADngch%C4%93.ogg) | 自行车 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 总 | zǒng | [Zh-zǒng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-z%C7%92ng.ogg) | ? | Sjors Provoost | CC BY-SA 3.0 |
+| 总是 | zǒngshì | [Zh-zǒngshì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-z%C7%92ngsh%C3%AC.ogg) | 总是 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 嘴 | zuǐ | [Zh-zuǐ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zu%C7%90.ogg) | 嘴 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 最后 | zuìhòu | [Zh-zuìhòu.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zu%C3%ACh%C3%B2u.ogg) | 最后 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 最近 | zuìjìn | [Zh-zuìjìn.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zu%C3%ACj%C3%ACn.ogg) | 最近 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 作业 | zuòyè | [Zh-zuòyè.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zu%C3%B2y%C3%A8.ogg) | 作业 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 还 | huán | [Zh-huán.ogg](https://commons.wikimedia.org/wiki/File%3AZh-hu%C3%A1n.ogg) | 环 | Yue Tan | CC BY-SA 3.0 us |
+| 只 | zhǐ | [Zh-zhǐ.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C7%90.ogg) | 纸 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 长 | zhǎng | [Zh-zhǎng.ogg](https://commons.wikimedia.org/wiki/File%3AZh-zh%C7%8Eng.ogg) | 长 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 地 | dì | [Zh-dì.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C3%AC.ogg) | 第 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
+| 得 | děi | [Zh-děi.ogg](https://commons.wikimedia.org/wiki/File%3AZh-d%C4%9Bi.ogg) | 得 | Wei Gao, Vion Nicolas | CC BY 2.0 fr |
