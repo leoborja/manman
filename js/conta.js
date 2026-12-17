@@ -331,6 +331,9 @@ async function confereAdmin(userId) {
   if (conferindoAdmin) return;
   conferindoAdmin = true;
   try {
+    // o token dura 1h: sem renovar antes, quem abriu o app depois disso levava 401 e o
+    // link nunca aparecia
+    await garanteToken();
     const r = await fetch(HW_CONFIG.SUPABASE_URL + '/rest/v1/rpc/sou_admin', { method: 'POST', headers: Object.assign(sbHeaders(), { 'Content-Type': 'application/json' }), body: '{}' });
     if (!r.ok) return;            // sem rede ou sem a função: fica o que estava guardado
     const sim = (await r.json()) === true;
