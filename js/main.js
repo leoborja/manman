@@ -254,6 +254,7 @@ function bindEvents() {
   document.querySelectorAll('.tab').forEach(t => t.onclick = () => switchView(t.dataset.v));
   $('profilebtn').onclick = () => { renderPerfilSheet(); $('perfilsheet').classList.add('show'); };
   $('perfilsheet-bg').onclick = () => $('perfilsheet').classList.remove('show');
+  $('pf-revisao').onclick = abreRevisaoSheet;
   document.querySelectorAll('#perfilsheet [data-t]').forEach(b => b.onclick = () => {
     settings.theme = b.dataset.t; save(K.settings, settings); applyTheme();
   });

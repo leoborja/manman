@@ -309,7 +309,8 @@ function renderHoje() {
       LICOES_SUGERIDAS.map((s, i) => '<button class="licao-sug" data-sug="' + i + '">' +
         '<span class="licao-ico">' + svgIco(ICO_LICAO[s.pauta.fonte]) + '</span><span class="licao-tx"><b>' + esc(s.nome) + '</b>' +
         '<small>' + s.hora + ' · ' + diasTexto(s.dias) + ' · ' + nomeDaPauta(s.pauta).toLowerCase() + '</small></span><span class="licao-mais">+</span></button>').join('') +
-      '</div>';
+      '</div>' + secaoRevisao();
+    ligaRevisao(box);
     box.querySelectorAll('[data-sug]').forEach(b => b.onclick = () => {
       const s = LICOES_SUGERIDAS[+b.dataset.sug];
       salvaLicao({ id: novoIdDeLicao(), hora: s.hora, dias: s.dias.slice(), pauta: Object.assign({ origens: [], temas: [] }, s.pauta) });
@@ -334,8 +335,11 @@ function renderHoje() {
     ? feitas + ' de ' + doDia.length + ' feitas neste dia.'
     : feitas === doDia.length ? 'Tudo feito por hoje. Amanhã as lições voltam abertas.'
     : feitas + ' de ' + doDia.length + ' feitas. Uma lição fica feita quando a rodada chega ao fim.') + '</p>';
+  // 🎲 a Revisão do Curso (js/revisao.js) é do dia de hoje: num dia passado, não aparece
+  if (dia === todayStr()) h += secaoRevisao();
   if (outras.length) h += '<div class="painel hoje-sec"><h3 class="hoje-tit">Outros dias</h3>' + outras.map(l => linhaDeLicao(l, null)).join('') + '</div>';
   box.innerHTML = h;
+  ligaRevisao(box);
   box.querySelectorAll('[data-abre]').forEach(b => b.onclick = () => abreLicao(licoes().find(l => l.id === b.dataset.abre)));
   box.querySelectorAll('[data-dia]').forEach(b => b.onclick = () => { hojeDiaSel = b.dataset.dia; renderHoje(); });
   const fx = box.querySelector('.faixa-dias');
