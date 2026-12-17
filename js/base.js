@@ -321,6 +321,53 @@ function calcSeg(card) {
 }
 
 let cards = [];                  // deck completo (não deletadas)
+// ── sentidos de uma carta ───────────────────────────────────
+// Um 汉字 pode ter mais de um sentido, ensinados em capítulos diferentes (在 "estar" no
+// Cap. 5, "em" no Cap. 10). É UMA carta: o sentido 1 é a própria carta (o pt, o pinyin e
+// a fonte dela), e cada sentido extra é outra linha de `cards` com a tag
+// `sentido-de:<id da principal>` e o pt, o pinyin e a fonte (= capítulo) dele. Ligação
+// em tag porque coluna nova exige DDL, que ninguém do time tem. O mesmo formato do iPhone.
+// Na carga, as linhas de sentido saem de `cards` e penduram na principal (c.sentidos):
+// nenhuma contagem, fila ou lista vê um sentido como carta separada.
+const TAG_SENTIDO = 'sentido-de:';
+function sentidoDe(c) {
+  const t = Array.isArray(c.tags) ? c.tags.find(x => typeof x === 'string' && x.startsWith(TAG_SENTIDO)) : null;
+  return t ? t.slice(TAG_SENTIDO.length) : null;
+}
+function separaSentidos(lista) {
+  const extras = {}, principais = [];
+  for (const c of lista) {
+    const m = sentidoDe(c);
+    if (m && m !== c.id) (extras[m] = extras[m] || []).push(c); else principais.push(c);
+  }
+  const porId = new Map(principais.map(c => [c.id, c]));
+  principais.forEach(c => { c.sentidos = []; });
+  for (const id in extras) {
+    const p = porId.get(id);
+    // principal tirada do app (deleted): o sentido volta a ser carta sozinho, em vez de sumir
+    if (p) p.sentidos = extras[id].sort((a, b) => ordemOrigem(origemDe(a)) - ordemOrigem(origemDe(b)));
+    else extras[id].forEach(c => { c.sentidos = []; principais.push(c); });
+  }
+  return principais;
+}
+// As origens de uma carta: a dela e as dos sentidos extras. Filtrar o Cap. 10 traz 在,
+// porque é lá que o "em" foi ensinado.
+function origensDaCarta(c) { return [origemDe(c)].concat((c.sentidos || []).map(origemDe)); }
+function naOrigem(c, origens) { return !origens.length || origensDaCarta(c).some(o => origens.includes(o)); }
+// O sentido extra está liberado quando a carta é de um capítulo que a pessoa está
+// estudando: sem 📖 filtro, todo o deck (é o que o app já libera); com filtro, a origem
+// do sentido marcada ou um capítulo até o mais adiantado marcado (quem estuda o Cap. 10
+// já passou pelo 5). O sentido 1 é a própria carta: se ela apareceu, ele está liberado.
+function sentidoLiberado(s, origens) {
+  if (!origens.length) return true;
+  const o = origemDe(s);
+  if (origens.includes(o)) return true;
+  const k = capDe(o);
+  if (!k) return false;
+  const caps = origens.map(capDe).filter(x => x && x.livro === k.livro).map(x => x.n);
+  return caps.length > 0 && k.n <= Math.max(...caps);
+}
+function sentidosLiberados(c, origens) { return (c.sentidos || []).filter(s => sentidoLiberado(s, origens)); }
 let settings = load(K.settings, { mode: 'zh_all', tipo: 'palavra', deck: 'todos', filtro: 'tema',
   erro: ERRO_FAIXAS[2], user: null, theme: null, autoSpeak: true, flash: false,
   flashMs: FLASH_MS_PADRAO });
